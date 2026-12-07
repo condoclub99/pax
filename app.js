@@ -47,7 +47,7 @@ const SPON_S=`<a class="ad small" href="${CC}" target="_blank" rel="noopener spo
 
 /* ---- front page: one edition ---- */
 let shown=latest;
-function front(ed){shown=ed;if(!ed)return;
+function front(ed,note){shown=ed;if(!ed)return;const en=$("edNote");en.textContent=note||"";en.hidden=!note;
   const p=artOf({art:ed.plate,a:ed.plate&&ed.plate.a||"melencolia"});
   $("plateImg").src=p.src;$("plateImg").alt=p.title;$("plateImg").style.objectPosition=p.pos;$("plateImg").referrerPolicy="no-referrer";
   $("plateCap").innerHTML=`<i>${esc(p.title)}</i><span>${esc(p.by)}</span>`;
@@ -129,7 +129,10 @@ async function route(){const h=location.hash.slice(1)||"front";let m;
  if((m=h.match(/^e-(.+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed){front(ed);show("front");press(TYPES[ed.edition]?TYPES[ed.edition].key:"archive");scrollTo(0,0);return}}
  if((m=h.match(/^r-(.+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed&&ed.reflection){essay(ed);show("story");press("reflections");scrollTo(0,0);return}}
  if((m=h.match(/^story-(\d+)$/))&&latest&&latest.stories[m[1]-1]){story(latest,+m[1]-1);show("story");press(TYPES[latest.edition].key);scrollTo(0,0);return}
- if(KEY2TYPE[h]){const t=KEY2TYPE[h],ed=todays(t);if(ed){front(ed);show("front")}else{later(t);show("later")}press(h)}
+ if(KEY2TYPE[h]){const t=KEY2TYPE[h],ed=todays(t),prev=EDS.find(e=>e.edition===t&&e.date!==day);
+  if(ed){front(ed);show("front")}
+  else if(prev){front(prev,`Today's ${t} Edition arrives at ${TYPES[t].at}. Here is the most recent one, from ${prev.label}.`);show("front")}
+  else{later(t);show("later")}press(h)}
  else if(h==="reflections"){await reflectionsView();press("reflections")}
  else if(h==="kept"){keptView();show("later");press("kept")}
  else if(h==="archive"){archiveView();show("later");press("archive")}
