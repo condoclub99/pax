@@ -81,8 +81,8 @@ Open `art-library.json` and pick one artwork per story by its `tags`. The art sh
 
 - **Fits:** a war story gets Goya, Callot or Uccello. A summit gets The Ambassadors or The Surrender of Breda. Medicine gets Rembrandt's Anatomy Lesson or Vesalius. AI gets Dürer's Draughtsman, Melencolia or The Creation of Adam. A flood gets Doré's Deluge.
 - **Never** use religious or death imagery for a light story.
-- **No repeats:** no artwork twice in one edition. Avoid any id listed in the first 30 entries of `data/art-used.json`, if a fitting alternative exists.
-- **Plate:** the edition's "plate", its big top image, is the art id for the lead story, or a different fitting work.
+- **No repeats, ever close together.** Every image in an edition must be different: the plate, each story and the Reflection. None may appear in the first 150 entries of `data/art-used.json` "recent", about a week of editions. `publish.py` refuses any repeat, so check that list before choosing.
+- **Plate:** the edition's "plate", its big top image, must be its **own** artwork. Never reuse the lead story's art. Choose a work that sums up the whole edition's mood.
 - **Use the library only.** Never invent an art id or image URL.
 - **Optional:** if you're sure of a fitting public-domain work that's missing, you may add it to `art-library.json`. Only do this with a Wikimedia Commons file you've confirmed through the Commons API. It must be in the public domain, with a direct `upload.wikimedia.org` or `thumb.wikimedia.org` URL at 1280 px wide, and the same fields as the other entries.
 
@@ -161,6 +161,10 @@ git add -A && git commit -m "Pax: <Edition> edition, <date>" && git push
 ```
 
 - If a push is rejected because the remote moved, run `git pull --rebase`, then push again.
+- If the rebase conflicts in `data/`, another run published at the same time:
+  1. run `git rebase --abort` and then `git reset --hard origin/main`;
+  2. run `python3 tools/publish.py /tmp/edition.json` again (fix any art it now refuses);
+  3. commit and push.
 - The site (pax.99thcondo.workers.dev) reads `data/feed.json` from GitHub, so the edition is live within about 5 minutes. Nothing else needs deploying.
 
 ## 7. Report

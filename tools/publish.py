@@ -72,7 +72,8 @@ def main():
     elif t in COUNT and not (COUNT[t][0] <= len(stories) <= COUNT[t][1]):
         errs.append(f"{t} editions need {COUNT[t][0]}–{COUNT[t][1]} stories (got {len(stories)})")
 
-    recent = set(x for x in used_log.get("recent", [])[:40])
+    RECENT = 150   # no artwork may return until about a week of editions has passed
+    recent = set(x for x in used_log.get("recent", [])[:RECENT])
     seen_art, seen_head = set(), set()
 
     def resolve_art(ref, where):
@@ -115,7 +116,7 @@ def main():
             if a["id"] in seen_art:
                 errs.append(f"{w}: art {a['id']} is already used in this edition")
             if a["id"] in recent:
-                warns.append(f"{w}: art {a['id']} ran recently; prefer another")
+                errs.append(f"{w}: art {a['id']} ran in the last {RECENT} uses; pick a different artwork")
             seen_art.add(a["id"]); s["art"] = a
         s["m"] = max(1, round(n / 230))
         s.pop("a", None)
@@ -147,12 +148,20 @@ def main():
         if ra:
             if ra["id"] in seen_art:
                 errs.append(f"reflection: art {ra['id']} is already used in this edition")
+            if ra["id"] in recent:
+                errs.append(f"reflection: art {ra['id']} ran in the last {RECENT} uses; pick a different artwork")
             seen_art.add(ra["id"]); r["art"] = ra
 
-    plate = ed.get("plate") or (stories[0].get("art") if stories else None)
+    plate = ed.get("plate")
+    if not plate:
+        errs.append("plate is required: give the edition's top artwork its own art id")
     p = resolve_art(plate, "plate") if plate else None
     if p:
-        ed["plate"] = p
+        if p["id"] in seen_art:
+            errs.append(f"plate: art {p['id']} is already used by a story; the plate must be a different artwork")
+        if p["id"] in recent:
+            errs.append(f"plate: art {p['id']} ran in the last {RECENT} uses; pick a different artwork")
+        seen_art.add(p["id"]); ed["plate"] = p
     if ed.get("otd") is not None and not isinstance(ed.get("otd"), str):
         errs.append("otd must be a short string or left out")
 
@@ -187,7 +196,9 @@ def main():
     used = [s["art"]["id"] for s in stories if isinstance(s.get("art"), dict)]
     if isinstance(ed.get("reflection"), dict) and isinstance(ed["reflection"].get("art"), dict):
         used.append(ed["reflection"]["art"]["id"])
-    used_log["recent"] = (used + [x for x in used_log.get("recent", []) if x not in used])[:80]
+    if isinstance(ed.get("plate"), dict) and ed["plate"].get("id"):
+        used.append(ed["plate"]["id"])
+    used_log["recent"] = (used + [x for x in used_log.get("recent", []) if x not in used])[:400]
     save(os.path.join(DATA, "art-used.json"), used_log)
     print(f"PUBLISHED {ed['id']} · {len(stories)} stories · {sum(s['m'] for s in stories)} min. Now commit and push.")
 

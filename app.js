@@ -84,8 +84,8 @@ function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kep
 const LATER={Morning:["melencolia.jpg","Melencolia I","The Morning Edition","The day's biggest stories in full: war and diplomacy, markets, medicine, engineering and culture."],
  Afternoon:["primavera.jpg","Primavera","The Afternoon Edition","What changed since morning: breaking news, updates to the day's stories and how the markets are moving."],
  Evening:["jerome.jpg","Saint Jerome in His Study","The Evening Edition","How the day ended, the stories still developing overnight, and the day's Reflection."]};
-function later(t){const L=LATER[t],T=TYPES[t],h=etHour(),soon=h>=T.h-1&&h<T.h+3;
- $("later").innerHTML=`<div class="fr"><img src="art/${L[0]}" alt="${L[1]}"></div><p class="cap"><i>${L[1]}</i></p><h2>${L[2]}</h2><p class="when">${soon?"Publishing shortly":"Arrives at "+T.at}</p><p>${L[3]}</p><p>Free, like every Pax edition.</p>${latest?`<a class="btn" href="#front">Read the latest edition</a><br>`:""}<a class="btn ghost" href="#patron">Support Pax</a>`}
+function later(t){const L=LATER[t],T=TYPES[t],h=etHour(),soon=h>=T.h-1&&h<T.h+3,prev=EDS.find(e=>e.edition===t&&e.date!==day);
+ $("later").innerHTML=`<div class="fr"><img src="art/${L[0]}" alt="${L[1]}"></div><p class="cap"><i>${L[1]}</i></p><h2>${L[2]}</h2><p class="when">${soon?"Publishing shortly":"Arrives at "+T.at}</p><p>${L[3]}</p><p>Free, like every Pax edition.</p>${prev?`<a class="btn" href="#e-${esc(prev.id)}">Read the last ${esc(t)} Edition · ${esc(prev.label)}</a><br>`:""}${latest?`<a class="btn ghost" href="#front">Read the latest edition</a><br>`:""}<a class="btn ghost" href="#patron">Support Pax</a>`}
 function adView(){$("later").innerHTML=`<div class="fr"><img src="art/ambassadors.jpg" alt="The Ambassadors" style="object-position:50% 28%"></div><p class="cap"><i>The Ambassadors</i></p><h2>Advertise with Pax</h2><p>Pax reaches readers who follow world affairs, markets, medicine and engineering, three times a day.</p><div class="tiers" style="text-align:left;margin-top:16px"><div class="tier"><h3>The Morning slot <span>8 AM</span></h3><ul><li>The largest edition</li><li>One sponsor, placed in the middle of the edition</li></ul></div><div class="tier"><h3>Afternoon and Evening slots <span>1 PM · 5 PM</span></h3><ul><li>Shorter editions, one sponsor each</li><li>Sold by the day or the week</li></ul></div></div><p class="note">Rates are priced per 1,000 readers and open once Pax reaches its first 2,500 readers.</p>`}
 
 let q="",sec="All";
@@ -126,6 +126,7 @@ async function reflectionsView(){if(!allLoaded)await loadAll();const r=refl();
 
 async function route(){const h=location.hash.slice(1)||"front";let m;
  if((m=h.match(/^s-(.+)-(\d+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed&&ed.stories[m[2]-1]){story(ed,+m[2]-1);show("story");press(isToday(ed)?TYPES[ed.edition].key:"archive");scrollTo(0,0);return}}
+ if((m=h.match(/^e-(.+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed){front(ed);show("front");press(TYPES[ed.edition]?TYPES[ed.edition].key:"archive");scrollTo(0,0);return}}
  if((m=h.match(/^r-(.+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed&&ed.reflection){essay(ed);show("story");press("reflections");scrollTo(0,0);return}}
  if((m=h.match(/^story-(\d+)$/))&&latest&&latest.stories[m[1]-1]){story(latest,+m[1]-1);show("story");press(TYPES[latest.edition].key);scrollTo(0,0);return}
  if(KEY2TYPE[h]){const t=KEY2TYPE[h],ed=todays(t);if(ed){front(ed);show("front")}else{later(t);show("later")}press(h)}
