@@ -45,12 +45,12 @@
       }
      ],
      "art": {
-      "id": "goya-ravages",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Plate_30_from_%27The_Disasters_of_War%27_%28Los_Desastres_de_la_Guerra%29-%27Ravages_of_war%27_%28Estragos_de_la_guerra%29_MET_DP817367.jpg/1280px-Plate_30_from_%27The_Disasters_of_War%27_%28Los_Desastres_de_la_Guerra%29-%27Ravages_of_war%27_%28Estragos_de_la_guerra%29_MET_DP817367.jpg",
-      "title": "Ravages of War, from The Disasters of War",
-      "artist": "Francisco Goya",
-      "year": "1810–20",
-      "pos": "50% 45%"
+      "id": "robert-arches",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Arches_in_Ruins_MET_DP312866.jpg/1280px-Arches_in_Ruins_MET_DP312866.jpg",
+      "title": "Arches in Ruins",
+      "artist": "Hubert Robert",
+      "year": "18th century",
+      "pos": "50% 40%"
      },
      "u": "https://www.wsls.com/news/world/2026/12/06/israel-says-it-targeted-top-hamas-militant-in-gaza-strike/",
      "m": 2
@@ -140,12 +140,12 @@
       }
      ],
      "art": {
-      "id": "dore-tchernaya",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Battle_of_the_Tchernaya_ILN0-1855-0929-0023.jpg/1280px-Battle_of_the_Tchernaya_ILN0-1855-0929-0023.jpg",
-      "title": "The Battle of the Tchernaya",
-      "artist": "Gustave Doré",
-      "year": "1855",
-      "pos": "50% 50%"
+      "id": "terborch-munster",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Suyderhoef-nachTerborch-Frieden_von_M%C3%BCnster-1648_%28sw%29.jpg/1280px-Suyderhoef-nachTerborch-Frieden_von_M%C3%BCnster-1648_%28sw%29.jpg",
+      "title": "The Peace of Münster, 1648",
+      "artist": "Jonas Suyderhoef after Gerard ter Borch",
+      "year": "1650",
+      "pos": "50% 40%"
      },
      "u": "https://www.kyivpost.com/post/92134",
      "m": 2
