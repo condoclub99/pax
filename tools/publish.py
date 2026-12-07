@@ -76,11 +76,16 @@ def main():
     recent = set(x for x in used_log.get("recent", [])[:RECENT])
     seen_art, seen_head = set(), set()
 
-    def resolve_art(ref, where):
+    DEATH = re.compile(r"\b(killed|kills|killing|dead|deaths?|died|casualt|massacre|civilians?|bodies|wounded|injured|funeral|bomb(ed|ing)?|strike[sd]?)\b", re.I)
+    def resolve_art(ref, where, text=""):
         aid = ref.get("id") if isinstance(ref, dict) else ref
         if aid not in lib:
             errs.append(f"{where}: art id {aid!r} is not in art-library.json"); return None
         a = lib[aid]
+        if a.get("tone") == "graphic":
+            errs.append(f"{where}: {aid} shows bodies, gore or death; never pair it with the news. Choose a restrained work")
+        if a.get("tone") == "battle" and DEATH.search(text or ""):
+            errs.append(f"{where}: {aid} is a battle scene and this story reports real deaths or harm; choose a restrained, symbolic work (ruins, empty landscape, diplomacy, a solitary figure, abstraction)")
         return {"id": aid, "src": a["src"], "title": a["title"], "artist": a["artist"], "year": a["year"], "pos": a.get("pos", "50% 40%")}
 
     for i, s in enumerate(stories, 1):
@@ -111,7 +116,7 @@ def main():
             errs.append(f"{w}: needs at least 2 sources with names and https links")
         s["src"] = good
         s["u"] = good[0]["u"] if good else ""
-        a = resolve_art(s.get("art"), w)
+        a = resolve_art(s.get("art"), w, " ".join([s.get("h",""), s.get("d","")] + [x for x in s.get("b",[]) if isinstance(x,str)]))
         if a:
             if a["id"] in seen_art:
                 errs.append(f"{w}: art {a['id']} is already used in this edition")
@@ -155,7 +160,8 @@ def main():
     plate = ed.get("plate")
     if not plate:
         errs.append("plate is required: give the edition's top artwork its own art id")
-    p = resolve_art(plate, "plate") if plate else None
+    lead = stories[0] if stories else {}
+    p = resolve_art(plate, "plate", " ".join([lead.get("h",""), lead.get("d","")])) if plate else None
     if p:
         if p["id"] in seen_art:
             errs.append(f"plate: art {p['id']} is already used by a story; the plate must be a different artwork")

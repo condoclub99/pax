@@ -1,5 +1,5 @@
 {
- "note": "Public-domain artworks Pax may use. src is a file in this site (art/...) or a Wikimedia Commons image. Pick by tags. Never reuse an id listed in data/art-used.json \"recent\" (publish.py refuses it).",
+ "note": "Public-domain artworks Pax may use (Renaissance through early modern, shown in black and white). src is a file in this site (art/...) or a Wikimedia Commons image. Pick by tags. tone \"graphic\" = shows bodies, gore or death: never use for any story or plate. tone \"battle\" = combat scenes: only for military-strategy stories, never next to reports of real deaths or civilian harm. Never reuse an id in the first 150 entries of data/art-used.json \"recent\".",
  "art": [
   {
    "id": "goya-ravages",
@@ -17,7 +17,8 @@
    "pos": "50% 45%",
    "w": 1280,
    "h": 927,
-   "commons": "https://commons.wikimedia.org/wiki/File:Plate_30_from_'The_Disasters_of_War'_(Los_Desastres_de_la_Guerra)-'Ravages_of_war'_(Estragos_de_la_guerra)_MET_DP817367.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Plate_30_from_'The_Disasters_of_War'_(Los_Desastres_de_la_Guerra)-'Ravages_of_war'_(Estragos_de_la_guerra)_MET_DP817367.jpg",
+   "tone": "graphic"
   },
   {
    "id": "callot-battle",
@@ -34,7 +35,8 @@
    "pos": "50% 50%",
    "w": 1280,
    "h": 573,
-   "commons": "https://commons.wikimedia.org/wiki/File:Battle_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Battle_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg",
+   "tone": "battle"
   },
   {
    "id": "callot-hospital",
@@ -52,7 +54,8 @@
    "pos": "50% 50%",
    "w": 1280,
    "h": 562,
-   "commons": "https://commons.wikimedia.org/wiki/File:Hospital_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Hospital_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg",
+   "tone": "battle"
   },
   {
    "id": "callot-looting",
@@ -69,7 +72,8 @@
    "pos": "50% 50%",
    "w": 1280,
    "h": 566,
-   "commons": "https://commons.wikimedia.org/wiki/File:Looting_a_Monastery_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Looting_a_Monastery_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg",
+   "tone": "graphic"
   },
   {
    "id": "altdorfer-issus",
@@ -86,7 +90,8 @@
    "pos": "50% 30%",
    "w": 1280,
    "h": 1688,
-   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Altdorfer,_The_Battle_of_Alexander_at_Issus.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Altdorfer,_The_Battle_of_Alexander_at_Issus.jpg",
+   "tone": "battle"
   },
   {
    "id": "rubens-anghiari",
@@ -103,7 +108,8 @@
    "pos": "50% 45%",
    "w": 1280,
    "h": 930,
-   "commons": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Ruben's_copy_of_the_lost_Battle_of_Anghiari.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Ruben's_copy_of_the_lost_Battle_of_Anghiari.jpg",
+   "tone": "graphic"
   },
   {
    "id": "dore-tchernaya",
@@ -121,7 +127,8 @@
    "pos": "50% 50%",
    "w": 1280,
    "h": 950,
-   "commons": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Tchernaya_ILN0-1855-0929-0023.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Tchernaya_ILN0-1855-0929-0023.jpg",
+   "tone": "battle"
   },
   {
    "id": "dore-jericho",
@@ -139,7 +146,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1614,
-   "commons": "https://commons.wikimedia.org/wiki/File:046.The_Walls_of_Jericho_Fall_Down.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:046.The_Walls_of_Jericho_Fall_Down.jpg",
+   "tone": "graphic"
   },
   {
    "id": "velazquez-breda",
@@ -175,7 +183,8 @@
    "pos": "50% 35%",
    "w": 1280,
    "h": 1501,
-   "commons": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison1.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison1.jpg",
+   "tone": "battle"
   },
   {
    "id": "david-tuileries",
@@ -300,7 +309,8 @@
    "pos": "50% 45%",
    "w": 1280,
    "h": 853,
-   "commons": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_(cropped).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_(cropped).jpg",
+   "tone": "graphic"
   },
   {
    "id": "dore-deluge",
@@ -677,7 +687,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1630,
-   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_Doré_-_The_Holy_Bible_-_Plate_CXLI,_The_Judas_Kiss.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_Doré_-_The_Holy_Bible_-_Plate_CXLI,_The_Judas_Kiss.jpg",
+   "tone": "battle"
   },
   {
    "id": "holbein-creation",
@@ -694,7 +705,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1847,
-   "commons": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_-_Dance_of_Death-_The_Creation_-_1929.144_-_Cleveland_Museum_of_Art.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_-_Dance_of_Death-_The_Creation_-_1929.144_-_Cleveland_Museum_of_Art.jpg",
+   "tone": "graphic"
   },
   {
    "id": "bruegel-death",
@@ -712,7 +724,8 @@
    "pos": "50% 45%",
    "w": 1280,
    "h": 898,
-   "commons": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Triumph_of_Death_-_WGA3389.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Triumph_of_Death_-_WGA3389.jpg",
+   "tone": "graphic"
   },
   {
    "id": "durer-horsemen",
@@ -730,7 +743,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1815,
-   "commons": "https://commons.wikimedia.org/wiki/File:Durer_Revelation_Four_Riders.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Durer_Revelation_Four_Riders.jpg",
+   "tone": "graphic"
   },
   {
    "id": "durer-hare",
@@ -981,7 +995,8 @@
    "pos": "50% 35%",
    "w": 1280,
    "h": 1572,
-   "commons": "https://commons.wikimedia.org/wiki/File:William_Blake_-_The_Great_Red_Dragon_and_the_Woman_Clothed_with_the_Sun_-_Google_Art_Project.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:William_Blake_-_The_Great_Red_Dragon_and_the_Woman_Clothed_with_the_Sun_-_Google_Art_Project.jpg",
+   "tone": "battle"
   },
   {
    "id": "blake-job",
@@ -1031,7 +1046,8 @@
     "military"
    ],
    "pos": "50% 40%",
-   "local": true
+   "local": true,
+   "tone": "battle"
   },
   {
    "id": "ambassadors",
@@ -1120,7 +1136,8 @@
     "tragedy"
    ],
    "pos": "50% 30%",
-   "local": true
+   "local": true,
+   "tone": "graphic"
   },
   {
    "id": "babel",
@@ -1164,7 +1181,8 @@
     "battle"
    ],
    "pos": "50% 50%",
-   "local": true
+   "local": true,
+   "tone": "battle"
   },
   {
    "id": "pieta",
@@ -1178,7 +1196,8 @@
     "faith"
    ],
    "pos": "50% 30%",
-   "local": true
+   "local": true,
+   "tone": "graphic"
   },
   {
    "id": "primavera",
@@ -1225,7 +1244,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1022,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Amazons_MET_DP878765.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Amazons_MET_DP878765.jpg",
+   "tone": "graphic"
   },
   {
    "id": "rubens-constantine",
@@ -1242,7 +1262,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 796,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Constantine_and_Licinius.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Constantine_and_Licinius.jpg",
+   "tone": "battle"
   },
   {
    "id": "gros-pyramids",
@@ -1260,7 +1281,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 898,
-   "commons": "https://commons.wikimedia.org/wiki/File:Baron_Antoine-Jean_Gros-Battle_Pyramids_1810.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Baron_Antoine-Jean_Gros-Battle_Pyramids_1810.jpg",
+   "tone": "graphic"
   },
   {
    "id": "vincent-pyramids",
@@ -1277,7 +1299,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 722,
-   "commons": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Pyramids,_July_21,_1798_MET_DP-22657-001.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Pyramids,_July_21,_1798_MET_DP-22657-001.jpg",
+   "tone": "battle"
   },
   {
    "id": "dore-saladin",
@@ -1295,7 +1318,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1620,
-   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_dore_crusades_richard_and_saladin_at_the_battle_of_arsuf.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_dore_crusades_richard_and_saladin_at_the_battle_of_arsuf.jpg",
+   "tone": "battle"
   },
   {
    "id": "dore-mansourah",
@@ -1313,7 +1337,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1909,
-   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_Doré_-_Count_of_Anjou_in_the_battle_of_Masouri,_1250.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_Doré_-_Count_of_Anjou_in_the_battle_of_Masouri,_1250.jpg",
+   "tone": "battle"
   },
   {
    "id": "meissonier-1814",
@@ -1330,7 +1355,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1851,
-   "commons": "https://commons.wikimedia.org/wiki/File:Ernest_Meissonier_-_Napoleon_I_in_1814.JPG"
+   "commons": "https://commons.wikimedia.org/wiki/File:Ernest_Meissonier_-_Napoleon_I_in_1814.JPG",
+   "tone": "battle"
   },
   {
    "id": "meissonier-soissons",
@@ -1347,7 +1373,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 799,
-   "commons": "https://commons.wikimedia.org/wiki/File:Meissonier_-_1814,_Campagne_de_France.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Meissonier_-_1814,_Campagne_de_France.jpg",
+   "tone": "battle"
   },
   {
    "id": "uccello-george",
@@ -1364,7 +1391,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 984,
-   "commons": "https://commons.wikimedia.org/wiki/File:Saint_George_and_the_Dragon_by_Paolo_Uccello_(London)_01.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Saint_George_and_the_Dragon_by_Paolo_Uccello_(London)_01.jpg",
+   "tone": "battle"
   },
   {
    "id": "raphael-castiglione",
@@ -1638,7 +1666,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1715,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Custody_of_a_Prisoner_Does_Not_Call_for_Torture_(La_seguridad_de_un_reo_no_exige_tormento)_MET_DP853894.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Custody_of_a_Prisoner_Does_Not_Call_for_Torture_(La_seguridad_de_un_reo_no_exige_tormento)_MET_DP853894.jpg",
+   "tone": "graphic"
   },
   {
    "id": "goya-little-prisoner",
@@ -1654,7 +1683,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1618,
-   "commons": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_The_Little_Prisoner_-_2005.280_-_Cleveland_Museum_of_Art.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_The_Little_Prisoner_-_2005.280_-_Cleveland_Museum_of_Art.jpg",
+   "tone": "battle"
   },
   {
    "id": "daumier-justice",
@@ -2369,7 +2399,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 803,
-   "commons": "https://commons.wikimedia.org/wiki/File:Angelo_Caroselli_-_The_Plague_at_Ashdod_(after_Poussin).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Angelo_Caroselli_-_The_Plague_at_Ashdod_(after_Poussin).jpg",
+   "tone": "graphic"
   },
   {
    "id": "bocklin-plague",
@@ -2386,7 +2417,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1830,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Plague,_1898.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Plague,_1898.jpg",
+   "tone": "graphic"
   },
   {
    "id": "sweerts-plague",
@@ -2402,7 +2434,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 915,
-   "commons": "https://commons.wikimedia.org/wiki/File:Michiel_Sweerts_and_Workshop_-_Plague_in_an_Ancient_City.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Michiel_Sweerts_and_Workshop_-_Plague_in_an_Ancient_City.jpg",
+   "tone": "graphic"
   },
   {
    "id": "david-coronation",
@@ -2436,7 +2469,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 874,
-   "commons": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_THÉODORE_GÉRICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+   "tone": "graphic"
   },
   {
    "id": "hiroshige-wave",
@@ -2683,7 +2717,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1605,
-   "commons": "https://commons.wikimedia.org/wiki/File:World_Destroyed_by_Water_(89393335).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:World_Destroyed_by_Water_(89393335).jpg",
+   "tone": "graphic"
   },
   {
    "id": "turner-snowstorm",
@@ -2731,7 +2766,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1760,
-   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_Doré_-_Dante_Alighieri_-_Inferno_-_Plate_9_(Canto_III_-_Charon).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_Doré_-_Dante_Alighieri_-_Inferno_-_Plate_9_(Canto_III_-_Charon).jpg",
+   "tone": "graphic"
   },
   {
    "id": "dore-paradiselost",
@@ -2798,7 +2834,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1568,
-   "commons": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Burial_of_the_Count_of_Orgaz_-_WGA10486.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:El_Greco_-_The_Burial_of_the_Count_of_Orgaz_-_WGA10486.jpg",
+   "tone": "graphic"
   },
   {
    "id": "caravaggio-entombment",
@@ -2814,7 +2851,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1901,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Entombment_of_Christ-Caravaggio_(c.1602-3).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Entombment_of_Christ-Caravaggio_(c.1602-3).jpg",
+   "tone": "graphic"
   },
   {
    "id": "weyden-descent",
@@ -2830,7 +2868,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 993,
-   "commons": "https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg",
+   "tone": "graphic"
   },
   {
    "id": "beatrizet-pieta",
@@ -2846,7 +2885,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1708,
-   "commons": "https://commons.wikimedia.org/wiki/File:Pietà_with_Angels_in_Front_of_the_Cross_MET_DP874192.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Pietà_with_Angels_in_Front_of_the_Cross_MET_DP874192.jpg",
+   "tone": "graphic"
   },
   {
    "id": "rembrandt-jewishbride",
@@ -3285,7 +3325,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 794,
-   "commons": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_Destruction_1836.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_Destruction_1836.jpg",
+   "tone": "graphic"
   },
   {
    "id": "cole-savage",
@@ -3414,7 +3455,1268 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1716,
-   "commons": "https://commons.wikimedia.org/wiki/File:Konrad_Kyeser,_Bellifortis,_Clm_30150,_Tafel_01,_Blatt_01v.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Konrad_Kyeser,_Bellifortis,_Clm_30150,_Tafel_01,_Blatt_01v.jpg",
+   "tone": "battle"
+  },
+  {
+   "id": "popova-architectonic",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Architectonic_Painting_-_Lyubov_Popova.jpg/1280px-Architectonic_Painting_-_Lyubov_Popova.jpg",
+   "title": "Architectonic Painting",
+   "artist": "Lyubov Popova",
+   "year": "1917",
+   "tags": [
+    "structure",
+    "systems",
+    "engineering",
+    "abstract"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1785,
+   "commons": "https://commons.wikimedia.org/wiki/File:Architectonic_Painting_-_Lyubov_Popova.jpg"
+  },
+  {
+   "id": "popova-guitar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ljubow_Popowa_-_Stillleben_mit_Gitarre.jpeg/1280px-Ljubow_Popowa_-_Stillleben_mit_Gitarre.jpeg",
+   "title": "Still Life with Guitar",
+   "artist": "Lyubov Popova",
+   "year": "1914–15",
+   "tags": [
+    "music",
+    "culture",
+    "fragments"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1831,
+   "commons": "https://commons.wikimedia.org/wiki/File:Ljubow_Popowa_-_Stillleben_mit_Gitarre.jpeg"
+  },
+  {
+   "id": "popova-painterly",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Lyubov_Popova_-_Painterly_Architectonics_-_1982.10_-_Dallas_Museum_of_Art.jpg/1280px-Lyubov_Popova_-_Painterly_Architectonics_-_1982.10_-_Dallas_Museum_of_Art.jpg",
+   "title": "Painterly Architectonics",
+   "artist": "Lyubov Popova",
+   "year": "1918",
+   "tags": [
+    "design",
+    "architecture",
+    "construction",
+    "abstract"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1922,
+   "commons": "https://commons.wikimedia.org/wiki/File:Lyubov_Popova_-_Painterly_Architectonics_-_1982.10_-_Dallas_Museum_of_Art.jpg"
+  },
+  {
+   "id": "delaunay-curtain",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_Eiffel_Tower_and_Curtain_MET_RL.1990.65.10.jpg",
+   "title": "The Eiffel Tower and Curtain",
+   "artist": "Robert Delaunay",
+   "year": "1910",
+   "tags": [
+    "paris",
+    "france",
+    "modern",
+    "city"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1460,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Eiffel_Tower_and_Curtain_MET_RL.1990.65.10.jpg"
+  },
+  {
+   "id": "delaunay-eiffel2",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Robert_Delaunay_-_The_Eiffel_Tower%2C_No._2_-_1910-11_-_Philadelphia_Museum_of_Art.jpg",
+   "title": "The Eiffel Tower, No. 2",
+   "artist": "Robert Delaunay",
+   "year": "1910–11",
+   "tags": [
+    "paris",
+    "engineering",
+    "modernity",
+    "tower"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1609,
+   "commons": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_The_Eiffel_Tower,_No._2_-_1910-11_-_Philadelphia_Museum_of_Art.jpg"
+  },
+  {
+   "id": "gris-ravignan",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Still_life_and_urban_landscape_%28Place_Ravignan%29_by_Juan_Gris.jpg/1280px-Still_life_and_urban_landscape_%28Place_Ravignan%29_by_Juan_Gris.jpg",
+   "title": "Still Life before an Open Window (Place Ravignan)",
+   "artist": "Juan Gris",
+   "year": "1915",
+   "tags": [
+    "city",
+    "window",
+    "perspective",
+    "daily",
+    "life"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1687,
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_life_and_urban_landscape_(Place_Ravignan)_by_Juan_Gris.jpg"
+  },
+  {
+   "id": "gris-anis",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg/1280px-Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg",
+   "title": "The Bottle of Anís del Mono",
+   "artist": "Juan Gris",
+   "year": "1914",
+   "tags": [
+    "commerce",
+    "trade",
+    "consumer",
+    "markets"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 2246,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_La_bouteille_d'anis_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "gris-guitar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Still_Life_with_a_Guitar_MET_DT4463.jpg/1280px-Still_Life_with_a_Guitar_MET_DT4463.jpg",
+   "title": "Still Life with a Guitar",
+   "artist": "Juan Gris",
+   "year": "1913",
+   "tags": [
+    "music",
+    "arts",
+    "culture"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 839,
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_a_Guitar_MET_DT4463.jpg"
+  },
+  {
+   "id": "delaunay-windows",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg/1280px-Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg",
+   "title": "Windows",
+   "artist": "Robert Delaunay",
+   "year": "1912",
+   "tags": [
+    "perspective",
+    "vision",
+    "technology",
+    "light"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1462,
+   "commons": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg"
+  },
+  {
+   "id": "delaunay-threewindows",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Robert_Delaunay_-_The_Three_Windows%2C_the_Tower_and_the_Wheel_-_1912_-_Museum_of_Modern_Art.jpg/1280px-Robert_Delaunay_-_The_Three_Windows%2C_the_Tower_and_the_Wheel_-_1912_-_Museum_of_Modern_Art.jpg",
+   "title": "The Three Windows, the Tower and the Wheel",
+   "artist": "Robert Delaunay",
+   "year": "1912",
+   "tags": [
+    "city",
+    "transport",
+    "engineering",
+    "modernity"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 850,
+   "commons": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_The_Three_Windows,_the_Tower_and_the_Wheel_-_1912_-_Museum_of_Modern_Art.jpg"
+  },
+  {
+   "id": "gris-tablecloth",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg/1280px-Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg",
+   "title": "Still Life with Checked Tablecloth",
+   "artist": "Juan Gris",
+   "year": "1915",
+   "tags": [
+    "food",
+    "daily",
+    "life",
+    "economy"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1653,
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg"
+  },
+  {
+   "id": "gris-plaque",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Juan_Gris_-_Nature_morte_%C3%A0_la_plaque_%28Still_Life_with_a_Plaque%29_%281917%29.jpg/1280px-Juan_Gris_-_Nature_morte_%C3%A0_la_plaque_%28Still_Life_with_a_Plaque%29_%281917%29.jpg",
+   "title": "Still Life with a Plaque",
+   "artist": "Juan Gris",
+   "year": "1917",
+   "tags": [
+    "news",
+    "print",
+    "media"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1586,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Nature_morte_à_la_plaque_(Still_Life_with_a_Plaque)_(1917).jpg"
+  },
+  {
+   "id": "gris-chair",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Juan_Gris_-_Nature_morte_sur_une_chaise_%28Still_Life_on_a_Chair%29_%281917%29.jpg/1280px-Juan_Gris_-_Nature_morte_sur_une_chaise_%28Still_Life_on_a_Chair%29_%281917%29.jpg",
+   "title": "Still Life on a Chair",
+   "artist": "Juan Gris",
+   "year": "1917",
+   "tags": [
+    "home",
+    "domestic",
+    "analysis"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1748,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Nature_morte_sur_une_chaise_(Still_Life_on_a_Chair)_(1917).jpg"
+  },
+  {
+   "id": "gris-theguitar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Juan_Gris_-_La_guitare_%28Nature_morte_%C3%A0_la_guitare%29_%28The_Guitar_%28Still_Life_with_Guitar%29%29_%281916%29.jpg/1280px-Juan_Gris_-_La_guitare_%28Nature_morte_%C3%A0_la_guitare%29_%28The_Guitar_%28Still_Life_with_Guitar%29%29_%281916%29.jpg",
+   "title": "The Guitar",
+   "artist": "Juan Gris",
+   "year": "1916",
+   "tags": [
+    "music",
+    "culture"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1774,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_La_guitare_(Nature_morte_à_la_guitare)_(The_Guitar_(Still_Life_with_Guitar))_(1916).jpg"
+  },
+  {
+   "id": "gleizes-bathers",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Albert_Gleizes%2C_1912%2C_Les_Baigneuses%2C_oil_on_canvas%2C_105_x_171_cm%2C_Paris%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_Ville_de_Paris.jpg/1280px-Albert_Gleizes%2C_1912%2C_Les_Baigneuses%2C_oil_on_canvas%2C_105_x_171_cm%2C_Paris%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_Ville_de_Paris.jpg",
+   "title": "The Bathers",
+   "artist": "Albert Gleizes",
+   "year": "1912",
+   "tags": [
+    "leisure",
+    "nature",
+    "society"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 795,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1912,_Les_Baigneuses,_oil_on_canvas,_105_x_171_cm,_Paris,_Musée_d'Art_Moderne_de_la_Ville_de_Paris.jpg"
+  },
+  {
+   "id": "gleizes-landscape",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Albert_Gleizes_-_Landscape_%28Paysage%29_%281912%29.jpg",
+   "title": "Landscape",
+   "artist": "Albert Gleizes",
+   "year": "1912",
+   "tags": [
+    "land",
+    "rural",
+    "climate"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1100,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes_-_Landscape_(Paysage)_(1912).jpg"
+  },
+  {
+   "id": "gleizes-balcony",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Albert_Gleizes%2C_l%27Homme_au_Balcon%2C_1912%2C_oil_on_canvas%2C_195.6_x_114.9_cm%2C_Philadelphia_Museum_of_Art.jpg",
+   "title": "Man on a Balcony",
+   "artist": "Albert Gleizes",
+   "year": "1912",
+   "tags": [
+    "city",
+    "portrait",
+    "observer"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 2197,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_l'Homme_au_Balcon,_1912,_oil_on_canvas,_195.6_x_114.9_cm,_Philadelphia_Museum_of_Art.jpg"
+  },
+  {
+   "id": "klee-ghost",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Paul_Klee_-_Gespenst_eines_Genies_%28Ghost_of_a_Genius%29_-_Google_Art_Project.jpg/1280px-Paul_Klee_-_Gespenst_eines_Genies_%28Ghost_of_a_Genius%29_-_Google_Art_Project.jpg",
+   "title": "Ghost of a Genius",
+   "artist": "Paul Klee",
+   "year": "1922",
+   "tags": [
+    "ai",
+    "mind",
+    "genius",
+    "technology"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1857,
+   "commons": "https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Gespenst_eines_Genies_(Ghost_of_a_Genius)_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "klee-wallpainting",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Popular_Wall-Painting%2C_1922_-_Paul_Klee%2C_MET_DT7801.jpg/1280px-Popular_Wall-Painting%2C_1922_-_Paul_Klee%2C_MET_DT7801.jpg",
+   "title": "Popular Wall-Painting",
+   "artist": "Paul Klee",
+   "year": "1922",
+   "tags": [
+    "culture",
+    "public",
+    "society"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 2365,
+   "commons": "https://commons.wikimedia.org/wiki/File:Popular_Wall-Painting,_1922_-_Paul_Klee,_MET_DT7801.jpg"
+  },
+  {
+   "id": "klee-forest",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Wald_Bau%2C_1919_-_Paul_Klee.jpg/1280px-Wald_Bau%2C_1919_-_Paul_Klee.jpg",
+   "title": "Forest Construction",
+   "artist": "Paul Klee",
+   "year": "1919",
+   "tags": [
+    "environment",
+    "forests",
+    "construction"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1358,
+   "commons": "https://commons.wikimedia.org/wiki/File:Wald_Bau,_1919_-_Paul_Klee.jpg"
+  },
+  {
+   "id": "klee-fullmoon",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Paul_Klee_-_Vollmond_-_15249_-_Bavarian_State_Painting_Collections.jpg/1280px-Paul_Klee_-_Vollmond_-_15249_-_Bavarian_State_Painting_Collections.jpg",
+   "title": "The Full Moon",
+   "artist": "Paul Klee",
+   "year": "1919",
+   "tags": [
+    "moon",
+    "space",
+    "night"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1699,
+   "commons": "https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Vollmond_-_15249_-_Bavarian_State_Painting_Collections.jpg"
+  },
+  {
+   "id": "marc-winter",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg/1280px-Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg",
+   "title": "Woman in a Winter Landscape",
+   "artist": "Franz Marc",
+   "year": "1906",
+   "tags": [
+    "winter",
+    "cold",
+    "solitude"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 964,
+   "commons": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg"
+  },
+  {
+   "id": "marc-horses",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Franz_Marc_-_Pferde_am_Meer_-_12287_-_Bavarian_State_Painting_Collections.jpg/1280px-Franz_Marc_-_Pferde_am_Meer_-_12287_-_Bavarian_State_Painting_Collections.jpg",
+   "title": "Horses by the Sea",
+   "artist": "Franz Marc",
+   "year": "1907",
+   "tags": [
+    "animals",
+    "nature",
+    "sea"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1103,
+   "commons": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Pferde_am_Meer_-_12287_-_Bavarian_State_Painting_Collections.jpg"
+  },
+  {
+   "id": "malevich-suprematist",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Suprematist_Painting_%28Malevich%2C_1917%29.jpg/1280px-Suprematist_Painting_%28Malevich%2C_1917%29.jpg",
+   "title": "Suprematist Painting",
+   "artist": "Kazimir Malevich",
+   "year": "1917",
+   "tags": [
+    "abstract",
+    "revolution",
+    "russia",
+    "ideas"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1906,
+   "commons": "https://commons.wikimedia.org/wiki/File:Suprematist_Painting_(Malevich,_1917).jpg"
+  },
+  {
+   "id": "malevich-selfportrait",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Self-Portrait_%281908_or_1910-1911%29_%28Kazimir_Malevich%29.jpg/1280px-Self-Portrait_%281908_or_1910-1911%29_%28Kazimir_Malevich%29.jpg",
+   "title": "Self-Portrait",
+   "artist": "Kazimir Malevich",
+   "year": "1910–11",
+   "tags": [
+    "identity",
+    "artist",
+    "russia"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1309,
+   "commons": "https://commons.wikimedia.org/wiki/File:Self-Portrait_(1908_or_1910-1911)_(Kazimir_Malevich).jpg"
+  },
+  {
+   "id": "mondrian-iii",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Composition_No._III.jpg/1280px-Composition_No._III.jpg",
+   "title": "Composition No. III",
+   "artist": "Piet Mondrian",
+   "year": "1921",
+   "tags": [
+    "order",
+    "systems",
+    "grid",
+    "design"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1288,
+   "commons": "https://commons.wikimedia.org/wiki/File:Composition_No._III.jpg"
+  },
+  {
+   "id": "mondrian-iv",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Composition_No_IV%2C_by_Piet_Mondriaan.jpg/1280px-Composition_No_IV%2C_by_Piet_Mondriaan.jpg",
+   "title": "Composition No. IV",
+   "artist": "Piet Mondrian",
+   "year": "1914",
+   "tags": [
+    "city",
+    "order",
+    "structure"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1835,
+   "commons": "https://commons.wikimedia.org/wiki/File:Composition_No_IV,_by_Piet_Mondriaan.jpg"
+  },
+  {
+   "id": "lissitzky-selfportrait",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_lissitzky_self_portrait_1924.jpg/1280px-El_lissitzky_self_portrait_1924.jpg",
+   "title": "Self-Portrait (The Constructor)",
+   "artist": "El Lissitzky",
+   "year": "1924",
+   "tags": [
+    "engineering",
+    "design",
+    "technology"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1797,
+   "commons": "https://commons.wikimedia.org/wiki/File:El_lissitzky_self_portrait_1924.jpg"
+  },
+  {
+   "id": "lissitzky-constructor",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/El_Lissitzky_The_Constructor.jpg/1280px-El_Lissitzky_The_Constructor.jpg",
+   "title": "The Constructor",
+   "artist": "El Lissitzky",
+   "year": "1924",
+   "tags": [
+    "engineering",
+    "construction",
+    "innovation"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1184,
+   "commons": "https://commons.wikimedia.org/wiki/File:El_Lissitzky_The_Constructor.jpg"
+  },
+  {
+   "id": "lissitzky-proun",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/El_Lissitzky_-_Proun_5A.jpg/1280px-El_Lissitzky_-_Proun_5A.jpg",
+   "title": "Proun 5A",
+   "artist": "El Lissitzky",
+   "year": "1923",
+   "tags": [
+    "space",
+    "architecture",
+    "abstract"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1699,
+   "commons": "https://commons.wikimedia.org/wiki/File:El_Lissitzky_-_Proun_5A.jpg"
+  },
+  {
+   "id": "kandinsky-vii",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg/1280px-Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
+   "title": "Composition VII",
+   "artist": "Wassily Kandinsky",
+   "year": "1913",
+   "tags": [
+    "chaos",
+    "turbulence",
+    "crisis",
+    "energy"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 850,
+   "commons": "https://commons.wikimedia.org/wiki/File:Composition_VII_-_Wassily_Kandinsky,_GAC.jpg",
+   "tone": "battle"
+  },
+  {
+   "id": "boccioni-brunate",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Boccioni_Brunate.jpg",
+   "title": "Brunate",
+   "artist": "Umberto Boccioni",
+   "year": "1909",
+   "tags": [
+    "landscape",
+    "italy"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1792,
+   "commons": "https://commons.wikimedia.org/wiki/File:Boccioni_Brunate.jpg"
+  },
+  {
+   "id": "boccioni-stay",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%27States_of_Mind_III%3B_Those_Who_Stay%27%2C_oil_on_canvas_painting_by_Umberto_Boccioni%2C_1911.jpg/1280px-%27States_of_Mind_III%3B_Those_Who_Stay%27%2C_oil_on_canvas_painting_by_Umberto_Boccioni%2C_1911.jpg",
+   "title": "States of Mind III: Those Who Stay",
+   "artist": "Umberto Boccioni",
+   "year": "1911",
+   "tags": [
+    "migration",
+    "departure",
+    "waiting"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 941,
+   "commons": "https://commons.wikimedia.org/wiki/File:'States_of_Mind_III;_Those_Who_Stay',_oil_on_canvas_painting_by_Umberto_Boccioni,_1911.jpg"
+  },
+  {
+   "id": "boccioni-pavers",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Street_Pavers_MET_DT6415.jpg/1280px-The_Street_Pavers_MET_DT6415.jpg",
+   "title": "The Street Pavers",
+   "artist": "Umberto Boccioni",
+   "year": "1914",
+   "tags": [
+    "labor",
+    "workers",
+    "infrastructure"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1275,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Street_Pavers_MET_DT6415.jpg"
+  },
+  {
+   "id": "munch-brain",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%27In_the_Man%27s_Brain%27_by_Edvard_Munch%2C_1897%2C_woodcut%2C_Bergen_Kunstmuseum.JPG/1280px-%27In_the_Man%27s_Brain%27_by_Edvard_Munch%2C_1897%2C_woodcut%2C_Bergen_Kunstmuseum.JPG",
+   "title": "In the Man’s Brain",
+   "artist": "Edvard Munch",
+   "year": "1897",
+   "tags": [
+    "mind",
+    "psychology",
+    "mental",
+    "health"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 866,
+   "commons": "https://commons.wikimedia.org/wiki/File:'In_the_Man's_Brain'_by_Edvard_Munch,_1897,_woodcut,_Bergen_Kunstmuseum.JPG"
+  },
+  {
+   "id": "munch-shore",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Girl%27s_Head_against_the_Shore_by_Edvard_Munch%2C_1899%2C_color_woodcut.jpg",
+   "title": "Girl’s Head against the Shore",
+   "artist": "Edvard Munch",
+   "year": "1899",
+   "tags": [
+    "sea",
+    "solitude",
+    "reflection"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1447,
+   "commons": "https://commons.wikimedia.org/wiki/File:Girl's_Head_against_the_Shore_by_Edvard_Munch,_1899,_color_woodcut.jpg"
+  },
+  {
+   "id": "munch-pier",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Munch_Girls_on_the_pier_Woodcut.jpg/1280px-Munch_Girls_on_the_pier_Woodcut.jpg",
+   "title": "Girls on the Pier",
+   "artist": "Edvard Munch",
+   "year": "1918",
+   "tags": [
+    "youth",
+    "community"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1564,
+   "commons": "https://commons.wikimedia.org/wiki/File:Munch_Girls_on_the_pier_Woodcut.jpg"
+  },
+  {
+   "id": "munch-moonlight",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Edvard_Munch_Moonlight_Thielska_297M83.tif/lossy-page1-1280px-Edvard_Munch_Moonlight_Thielska_297M83.tif.jpg",
+   "title": "Moonlight",
+   "artist": "Edvard Munch",
+   "year": "1902",
+   "tags": [
+    "night",
+    "calm",
+    "reflection"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1248,
+   "commons": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_Moonlight_Thielska_297M83.tif"
+  },
+  {
+   "id": "redon-eyeballoon",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg/1280px-Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg",
+   "title": "The Eye, Like a Strange Balloon",
+   "artist": "Odilon Redon",
+   "year": "1878",
+   "tags": [
+    "surveillance",
+    "aviation",
+    "vision"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1626,
+   "commons": "https://commons.wikimedia.org/wiki/File:Redon_-_Eye-Balloon_(Œil-ballon)_1878.jpg"
+  },
+  {
+   "id": "redon-apparition",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Redon%2C_Odilon%2C_Apparition%2C_1905-10.jpg/1280px-Redon%2C_Odilon%2C_Apparition%2C_1905-10.jpg",
+   "title": "Apparition",
+   "artist": "Odilon Redon",
+   "year": "c. 1910",
+   "tags": [
+    "mystery",
+    "faith",
+    "vision"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1633,
+   "commons": "https://commons.wikimedia.org/wiki/File:Redon,_Odilon,_Apparition,_1905-10.jpg"
+  },
+  {
+   "id": "seurat-pierrot",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Pierrot_and_Colombine_by_Georges_Seurat%2C_cont%C3%A9_crayon.jpg",
+   "title": "Pierrot and Colombine",
+   "artist": "Georges Seurat",
+   "year": "c. 1886",
+   "tags": [
+    "theater",
+    "culture"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1010,
+   "commons": "https://commons.wikimedia.org/wiki/File:Pierrot_and_Colombine_by_Georges_Seurat,_conté_crayon.jpg"
+  },
+  {
+   "id": "seurat-echo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Seurat_L%27Echo.jpg/1280px-Seurat_L%27Echo.jpg",
+   "title": "Echo",
+   "artist": "Georges Seurat",
+   "year": "1883–84",
+   "tags": [
+    "youth",
+    "voice",
+    "listening"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1654,
+   "commons": "https://commons.wikimedia.org/wiki/File:Seurat_L'Echo.jpg"
+  },
+  {
+   "id": "seurat-peasants",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Peasants_MET_DP144109.jpg/1280px-Peasants_MET_DP144109.jpg",
+   "title": "Peasants",
+   "artist": "Georges Seurat",
+   "year": "1881–84",
+   "tags": [
+    "labor",
+    "farming",
+    "rural"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1012,
+   "commons": "https://commons.wikimedia.org/wiki/File:Peasants_MET_DP144109.jpg"
+  },
+  {
+   "id": "klimt-kiss",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg/1280px-The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+   "title": "The Kiss",
+   "artist": "Gustav Klimt",
+   "year": "1907–08",
+   "tags": [
+    "love",
+    "culture",
+    "arts"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1284,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+  },
+  {
+   "id": "klimt-maiden",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/KlimtDieJungfrau.jpg/1280px-KlimtDieJungfrau.jpg",
+   "title": "The Maiden",
+   "artist": "Gustav Klimt",
+   "year": "1913",
+   "tags": [
+    "youth",
+    "women",
+    "life"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1223,
+   "commons": "https://commons.wikimedia.org/wiki/File:KlimtDieJungfrau.jpg"
+  },
+  {
+   "id": "eklimt-pan",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ernst_Klimt_-_Pan_tr%C3%B6stet_Psyche%2C_1892.jpg",
+   "title": "Pan Consoling Psyche",
+   "artist": "Ernst Klimt",
+   "year": "1892",
+   "tags": [
+    "comfort",
+    "mentalhealth",
+    "care"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1743,
+   "commons": "https://commons.wikimedia.org/wiki/File:Ernst_Klimt_-_Pan_tröstet_Psyche,_1892.jpg"
+  },
+  {
+   "id": "munch-history",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/%27Historien%27_or_%27History%27_in_Norwegian%2C_lithograph_by_Edvard_Munch_.jpg",
+   "title": "History",
+   "artist": "Edvard Munch",
+   "year": "1914",
+   "tags": [
+    "history",
+    "memory",
+    "education"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 761,
+   "commons": "https://commons.wikimedia.org/wiki/File:'Historien'_or_'History'_in_Norwegian,_lithograph_by_Edvard_Munch_.jpg"
+  },
+  {
+   "id": "munch-separation",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%27Separation_II%27_by_Edvard_Munch%2C_1896%2C_lithograph%2C_Bergen_Kunstmuseum.JPG/1280px-%27Separation_II%27_by_Edvard_Munch%2C_1896%2C_lithograph%2C_Bergen_Kunstmuseum.JPG",
+   "title": "Separation II",
+   "artist": "Edvard Munch",
+   "year": "1896",
+   "tags": [
+    "divorce",
+    "breakup",
+    "loss"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 891,
+   "commons": "https://commons.wikimedia.org/wiki/File:'Separation_II'_by_Edvard_Munch,_1896,_lithograph,_Bergen_Kunstmuseum.JPG"
+  },
+  {
+   "id": "mucha-lefevre",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Alphonse_Marie_Mucha%2C_Biscuits_Lef%C3%A8vre-Utile%2C_1896%2C_NGA_208207.jpg/1280px-Alphonse_Marie_Mucha%2C_Biscuits_Lef%C3%A8vre-Utile%2C_1896%2C_NGA_208207.jpg",
+   "title": "Biscuits Lefèvre-Utile",
+   "artist": "Alphonse Mucha",
+   "year": "1896",
+   "tags": [
+    "advertising",
+    "brands",
+    "business"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1762,
+   "commons": "https://commons.wikimedia.org/wiki/File:Alphonse_Marie_Mucha,_Biscuits_Lefèvre-Utile,_1896,_NGA_208207.jpg"
+  },
+  {
+   "id": "mucha-camellias",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Alfons_Mucha_-_1896_-_La_Dame_aux_Cam%C3%A9lias_-_Sarah_Bernhardt_-_Original_Scan_1.tiff/lossy-page1-1280px-Alfons_Mucha_-_1896_-_La_Dame_aux_Cam%C3%A9lias_-_Sarah_Bernhardt_-_Original_Scan_1.tiff.jpg",
+   "title": "La Dame aux Camélias",
+   "artist": "Alphonse Mucha",
+   "year": "1896",
+   "tags": [
+    "theater",
+    "culture",
+    "celebrity"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1600,
+   "commons": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1896_-_La_Dame_aux_Camélias_-_Sarah_Bernhardt_-_Original_Scan_1.tiff"
+  },
+  {
+   "id": "cezanne-bibemus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/La_Montagne_Sainte-Victoire_vue_de_la_carri%C3%A8re_Bib%C3%A9mus%2C_par_Paul_C%C3%A9zanne.jpg/1280px-La_Montagne_Sainte-Victoire_vue_de_la_carri%C3%A8re_Bib%C3%A9mus%2C_par_Paul_C%C3%A9zanne.jpg",
+   "title": "Mont Sainte-Victoire from the Bibémus Quarry",
+   "artist": "Paul Cézanne",
+   "year": "c. 1897",
+   "tags": [
+    "landscape",
+    "mining",
+    "nature"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1018,
+   "commons": "https://commons.wikimedia.org/wiki/File:La_Montagne_Sainte-Victoire_vue_de_la_carrière_Bibémus,_par_Paul_Cézanne.jpg"
+  },
+  {
+   "id": "cezanne-viaduct",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Paul_C%C3%A9zanne_-_Mont_Sainte-Victoire_and_the_Viaduct_of_the_Arc_River_Valley_%28Metropolitan_Museum_of_Art%29.jpg/1280px-Paul_C%C3%A9zanne_-_Mont_Sainte-Victoire_and_the_Viaduct_of_the_Arc_River_Valley_%28Metropolitan_Museum_of_Art%29.jpg",
+   "title": "Mont Sainte-Victoire and the Viaduct",
+   "artist": "Paul Cézanne",
+   "year": "1882–85",
+   "tags": [
+    "infrastructure",
+    "rail",
+    "landscape"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1037,
+   "commons": "https://commons.wikimedia.org/wiki/File:Paul_Cézanne_-_Mont_Sainte-Victoire_and_the_Viaduct_of_the_Arc_River_Valley_(Metropolitan_Museum_of_Art).jpg"
+  },
+  {
+   "id": "cezanne-victoire",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Montagne_Sainte-Victoire%2C_par_Paul_C%C3%A9zanne_108.jpg/1280px-Montagne_Sainte-Victoire%2C_par_Paul_C%C3%A9zanne_108.jpg",
+   "title": "Mont Sainte-Victoire",
+   "artist": "Paul Cézanne",
+   "year": "1904",
+   "tags": [
+    "landscape",
+    "endurance",
+    "nature"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1016,
+   "commons": "https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_Cézanne_108.jpg"
+  },
+  {
+   "id": "lautrec-confetti",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Confetti%2C_Henri_de_Toulouse-Lautrec.jpg/1280px-Confetti%2C_Henri_de_Toulouse-Lautrec.jpg",
+   "title": "Confetti",
+   "artist": "Henri de Toulouse-Lautrec",
+   "year": "1894",
+   "tags": [
+    "celebration",
+    "entertainment"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1557,
+   "commons": "https://commons.wikimedia.org/wiki/File:Confetti,_Henri_de_Toulouse-Lautrec.jpg"
+  },
+  {
+   "id": "schiele-mother",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Schiele_-_Mutter_mit_Kind_am_Arm_-_1912.jpg",
+   "title": "Mother with Child",
+   "artist": "Egon Schiele",
+   "year": "1912",
+   "tags": [
+    "family",
+    "children",
+    "care"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1907,
+   "commons": "https://commons.wikimedia.org/wiki/File:Schiele_-_Mutter_mit_Kind_am_Arm_-_1912.jpg"
+  },
+  {
+   "id": "schiele-steiner",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Lilly_Steiner_MET_DP324435.jpg/1280px-Lilly_Steiner_MET_DP324435.jpg",
+   "title": "Lilly Steiner",
+   "artist": "Egon Schiele",
+   "year": "1918",
+   "tags": [
+    "portrait",
+    "women"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1973,
+   "commons": "https://commons.wikimedia.org/wiki/File:Lilly_Steiner_MET_DP324435.jpg"
+  },
+  {
+   "id": "vangogh-sorrow",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vincent_van_Gogh_-_Sorrow.jpg/1280px-Vincent_van_Gogh_-_Sorrow.jpg",
+   "title": "Sorrow",
+   "artist": "Vincent van Gogh",
+   "year": "1882",
+   "tags": [
+    "grief",
+    "poverty",
+    "hardship"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 2022,
+   "commons": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sorrow.jpg"
+  },
+  {
+   "id": "vangogh-bedroom",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/La_Chambre_%C3%A0_Arles%2C_by_Vincent_van_Gogh%2C_from_C2RMF.jpg/1280px-La_Chambre_%C3%A0_Arles%2C_by_Vincent_van_Gogh%2C_from_C2RMF.jpg",
+   "title": "The Bedroom",
+   "artist": "Vincent van Gogh",
+   "year": "1889",
+   "tags": [
+    "home",
+    "housing",
+    "rest"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1001,
+   "commons": "https://commons.wikimedia.org/wiki/File:La_Chambre_à_Arles,_by_Vincent_van_Gogh,_from_C2RMF.jpg"
+  },
+  {
+   "id": "vangogh-sunflowers",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Vincent_Willem_van_Gogh_128.jpg/1280px-Vincent_Willem_van_Gogh_128.jpg",
+   "title": "Vase with Twelve Sunflowers",
+   "artist": "Vincent van Gogh",
+   "year": "1888",
+   "tags": [
+    "hope",
+    "nature",
+    "agriculture"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1601,
+   "commons": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_128.jpg"
+  },
+  {
+   "id": "redon-anthony",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%27The_Temptation_of_St._Anthony%27_by_Odilon_Redon%2C_1896%2C_lithograph%2C_Honolulu_Museum_of_Art.JPG/1280px-%27The_Temptation_of_St._Anthony%27_by_Odilon_Redon%2C_1896%2C_lithograph%2C_Honolulu_Museum_of_Art.JPG",
+   "title": "The Temptation of Saint Anthony",
+   "artist": "Odilon Redon",
+   "year": "1896",
+   "tags": [
+    "temptation",
+    "faith",
+    "struggle"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1751,
+   "commons": "https://commons.wikimedia.org/wiki/File:'The_Temptation_of_St._Anthony'_by_Odilon_Redon,_1896,_lithograph,_Honolulu_Museum_of_Art.JPG"
+  },
+  {
+   "id": "redon-trial",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Odilon_Redon_-_Untitled_trial_lithograph_-_Google_Art_Project.jpg/1280px-Odilon_Redon_-_Untitled_trial_lithograph_-_Google_Art_Project.jpg",
+   "title": "Untitled Lithograph",
+   "artist": "Odilon Redon",
+   "year": "c. 1890s",
+   "tags": [
+    "mystery",
+    "dream"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1686,
+   "commons": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Untitled_trial_lithograph_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "redon-trial2",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Redon_-_Untitled_Trial_Lithograph%2C_1920.1852.jpg/1280px-Redon_-_Untitled_Trial_Lithograph%2C_1920.1852.jpg",
+   "title": "Untitled Trial Lithograph",
+   "artist": "Odilon Redon",
+   "year": "c. 1890s",
+   "tags": [
+    "mystery",
+    "imagination"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1654,
+   "commons": "https://commons.wikimedia.org/wiki/File:Redon_-_Untitled_Trial_Lithograph,_1920.1852.jpg"
+  },
+  {
+   "id": "hokusai-redfuji",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Katsushika_Hokusai%2C_published_by_Nishimuraya_Yohachi_%28Eijud%C5%8D%29_-_Fine_Wind%2C_Clear_Weather_%28Gaif%C5%AB_kaisei%29%2C_also_known_as_Red_Fuji%2C_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg/1280px-thumbnail.jpg",
+   "title": "Fine Wind, Clear Weather (Red Fuji)",
+   "artist": "Katsushika Hokusai",
+   "year": "c. 1830",
+   "tags": [
+    "japan",
+    "mountain",
+    "asia",
+    "calm"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 867,
+   "commons": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai,_published_by_Nishimuraya_Yohachi_(Eijudō)_-_Fine_Wind,_Clear_Weather_(Gaifū_kaisei),_also_known_as_Red_Fuji,_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg"
+  },
+  {
+   "id": "homer-sleeve",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg/1280px-Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg",
+   "title": "The Empty Sleeve at Newport",
+   "artist": "Winslow Homer",
+   "year": "1865",
+   "tags": [
+    "veterans",
+    "war",
+    "aftermath",
+    "recovery"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 899,
+   "commons": "https://commons.wikimedia.org/wiki/File:Print,_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport,_August_26,_1865_(CH_18557325).jpg"
+  },
+  {
+   "id": "utamaro-woman",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ase_o_fuku_onna2.jpg/1280px-Ase_o_fuku_onna2.jpg",
+   "title": "Woman Wiping Sweat",
+   "artist": "Kitagawa Utamaro",
+   "year": "1798",
+   "tags": [
+    "heat",
+    "summer",
+    "daily",
+    "life"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1945,
+   "commons": "https://commons.wikimedia.org/wiki/File:Ase_o_fuku_onna2.jpg"
+  },
+  {
+   "id": "utamaro-laundry",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Drying_clothes._Woodblock_print_by_Kitagawa_Utamaro_%28CBL_J_2538%29.jpg/1280px-Drying_clothes._Woodblock_print_by_Kitagawa_Utamaro_%28CBL_J_2538%29.jpg",
+   "title": "Women Hanging Laundry",
+   "artist": "Kitagawa Utamaro",
+   "year": "1790",
+   "tags": [
+    "work",
+    "daily",
+    "life",
+    "women"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 616,
+   "commons": "https://commons.wikimedia.org/wiki/File:Drying_clothes._Woodblock_print_by_Kitagawa_Utamaro_(CBL_J_2538).jpg"
+  },
+  {
+   "id": "utamaro-mouse",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Woodblock_Print%2C_Catching_a_mouse%2C_ca._1800_%28CH_18402429%29.jpg/1280px-Woodblock_Print%2C_Catching_a_mouse%2C_ca._1800_%28CH_18402429%29.jpg",
+   "title": "Catching a Mouse",
+   "artist": "Kitagawa Utamaro",
+   "year": "c. 1800",
+   "tags": [
+    "home",
+    "daily",
+    "life"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1847,
+   "commons": "https://commons.wikimedia.org/wiki/File:Woodblock_Print,_Catching_a_mouse,_ca._1800_(CH_18402429).jpg"
+  },
+  {
+   "id": "dore-londonbridge",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bpt6k10470488_f15.jpg/1280px-Bpt6k10470488_f15.jpg",
+   "title": "London, from London: A Pilgrimage",
+   "artist": "Gustave Doré",
+   "year": "1872",
+   "tags": [
+    "city",
+    "london",
+    "crowds"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1686,
+   "commons": "https://commons.wikimedia.org/wiki/File:Bpt6k10470488_f15.jpg"
+  },
+  {
+   "id": "dore-londonstreet",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/YCBA_London_a_Pilgrimage_06_%28cropped%29.jpg/1280px-YCBA_London_a_Pilgrimage_06_%28cropped%29.jpg",
+   "title": "A London Street, from London: A Pilgrimage",
+   "artist": "Gustave Doré",
+   "year": "1872",
+   "tags": [
+    "city",
+    "poverty",
+    "housing"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1033,
+   "commons": "https://commons.wikimedia.org/wiki/File:YCBA_London_a_Pilgrimage_06_(cropped).jpg"
+  },
+  {
+   "id": "hiroshige-shower",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C5%8Chashi_Atake_no_y%C5%ABdachi-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%A4%A7%E3%81%AF%E3%81%97%E3%81%82%E3%81%9F%E3%81%91%E3%81%AE%E5%A4%95%E7%AB%8B-Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake_%28%C5%8Chashi_Atake_no_y%C5%ABdachi%29%2C_from_the_series_One_Hundred_Famous_Views_of_Edo_%28Meisho_Edo_hyakkei%29_MET_DP123602.jpg/1280px-thumbnail.jpg",
+   "title": "Sudden Shower over Shin-Ōhashi Bridge",
+   "artist": "Utagawa Hiroshige",
+   "year": "1857",
+   "tags": [
+    "rain",
+    "weather",
+    "storm",
+    "bridge"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1948,
+   "commons": "https://commons.wikimedia.org/wiki/File:Ōhashi_Atake_no_yūdachi-名所江戸百景_大はしあたけの夕立-Sudden_Shower_over_Shin-Ōhashi_Bridge_and_Atake_(Ōhashi_Atake_no_yūdachi),_from_the_series_One_Hundred_Famous_Views_of_Edo_(Meisho_Edo_hyakkei)_MET_DP123602.jpg"
+  },
+  {
+   "id": "klinger-cupid",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Cupid%2C_Death%2C_and_the_Beyond%2C_from_the_series_Intermezzi%2C_Opus_IV%2C_no._12_%281881%29%2C_etching_and_aquatint%2C_15.7_%C3%97_40.7_cm.%2C_Philadelphia_Museum_of_Art.jpg/1280px-Cupid%2C_Death%2C_and_the_Beyond%2C_from_the_series_Intermezzi%2C_Opus_IV%2C_no._12_%281881%29%2C_etching_and_aquatint%2C_15.7_%C3%97_40.7_cm.%2C_Philadelphia_Museum_of_Art.jpg",
+   "title": "Cupid, Death, and the Beyond",
+   "artist": "Max Klinger",
+   "year": "1881",
+   "tags": [
+    "mortality",
+    "love",
+    "fate"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 484,
+   "commons": "https://commons.wikimedia.org/wiki/File:Cupid,_Death,_and_the_Beyond,_from_the_series_Intermezzi,_Opus_IV,_no._12_(1881),_etching_and_aquatint,_15.7_×_40.7_cm.,_Philadelphia_Museum_of_Art.jpg",
+   "tone": "graphic"
+  },
+  {
+   "id": "klinger-intermezzo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Intermezzo%2C_from_the_series_A_Love%2C_Opus_X%2C_no._%281880%E2%80%931887%29%2C_etching_with_engraving_and_aquatint%2C_19.1_x_42_cm.%2C_Museum_of_Fine_Arts%2C_Houston.jpg",
+   "title": "Intermezzo, from A Love",
+   "artist": "Max Klinger",
+   "year": "1880–87",
+   "tags": [
+    "interlude",
+    "reflection"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 580,
+   "commons": "https://commons.wikimedia.org/wiki/File:Intermezzo,_from_the_series_A_Love,_Opus_X,_no._(1880–1887),_etching_with_engraving_and_aquatint,_19.1_x_42_cm.,_Museum_of_Fine_Arts,_Houston.jpg"
+  },
+  {
+   "id": "klinger-place",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Klinger_-_Ort_-_1893.jpeg/1280px-Klinger_-_Ort_-_1893.jpeg",
+   "title": "Place, from A Glove",
+   "artist": "Max Klinger",
+   "year": "1893",
+   "tags": [
+    "dream",
+    "obsession"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 881,
+   "commons": "https://commons.wikimedia.org/wiki/File:Klinger_-_Ort_-_1893.jpeg"
+  },
+  {
+   "id": "whistler-kitchen",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Kitchen%2C_one_of_the_Twelve_Etchings.jpg/1280px-The_Kitchen%2C_one_of_the_Twelve_Etchings.jpg",
+   "title": "The Kitchen",
+   "artist": "James McNeill Whistler",
+   "year": "1858",
+   "tags": [
+    "home",
+    "labor",
+    "daily",
+    "life"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1938,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Kitchen,_one_of_the_Twelve_Etchings.jpg"
+  },
+  {
+   "id": "whistler-boat",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/James_Abbott_McNeill_Whistler%2C_Fishing_Boat%2C_1879-1880%2C_etching_on_laid_paper.jpg",
+   "title": "Fishing Boat",
+   "artist": "James McNeill Whistler",
+   "year": "1879–80",
+   "tags": [
+    "fishing",
+    "sea",
+    "work"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 857,
+   "commons": "https://commons.wikimedia.org/wiki/File:James_Abbott_McNeill_Whistler,_Fishing_Boat,_1879-1880,_etching_on_laid_paper.jpg"
+  },
+  {
+   "id": "whistler-zaandam",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Zaandam2.jpg/1280px-Zaandam2.jpg",
+   "title": "Zaandam",
+   "artist": "James McNeill Whistler",
+   "year": "c. 1889",
+   "tags": [
+    "netherlands",
+    "water",
+    "calm"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 744,
+   "commons": "https://commons.wikimedia.org/wiki/File:Zaandam2.jpg"
+  },
+  {
+   "id": "whistler-glass",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Print%2C_Etching-_%22The_Wine_Glass%22%2C_ca._1858_%28CH_18417699%29.jpg/1280px-Print%2C_Etching-_%22The_Wine_Glass%22%2C_ca._1858_%28CH_18417699%29.jpg",
+   "title": "The Wine Glass",
+   "artist": "James McNeill Whistler",
+   "year": "c. 1858",
+   "tags": [
+    "stilllife",
+    "quiet"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 2063,
+   "commons": "https://commons.wikimedia.org/wiki/File:Print,_Etching-_\"The_Wine_Glass\",_ca._1858_(CH_18417699).jpg"
+  },
+  {
+   "id": "beardsley-pasquerella",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Illustration_from_Pasquerella_and_Madonna_Babetta_%281927%29_02.jpg",
+   "title": "Illustration for Pasquerella and Madonna Babetta",
+   "artist": "Aubrey Beardsley",
+   "year": "published 1927",
+   "tags": [
+    "literature",
+    "design",
+    "illustration"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 649,
+   "commons": "https://commons.wikimedia.org/wiki/File:Illustration_from_Pasquerella_and_Madonna_Babetta_(1927)_02.jpg"
   }
  ]
 }

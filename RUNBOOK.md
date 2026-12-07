@@ -81,6 +81,12 @@ Open `art-library.json` and pick one artwork per story by its `tags`. The art sh
 
 - **Fits:** a war story gets Goya, Callot or Uccello. A summit gets The Ambassadors or The Surrender of Breda. Medicine gets Rembrandt's Anatomy Lesson or Vesalius. AI gets Dürer's Draughtsman, Melencolia or The Creation of Adam. A flood gets Doré's Deluge.
 - **Never** use religious or death imagery for a light story.
+- **Match the art to how serious the story is.** Real people die in war and disaster stories, so the art must be dignified, never gruesome.
+  - **Never** use works with `"tone": "graphic"`. They show bodies, gore or death.
+  - **Never** use `"tone": "battle"` works when a story reports deaths, strikes, casualties or harm to civilians. Battle scenes suit only stories about military strategy, alliances or defense budgets.
+  - For killings, strikes, wars and disasters, use restrained, symbolic works: ruins (Hubert Robert, Piranesi), empty or stormy landscapes (Friedrich, Turner, Cézanne), diplomacy (The Ambassadors, The Surrender of Breda, The Peace of Münster), solitary or grieving figures drawn with restraint (Van Gogh's Sorrow, Munch), or abstraction (Malevich, Mondrian, Klee, Kandinsky, Delaunay).
+  - `publish.py` refuses graphic works and battle scenes next to reports of deaths.
+- **Range:** the library covers the Renaissance through early modern art. That includes engravings, woodcuts, Japanese prints, Cubism (Gris, Delaunay, Popova, Gleizes), abstraction (Malevich, Mondrian, Kandinsky, Klee, Lissitzky), and Klimt, Munch and Redon. It all has to read as high art, and the site shows everything in black and white. Mix the eras across an edition so it doesn't feel repetitive.
 - **No repeats, ever close together.** Every image in an edition must be different: the plate, each story and the Reflection. None may appear in the first 150 entries of `data/art-used.json` "recent", about a week of editions. `publish.py` refuses any repeat, so check that list before choosing.
 - **Plate:** the edition's "plate", its big top image, must be its **own** artwork. Never reuse the lead story's art. Choose a work that sums up the whole edition's mood.
 - **Use the library only.** Never invent an art id or image URL.
