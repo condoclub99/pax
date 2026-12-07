@@ -244,6 +244,333 @@
    "published": "2026-12-07T17:40:43+00:00"
   },
   {
+   "edition": "Evening",
+   "date": "2026-12-07",
+   "plate": {
+    "id": "munch-history",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/%27Historien%27_or_%27History%27_in_Norwegian%2C_lithograph_by_Edvard_Munch_.jpg",
+    "title": "History",
+    "artist": "Edvard Munch",
+    "year": "1914",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Space · China",
+     "h": "U.S. says China tested a weapon from orbit for the first time",
+     "d": "America’s top Pacific commander describes a Chinese satellite firing at a missile, as Washington confirms it has begun testing space weapons of its own.",
+     "b": [
+      "The commander of U.S. Indo-Pacific Command, Adm. Samuel Paparo, has given the fullest official American account yet of what he called the first use of a weapon from space. Speaking on Saturday, December 5, at the Reagan National Defense Forum in Simi Valley, California, he said China had employed a space-based payload for air and missile defence, according to The War Zone and IBTimes UK.",
+      "Reuters first reported the test last week, citing people familiar with it. Its accounts placed the test in late October, in low Earth orbit, and said the main aim appeared to be intercepting a missile launched from the ground. Whether the attempt succeeded is still unclear, and Paparo offered no technical evidence about the outcome.",
+      "Paparo said China tried to disguise the event as an ordinary surface-to-air launch. He told the forum that the capability itself did not surprise him so much as “the brazenness of it,” and called it a challenge the United States must answer.",
+      "The War Zone and Aerospace Global News identified the platform as Shiyan-33, a satellite launched this year that Chinese state media has described as a scientific craft for studying the space environment. IBTimes reported that the Pentagon has not publicly named the system, and a Pentagon official told The War Zone only that the department was aware of the test. China has not acknowledged it. On December 2, Foreign Ministry spokesperson Mao Ning repeated Beijing’s opposition to weaponising outer space without confirming or denying the report.",
+      "## Both powers now testing",
+      "At the same forum, Air Force Secretary Troy Meink confirmed that the United States has started testing weapons in space, though he would not say what kind. He said Washington and its allies had long held back in the hope that others would do the same, but that the pace of China’s progress made continued restraint irresponsible. Asked about the Chinese test earlier in the month, President Donald Trump said the United States was looking into it and remained ahead in space, IBTimes reported.",
+      "The 1967 Outer Space Treaty bans nuclear weapons and other weapons of mass destruction from orbit but does not explicitly forbid conventional arms there, Aerospace Global News noted. Paparo told the forum that capabilities in orbit are now his command’s first requirement, because they protect everything else it depends on."
+     ],
+     "w": "A weapon able to strike from orbit would change missile defence and threaten the satellites that armies and economies rely on. Open acknowledgment of testing by both powers marks a new and less restrained phase of competition in space.",
+     "x": "Watch for any Chinese acknowledgment, further Pentagon detail on whether the intercept worked, and how space-based interceptors figure in the Golden Dome missile-defence plan.",
+     "src": [
+      {
+       "n": "The War Zone",
+       "u": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general"
+      },
+      {
+       "n": "IBTimes UK",
+       "u": "https://www.ibtimes.co.uk/china-orbital-weapon-missile-test-1837096"
+      },
+      {
+       "n": "Aerospace Global News",
+       "u": "https://aerospaceglobalnews.com/news/us-china-space-weapons-testing-orbital-arms-race/"
+      }
+     ],
+     "art": {
+      "id": "gillray-plumpudding",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Caricature_gillray_plumpudding.jpg/1280px-Caricature_gillray_plumpudding.jpg",
+      "title": "The Plumb-pudding in Danger",
+      "artist": "James Gillray",
+      "year": "1805",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+     "m": 2
+    },
+    {
+     "k": "Politics · Senate",
+     "h": "Schumer says he will not seek another Senate term in 2028",
+     "d": "The Democratic leader’s decision opens a race for his party’s top Senate post and a New York seat, just as Democrats prepare to take control of Congress.",
+     "b": [
+      "Chuck Schumer, the Senate Democratic leader, said on Sunday, December 6, that he will not run for reelection in 2028. The 76-year-old New Yorker made the announcement at a news conference in Manhattan, according to CBS News and the Associated Press. He intends to serve out his fifth term, which ends in January 2029.",
+      "Schumer said he wanted to leave on his own terms and would devote his remaining two years to winning Democrats full control of Washington. Time reported that he named his wife, Iris Weinshall, as the main reason for stepping back, and said the couple had postponed retirement plans after President Donald Trump returned to the White House. “This is where I pass the baton,” he said, according to CBS.",
+      "The announcement came five days after Senate Democrats voted 38 to 12 to keep him as leader, turning back a challenge from Senator Chris Van Hollen of Maryland in the first contested race for the post in about three decades, CBS reported. Van Hollen said the retirement was the right decision for the caucus, the AP reported.",
+      "## Fifty years in office",
+      "Schumer won a seat in the New York State Assembly in 1974 and has never lost an election. He was elected to the House at 29, served there for 18 years, and defeated the Republican senator Alfonse D’Amato in 1998. He has led Senate Democrats since 2017 and was majority leader from 2021 to 2025. The AP noted that he was the first Jewish person to lead the Senate.",
+      "Brian Schatz of Hawaii, recently elected as the No. 2 Senate Democrat, is an early front-runner to succeed him as leader, according to the AP. Representative Alexandria Ocasio-Cortez is widely seen as a possible candidate for his seat. She has not said whether she will run, but praised him in a statement as a New Yorker without equal. Senator Elizabeth Warren said she would make a terrific senator if she chose to.",
+      "Democrats won 56 Senate seats in the November 3 midterm elections and take control of both chambers on January 3. Before then, Congress must deal with government funding, which runs out at midnight on Friday, December 11. As of Monday, House Republicans were reportedly leaning toward bringing their own, much smaller bill as an alternative to a broad Senate package, Yahoo News reported."
+     ],
+     "w": "Schumer has steered Democratic strategy in the Senate for nearly a decade. His announcement starts a long contest to succeed him just as his party gains the majorities it plans to use to check the White House, including over the war with Iran.",
+     "x": "The funding deadline falls at midnight on Friday, December 11. Watch whether Ocasio-Cortez moves toward a Senate run and how quickly Schatz and others begin positioning for the leadership.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"
+      },
+      {
+       "n": "Associated Press (via ABC7 New York)",
+       "u": "https://abc7ny.com/post/sen-chuck-schumer-stand-reelection-2028-office-says/20124356/"
+      },
+      {
+       "n": "Time",
+       "u": "https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress"
+      },
+      {
+       "n": "Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-looming-congress-remains-divided-over-key-issues-180815287.html"
+      }
+     ],
+     "art": {
+      "id": "titian-gritti",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Titian_-_Portrait_of_Doge_Andrea_Gritti_%28detail%29_-_WGA22957.jpg",
+      "title": "Doge Andrea Gritti",
+      "artist": "Titian",
+      "year": "c. 1546",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin holds near $47,000 as AI labs’ code-breaking pause surfaces",
+     "d": "Prices steadied after a record losing streak, while reports that U.S. AI labs halted cryptography research at the NSA’s request kept policy in focus.",
+     "b": [
+      "Bitcoin finished the U.S. trading day little changed from the morning, hovering around $47,000 late on Monday, according to the Associated Press. CoinDesk put it near $47,300, up about 1.5 percent over 24 hours but roughly 20 percent lower than a week earlier. Ether traded near $1,450, up less than 1 percent, according to CoinDesk market data.",
+      "Bitcoin briefly rose above $48,000 early in the session before giving back about $1,000 as stocks fell, CoinDesk reported. The S&P 500 closed down 1 percent and the Nasdaq composite 1.5 percent, the AP said, with Tesla losing nearly 11 percent after its merger talks with SpaceX ended.",
+      "Sunday’s weekly close, at about $46,429 on Binance, was bitcoin’s ninth losing week in a row, matching a record set in 2022 in the run-up to the collapse of the Terra-Luna stablecoin, Bitcoin.com News reported. The run began in early October, when bitcoin opened a week near $86,500, and the price has since fallen about 45 percent. Over the weekend it touched roughly $40,800, according to CoinDesk.",
+      "## Who may study the code",
+      "The slide followed statements on December 2 by the National Security Agency and U.S. technology companies that some encryption protocols were weaker than believed, Reuters reported. On Saturday, OpenAI and Anthropic said in a joint statement that the flaws lay in the underlying mathematics and that newer post-quantum standards were not affected, CoinDesk noted.",
+      "Reuters reported on Sunday, citing two people familiar with the matter, that Google, OpenAI and Anthropic have paused AI-assisted cryptography research at the NSA’s request, Anthropic since October and Google since November. The agency is weighing rules that could require security clearances for sensitive cryptography work, limit commercial users’ ability to probe algorithms with AI, and give the NSA a first look at major findings. Reuters could not establish whether the measures would become formal requirements.",
+      "The two AI companies argued that slowing legitimate research would not stop adversaries from making the same discoveries. “There is no way to maintain a monopoly over math,” the security researcher Christopher Soghoian told Reuters.",
+      "Investors now turn to the Federal Reserve, which opens its last meeting of the year on Tuesday and is widely expected to raise interest rates on Wednesday. November consumer price figures follow on Thursday."
+     ],
+     "w": "Rules on who may hunt for weaknesses in encryption, and who sees the results first, bear directly on the security assumptions behind bitcoin and ether, as well as on banking and the wider internet.",
+     "x": "The Fed announces its decision on Wednesday, December 9. A weekly close above about $46,429 on Sunday would end bitcoin’s losing streak at nine; watch also for any formal NSA rules.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"
+      },
+      {
+       "n": "Associated Press",
+       "u": "https://www.cmg-plus.com/2026/12/07/19770/"
+      },
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/anthropic-openai-google-pause-ai-044324727.html"
+      },
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/market-updates/bitcoin-price-taps-48k-after-9-red-weeks-tie-the-2022-record/"
+      }
+     ],
+     "art": {
+      "id": "durer-draughtsman",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Draughtsman_Making_a_Perspective_Drawing_of_a_Reclining_Woman_MET_DT248024.jpg/1280px-Draughtsman_Making_a_Perspective_Drawing_of_a_Reclining_Woman_MET_DT248024.jpg",
+      "title": "Draughtsman Making a Perspective Drawing",
+      "artist": "Albrecht Dürer",
+      "year": "1525",
+      "pos": "50% 50%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+     "m": 2
+    },
+    {
+     "k": "Health · COVID-19",
+     "h": "New COVID variant Perijove spreads, but health agencies see low risk",
+     "d": "A heavily mutated Omicron offshoot has now been found in at least 24 countries as winter infections rise, with no sign so far that it causes worse illness.",
+     "b": [
+      "A coronavirus variant formally named PJ.2.1, and nicknamed Perijove by variant trackers, is spreading in the United States and abroad as infections climb into winter. Genetic sequences had been reported from at least 24 countries by December 4, Gulf News reported, citing NBC News. The World Health Organization had counted 18 countries as of November 8.",
+      "The variant descends from JN.1, part of the Omicron family, and arose through what scientists call saltation, a sudden jump carrying many mutations at once. WHO’s risk evaluation, dated November 19, counted 24 changes in the spike protein compared with its closest relative, Becker’s Hospital Review reported. The earliest known sample was collected on May 25. Forbes reports that it was first detected in Canada, where it made up close to half of sequenced samples by late October.",
+      "In the United States, PJ.2.1 accounted for about 20 percent of sequenced samples in the four weeks ending October 24, according to the Centers for Disease Control and Prevention. The CDC estimated that infections were growing or likely growing in 47 states and the District of Columbia as of November 25, and wastewater readings are high nationally, Forbes and Becker’s reported. Even so, the CDC describes overall activity as low, and COVID accounts for under 1 percent of emergency-room visits, Forbes noted.",
+      "## What is known about the risk",
+      "WHO designated PJ.2.1 a variant under monitoring in November and judged the added public-health risk to be low, with low confidence. It found no evidence of more severe disease, while cautioning that reduced reporting of hospital and intensive-care cases makes changes in severity harder to detect. No symptoms unique to the variant have been identified; they resemble those of earlier strains and of flu.",
+      "Early laboratory work offers some reassurance. Two German studies cited by WHO found that the variant evades antibodies no more than most others tested, and that this season’s vaccines raised neutralising antibodies against it about 2.8-fold in a small group, Becker’s reported. How well vaccines prevent infection in practice is not yet known. Researchers suspect its growth may owe more to binding tightly to human cells than to dodging immunity.",
+      "Ian Mellis, a pathologist at Columbia University, told CNN he did not expect the variant in its current form to cause a large wave, according to Gulf News. About 14 percent of U.S. adults have received a COVID vaccine this season, according to CDC figures cited by Becker’s."
+     ],
+     "w": "With flu also circulating, a fast-growing variant could add to winter pressure on clinics and hospitals even if it proves no more severe than earlier strains.",
+     "x": "Updated CDC variant estimates and WHO’s next review will show whether PJ.2.1 keeps gaining ground. The CDC forecasts COVID’s share of emergency visits to reach about 1.1 percent in the week ending December 12.",
+     "src": [
+      {
+       "n": "Forbes",
+       "u": "https://www.forbes.com/sites/jessepines/2026/12/07/new-covid-variant-perijove-is-spreading-an-er-doc-explains/"
+      },
+      {
+       "n": "Becker’s Hospital Review",
+       "u": "https://www.beckershospitalreview.com/quality/public-health/perijove-covid-variant-spreads-nationwide-5-notes/"
+      },
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/americas/new-covid-variant-perijove-spreads-to-24-countries-what-to-know-1.500774317"
+      }
+     ],
+     "art": {
+      "id": "hooke-scheme",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Micrographia_Scheme_34.png/1280px-Micrographia_Scheme_34.png",
+      "title": "Micrographia, Scheme 34",
+      "artist": "Robert Hooke",
+      "year": "1665",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.forbes.com/sites/jessepines/2026/12/07/new-covid-variant-perijove-is-spreading-an-er-doc-explains/",
+     "m": 2
+    },
+    {
+     "k": "Space · Roman telescope",
+     "h": "NASA’s Roman telescope sends back its first wide views of the cosmos",
+     "d": "Seven images, from the Milky Way’s crowded centre to a field of thousands of galaxies, show a telescope as sharp as Hubble that sees far more sky at once.",
+     "b": [
+      "NASA released the first science images from the Nancy Grace Roman Space Telescope on Monday, December 7, unveiling seven pictures at a briefing during the American Geophysical Union’s meeting in San Francisco, according to Space.com and the Planetary Society. The release, previewed in Pax’s morning edition, offers a first look at the observatory’s abilities before formal science operations begin early in 2027.",
+      "Roman’s main mirror is 2.4 metres across, the same size as Hubble’s, and at certain wavelengths it is just as sharp. But each exposure covers about 100 times more sky, and the telescope can survey between 100 and 1,500 times faster, the Planetary Society said. Its main camera has 300 megapixels.",
+      "The largest image, of the centre of the Milky Way, combines many fields of view into more than 10 billion pixels showing about 300 million stars. Another portrays the Carina Nebula, roughly 7,600 light-years away, with some 2.5 million stars. Others show the central bar of the Large Magellanic Cloud, a satellite galaxy about 163,000 light-years away; the Orion Nebula, where newborn stars sit inside disks of gas and dust that may form planets; and the galaxy Fornax A, ringed by streams and shells of stars.",
+      "An eight-hour look toward the galaxy cluster Abell 3128, more than 800 million light-years away, caught thousands of galaxies, a preview of a planned Roman Deep Field. The seventh image tested the coronagraph, an instrument that blocks a star’s glare. Its long-term goal is to photograph planets about a billion times fainter than their stars.",
+      "## A telescope that survived the budget fights",
+      "NASA’s administrator, Jared Isaacman, said the Carina picture was “relatively modest by Roman standards,” Space.com reported, and said the telescope could reveal more than 100,000 new planets around other stars. Its surveys are also designed to study dark energy and dark matter. Julie McEnery, the senior project scientist, said her first reaction was how extraordinarily beautiful the universe is.",
+      "The mission began in 2010 as WFIRST and was renamed in 2020 for Nancy Grace Roman, NASA’s first chief astronomer. It launched on a SpaceX Falcon Heavy on August 30 and cost $4.3 billion, arriving ahead of schedule and under budget, Space.com reported. The first Trump administration tried more than once to cancel it, and Congress restored the funding each time; the second proposed eliminating it before submitting a budget that kept it with less money."
+     ],
+     "w": "Roman’s speed lets astronomers map vast numbers of galaxies and catch rare events, promising fresh evidence on dark energy and on how common planets are.",
+     "x": "Science operations begin at the start of 2027 for a five-year primary mission; the Planetary Society says the fuel on board could keep Roman working far longer.",
+     "src": [
+      {
+       "n": "Space.com",
+       "u": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+      },
+      {
+       "n": "The Planetary Society",
+       "u": "https://www.planetary.org/articles/the-first-images-from-the-roman-space-telescope"
+      }
+     ],
+     "art": {
+      "id": "vermeer-astronomer",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg/1280px-Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+      "title": "The Astronomer",
+      "artist": "Johannes Vermeer",
+      "year": "c. 1668",
+      "pos": "50% 35%"
+     },
+     "good": true,
+     "u": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+     "m": 2
+    },
+    {
+     "k": "Culture · Navajo Code Talkers",
+     "h": "Thomas Begay, one of the last Navajo Code Talkers, dies at 101",
+     "d": "His death leaves one known survivor of the Marines whose unbroken code, built on the Navajo language, helped carry the fight across the Pacific.",
+     "b": [
+      "Thomas Begay, one of the last surviving Navajo Code Talkers of the Second World War, died in his sleep on Sunday, December 6, at his home in Albuquerque, New Mexico. He was about 101, according to the Associated Press and Military Times; his exact date of birth was never recorded. His death leaves Peter MacDonald, a former chairman of the Navajo Nation, as the last known surviving code talker.",
+      "Begay grew up in a sheep-herding family in New Mexico and joined the Marines in 1943, at about 16. He had hoped to become an aerial gunner but was assigned to the code talkers instead, USA Today reported. He served with the 5th Marine Division and said he was on Iwo Jima for the entire battle, from the landing on February 19, 1945, until late March.",
+      "More than 400 Navajo men served as code talkers in the Marine Corps. Their code, developed at Camp Pendleton in California, was built on the Navajo language, which had no written form, and gave Navajo words to military terms that had no equivalent: a submarine became an “iron fish,” a fighter plane a “hummingbird.” Messages could be passed in minutes, and the code was never broken, Military Times reported. Maj. Howard Conner, a signal officer in the 5th Division, later said the Marines would never have taken Iwo Jima without the code talkers.",
+      "## A second war, and late recognition",
+      "After his discharge in 1946, Begay joined the Army in 1947 and served with the 7th Infantry Division in Korea, including at the Chosin Reservoir. He left the military in 1953 and worked for the Bureau of Indian Affairs, retiring in 1984 as superintendent of the Chinle Agency, CBS News reported.",
+      "The code talkers’ work remained classified until 1968. Recognition followed slowly: a National Navajo Code Talkers Day in 1982, then in 2001 Congressional Gold Medals for the original 29 who devised the code and Silver Medals for those who followed, Begay among them.",
+      "“Thomas H. Begay represented the courage, sacrifice and commitment of the Navajo Code Talkers,” Crystalyne Curley, Speaker of the Navajo Nation Council, said in a statement. His son, Ron Begay, told the AP that his father was always proud of the code talkers and their legacy."
+     ],
+     "w": "Begay’s generation turned their own language into one of the war’s most secure codes. His death leaves only one known living witness to that service.",
+     "x": "Watch for memorial plans from his family and the Navajo Nation. Peter MacDonald is now the last known living link to the code talkers’ war.",
+     "src": [
+      {
+       "n": "Military Times",
+       "u": "https://www.militarytimes.com/news/2026/12/07/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-dies/"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/thomas-begay-dies-navajo-code-talker-wwii-one-surviving-member/"
+      },
+      {
+       "n": "KOAT",
+       "u": "https://www.koat.com/article/navajo-code-talker-thomas-begay-dies-in-albuquerque-at-101/74626086"
+      },
+      {
+       "n": "USA Today (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/us/articles/thomas-begay-one-last-remaining-164449822.html"
+      }
+     ],
+     "art": {
+      "id": "vangogh-zouave",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG/1280px-The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG",
+      "title": "The Zouave (drawing)",
+      "artist": "Vincent van Gogh",
+      "year": "1888",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.militarytimes.com/news/2026/12/07/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-dies/",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Memory",
+    "h": "When the last witnesses are gone",
+    "d": "On the day Pearl Harbor turned 85 and a Navajo Code Talker was mourned, a question about how a people remembers what no one alive still saw.",
+    "b": [
+     "At 7:55 on Monday morning in Honolulu, the minute the Japanese attack began in 1941, a moment of silence was held at Pearl Harbor, and planes flew overhead in formation. It was the 85th anniversary of a morning on which just over 2,400 Americans were killed, the Associated Press reported. In Washington, volunteers read all 2,403 names aloud, a task of about three hours. Only about ten survivors of the attack are thought to remain, all of them past 100. Last year, for the first time apart from the pandemic year of 2020, none came to the ceremony at all.",
+     "The day before, in Albuquerque, Thomas Begay died in his sleep at about 101. He had carried messages in Navajo through the whole battle of Iwo Jima, and his death leaves one known code talker alive. Speaking at Pearl Harbor, Interior Secretary Doug Burgum put the obvious plainly: there are fewer and fewer veterans of that war still living.",
+     "## The end of testimony",
+     "Every great event passes through this narrow gate. For a while it is held by people who can say, I was there. Then it is held only by those who were told. The Book of Ecclesiastes saw the pattern long before our century: “One generation passeth away, and another generation cometh.” The same writer observed, more bleakly, that there is no remembrance of earlier things, and that what is happening now will not be remembered by those who come later.",
+     "Abraham Lincoln, standing on a fresh battlefield at Gettysburg, made the opposite wager and turned it into a duty. He told his audience that the world would scarcely note what was said there, but could never forget what the soldiers had done, and that the living were left with the unfinished work. Lincoln was wrong about the first half; his words are the ones we remember. He was right about the second. Remembrance, in his account, is less a feeling than a task handed from one generation to the next.",
+     "Augustine, in the tenth book of his Confessions, marvelled at memory as a vast storehouse, with chambers he could walk through and summon things from at will. Yet he also found it strange and partial, a place where the mind could not fully grasp even itself. A nation’s memory is stranger still, because it lives in many people at once and fades unevenly as they die.",
+     "## The old man under the tree",
+     "Tonight’s plate is Edvard Munch’s History, dated 1914 and made for the great assembly hall of the university in Oslo. On a rocky shore beneath a great, gnarled tree, an old man sits and talks. A boy stands beside him, listening. There is no book in the picture and no monument. The past exists in the scene only as speech passing from one person to another, in the open air, with the sea behind them. Munch painted memory as something carried by a living body, which is to say, something mortal.",
+     "That is the condition we are entering for the Second World War. The old men under the tree are almost gone. What remains are the names, the films, the recorded interviews. Begay’s own account survives in a conversation recorded for the Library of Congress, USA Today noted. Such records are precious, but they ask more of us than a grandparent’s story did. A voice in a living room insists on being heard. An archive waits to be visited.",
+     "The reading of 2,403 names is one answer to that problem. It refuses to let the dead become a round number. It takes three hours because it should take three hours, so that each person is, for a moment, particular again.",
+     "## What we inherit",
+     "This edition also carries news of weapons tested in orbit and a world unsettled by war. It would be easy to draw a neat lesson from that juxtaposition, and unfair to the dead to pretend they speak with one voice. The generation of Pearl Harbor and Iwo Jima argued among themselves about what their war meant, as every generation does. What they share is that they knew its cost from the inside. Soon no one will. The rest of us will have to know it the way the boy in Munch’s painting does, by listening while there is still someone to listen to, and then by deciding what to do with what we heard."
+    ],
+    "q": "When no one is left who saw it, what do we owe to a memory we have only been told?",
+    "art": {
+     "id": "redon-silence",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Odilon_Redon%2C_Le_Silence.jpg/1280px-Odilon_Redon%2C_Le_Silence.jpg",
+     "title": "Silence",
+     "artist": "Odilon Redon",
+     "year": "c. 1900",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Associated Press (via The Philadelphia Inquirer)",
+      "u": "https://www.inquirer.com/news/nation-world/pearl-harbor-85th-anniversary-ceremony-hawaii-wwii-no-survivors-attend-20261207.html"
+     },
+     {
+      "n": "Parade",
+      "u": "https://parade.com/news/only-11-pearl-harbor-survivors-remain-85th-anniversary"
+     },
+     {
+      "n": "CBS News",
+      "u": "https://www.cbsnews.com/news/thomas-begay-dies-navajo-code-talker-wwii-one-surviving-member/"
+     },
+     {
+      "n": "USA Today (via Yahoo News)",
+      "u": "https://www.yahoo.com/news/us/articles/thomas-begay-one-last-remaining-164449822.html"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261207-ev",
+   "label": "Monday, December 7, 2026",
+   "published": "2026-12-07T21:40:22+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-07",
    "plate": {
