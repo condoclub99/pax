@@ -126,6 +126,19 @@ def main():
         s["m"] = max(1, round(n / 230))
         s.pop("a", None)
 
+    # ---- every edition carries Bitcoin & Ethereum, and a balance of good and hard news
+    CRYPTO = re.compile(r"\b(bitcoin|btc|ether|ethereum|eth)\b", re.I)
+    def is_crypto(s):
+        return str(s.get("k", "")).startswith("Crypto · ") and CRYPTO.search(" ".join([s.get("h", ""), s.get("d", "")] + [x for x in s.get("b", []) if isinstance(x, str)]))
+    if t in TYPES and stories and not any(is_crypto(s) for s in stories):
+        errs.append('every edition needs one crypto story: kicker "Crypto · …" covering Bitcoin and Ethereum (RUNBOOK step 2)')
+    need_good = {"Morning": 2, "Afternoon": 1, "Evening": 1}.get(t, 0)
+    n_good = sum(1 for s in stories if s.get("good") is True)
+    if n_good < need_good:
+        errs.append(f'{t} editions need at least {need_good} genuinely good-news stories marked "good": true (got {n_good}); see RUNBOOK step 2')
+    if stories and n_good > len(stories) // 2:
+        errs.append('no more than half the stories may be marked "good": true; keep the paper balanced')
+
     # ---- the daily Reflection (required with the Evening edition)
     r = ed.get("reflection")
     if t == "Evening" and not r:

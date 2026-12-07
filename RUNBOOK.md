@@ -36,10 +36,15 @@ Pax covers the following, with roughly this mix for the Morning edition:
 - **Health and medical breakthroughs:** 1 story.
 - **Science, engineering, space or technology (including AI):** 1–2 stories.
 - **Culture:** 1 story when there's a worthwhile one, such as music, art, film or a notable death.
+- **Crypto (Bitcoin and Ethereum): 1 story in EVERY edition** (Morning, Afternoon and Evening), kicker `"Crypto · Bitcoin"`, `"Crypto · Ethereum"` or `"Crypto · Markets"`. Always give BTC and ETH prices and their 24-hour moves from a reputable source (Reuters, Bloomberg, CNBC, CoinDesk, The Block, or exchange and ETF data), then explain the *why*. Lead with the geopolitical and policy angle wherever one exists: sanctions and state use of crypto, national bitcoin reserves, U.S. and EU regulation (SEC, CFTC, MiCA, stablecoin laws), central-bank and dollar moves, ETF flows, major hacks or seizures, and network upgrades. Not price hype, not token promotions, no buy or sell advice. In the Afternoon and Evening editions, report what changed since the morning.
+
+**What comes first: geopolitical weight.** Rank every candidate story by how much it changes the world's balance of power, security, economy or health: wars and ceasefires, great-power diplomacy, sanctions and trade, elections that shift a country's direction, central banks, energy, pandemics, decisive court rulings. That ranking decides the lead story and the order. Local crime, celebrity and viral items don't make Pax unless they carry that weight.
+
+**Balance good news and hard news.** Pax isn't a feed of disasters. Every edition carries real good news, chosen by the same standard of importance: a ceasefire or deal holding, a medical breakthrough or approval, a scientific or engineering first, an economy recovering, a disease retreating, a rescue or reconstruction. Mark each such story `"good": true` (step 5). Morning needs at least 2, Afternoon and Evening at least 1, and no more than half the edition. Don't soften hard news to make it "good"; only mark stories that really are.
 
 Search the web for the last 12 hours of news. The goal is the stories that matter most, not the most-clicked ones.
 
-- **Go wide first:** run several searches across the desks, for example "world news today", "Ukraine", "Middle East", "markets today", "FDA approval", "NASA" and "AI".
+- **Go wide first:** run several searches across the desks, for example "world news today", "Ukraine", "Middle East", "markets today", "FDA approval", "NASA", "AI", "bitcoin price", "ethereum" and "crypto regulation". Also search for good news of real weight, for example "breakthrough", "ceasefire holds", "approved" and "record".
 - **Then go deep:** for each chosen story, read at least 2 independent reputable outlets in full with WebFetch, plus primary documents where they exist, such as a court ruling, a company filing, a study or an official statement.
 - **Reputable outlets:** Reuters, AP, BBC, Al Jazeera, NPR, PBS, The Guardian, Financial Times, Bloomberg, CNBC, Nikkei, DW, France 24, Euronews, STAT, Nature, Science, NASA, IEEE Spectrum, Ars Technica, TechCrunch, and official government or agency sites.
 - **Skip:** anything you can't confirm in two places, rumors, partisan blogs, and press releases presented as news.
@@ -67,7 +72,7 @@ Pax reads like a calm, literate newspaper.
 - Write dates as weekdays or dates ("on Sunday", "December 6"). Never write "today" or "yesterday", because readers see the edition later.
 
 **Structure** (fields are in step 5)
-- **k (kicker):** "Section · Subject". Section is one of World, War, Diplomacy, Politics, Markets, Economy, Health, Science, Space, Technology, Engineering, Climate, Culture or Justice. Example: "War · Ukraine".
+- **k (kicker):** "Section · Subject". Section is one of World, War, Diplomacy, Politics, Markets, Economy, Health, Science, Space, Technology, Engineering, Climate, Culture, Justice or Crypto. Example: "War · Ukraine".
 - **h (headline):** under 70 characters, sentence case, no full stop.
 - **d (dek):** one sentence of about 15–25 words that says why the story matters.
 - **b (body):** 4–8 paragraphs. Morning stories get one or two "## Subheading" lines, written as their own array items. Afternoon and Evening stories get one at most.
@@ -135,7 +140,8 @@ Write `/tmp/edition.json` as ONE object:
       "w": "Why it matters…",
       "x": "What to watch…",
       "src": [{"n": "Reuters", "u": "https://www.reuters.com/…"}, {"n": "BBC News", "u": "https://www.bbc.com/news/…"}],
-      "art": "callot-battle"
+      "art": "callot-battle",
+      "good": false
     }
   ]
 }
@@ -155,7 +161,7 @@ For the Evening edition, add a `"reflection"` object next to `"stories"`:
 }
 ```
 
-Order the stories by importance, with the lead story first.
+Order the stories by geopolitical importance, with the lead story first. `"good": true` marks a genuinely good-news story (step 2); leave it out or set it to false otherwise. Remember the required crypto story.
 
 ## 6. Publish
 
