@@ -383,12 +383,12 @@
    "edition": "Morning",
    "date": "2026-12-05",
    "plate": {
-    "id": "melencolia",
-    "src": "art/melencolia.jpg",
-    "title": "Melencolia I",
+    "id": "durer-celestial",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Celestial_Map-_Northern_Hemisphere_MET_DP102235.jpg/1280px-The_Celestial_Map-_Northern_Hemisphere_MET_DP102235.jpg",
+    "title": "The Celestial Map, Northern Hemisphere",
     "artist": "Albrecht Dürer",
-    "year": "1514",
-    "pos": "50% 34%"
+    "year": "1515",
+    "pos": "50% 40%"
    },
    "stories": [
     {
@@ -431,12 +431,12 @@
      ],
      "m": 3,
      "art": {
-      "id": "sanromano",
-      "src": "art/sanromano.jpg",
-      "title": "The Battle of San Romano",
-      "artist": "Paolo Uccello",
-      "year": "c. 1438",
-      "pos": "50% 50%"
+      "id": "friedrich-seaofice",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Caspar_David_Friedrich_-_Das_Eismeer.jpg/1280px-Caspar_David_Friedrich_-_Das_Eismeer.jpg",
+      "title": "The Sea of Ice",
+      "artist": "Caspar David Friedrich",
+      "year": "1823–24",
+      "pos": "50% 40%"
      }
     },
     {
@@ -483,11 +483,11 @@
      ],
      "m": 3,
      "art": {
-      "id": "knight",
-      "src": "art/knight.jpg",
-      "title": "Knight, Death and the Devil",
-      "artist": "Albrecht Dürer",
-      "year": "1513",
+      "id": "hiroshige-shower",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C5%8Chashi_Atake_no_y%C5%ABdachi-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%A4%A7%E3%81%AF%E3%81%97%E3%81%82%E3%81%9F%E3%81%91%E3%81%AE%E5%A4%95%E7%AB%8B-Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake_%28%C5%8Chashi_Atake_no_y%C5%ABdachi%29%2C_from_the_series_One_Hundred_Famous_Views_of_Edo_%28Meisho_Edo_hyakkei%29_MET_DP123602.jpg/1280px-thumbnail.jpg",
+      "title": "Sudden Shower over Shin-Ōhashi Bridge",
+      "artist": "Utagawa Hiroshige",
+      "year": "1857",
       "pos": "50% 40%"
      }
     },
@@ -787,12 +787,12 @@
      ],
      "m": 2,
      "art": {
-      "id": "mantegna",
-      "src": "art/mantegna.jpg",
-      "title": "Lamentation of Christ",
-      "artist": "Andrea Mantegna",
-      "year": "c. 1480",
-      "pos": "50% 30%"
+      "id": "steen-physician",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Jan_Steen_-_Physician_and_a_Woman_Patient.JPG",
+      "title": "The Physician and a Woman Patient",
+      "artist": "Jan Steen",
+      "year": "1660",
+      "pos": "50% 40%"
      }
     },
     {
