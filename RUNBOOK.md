@@ -113,7 +113,7 @@ Every Evening edition carries one **Reflection**: a longer, calm essay that step
   - `d`: a one-sentence dek
   - `b`: the paragraphs
   - `q`: one closing question for the reader to sit with
-  - `art`: a library id, not used elsewhere in the edition, and chosen with extra care
+  - `art`: a library id marked `"reflection": true`, not used anywhere else in the edition and not in the recent list. The Reflection gets its own distinct look: Cubism (Gris, Delaunay, Popova, Léger), abstraction (Malevich, Mondrian, Klee, Kandinsky), Japanese prints (Hokusai, Hiroshige, Hasui), Symbolist and modern works (Redon, Munch, Klimt, Van Gogh), or master drawings. It must read as high art. `publish.py` enforces the pool
   - `src`: 1–4 sources
 
 ## 5. Write the edition file

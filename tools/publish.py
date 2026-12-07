@@ -150,6 +150,8 @@ def main():
             errs.append("reflection: needs at least 1 source with a name and https link")
         r["src"] = good
         ra = resolve_art(r.get("art"), "reflection") if r.get("art") else None
+        if ra and not lib[ra["id"]].get("reflection"):
+            errs.append(f"reflection: {ra['id']} is not in the Reflection pool; choose a work marked \"reflection\": true (Cubism, abstraction, Japanese prints, Symbolist or modern works, drawings)")
         if ra:
             if ra["id"] in seen_art:
                 errs.append(f"reflection: art {ra['id']} is already used in this edition")

@@ -1,5 +1,5 @@
 {
- "note": "Public-domain artworks Pax may use (Renaissance through early modern, shown in black and white). src is a file in this site (art/...) or a Wikimedia Commons image. Pick by tags. tone \"graphic\" = shows bodies, gore or death: never use for any story or plate. tone \"battle\" = combat scenes: only for military-strategy stories, never next to reports of real deaths or civilian harm. Never reuse an id in the first 150 entries of data/art-used.json \"recent\".",
+ "note": "Public-domain artworks Pax may use (Renaissance through early modern, shown in black and white). src is a file in this site (art/...) or a Wikimedia Commons image. Pick by tags. tone \"graphic\" = shows bodies, gore or death: never use for any story or plate. tone \"battle\" = combat scenes: only for military-strategy stories, never next to reports of real deaths or civilian harm. Never reuse an id in the first 150 entries of data/art-used.json \"recent\". Reflection art: the Reflection must use a work marked \"reflection\": true (Cubism, abstraction, Japanese prints, Symbolist and modern works, drawings, natural-history plates), never used elsewhere in the edition.",
  "art": [
   {
    "id": "goya-ravages",
@@ -365,7 +365,8 @@
    "pos": "50% 50%",
    "w": 1280,
    "h": 860,
-   "commons": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+   "reflection": true
   },
   {
    "id": "dore-albatross",
@@ -762,7 +763,8 @@
    "pos": "50% 50%",
    "w": 1280,
    "h": 1414,
-   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_Hare,_1502_-_Google_Art_Project.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_Hare,_1502_-_Google_Art_Project.jpg",
+   "reflection": true
   },
   {
    "id": "durer-turf",
@@ -780,7 +782,8 @@
    "pos": "50% 50%",
    "w": 1280,
    "h": 1644,
-   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_The_Large_Piece_of_Turf,_1503_-_Google_Art_Project.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_The_Large_Piece_of_Turf,_1503_-_Google_Art_Project.jpg",
+   "reflection": true
   },
   {
    "id": "bruegel-hunters",
@@ -959,7 +962,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1783,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Ancient_of_Days_by_William_Blake.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Ancient_of_Days_by_William_Blake.jpg",
+   "reflection": true
   },
   {
    "id": "blake-newton",
@@ -977,7 +981,8 @@
    "pos": "50% 45%",
    "w": 1280,
    "h": 985,
-   "commons": "https://commons.wikimedia.org/wiki/File:Newton-WilliamBlake.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Newton-WilliamBlake.jpg",
+   "reflection": true
   },
   {
    "id": "blake-dragon",
@@ -1014,7 +1019,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1688,
-   "commons": "https://commons.wikimedia.org/wiki/File:Book_of_Job_Plate_20.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Book_of_Job_Plate_20.jpg",
+   "reflection": true
   },
   {
    "id": "melencolia",
@@ -1227,7 +1233,8 @@
     "evening"
    ],
    "pos": "50% 45%",
-   "local": true
+   "local": true,
+   "reflection": true
   },
   {
    "id": "duchange-amazons",
@@ -2120,7 +2127,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1893,
-   "commons": "https://commons.wikimedia.org/wiki/File:Kircher_Tree_of_Life.png"
+   "commons": "https://commons.wikimedia.org/wiki/File:Kircher_Tree_of_Life.png",
+   "reflection": true
   },
   {
    "id": "hooke-micrographia",
@@ -2170,7 +2178,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1816,
-   "commons": "https://commons.wikimedia.org/wiki/File:Haeckel_Stephoidea.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Haeckel_Stephoidea.jpg",
+   "reflection": true
   },
   {
    "id": "haeckel-actiniae",
@@ -2186,7 +2195,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1796,
-   "commons": "https://commons.wikimedia.org/wiki/File:Haeckel_Actiniae.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Haeckel_Actiniae.jpg",
+   "reflection": true
   },
   {
    "id": "haeckel-discomedusae",
@@ -2202,7 +2212,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1837,
-   "commons": "https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg",
+   "reflection": true
   },
   {
    "id": "trouvelot-comet",
@@ -2218,7 +2229,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1673,
-   "commons": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_great_comet_of_1881_-_edit_1.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_great_comet_of_1881_-_edit_1.jpg",
+   "reflection": true
   },
   {
    "id": "trouvelot-saturn",
@@ -2235,7 +2247,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1051,
-   "commons": "https://commons.wikimedia.org/wiki/File:Étienne_Léopold_Trouvelot,_“The_Planet_Saturn,_from_The_Trouvelot_Astronomical_Drawings”_2006_48_10v1.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Étienne_Léopold_Trouvelot,_“The_Planet_Saturn,_from_The_Trouvelot_Astronomical_Drawings”_2006_48_10v1.jpg",
+   "reflection": true
   },
   {
    "id": "trouvelot-humorum",
@@ -2252,7 +2265,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1042,
-   "commons": "https://commons.wikimedia.org/wiki/File:Étienne_Léopold_Trouvelot,_“Mare_Humorum,_from_The_Trouvelot_Astronomical_Drawings”_2006_48_6v1.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Étienne_Léopold_Trouvelot,_“Mare_Humorum,_from_The_Trouvelot_Astronomical_Drawings”_2006_48_6v1.jpg",
+   "reflection": true
   },
   {
    "id": "cellarius-ptolemy",
@@ -2487,7 +2501,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 778,
-   "commons": "https://commons.wikimedia.org/wiki/File:Hiroshige_A_great_wave_by_the_coast.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Hiroshige_A_great_wave_by_the_coast.jpg",
+   "reflection": true
   },
   {
    "id": "aivazovsky-ninthwave",
@@ -2553,7 +2568,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1700,
-   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_D_Akelei.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_D_Akelei.jpg",
+   "reflection": true
   },
   {
    "id": "ruisdael-village",
@@ -2602,7 +2618,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1642,
-   "commons": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+   "reflection": true
   },
   {
    "id": "friedrich-seaofice",
@@ -2619,7 +2636,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 978,
-   "commons": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Das_Eismeer.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Das_Eismeer.jpg",
+   "reflection": true
   },
   {
    "id": "audubon-dove",
@@ -2652,7 +2670,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1721,
-   "commons": "https://commons.wikimedia.org/wiki/File:Metamorphosis_of_a_Frog_by_Maria_Sibylla_Merian.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Metamorphosis_of_a_Frog_by_Maria_Sibylla_Merian.jpg",
+   "reflection": true
   },
   {
    "id": "brueghel-winterriver",
@@ -3473,7 +3492,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1785,
-   "commons": "https://commons.wikimedia.org/wiki/File:Architectonic_Painting_-_Lyubov_Popova.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Architectonic_Painting_-_Lyubov_Popova.jpg",
+   "reflection": true
   },
   {
    "id": "popova-guitar",
@@ -3489,7 +3509,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1831,
-   "commons": "https://commons.wikimedia.org/wiki/File:Ljubow_Popowa_-_Stillleben_mit_Gitarre.jpeg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Ljubow_Popowa_-_Stillleben_mit_Gitarre.jpeg",
+   "reflection": true
   },
   {
    "id": "popova-painterly",
@@ -3506,7 +3527,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1922,
-   "commons": "https://commons.wikimedia.org/wiki/File:Lyubov_Popova_-_Painterly_Architectonics_-_1982.10_-_Dallas_Museum_of_Art.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Lyubov_Popova_-_Painterly_Architectonics_-_1982.10_-_Dallas_Museum_of_Art.jpg",
+   "reflection": true
   },
   {
    "id": "delaunay-curtain",
@@ -3523,7 +3545,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1460,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Eiffel_Tower_and_Curtain_MET_RL.1990.65.10.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Eiffel_Tower_and_Curtain_MET_RL.1990.65.10.jpg",
+   "reflection": true
   },
   {
    "id": "delaunay-eiffel2",
@@ -3540,7 +3563,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1609,
-   "commons": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_The_Eiffel_Tower,_No._2_-_1910-11_-_Philadelphia_Museum_of_Art.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_The_Eiffel_Tower,_No._2_-_1910-11_-_Philadelphia_Museum_of_Art.jpg",
+   "reflection": true
   },
   {
    "id": "gris-ravignan",
@@ -3558,7 +3582,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1687,
-   "commons": "https://commons.wikimedia.org/wiki/File:Still_life_and_urban_landscape_(Place_Ravignan)_by_Juan_Gris.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_life_and_urban_landscape_(Place_Ravignan)_by_Juan_Gris.jpg",
+   "reflection": true
   },
   {
    "id": "gris-anis",
@@ -3575,7 +3600,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 2246,
-   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_La_bouteille_d'anis_-_Google_Art_Project.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_La_bouteille_d'anis_-_Google_Art_Project.jpg",
+   "reflection": true
   },
   {
    "id": "gris-guitar",
@@ -3591,7 +3617,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 839,
-   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_a_Guitar_MET_DT4463.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_a_Guitar_MET_DT4463.jpg",
+   "reflection": true
   },
   {
    "id": "delaunay-windows",
@@ -3608,7 +3635,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1462,
-   "commons": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg",
+   "reflection": true
   },
   {
    "id": "delaunay-threewindows",
@@ -3625,7 +3653,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 850,
-   "commons": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_The_Three_Windows,_the_Tower_and_the_Wheel_-_1912_-_Museum_of_Modern_Art.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_The_Three_Windows,_the_Tower_and_the_Wheel_-_1912_-_Museum_of_Modern_Art.jpg",
+   "reflection": true
   },
   {
    "id": "gris-tablecloth",
@@ -3642,7 +3671,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1653,
-   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg",
+   "reflection": true
   },
   {
    "id": "gris-plaque",
@@ -3658,7 +3688,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1586,
-   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Nature_morte_à_la_plaque_(Still_Life_with_a_Plaque)_(1917).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Nature_morte_à_la_plaque_(Still_Life_with_a_Plaque)_(1917).jpg",
+   "reflection": true
   },
   {
    "id": "gris-chair",
@@ -3674,7 +3705,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1748,
-   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Nature_morte_sur_une_chaise_(Still_Life_on_a_Chair)_(1917).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Nature_morte_sur_une_chaise_(Still_Life_on_a_Chair)_(1917).jpg",
+   "reflection": true
   },
   {
    "id": "gris-theguitar",
@@ -3689,7 +3721,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1774,
-   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_La_guitare_(Nature_morte_à_la_guitare)_(The_Guitar_(Still_Life_with_Guitar))_(1916).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_La_guitare_(Nature_morte_à_la_guitare)_(The_Guitar_(Still_Life_with_Guitar))_(1916).jpg",
+   "reflection": true
   },
   {
    "id": "gleizes-bathers",
@@ -3705,7 +3738,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 795,
-   "commons": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1912,_Les_Baigneuses,_oil_on_canvas,_105_x_171_cm,_Paris,_Musée_d'Art_Moderne_de_la_Ville_de_Paris.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1912,_Les_Baigneuses,_oil_on_canvas,_105_x_171_cm,_Paris,_Musée_d'Art_Moderne_de_la_Ville_de_Paris.jpg",
+   "reflection": true
   },
   {
    "id": "gleizes-landscape",
@@ -3721,7 +3755,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1100,
-   "commons": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes_-_Landscape_(Paysage)_(1912).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes_-_Landscape_(Paysage)_(1912).jpg",
+   "reflection": true
   },
   {
    "id": "gleizes-balcony",
@@ -3737,7 +3772,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 2197,
-   "commons": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_l'Homme_au_Balcon,_1912,_oil_on_canvas,_195.6_x_114.9_cm,_Philadelphia_Museum_of_Art.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_l'Homme_au_Balcon,_1912,_oil_on_canvas,_195.6_x_114.9_cm,_Philadelphia_Museum_of_Art.jpg",
+   "reflection": true
   },
   {
    "id": "klee-ghost",
@@ -3754,7 +3790,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1857,
-   "commons": "https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Gespenst_eines_Genies_(Ghost_of_a_Genius)_-_Google_Art_Project.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Gespenst_eines_Genies_(Ghost_of_a_Genius)_-_Google_Art_Project.jpg",
+   "reflection": true
   },
   {
    "id": "klee-wallpainting",
@@ -3770,7 +3807,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 2365,
-   "commons": "https://commons.wikimedia.org/wiki/File:Popular_Wall-Painting,_1922_-_Paul_Klee,_MET_DT7801.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Popular_Wall-Painting,_1922_-_Paul_Klee,_MET_DT7801.jpg",
+   "reflection": true
   },
   {
    "id": "klee-forest",
@@ -3786,7 +3824,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1358,
-   "commons": "https://commons.wikimedia.org/wiki/File:Wald_Bau,_1919_-_Paul_Klee.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Wald_Bau,_1919_-_Paul_Klee.jpg",
+   "reflection": true
   },
   {
    "id": "klee-fullmoon",
@@ -3802,7 +3841,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1699,
-   "commons": "https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Vollmond_-_15249_-_Bavarian_State_Painting_Collections.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Vollmond_-_15249_-_Bavarian_State_Painting_Collections.jpg",
+   "reflection": true
   },
   {
    "id": "marc-winter",
@@ -3818,7 +3858,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 964,
-   "commons": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg",
+   "reflection": true
   },
   {
    "id": "marc-horses",
@@ -3834,7 +3875,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1103,
-   "commons": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Pferde_am_Meer_-_12287_-_Bavarian_State_Painting_Collections.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Pferde_am_Meer_-_12287_-_Bavarian_State_Painting_Collections.jpg",
+   "reflection": true
   },
   {
    "id": "malevich-suprematist",
@@ -3851,7 +3893,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1906,
-   "commons": "https://commons.wikimedia.org/wiki/File:Suprematist_Painting_(Malevich,_1917).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Suprematist_Painting_(Malevich,_1917).jpg",
+   "reflection": true
   },
   {
    "id": "malevich-selfportrait",
@@ -3867,7 +3910,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1309,
-   "commons": "https://commons.wikimedia.org/wiki/File:Self-Portrait_(1908_or_1910-1911)_(Kazimir_Malevich).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Self-Portrait_(1908_or_1910-1911)_(Kazimir_Malevich).jpg",
+   "reflection": true
   },
   {
    "id": "mondrian-iii",
@@ -3884,7 +3928,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1288,
-   "commons": "https://commons.wikimedia.org/wiki/File:Composition_No._III.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Composition_No._III.jpg",
+   "reflection": true
   },
   {
    "id": "mondrian-iv",
@@ -3900,7 +3945,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1835,
-   "commons": "https://commons.wikimedia.org/wiki/File:Composition_No_IV,_by_Piet_Mondriaan.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Composition_No_IV,_by_Piet_Mondriaan.jpg",
+   "reflection": true
   },
   {
    "id": "lissitzky-selfportrait",
@@ -3916,7 +3962,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1797,
-   "commons": "https://commons.wikimedia.org/wiki/File:El_lissitzky_self_portrait_1924.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:El_lissitzky_self_portrait_1924.jpg",
+   "reflection": true
   },
   {
    "id": "lissitzky-constructor",
@@ -3932,7 +3979,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1184,
-   "commons": "https://commons.wikimedia.org/wiki/File:El_Lissitzky_The_Constructor.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:El_Lissitzky_The_Constructor.jpg",
+   "reflection": true
   },
   {
    "id": "lissitzky-proun",
@@ -3948,7 +3996,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1699,
-   "commons": "https://commons.wikimedia.org/wiki/File:El_Lissitzky_-_Proun_5A.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:El_Lissitzky_-_Proun_5A.jpg",
+   "reflection": true
   },
   {
    "id": "kandinsky-vii",
@@ -3981,7 +4030,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1792,
-   "commons": "https://commons.wikimedia.org/wiki/File:Boccioni_Brunate.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Boccioni_Brunate.jpg",
+   "reflection": true
   },
   {
    "id": "boccioni-stay",
@@ -3997,7 +4047,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 941,
-   "commons": "https://commons.wikimedia.org/wiki/File:'States_of_Mind_III;_Those_Who_Stay',_oil_on_canvas_painting_by_Umberto_Boccioni,_1911.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:'States_of_Mind_III;_Those_Who_Stay',_oil_on_canvas_painting_by_Umberto_Boccioni,_1911.jpg",
+   "reflection": true
   },
   {
    "id": "boccioni-pavers",
@@ -4013,7 +4064,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1275,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Street_Pavers_MET_DT6415.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Street_Pavers_MET_DT6415.jpg",
+   "reflection": true
   },
   {
    "id": "munch-brain",
@@ -4030,7 +4082,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 866,
-   "commons": "https://commons.wikimedia.org/wiki/File:'In_the_Man's_Brain'_by_Edvard_Munch,_1897,_woodcut,_Bergen_Kunstmuseum.JPG"
+   "commons": "https://commons.wikimedia.org/wiki/File:'In_the_Man's_Brain'_by_Edvard_Munch,_1897,_woodcut,_Bergen_Kunstmuseum.JPG",
+   "reflection": true
   },
   {
    "id": "munch-shore",
@@ -4046,7 +4099,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1447,
-   "commons": "https://commons.wikimedia.org/wiki/File:Girl's_Head_against_the_Shore_by_Edvard_Munch,_1899,_color_woodcut.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Girl's_Head_against_the_Shore_by_Edvard_Munch,_1899,_color_woodcut.jpg",
+   "reflection": true
   },
   {
    "id": "munch-pier",
@@ -4061,7 +4115,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1564,
-   "commons": "https://commons.wikimedia.org/wiki/File:Munch_Girls_on_the_pier_Woodcut.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Munch_Girls_on_the_pier_Woodcut.jpg",
+   "reflection": true
   },
   {
    "id": "munch-moonlight",
@@ -4077,7 +4132,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1248,
-   "commons": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_Moonlight_Thielska_297M83.tif"
+   "commons": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_Moonlight_Thielska_297M83.tif",
+   "reflection": true
   },
   {
    "id": "redon-eyeballoon",
@@ -4093,7 +4149,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1626,
-   "commons": "https://commons.wikimedia.org/wiki/File:Redon_-_Eye-Balloon_(Œil-ballon)_1878.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Redon_-_Eye-Balloon_(Œil-ballon)_1878.jpg",
+   "reflection": true
   },
   {
    "id": "redon-apparition",
@@ -4109,7 +4166,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1633,
-   "commons": "https://commons.wikimedia.org/wiki/File:Redon,_Odilon,_Apparition,_1905-10.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Redon,_Odilon,_Apparition,_1905-10.jpg",
+   "reflection": true
   },
   {
    "id": "seurat-pierrot",
@@ -4124,7 +4182,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1010,
-   "commons": "https://commons.wikimedia.org/wiki/File:Pierrot_and_Colombine_by_Georges_Seurat,_conté_crayon.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Pierrot_and_Colombine_by_Georges_Seurat,_conté_crayon.jpg",
+   "reflection": true
   },
   {
    "id": "seurat-echo",
@@ -4140,7 +4199,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1654,
-   "commons": "https://commons.wikimedia.org/wiki/File:Seurat_L'Echo.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Seurat_L'Echo.jpg",
+   "reflection": true
   },
   {
    "id": "seurat-peasants",
@@ -4156,7 +4216,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1012,
-   "commons": "https://commons.wikimedia.org/wiki/File:Peasants_MET_DP144109.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Peasants_MET_DP144109.jpg",
+   "reflection": true
   },
   {
    "id": "klimt-kiss",
@@ -4172,7 +4233,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1284,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+   "reflection": true
   },
   {
    "id": "klimt-maiden",
@@ -4188,7 +4250,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1223,
-   "commons": "https://commons.wikimedia.org/wiki/File:KlimtDieJungfrau.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:KlimtDieJungfrau.jpg",
+   "reflection": true
   },
   {
    "id": "eklimt-pan",
@@ -4204,7 +4267,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1743,
-   "commons": "https://commons.wikimedia.org/wiki/File:Ernst_Klimt_-_Pan_tröstet_Psyche,_1892.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Ernst_Klimt_-_Pan_tröstet_Psyche,_1892.jpg",
+   "reflection": true
   },
   {
    "id": "munch-history",
@@ -4220,7 +4284,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 761,
-   "commons": "https://commons.wikimedia.org/wiki/File:'Historien'_or_'History'_in_Norwegian,_lithograph_by_Edvard_Munch_.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:'Historien'_or_'History'_in_Norwegian,_lithograph_by_Edvard_Munch_.jpg",
+   "reflection": true
   },
   {
    "id": "munch-separation",
@@ -4236,7 +4301,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 891,
-   "commons": "https://commons.wikimedia.org/wiki/File:'Separation_II'_by_Edvard_Munch,_1896,_lithograph,_Bergen_Kunstmuseum.JPG"
+   "commons": "https://commons.wikimedia.org/wiki/File:'Separation_II'_by_Edvard_Munch,_1896,_lithograph,_Bergen_Kunstmuseum.JPG",
+   "reflection": true
   },
   {
    "id": "mucha-lefevre",
@@ -4252,7 +4318,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1762,
-   "commons": "https://commons.wikimedia.org/wiki/File:Alphonse_Marie_Mucha,_Biscuits_Lefèvre-Utile,_1896,_NGA_208207.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Alphonse_Marie_Mucha,_Biscuits_Lefèvre-Utile,_1896,_NGA_208207.jpg",
+   "reflection": true
   },
   {
    "id": "mucha-camellias",
@@ -4268,7 +4335,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1600,
-   "commons": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1896_-_La_Dame_aux_Camélias_-_Sarah_Bernhardt_-_Original_Scan_1.tiff"
+   "commons": "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_1896_-_La_Dame_aux_Camélias_-_Sarah_Bernhardt_-_Original_Scan_1.tiff",
+   "reflection": true
   },
   {
    "id": "cezanne-bibemus",
@@ -4284,7 +4352,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1018,
-   "commons": "https://commons.wikimedia.org/wiki/File:La_Montagne_Sainte-Victoire_vue_de_la_carrière_Bibémus,_par_Paul_Cézanne.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:La_Montagne_Sainte-Victoire_vue_de_la_carrière_Bibémus,_par_Paul_Cézanne.jpg",
+   "reflection": true
   },
   {
    "id": "cezanne-viaduct",
@@ -4300,7 +4369,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1037,
-   "commons": "https://commons.wikimedia.org/wiki/File:Paul_Cézanne_-_Mont_Sainte-Victoire_and_the_Viaduct_of_the_Arc_River_Valley_(Metropolitan_Museum_of_Art).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Paul_Cézanne_-_Mont_Sainte-Victoire_and_the_Viaduct_of_the_Arc_River_Valley_(Metropolitan_Museum_of_Art).jpg",
+   "reflection": true
   },
   {
    "id": "cezanne-victoire",
@@ -4316,7 +4386,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1016,
-   "commons": "https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_Cézanne_108.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Montagne_Sainte-Victoire,_par_Paul_Cézanne_108.jpg",
+   "reflection": true
   },
   {
    "id": "lautrec-confetti",
@@ -4331,7 +4402,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1557,
-   "commons": "https://commons.wikimedia.org/wiki/File:Confetti,_Henri_de_Toulouse-Lautrec.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Confetti,_Henri_de_Toulouse-Lautrec.jpg",
+   "reflection": true
   },
   {
    "id": "schiele-mother",
@@ -4347,7 +4419,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1907,
-   "commons": "https://commons.wikimedia.org/wiki/File:Schiele_-_Mutter_mit_Kind_am_Arm_-_1912.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Schiele_-_Mutter_mit_Kind_am_Arm_-_1912.jpg",
+   "reflection": true
   },
   {
    "id": "schiele-steiner",
@@ -4362,7 +4435,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1973,
-   "commons": "https://commons.wikimedia.org/wiki/File:Lilly_Steiner_MET_DP324435.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Lilly_Steiner_MET_DP324435.jpg",
+   "reflection": true
   },
   {
    "id": "vangogh-sorrow",
@@ -4378,7 +4452,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 2022,
-   "commons": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sorrow.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Sorrow.jpg",
+   "reflection": true
   },
   {
    "id": "vangogh-bedroom",
@@ -4394,7 +4469,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1001,
-   "commons": "https://commons.wikimedia.org/wiki/File:La_Chambre_à_Arles,_by_Vincent_van_Gogh,_from_C2RMF.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:La_Chambre_à_Arles,_by_Vincent_van_Gogh,_from_C2RMF.jpg",
+   "reflection": true
   },
   {
    "id": "vangogh-sunflowers",
@@ -4410,7 +4486,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1601,
-   "commons": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_128.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_128.jpg",
+   "reflection": true
   },
   {
    "id": "redon-anthony",
@@ -4426,7 +4503,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1751,
-   "commons": "https://commons.wikimedia.org/wiki/File:'The_Temptation_of_St._Anthony'_by_Odilon_Redon,_1896,_lithograph,_Honolulu_Museum_of_Art.JPG"
+   "commons": "https://commons.wikimedia.org/wiki/File:'The_Temptation_of_St._Anthony'_by_Odilon_Redon,_1896,_lithograph,_Honolulu_Museum_of_Art.JPG",
+   "reflection": true
   },
   {
    "id": "redon-trial",
@@ -4441,7 +4519,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1686,
-   "commons": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Untitled_trial_lithograph_-_Google_Art_Project.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Untitled_trial_lithograph_-_Google_Art_Project.jpg",
+   "reflection": true
   },
   {
    "id": "redon-trial2",
@@ -4456,7 +4535,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1654,
-   "commons": "https://commons.wikimedia.org/wiki/File:Redon_-_Untitled_Trial_Lithograph,_1920.1852.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Redon_-_Untitled_Trial_Lithograph,_1920.1852.jpg",
+   "reflection": true
   },
   {
    "id": "hokusai-redfuji",
@@ -4473,7 +4553,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 867,
-   "commons": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai,_published_by_Nishimuraya_Yohachi_(Eijudō)_-_Fine_Wind,_Clear_Weather_(Gaifū_kaisei),_also_known_as_Red_Fuji,_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai,_published_by_Nishimuraya_Yohachi_(Eijudō)_-_Fine_Wind,_Clear_Weather_(Gaifū_kaisei),_also_known_as_Red_Fuji,_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg",
+   "reflection": true
   },
   {
    "id": "homer-sleeve",
@@ -4490,7 +4571,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 899,
-   "commons": "https://commons.wikimedia.org/wiki/File:Print,_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport,_August_26,_1865_(CH_18557325).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Print,_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport,_August_26,_1865_(CH_18557325).jpg",
+   "reflection": true
   },
   {
    "id": "utamaro-woman",
@@ -4507,7 +4589,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1945,
-   "commons": "https://commons.wikimedia.org/wiki/File:Ase_o_fuku_onna2.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Ase_o_fuku_onna2.jpg",
+   "reflection": true
   },
   {
    "id": "utamaro-laundry",
@@ -4524,7 +4607,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 616,
-   "commons": "https://commons.wikimedia.org/wiki/File:Drying_clothes._Woodblock_print_by_Kitagawa_Utamaro_(CBL_J_2538).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Drying_clothes._Woodblock_print_by_Kitagawa_Utamaro_(CBL_J_2538).jpg",
+   "reflection": true
   },
   {
    "id": "utamaro-mouse",
@@ -4540,7 +4624,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1847,
-   "commons": "https://commons.wikimedia.org/wiki/File:Woodblock_Print,_Catching_a_mouse,_ca._1800_(CH_18402429).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Woodblock_Print,_Catching_a_mouse,_ca._1800_(CH_18402429).jpg",
+   "reflection": true
   },
   {
    "id": "dore-londonbridge",
@@ -4556,7 +4641,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1686,
-   "commons": "https://commons.wikimedia.org/wiki/File:Bpt6k10470488_f15.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Bpt6k10470488_f15.jpg",
+   "reflection": true
   },
   {
    "id": "dore-londonstreet",
@@ -4572,7 +4658,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1033,
-   "commons": "https://commons.wikimedia.org/wiki/File:YCBA_London_a_Pilgrimage_06_(cropped).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:YCBA_London_a_Pilgrimage_06_(cropped).jpg",
+   "reflection": true
   },
   {
    "id": "hiroshige-shower",
@@ -4589,7 +4676,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1948,
-   "commons": "https://commons.wikimedia.org/wiki/File:Ōhashi_Atake_no_yūdachi-名所江戸百景_大はしあたけの夕立-Sudden_Shower_over_Shin-Ōhashi_Bridge_and_Atake_(Ōhashi_Atake_no_yūdachi),_from_the_series_One_Hundred_Famous_Views_of_Edo_(Meisho_Edo_hyakkei)_MET_DP123602.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Ōhashi_Atake_no_yūdachi-名所江戸百景_大はしあたけの夕立-Sudden_Shower_over_Shin-Ōhashi_Bridge_and_Atake_(Ōhashi_Atake_no_yūdachi),_from_the_series_One_Hundred_Famous_Views_of_Edo_(Meisho_Edo_hyakkei)_MET_DP123602.jpg",
+   "reflection": true
   },
   {
    "id": "klinger-cupid",
@@ -4621,7 +4709,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 580,
-   "commons": "https://commons.wikimedia.org/wiki/File:Intermezzo,_from_the_series_A_Love,_Opus_X,_no._(1880–1887),_etching_with_engraving_and_aquatint,_19.1_x_42_cm.,_Museum_of_Fine_Arts,_Houston.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Intermezzo,_from_the_series_A_Love,_Opus_X,_no._(1880–1887),_etching_with_engraving_and_aquatint,_19.1_x_42_cm.,_Museum_of_Fine_Arts,_Houston.jpg",
+   "reflection": true
   },
   {
    "id": "klinger-place",
@@ -4636,7 +4725,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 881,
-   "commons": "https://commons.wikimedia.org/wiki/File:Klinger_-_Ort_-_1893.jpeg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Klinger_-_Ort_-_1893.jpeg",
+   "reflection": true
   },
   {
    "id": "whistler-kitchen",
@@ -4653,7 +4743,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 1938,
-   "commons": "https://commons.wikimedia.org/wiki/File:The_Kitchen,_one_of_the_Twelve_Etchings.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Kitchen,_one_of_the_Twelve_Etchings.jpg",
+   "reflection": true
   },
   {
    "id": "whistler-boat",
@@ -4669,7 +4760,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 857,
-   "commons": "https://commons.wikimedia.org/wiki/File:James_Abbott_McNeill_Whistler,_Fishing_Boat,_1879-1880,_etching_on_laid_paper.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:James_Abbott_McNeill_Whistler,_Fishing_Boat,_1879-1880,_etching_on_laid_paper.jpg",
+   "reflection": true
   },
   {
    "id": "whistler-zaandam",
@@ -4685,7 +4777,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 744,
-   "commons": "https://commons.wikimedia.org/wiki/File:Zaandam2.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Zaandam2.jpg",
+   "reflection": true
   },
   {
    "id": "whistler-glass",
@@ -4700,7 +4793,8 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 2063,
-   "commons": "https://commons.wikimedia.org/wiki/File:Print,_Etching-_\"The_Wine_Glass\",_ca._1858_(CH_18417699).jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Print,_Etching-_\"The_Wine_Glass\",_ca._1858_(CH_18417699).jpg",
+   "reflection": true
   },
   {
    "id": "beardsley-pasquerella",
@@ -4716,7 +4810,1618 @@
    "pos": "50% 40%",
    "w": 1280,
    "h": 649,
-   "commons": "https://commons.wikimedia.org/wiki/File:Illustration_from_Pasquerella_and_Madonna_Babetta_(1927)_02.jpg"
+   "commons": "https://commons.wikimedia.org/wiki/File:Illustration_from_Pasquerella_and_Madonna_Babetta_(1927)_02.jpg",
+   "reflection": true
+  },
+  {
+   "id": "rembrandt-cottage",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%27Landscape_with_Cottage_and_Haybam%27_by_Rembrandt%2C_1641%2C_etching_and_drypoint%2C_Honolulu_Museum_of_Art.JPG/1280px-%27Landscape_with_Cottage_and_Haybam%27_by_Rembrandt%2C_1641%2C_etching_and_drypoint%2C_Honolulu_Museum_of_Art.JPG",
+   "title": "Landscape with Cottage and Haybarn",
+   "artist": "Rembrandt",
+   "year": "1641",
+   "tags": [
+    "landscape",
+    "rural",
+    "farming",
+    "quiet"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 566,
+   "commons": "https://commons.wikimedia.org/wiki/File:'Landscape_with_Cottage_and_Haybam'_by_Rembrandt,_1641,_etching_and_drypoint,_Honolulu_Museum_of_Art.JPG",
+   "reflection": true
+  },
+  {
+   "id": "rembrandt-tower",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%27Landscape_with_Square_Tower%27_by_Rembrandt_van_Rijn%2C_1650%2C_etching_and_drypoint%2C_Honolulu_Museum_of_Art.JPG/1280px-%27Landscape_with_Square_Tower%27_by_Rembrandt_van_Rijn%2C_1650%2C_etching_and_drypoint%2C_Honolulu_Museum_of_Art.JPG",
+   "title": "Landscape with a Square Tower",
+   "artist": "Rembrandt",
+   "year": "1650",
+   "tags": [
+    "landscape",
+    "countryside",
+    "calm"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 757,
+   "commons": "https://commons.wikimedia.org/wiki/File:'Landscape_with_Square_Tower'_by_Rembrandt_van_Rijn,_1650,_etching_and_drypoint,_Honolulu_Museum_of_Art.JPG",
+   "reflection": true
+  },
+  {
+   "id": "rembrandt-cow",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Rembrandt_van_Rijn_-_Landscape_with_a_Cow_-_1941.658_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Rembrandt_van_Rijn_-_Landscape_with_a_Cow_-_1941.658_-_Cleveland_Museum_of_Art.tif.jpg",
+   "title": "Landscape with a Cow",
+   "artist": "Rembrandt",
+   "year": "c. 1650",
+   "tags": [
+    "farming",
+    "rural",
+    "agriculture"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 914,
+   "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Landscape_with_a_Cow_-_1941.658_-_Cleveland_Museum_of_Art.tif",
+   "reflection": true
+  },
+  {
+   "id": "durer-jeromecave",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Albrecht_D%C3%BCrer%2C_Saint_Jerome_in_a_Cave%2C_1512%2C_NGA_74852.jpg/1280px-Albrecht_D%C3%BCrer%2C_Saint_Jerome_in_a_Cave%2C_1512%2C_NGA_74852.jpg",
+   "title": "Saint Jerome in a Cave",
+   "artist": "Albrecht Dürer",
+   "year": "1512",
+   "tags": [
+    "study",
+    "solitude",
+    "scholarship"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1691,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer,_Saint_Jerome_in_a_Cave,_1512,_NGA_74852.jpg",
+   "reflection": true
+  },
+  {
+   "id": "durer-adameve",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg/1280px-Albrecht_D%C3%BCrer%2C_Adam_and_Eve%2C_1504%2C_Engraving.jpg",
+   "title": "Adam and Eve",
+   "artist": "Albrecht Dürer",
+   "year": "1504",
+   "tags": [
+    "beginnings",
+    "choice",
+    "temptation"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1626,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer,_Adam_and_Eve,_1504,_Engraving.jpg"
+  },
+  {
+   "id": "holbein-audley",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lady_Audley%2C_drawing_by_Hans_Holbein_the_Younger.jpg/1280px-Lady_Audley%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
+   "title": "Elizabeth, Lady Audley",
+   "artist": "Hans Holbein the Younger",
+   "year": "c. 1538",
+   "tags": [
+    "portrait",
+    "royals",
+    "court"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1830,
+   "commons": "https://commons.wikimedia.org/wiki/File:Lady_Audley,_drawing_by_Hans_Holbein_the_Younger.jpg",
+   "reflection": true
+  },
+  {
+   "id": "holbein-moredrawing",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Thomas_More%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
+   "title": "Thomas More (drawing)",
+   "artist": "Hans Holbein the Younger",
+   "year": "1526–27",
+   "tags": [
+    "conscience",
+    "law",
+    "statesman"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1637,
+   "commons": "https://commons.wikimedia.org/wiki/File:Thomas_More,_drawing_by_Hans_Holbein_the_Younger.jpg",
+   "reflection": true
+  },
+  {
+   "id": "holbein-warham",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/William_Warham%2C_Archbishop_of_Canterbury%2C_drawing_by_Hans_Holbein_the_Younger.jpg/1280px-William_Warham%2C_Archbishop_of_Canterbury%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
+   "title": "William Warham, Archbishop of Canterbury",
+   "artist": "Hans Holbein the Younger",
+   "year": "1527",
+   "tags": [
+    "church",
+    "leader",
+    "religion"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1703,
+   "commons": "https://commons.wikimedia.org/wiki/File:William_Warham,_Archbishop_of_Canterbury,_drawing_by_Hans_Holbein_the_Younger.jpg",
+   "reflection": true
+  },
+  {
+   "id": "holbein-southwell",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Sir_Richard_Southwell%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
+   "title": "Sir Richard Southwell",
+   "artist": "Hans Holbein the Younger",
+   "year": "1536",
+   "tags": [
+    "politics",
+    "courtier"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1669,
+   "commons": "https://commons.wikimedia.org/wiki/File:Sir_Richard_Southwell,_drawing_by_Hans_Holbein_the_Younger.jpg",
+   "reflection": true
+  },
+  {
+   "id": "durer-nemesis",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg/1280px-Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg",
+   "title": "Nemesis (The Great Fortune)",
+   "artist": "Albrecht Dürer",
+   "year": "c. 1502",
+   "tags": [
+    "fate",
+    "fortune",
+    "justice",
+    "markets"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1848,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer,_Nemesis_(The_Great_Fortune),_c._1501-1502,_NGA_6603.jpg",
+   "reflection": true
+  },
+  {
+   "id": "rembrandt-threetrees",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Three_Trees_-_Etching_-_600dpi.jpg/1280px-The_Three_Trees_-_Etching_-_600dpi.jpg",
+   "title": "The Three Trees",
+   "artist": "Rembrandt",
+   "year": "1643",
+   "tags": [
+    "storm",
+    "landscape",
+    "weather",
+    "calm"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 986,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Three_Trees_-_Etching_-_600dpi.jpg",
+   "reflection": true
+  },
+  {
+   "id": "leonardo-proportions",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Leonardo_da_vinci%2C_Study_on_the_proportions_of_head_and_eyes.jpg",
+   "title": "Study on the Proportions of Head and Eyes",
+   "artist": "Leonardo da Vinci",
+   "year": "c. 1488",
+   "tags": [
+    "science",
+    "measurement",
+    "design"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1633,
+   "commons": "https://commons.wikimedia.org/wiki/File:Leonardo_da_vinci,_Study_on_the_proportions_of_head_and_eyes.jpg",
+   "reflection": true
+  },
+  {
+   "id": "leonardo-womanhead",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Leonardo_da_Vinci_-_study_of_a_woman%27s_head.jpg",
+   "title": "Study of a Woman’s Head",
+   "artist": "Leonardo da Vinci",
+   "year": "c. 1490",
+   "tags": [
+    "portrait",
+    "women"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1385,
+   "commons": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_study_of_a_woman's_head.jpg",
+   "reflection": true
+  },
+  {
+   "id": "leonardo-girlhead",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Leonardo_da_vinci%2C_Head_of_a_girl_01.jpg/1280px-Leonardo_da_vinci%2C_Head_of_a_girl_01.jpg",
+   "title": "Head of a Girl",
+   "artist": "Leonardo da Vinci",
+   "year": "c. 1483",
+   "tags": [
+    "youth",
+    "portrait"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1454,
+   "commons": "https://commons.wikimedia.org/wiki/File:Leonardo_da_vinci,_Head_of_a_girl_01.jpg",
+   "reflection": true
+  },
+  {
+   "id": "durer-eustace",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Saint_Eustace_MET_DP815994.jpg/1280px-Saint_Eustace_MET_DP815994.jpg",
+   "title": "Saint Eustace",
+   "artist": "Albrecht Dürer",
+   "year": "c. 1501",
+   "tags": [
+    "conversion",
+    "nature",
+    "hunting"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1723,
+   "commons": "https://commons.wikimedia.org/wiki/File:Saint_Eustace_MET_DP815994.jpg",
+   "reflection": true
+  },
+  {
+   "id": "michelangelo-architecture",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Architectural_Study_MET_271521.jpg",
+   "title": "Architectural Study",
+   "artist": "Michelangelo",
+   "year": "16th century",
+   "tags": [
+    "architecture",
+    "design",
+    "construction"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1701,
+   "commons": "https://commons.wikimedia.org/wiki/File:Architectural_Study_MET_271521.jpg",
+   "reflection": true
+  },
+  {
+   "id": "michelangelo-leg",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Anatomical_Studies_of_a_Leg_%28recto%29%3B_Study_of_a_Leg_%28verso%29_MET_DP810668.jpg/1280px-Anatomical_Studies_of_a_Leg_%28recto%29%3B_Study_of_a_Leg_%28verso%29_MET_DP810668.jpg",
+   "title": "Anatomical Studies of a Leg",
+   "artist": "Michelangelo",
+   "year": "c. 1515",
+   "tags": [
+    "anatomy",
+    "medicine",
+    "body"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1618,
+   "commons": "https://commons.wikimedia.org/wiki/File:Anatomical_Studies_of_a_Leg_(recto);_Study_of_a_Leg_(verso)_MET_DP810668.jpg",
+   "reflection": true
+  },
+  {
+   "id": "michelangelo-knee",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Anatomical_Study_of_a_Knee_MET_DP810666.jpg/1280px-Anatomical_Study_of_a_Knee_MET_DP810666.jpg",
+   "title": "Anatomical Study of a Knee",
+   "artist": "Michelangelo",
+   "year": "16th century",
+   "tags": [
+    "anatomy",
+    "health",
+    "sports"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1694,
+   "commons": "https://commons.wikimedia.org/wiki/File:Anatomical_Study_of_a_Knee_MET_DP810666.jpg",
+   "reflection": true
+  },
+  {
+   "id": "schongauer-noli",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Noli_me_Tangere_MET_DP819967.jpg/1280px-Noli_me_Tangere_MET_DP819967.jpg",
+   "title": "Noli me Tangere",
+   "artist": "Martin Schongauer",
+   "year": "15th century",
+   "tags": [
+    "faith",
+    "encounter"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1296,
+   "commons": "https://commons.wikimedia.org/wiki/File:Noli_me_Tangere_MET_DP819967.jpg",
+   "reflection": true
+  },
+  {
+   "id": "schongauer-annunciation",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/The_Annunciation_MET_DP819877.jpg/1280px-The_Annunciation_MET_DP819877.jpg",
+   "title": "The Annunciation",
+   "artist": "Martin Schongauer",
+   "year": "c. 1480",
+   "tags": [
+    "news",
+    "announcement",
+    "message"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1778,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Annunciation_MET_DP819877.jpg",
+   "reflection": true
+  },
+  {
+   "id": "bruegel-alpine",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Alpine_Landscape_with_a_Deep_Valley_from_The_Large_Landscapes_MET_DP826015.jpg/1280px-Alpine_Landscape_with_a_Deep_Valley_from_The_Large_Landscapes_MET_DP826015.jpg",
+   "title": "Alpine Landscape with a Deep Valley",
+   "artist": "Pieter Bruegel the Elder",
+   "year": "c. 1555",
+   "tags": [
+    "mountains",
+    "landscape",
+    "travel"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 991,
+   "commons": "https://commons.wikimedia.org/wiki/File:Alpine_Landscape_with_a_Deep_Valley_from_The_Large_Landscapes_MET_DP826015.jpg",
+   "reflection": true
+  },
+  {
+   "id": "bruegel-emmaus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Euntes_in_Emaus_%28Landscape_with_Pilgrims_at_Emmaus%29_from_the_series_The_Large_Landscapes_MET_DP826023.jpg/1280px-Euntes_in_Emaus_%28Landscape_with_Pilgrims_at_Emmaus%29_from_the_series_The_Large_Landscapes_MET_DP826023.jpg",
+   "title": "Landscape with Pilgrims at Emmaus",
+   "artist": "Pieter Bruegel the Elder",
+   "year": "c. 1555",
+   "tags": [
+    "journey",
+    "pilgrimage",
+    "travel"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 987,
+   "commons": "https://commons.wikimedia.org/wiki/File:Euntes_in_Emaus_(Landscape_with_Pilgrims_at_Emmaus)_from_the_series_The_Large_Landscapes_MET_DP826023.jpg",
+   "reflection": true
+  },
+  {
+   "id": "bruegel-river",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pieter_Bruegel_the_Elder_-_River_Landscape_-_1552.jpg",
+   "title": "River Landscape",
+   "artist": "Pieter Bruegel the Elder",
+   "year": "1552",
+   "tags": [
+    "river",
+    "water",
+    "landscape"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 852,
+   "commons": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_River_Landscape_-_1552.jpg",
+   "reflection": true
+  },
+  {
+   "id": "raphael-madonnastudy",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Madonna_and_Child_with_the_Infant_Saint_John_the_Baptist%3B_upper_left%2C_Study_for_the_Right_Arm_of_the_Infant_Saint_John%3B_upper_right%2C_Study_for_Drapery_%28recto%29%3B_Study_of_a_Nude_Male_Figure_%28verso%29_MET_DP102196~1.jpg/1280px-thumbnail.jpg",
+   "title": "Madonna and Child with the Infant Saint John (study)",
+   "artist": "Raphael",
+   "year": "c. 1506",
+   "tags": [
+    "family",
+    "mothers",
+    "children"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1791,
+   "commons": "https://commons.wikimedia.org/wiki/File:Madonna_and_Child_with_the_Infant_Saint_John_the_Baptist;_upper_left,_Study_for_the_Right_Arm_of_the_Infant_Saint_John;_upper_right,_Study_for_Drapery_(recto);_Study_of_a_Nude_Male_Figure_(verso)_MET_DP102196~1.jpg",
+   "reflection": true
+  },
+  {
+   "id": "leyden-magi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%27The_Adoration_of_the_Magi%27%2C_engraving_by_Lucas_van_Leyden%2C_Honolulu_Museum_of_Art.jpg/1280px-%27The_Adoration_of_the_Magi%27%2C_engraving_by_Lucas_van_Leyden%2C_Honolulu_Museum_of_Art.jpg",
+   "title": "The Adoration of the Magi",
+   "artist": "Lucas van Leyden",
+   "year": "1513",
+   "tags": [
+    "gifts",
+    "journey",
+    "faith"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 891,
+   "commons": "https://commons.wikimedia.org/wiki/File:'The_Adoration_of_the_Magi',_engraving_by_Lucas_van_Leyden,_Honolulu_Museum_of_Art.jpg",
+   "reflection": true
+  },
+  {
+   "id": "leyden-joachim",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Lucas_van_Leyden_055.jpg",
+   "title": "Joachim Embracing Anna",
+   "artist": "Lucas van Leyden",
+   "year": "1520",
+   "tags": [
+    "reunion",
+    "family",
+    "love"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1872,
+   "commons": "https://commons.wikimedia.org/wiki/File:Lucas_van_Leyden_055.jpg",
+   "reflection": true
+  },
+  {
+   "id": "leyden-fool",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Fool_and_woman_by_Lucas_van_Leyden_%281520%29.jpg/1280px-Fool_and_woman_by_Lucas_van_Leyden_%281520%29.jpg",
+   "title": "The Fool and the Woman",
+   "artist": "Lucas van Leyden",
+   "year": "1520",
+   "tags": [
+    "folly",
+    "satire"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1759,
+   "commons": "https://commons.wikimedia.org/wiki/File:Fool_and_woman_by_Lucas_van_Leyden_(1520).jpg"
+  },
+  {
+   "id": "hasui-yanagibashi",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg/1280px-In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg",
+   "title": "Snow at Yanagibashi",
+   "artist": "Kawase Hasui",
+   "year": "1927",
+   "tags": [
+    "snow",
+    "winter",
+    "japan",
+    "city"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1929,
+   "commons": "https://commons.wikimedia.org/wiki/File:In_de_sneeuw_op_Yanagibashi,_RP-P-1980-13.jpg",
+   "reflection": true
+  },
+  {
+   "id": "hasui-kiba",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/T%C5%8Dky%C5%8D_j%C5%ABnidai%2C_Kiba_no_y%C5%ABgure_by_Kawase_Hasui.jpg/1280px-T%C5%8Dky%C5%8D_j%C5%ABnidai%2C_Kiba_no_y%C5%ABgure_by_Kawase_Hasui.jpg",
+   "title": "Evening at Kiba",
+   "artist": "Kawase Hasui",
+   "year": "1920",
+   "tags": [
+    "evening",
+    "japan",
+    "water"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1891,
+   "commons": "https://commons.wikimedia.org/wiki/File:Tōkyō_jūnidai,_Kiba_no_yūgure_by_Kawase_Hasui.jpg",
+   "reflection": true
+  },
+  {
+   "id": "hasui-toyama",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/T%C5%8Dky%C5%8D_j%C5%ABnidai%2C_Toyama-no-hara_by_Kawase_Hasui.jpg",
+   "title": "Toyama Plain",
+   "artist": "Kawase Hasui",
+   "year": "1920",
+   "tags": [
+    "landscape",
+    "japan",
+    "open"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1878,
+   "commons": "https://commons.wikimedia.org/wiki/File:Tōkyō_jūnidai,_Toyama-no-hara_by_Kawase_Hasui.jpg",
+   "reflection": true
+  },
+  {
+   "id": "hasui-inokashira",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Remaining_Snow_at_Inokashira.jpg/1280px-Remaining_Snow_at_Inokashira.jpg",
+   "title": "Remaining Snow at Inokashira",
+   "artist": "Kawase Hasui",
+   "year": "1920",
+   "tags": [
+    "snow",
+    "winter",
+    "quiet"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 854,
+   "commons": "https://commons.wikimedia.org/wiki/File:Remaining_Snow_at_Inokashira.jpg",
+   "reflection": true
+  },
+  {
+   "id": "hasui-shinagawa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/T%C5%8Dky%C5%8D_j%C5%ABnidai%2C_Shinagawa_oki_by_Kawase_Hasui.jpg/1280px-T%C5%8Dky%C5%8D_j%C5%ABnidai%2C_Shinagawa_oki_by_Kawase_Hasui.jpg",
+   "title": "Off Shinagawa",
+   "artist": "Kawase Hasui",
+   "year": "1920",
+   "tags": [
+    "sea",
+    "boats",
+    "harbor"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 877,
+   "commons": "https://commons.wikimedia.org/wiki/File:Tōkyō_jūnidai,_Shinagawa_oki_by_Kawase_Hasui.jpg",
+   "reflection": true
+  },
+  {
+   "id": "vallotton-verlaine",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Portret_van_Paul_Verlaine%2C_RP-P-1959-276.jpg/1280px-Portret_van_Paul_Verlaine%2C_RP-P-1959-276.jpg",
+   "title": "Paul Verlaine",
+   "artist": "Félix Vallotton",
+   "year": "1891",
+   "tags": [
+    "poetry",
+    "literature",
+    "portrait"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1821,
+   "commons": "https://commons.wikimedia.org/wiki/File:Portret_van_Paul_Verlaine,_RP-P-1959-276.jpg",
+   "reflection": true
+  },
+  {
+   "id": "vallotton-wagner",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Portret_van_Richard_Wagner%2C_RP-P-1923-222.jpg/1280px-Portret_van_Richard_Wagner%2C_RP-P-1923-222.jpg",
+   "title": "Richard Wagner",
+   "artist": "Félix Vallotton",
+   "year": "1891",
+   "tags": [
+    "music",
+    "opera",
+    "portrait"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1576,
+   "commons": "https://commons.wikimedia.org/wiki/File:Portret_van_Richard_Wagner,_RP-P-1923-222.jpg",
+   "reflection": true
+  },
+  {
+   "id": "vallotton-berlioz",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Portret_van_Hector_Berlioz%2C_RP-P-1967-105.jpg/1280px-Portret_van_Hector_Berlioz%2C_RP-P-1967-105.jpg",
+   "title": "Hector Berlioz",
+   "artist": "Félix Vallotton",
+   "year": "1891",
+   "tags": [
+    "music",
+    "composer",
+    "portrait"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1666,
+   "commons": "https://commons.wikimedia.org/wiki/File:Portret_van_Hector_Berlioz,_RP-P-1967-105.jpg",
+   "reflection": true
+  },
+  {
+   "id": "vallotton-schumann",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Portret_van_Robert_Schumann%2C_RP-P-OB-33.935.jpg/1280px-Portret_van_Robert_Schumann%2C_RP-P-OB-33.935.jpg",
+   "title": "Robert Schumann",
+   "artist": "Félix Vallotton",
+   "year": "1895",
+   "tags": [
+    "music",
+    "composer",
+    "portrait"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1703,
+   "commons": "https://commons.wikimedia.org/wiki/File:Portret_van_Robert_Schumann,_RP-P-OB-33.935.jpg",
+   "reflection": true
+  },
+  {
+   "id": "piranesi-veduteplate",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Vedute_di_Roma_disegnate_ed_incise_da_Giambattista_Piranesi_%285351471%29.jpg/1280px-Vedute_di_Roma_disegnate_ed_incise_da_Giambattista_Piranesi_%285351471%29.jpg",
+   "title": "Vedute di Roma",
+   "artist": "Giovanni Battista Piranesi",
+   "year": "18th century",
+   "tags": [
+    "rome",
+    "architecture",
+    "history"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 846,
+   "commons": "https://commons.wikimedia.org/wiki/File:Vedute_di_Roma_disegnate_ed_incise_da_Giambattista_Piranesi_(5351471).jpg",
+   "reflection": true
+  },
+  {
+   "id": "hiroshige-kisoji",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg/1280px-Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg",
+   "title": "Mountains and Rivers on the Kiso Road",
+   "artist": "Utagawa Hiroshige",
+   "year": "1857",
+   "tags": [
+    "mountains",
+    "snow",
+    "japan"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 645,
+   "commons": "https://commons.wikimedia.org/wiki/File:Kisoji_no_Sansen-雪月花_木曽路之山川-Kisō_Mountains_in_Snow_MET_DP146880.jpg",
+   "reflection": true
+  },
+  {
+   "id": "hiroshige-fujisawa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Fujisawa_on_the_Tokaido_LACMA_16.14.12.jpg/1280px-Fujisawa_on_the_Tokaido_LACMA_16.14.12.jpg",
+   "title": "Fujisawa on the Tōkaidō",
+   "artist": "Utagawa Hiroshige",
+   "year": "c. 1833",
+   "tags": [
+    "travel",
+    "road",
+    "japan"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1961,
+   "commons": "https://commons.wikimedia.org/wiki/File:Fujisawa_on_the_Tokaido_LACMA_16.14.12.jpg",
+   "reflection": true
+  },
+  {
+   "id": "hiroshige-oiso",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tokaido_Oiso.jpg/1280px-Tokaido_Oiso.jpg",
+   "title": "Ōiso on the Tōkaidō",
+   "artist": "Utagawa Hiroshige",
+   "year": "c. 1833",
+   "tags": [
+    "rain",
+    "coast",
+    "japan"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 836,
+   "commons": "https://commons.wikimedia.org/wiki/File:Tokaido_Oiso.jpg",
+   "reflection": true
+  },
+  {
+   "id": "hokusai-southwind",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Red_Fuji_southern_wind_clear_morning.jpg/1280px-Red_Fuji_southern_wind_clear_morning.jpg",
+   "title": "South Wind, Clear Sky",
+   "artist": "Katsushika Hokusai",
+   "year": "c. 1830",
+   "tags": [
+    "japan",
+    "mountain",
+    "clear"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 854,
+   "commons": "https://commons.wikimedia.org/wiki/File:Red_Fuji_southern_wind_clear_morning.jpg",
+   "reflection": true
+  },
+  {
+   "id": "hollar-stpauls",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hollar%2C_Wenceslaus_-_print%3B_etching_-_St_Paul%27s_from_the_west_-_Google_Art_Project.jpg/1280px-Hollar%2C_Wenceslaus_-_print%3B_etching_-_St_Paul%27s_from_the_west_-_Google_Art_Project.jpg",
+   "title": "St Paul’s from the West",
+   "artist": "Wenceslaus Hollar",
+   "year": "1656",
+   "tags": [
+    "london",
+    "cathedral",
+    "architecture"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1109,
+   "commons": "https://commons.wikimedia.org/wiki/File:Hollar,_Wenceslaus_-_print;_etching_-_St_Paul's_from_the_west_-_Google_Art_Project.jpg",
+   "reflection": true
+  },
+  {
+   "id": "hollar-london",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Wenceslas_Hollar_-_Wenceslaus_Hollar_%28State_2%29.jpg/1280px-Wenceslas_Hollar_-_Wenceslaus_Hollar_%28State_2%29.jpg",
+   "title": "View of London",
+   "artist": "Wenceslaus Hollar",
+   "year": "1647",
+   "tags": [
+    "london",
+    "city",
+    "panorama"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1801,
+   "commons": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Wenceslaus_Hollar_(State_2).jpg",
+   "reflection": true
+  },
+  {
+   "id": "beardsley-rejane",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Madame_R%C3%A9jane_MET_DP800796.jpg/1280px-Madame_R%C3%A9jane_MET_DP800796.jpg",
+   "title": "Madame Réjane",
+   "artist": "Aubrey Beardsley",
+   "year": "1894",
+   "tags": [
+    "theater",
+    "portrait",
+    "culture"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1981,
+   "commons": "https://commons.wikimedia.org/wiki/File:Madame_Réjane_MET_DP800796.jpg",
+   "reflection": true
+  },
+  {
+   "id": "canaletto-sanmarco",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Giovanni_Antonio_Canal%2C_il_Canaletto_-_Piazza_San_Marco_-_WGA03883.jpg/1280px-Giovanni_Antonio_Canal%2C_il_Canaletto_-_Piazza_San_Marco_-_WGA03883.jpg",
+   "title": "Piazza San Marco",
+   "artist": "Canaletto",
+   "year": "18th century",
+   "tags": [
+    "venice",
+    "city",
+    "square"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 789,
+   "commons": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal,_il_Canaletto_-_Piazza_San_Marco_-_WGA03883.jpg",
+   "reflection": true
+  },
+  {
+   "id": "canaletto-gesuati",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Gezicht_op_de_Chiesa_dei_Gesuati_in_Veneti%C3%AB%2C_RP-P-1944-1620.jpg/1280px-Gezicht_op_de_Chiesa_dei_Gesuati_in_Veneti%C3%AB%2C_RP-P-1944-1620.jpg",
+   "title": "The Chiesa dei Gesuati, Venice",
+   "artist": "Canaletto",
+   "year": "18th century",
+   "tags": [
+    "venice",
+    "architecture",
+    "water"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 933,
+   "commons": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Chiesa_dei_Gesuati_in_Venetië,_RP-P-1944-1620.jpg",
+   "reflection": true
+  },
+  {
+   "id": "canaletto-sangiorgio",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Gezicht_op_de_San_Giorgio_Maggiore_in_Veneti%C3%AB%2C_RP-P-1944-1617.jpg/1280px-Gezicht_op_de_San_Giorgio_Maggiore_in_Veneti%C3%AB%2C_RP-P-1944-1617.jpg",
+   "title": "San Giorgio Maggiore, Venice",
+   "artist": "Canaletto",
+   "year": "18th century",
+   "tags": [
+    "venice",
+    "water",
+    "calm"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 932,
+   "commons": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_San_Giorgio_Maggiore_in_Venetië,_RP-P-1944-1617.jpg",
+   "reflection": true
+  },
+  {
+   "id": "gris-harlequin",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Juan_Gris_-_Arlequin_%28Harlequin%29_%281918%29.jpeg/1280px-Juan_Gris_-_Arlequin_%28Harlequin%29_%281918%29.jpeg",
+   "title": "Harlequin",
+   "artist": "Juan Gris",
+   "year": "1918",
+   "tags": [
+    "theater",
+    "identity",
+    "masks"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1705,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Arlequin_(Harlequin)_(1918).jpeg",
+   "reflection": true
+  },
+  {
+   "id": "gris-touraine",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Juan_Gris_-_Le_Tourangeau_%28Man_from_Touraine%29_%281918%29.jpg/1280px-Juan_Gris_-_Le_Tourangeau_%28Man_from_Touraine%29_%281918%29.jpg",
+   "title": "Man from Touraine",
+   "artist": "Juan Gris",
+   "year": "1918",
+   "tags": [
+    "portrait",
+    "rural",
+    "france"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1959,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Le_Tourangeau_(Man_from_Touraine)_(1918).jpg",
+   "reflection": true
+  },
+  {
+   "id": "gris-abstract",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Juan_Gris_-_Abstract_Composition_%281918%29.jpg",
+   "title": "Abstract Composition",
+   "artist": "Juan Gris",
+   "year": "1918",
+   "tags": [
+    "abstract",
+    "structure"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 827,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Abstract_Composition_(1918).jpg",
+   "reflection": true
+  },
+  {
+   "id": "gris-fruitdish",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Juan_Gris_-_Fruit-Dish_and_Newspaper_%281918%29.jpg",
+   "title": "Fruit Dish and Newspaper",
+   "artist": "Juan Gris",
+   "year": "1918",
+   "tags": [
+    "news",
+    "newspaper",
+    "media"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1813,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Fruit-Dish_and_Newspaper_(1918).jpg",
+   "reflection": true
+  },
+  {
+   "id": "klee-goldfish",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/1925_Klee_Der_Goldfisch_anagoria.JPG/1280px-1925_Klee_Der_Goldfisch_anagoria.JPG",
+   "title": "The Goldfish",
+   "artist": "Paul Klee",
+   "year": "1925",
+   "tags": [
+    "ocean",
+    "wonder",
+    "nature"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 853,
+   "commons": "https://commons.wikimedia.org/wiki/File:1925_Klee_Der_Goldfisch_anagoria.JPG",
+   "reflection": true
+  },
+  {
+   "id": "klee-garden",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Orientalischer_Lustgarten%2C_1925_-_Paul_Klee_%28anagoria%29.jpg/1280px-Orientalischer_Lustgarten%2C_1925_-_Paul_Klee_%28anagoria%29.jpg",
+   "title": "Oriental Pleasure Garden",
+   "artist": "Paul Klee",
+   "year": "1925",
+   "tags": [
+    "garden",
+    "peace"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 960,
+   "commons": "https://commons.wikimedia.org/wiki/File:Orientalischer_Lustgarten,_1925_-_Paul_Klee_(anagoria).jpg",
+   "reflection": true
+  },
+  {
+   "id": "klee-floweringtree",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Abstraction_with_Reference_to_a_Flowering_Tree%2C_by_Paul_Klee%2C_1925%2C_oil_on_carton_-_National_Museum_of_Modern_Art%2C_Tokyo_-_DSC06558.JPG/1280px-Abstraction_with_Reference_to_a_Flowering_Tree%2C_by_Paul_Klee%2C_1925%2C_oil_on_carton_-_National_Museum_of_Modern_Art%2C_Tokyo_-_DSC06558.JPG",
+   "title": "Abstraction with Reference to a Flowering Tree",
+   "artist": "Paul Klee",
+   "year": "1925",
+   "tags": [
+    "growth",
+    "spring",
+    "nature"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1293,
+   "commons": "https://commons.wikimedia.org/wiki/File:Abstraction_with_Reference_to_a_Flowering_Tree,_by_Paul_Klee,_1925,_oil_on_carton_-_National_Museum_of_Modern_Art,_Tokyo_-_DSC06558.JPG",
+   "reflection": true
+  },
+  {
+   "id": "klee-village",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/%27Small_Village_in_the_Autumn_Sun%27_by_Paul_Klee%2C_1925%2C_LACMA.JPG/1280px-%27Small_Village_in_the_Autumn_Sun%27_by_Paul_Klee%2C_1925%2C_LACMA.JPG",
+   "title": "Small Village in the Autumn Sun",
+   "artist": "Paul Klee",
+   "year": "1925",
+   "tags": [
+    "village",
+    "autumn",
+    "community"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 859,
+   "commons": "https://commons.wikimedia.org/wiki/File:'Small_Village_in_the_Autumn_Sun'_by_Paul_Klee,_1925,_LACMA.JPG",
+   "reflection": true
+  },
+  {
+   "id": "gris-cards",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/1916_Gris_Spielkarten_und_Siphon_anagoria.JPG/1280px-1916_Gris_Spielkarten_und_Siphon_anagoria.JPG",
+   "title": "Playing Cards and Siphon",
+   "artist": "Juan Gris",
+   "year": "1916",
+   "tags": [
+    "chance",
+    "gambling",
+    "markets"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 960,
+   "commons": "https://commons.wikimedia.org/wiki/File:1916_Gris_Spielkarten_und_Siphon_anagoria.JPG",
+   "reflection": true
+  },
+  {
+   "id": "gris-violin",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Juan_Gris_-_Le_Violon_%28The_Violin%29_%281916_Kunstmuseum_Basel%29.jpg/1280px-Juan_Gris_-_Le_Violon_%28The_Violin%29_%281916_Kunstmuseum_Basel%29.jpg",
+   "title": "The Violin",
+   "artist": "Juan Gris",
+   "year": "1916",
+   "tags": [
+    "music",
+    "culture"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 2051,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Le_Violon_(The_Violin)_(1916_Kunstmuseum_Basel).jpg",
+   "reflection": true
+  },
+  {
+   "id": "gris-newspaper",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Newspaper_and_Fruit_Dish_by_Juan_Gris%2C_1916.JPG/1280px-Newspaper_and_Fruit_Dish_by_Juan_Gris%2C_1916.JPG",
+   "title": "Newspaper and Fruit Dish",
+   "artist": "Juan Gris",
+   "year": "1916",
+   "tags": [
+    "news",
+    "media",
+    "press"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1567,
+   "commons": "https://commons.wikimedia.org/wiki/File:Newspaper_and_Fruit_Dish_by_Juan_Gris,_1916.JPG",
+   "reflection": true
+  },
+  {
+   "id": "gris-checkerboard",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Juan_Gris_-_Damier_et_cartes_%C3%A0_jouer_%28Checkerboard_and_Playing_Cards%29_%281916%29.jpg",
+   "title": "Checkerboard and Playing Cards",
+   "artist": "Juan Gris",
+   "year": "1915",
+   "tags": [
+    "strategy",
+    "games",
+    "chess"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1565,
+   "commons": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Damier_et_cartes_à_jouer_(Checkerboard_and_Playing_Cards)_(1916).jpg",
+   "reflection": true
+  },
+  {
+   "id": "kandinsky-line",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Kandinsky_-_Durchgehender_Strich%2C_1923.jpg",
+   "title": "Through-Going Line",
+   "artist": "Wassily Kandinsky",
+   "year": "1923",
+   "tags": [
+    "direction",
+    "progress",
+    "abstract"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 913,
+   "commons": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Durchgehender_Strich,_1923.jpg",
+   "reflection": true
+  },
+  {
+   "id": "kandinsky-diagonal",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Kandinsky_-_Diagonal%2C_1923.jpg",
+   "title": "Diagonal",
+   "artist": "Wassily Kandinsky",
+   "year": "1923",
+   "tags": [
+    "tension",
+    "abstract"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1565,
+   "commons": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Diagonal,_1923.jpg",
+   "reflection": true
+  },
+  {
+   "id": "kandinsky-raster",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Kandinsky_-_Albertina_23493%2C_Raster%2C_1923.jpg",
+   "title": "Grid",
+   "artist": "Wassily Kandinsky",
+   "year": "1923",
+   "tags": [
+    "systems",
+    "grid",
+    "data"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1420,
+   "commons": "https://commons.wikimedia.org/wiki/File:Kandinsky_-_Albertina_23493,_Raster,_1923.jpg",
+   "reflection": true
+  },
+  {
+   "id": "popova-houses",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Lyubov_Popova%2C_Houses%2C_1916.jpg/1280px-Lyubov_Popova%2C_Houses%2C_1916.jpg",
+   "title": "Houses",
+   "artist": "Lyubov Popova",
+   "year": "1916",
+   "tags": [
+    "housing",
+    "city",
+    "construction"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1651,
+   "commons": "https://commons.wikimedia.org/wiki/File:Lyubov_Popova,_Houses,_1916.jpg",
+   "reflection": true
+  },
+  {
+   "id": "popova-pictorial",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/1916_Popova_Die_bildliche_Architektonik_anagoria.JPG/1280px-1916_Popova_Die_bildliche_Architektonik_anagoria.JPG",
+   "title": "Pictorial Architectonics",
+   "artist": "Lyubov Popova",
+   "year": "1916",
+   "tags": [
+    "structure",
+    "abstract",
+    "design"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1593,
+   "commons": "https://commons.wikimedia.org/wiki/File:1916_Popova_Die_bildliche_Architektonik_anagoria.JPG",
+   "reflection": true
+  },
+  {
+   "id": "popova-birsk",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/GUGG_Birsk.jpg/1280px-GUGG_Birsk.jpg",
+   "title": "Birsk",
+   "artist": "Lyubov Popova",
+   "year": "1916",
+   "tags": [
+    "town",
+    "russia",
+    "landscape"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1881,
+   "commons": "https://commons.wikimedia.org/wiki/File:GUGG_Birsk.jpg",
+   "reflection": true
+  },
+  {
+   "id": "malevich-blacksquare",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png",
+   "title": "Black Square",
+   "artist": "Kazimir Malevich",
+   "year": "1915",
+   "tags": [
+    "void",
+    "silence",
+    "abstract",
+    "mourning"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1283,
+   "commons": "https://commons.wikimedia.org/wiki/File:Чёрный_супрематический_квадрат._1915._ГТГ.png",
+   "reflection": true
+  },
+  {
+   "id": "boccioni-dream",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Study_for_%22The_Dream_%E2%80%93_Paolo_and_Francesca%22_MET_DT6420.jpg/1280px-Study_for_%22The_Dream_%E2%80%93_Paolo_and_Francesca%22_MET_DT6420.jpg",
+   "title": "Study for The Dream",
+   "artist": "Umberto Boccioni",
+   "year": "1910",
+   "tags": [
+    "dream",
+    "love"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 652,
+   "commons": "https://commons.wikimedia.org/wiki/File:Study_for_\"The_Dream_–_Paolo_and_Francesca\"_MET_DT6420.jpg",
+   "reflection": true
+  },
+  {
+   "id": "boccioni-mother",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Artist%27s_Mother_MET_DT6423.jpg/1280px-The_Artist%27s_Mother_MET_DT6423.jpg",
+   "title": "The Artist’s Mother",
+   "artist": "Umberto Boccioni",
+   "year": "1915",
+   "tags": [
+    "family",
+    "mothers",
+    "age"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1565,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Artist's_Mother_MET_DT6423.jpg",
+   "reflection": true
+  },
+  {
+   "id": "boccioni-riot",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Study_for_%22The_Riot%22_MET_DP-1563-001.jpg/1280px-Study_for_%22The_Riot%22_MET_DP-1563-001.jpg",
+   "title": "Study for The Riot",
+   "artist": "Umberto Boccioni",
+   "year": "1910",
+   "tags": [
+    "protest",
+    "unrest",
+    "crowd"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1623,
+   "commons": "https://commons.wikimedia.org/wiki/File:Study_for_\"The_Riot\"_MET_DP-1563-001.jpg",
+   "reflection": true
+  },
+  {
+   "id": "mondrian-xvi",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Piet_Mondriaan_-_Composition_No._XVI%2C_Compositie_1_%28Arbres%29%2C_1912_-_1913_-_Fondation_Beyeler.jpg",
+   "title": "Composition No. XVI",
+   "artist": "Piet Mondrian",
+   "year": "1915",
+   "tags": [
+    "order",
+    "abstract"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1460,
+   "commons": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_-_Composition_No._XVI,_Compositie_1_(Arbres),_1912_-_1913_-_Fondation_Beyeler.jpg",
+   "reflection": true
+  },
+  {
+   "id": "mondrian-appletree",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Blossoming_apple_tree%2C_by_Piet_Mondriaan.jpg/1280px-Blossoming_apple_tree%2C_by_Piet_Mondriaan.jpg",
+   "title": "Apple Tree in Bloom",
+   "artist": "Piet Mondrian",
+   "year": "1912",
+   "tags": [
+    "growth",
+    "nature",
+    "spring"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 935,
+   "commons": "https://commons.wikimedia.org/wiki/File:Blossoming_apple_tree,_by_Piet_Mondriaan.jpg",
+   "reflection": true
+  },
+  {
+   "id": "mondrian-gingerpot",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Mondrian%2C_Still_Life_with_Gingerpot_I.jpg",
+   "title": "Still Life with Ginger Pot",
+   "artist": "Piet Mondrian",
+   "year": "1911–12",
+   "tags": [
+    "order",
+    "domestic"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1104,
+   "commons": "https://commons.wikimedia.org/wiki/File:Mondrian,_Still_Life_with_Gingerpot_I.jpg",
+   "reflection": true
+  },
+  {
+   "id": "mondrian-x",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Piet_Mondriaan_-_Composition_no._X_%28authentic%29_-_B25_-_Piet_Mondrian%2C_catalogue_raisonn%C3%A9.jpg",
+   "title": "Composition No. X (Pier and Ocean)",
+   "artist": "Piet Mondrian",
+   "year": "1915",
+   "tags": [
+    "sea",
+    "rhythm",
+    "abstract"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1115,
+   "commons": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_-_Composition_no._X_(authentic)_-_B25_-_Piet_Mondrian,_catalogue_raisonné.jpg",
+   "reflection": true
+  },
+  {
+   "id": "leger-staircase",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/L%27Escalier%2C_1913_-_Fernand_L%C3%A9ger.jpg/1280px-L%27Escalier%2C_1913_-_Fernand_L%C3%A9ger.jpg",
+   "title": "The Staircase",
+   "artist": "Fernand Léger",
+   "year": "1913",
+   "tags": [
+    "progress",
+    "industry",
+    "steps"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1498,
+   "commons": "https://commons.wikimedia.org/wiki/File:L'Escalier,_1913_-_Fernand_Léger.jpg",
+   "reflection": true
+  },
+  {
+   "id": "leger-contrast",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg/1280px-Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg",
+   "title": "Contrast of Forms",
+   "artist": "Fernand Léger",
+   "year": "1913",
+   "tags": [
+    "machines",
+    "industry",
+    "abstract"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1598,
+   "commons": "https://commons.wikimedia.org/wiki/File:Contraste_de_formes,_1913_-_Fernand_Léger.jpg",
+   "reflection": true
+  },
+  {
+   "id": "delaunay-rainbow",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/The_Rainbow_oil_on_canvas_painting_by_Robert_Delaunay%2C_1913.JPG/1280px-The_Rainbow_oil_on_canvas_painting_by_Robert_Delaunay%2C_1913.JPG",
+   "title": "The Rainbow",
+   "artist": "Robert Delaunay",
+   "year": "1913",
+   "tags": [
+    "hope",
+    "light",
+    "color"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1123,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Rainbow_oil_on_canvas_painting_by_Robert_Delaunay,_1913.JPG",
+   "reflection": true
+  },
+  {
+   "id": "klee-dice",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg/1280px-Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg",
+   "title": "Still Life with Dice",
+   "artist": "Paul Klee",
+   "year": "1923",
+   "tags": [
+    "chance",
+    "risk",
+    "markets"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 891,
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Dice,_1923_-_Paul_Klee.jpg",
+   "reflection": true
+  },
+  {
+   "id": "klee-rotation",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Rotation%2C_1923_-_Paul_Klee.jpg",
+   "title": "Rotation",
+   "artist": "Paul Klee",
+   "year": "1923",
+   "tags": [
+    "cycles",
+    "motion"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1030,
+   "commons": "https://commons.wikimedia.org/wiki/File:Rotation,_1923_-_Paul_Klee.jpg",
+   "reflection": true
+  },
+  {
+   "id": "klee-pierrot",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Captive_Pierrot%2C_1923_-_Paul_Klee.jpg/1280px-Captive_Pierrot%2C_1923_-_Paul_Klee.jpg",
+   "title": "Captive Pierrot",
+   "artist": "Paul Klee",
+   "year": "1923",
+   "tags": [
+    "captivity",
+    "hostages",
+    "detention"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1669,
+   "commons": "https://commons.wikimedia.org/wiki/File:Captive_Pierrot,_1923_-_Paul_Klee.jpg",
+   "reflection": true
+  },
+  {
+   "id": "klee-measurements",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Structural_Measurements_by_Paul_Klee%2C_1923%2C_mixed_media_on_paper.jpg",
+   "title": "Structural Measurements",
+   "artist": "Paul Klee",
+   "year": "1923",
+   "tags": [
+    "engineering",
+    "measurement",
+    "design"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1738,
+   "commons": "https://commons.wikimedia.org/wiki/File:Structural_Measurements_by_Paul_Klee,_1923,_mixed_media_on_paper.jpg",
+   "reflection": true
+  },
+  {
+   "id": "mondrian-orchard",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Boomgaard_met_kippen%2C_Piet_Mondriaan%2C_1901.jpg/1280px-Boomgaard_met_kippen%2C_Piet_Mondriaan%2C_1901.jpg",
+   "title": "Orchard with Chickens",
+   "artist": "Piet Mondrian",
+   "year": "1901",
+   "tags": [
+    "farming",
+    "rural"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 889,
+   "commons": "https://commons.wikimedia.org/wiki/File:Boomgaard_met_kippen,_Piet_Mondriaan,_1901.jpg",
+   "reflection": true
+  },
+  {
+   "id": "mondrian-graytree",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gray_Tree_1911.jpg/1280px-Gray_Tree_1911.jpg",
+   "title": "Gray Tree",
+   "artist": "Piet Mondrian",
+   "year": "1911",
+   "tags": [
+    "nature",
+    "structure",
+    "winter"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 946,
+   "commons": "https://commons.wikimedia.org/wiki/File:Gray_Tree_1911.jpg",
+   "reflection": true
+  },
+  {
+   "id": "mondrian-pointillist",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Apple_Tree_Pointillist_Version_by_Piet_Mondrian.jpg/1280px-Apple_Tree_Pointillist_Version_by_Piet_Mondrian.jpg",
+   "title": "Apple Tree, Pointillist Version",
+   "artist": "Piet Mondrian",
+   "year": "1908",
+   "tags": [
+    "nature",
+    "science"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 960,
+   "commons": "https://commons.wikimedia.org/wiki/File:Apple_Tree_Pointillist_Version_by_Piet_Mondrian.jpg",
+   "reflection": true
+  },
+  {
+   "id": "cezanne-jar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Still_Life_with_Jar%2C_Cup%2C_and_Apples_MET_DP130322.jpg/1280px-Still_Life_with_Jar%2C_Cup%2C_and_Apples_MET_DP130322.jpg",
+   "title": "Still Life with Jar, Cup, and Apples",
+   "artist": "Paul Cézanne",
+   "year": "c. 1877",
+   "tags": [
+    "food",
+    "domestic"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1052,
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Jar,_Cup,_and_Apples_MET_DP130322.jpg",
+   "reflection": true
+  },
+  {
+   "id": "cezanne-primroses",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Still_Life_with_Apples_and_a_Pot_of_Primroses_MET_DT47.jpg/1280px-Still_Life_with_Apples_and_a_Pot_of_Primroses_MET_DT47.jpg",
+   "title": "Still Life with Apples and Primroses",
+   "artist": "Paul Cézanne",
+   "year": "c. 1890",
+   "tags": [
+    "spring",
+    "food"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1016,
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Apples_and_a_Pot_of_Primroses_MET_DT47.jpg",
+   "reflection": true
+  },
+  {
+   "id": "cezanne-pears",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Still_Life_with_Apples_and_Pears_MET_DP-14936-049.jpg/1280px-Still_Life_with_Apples_and_Pears_MET_DP-14936-049.jpg",
+   "title": "Still Life with Apples and Pears",
+   "artist": "Paul Cézanne",
+   "year": "c. 1891–92",
+   "tags": [
+    "food",
+    "agriculture"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 988,
+   "commons": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Apples_and_Pears_MET_DP-14936-049.jpg",
+   "reflection": true
+  },
+  {
+   "id": "moreau-apparition",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/The_Apparition%2C_Gustave_Moreau_1876.jpg/1280px-The_Apparition%2C_Gustave_Moreau_1876.jpg",
+   "title": "The Apparition",
+   "artist": "Gustave Moreau",
+   "year": "1876",
+   "tags": [
+    "vision",
+    "obsession"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1900,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Apparition,_Gustave_Moreau_1876.jpg"
+  },
+  {
+   "id": "moreau-jupiter",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jupiter_and_Semele_by_Gustave_Moreau.jpg/1280px-Jupiter_and_Semele_by_Gustave_Moreau.jpg",
+   "title": "Jupiter and Semele",
+   "artist": "Gustave Moreau",
+   "year": "1894–95",
+   "tags": [
+    "power",
+    "gods",
+    "myth"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 2314,
+   "commons": "https://commons.wikimedia.org/wiki/File:Jupiter_and_Semele_by_Gustave_Moreau.jpg"
+  },
+  {
+   "id": "khnopff-tiara",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Fernand_Khnopff_001.jpg/1280px-Fernand_Khnopff_001.jpg",
+   "title": "The Silver Tiara",
+   "artist": "Fernand Khnopff",
+   "year": "1911",
+   "tags": [
+    "royals",
+    "portrait"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1282,
+   "commons": "https://commons.wikimedia.org/wiki/File:Fernand_Khnopff_001.jpg",
+   "reflection": true
+  },
+  {
+   "id": "redon-silence",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Odilon_Redon%2C_Le_Silence.jpg/1280px-Odilon_Redon%2C_Le_Silence.jpg",
+   "title": "Silence",
+   "artist": "Odilon Redon",
+   "year": "c. 1900",
+   "tags": [
+    "silence",
+    "reflection",
+    "mourning"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1313,
+   "commons": "https://commons.wikimedia.org/wiki/File:Odilon_Redon,_Le_Silence.jpg",
+   "reflection": true
+  },
+  {
+   "id": "bocklin-mayday",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Arnold_B%C3%B6cklin_-_R%C3%B6misches_Maifest_-_9335_-_Bavarian_State_Painting_Collections.jpg",
+   "title": "Roman May Festival",
+   "artist": "Arnold Böcklin",
+   "year": "1872",
+   "tags": [
+    "celebration",
+    "spring"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1579,
+   "commons": "https://commons.wikimedia.org/wiki/File:Arnold_Böcklin_-_Römisches_Maifest_-_9335_-_Bavarian_State_Painting_Collections.jpg",
+   "reflection": true
+  },
+  {
+   "id": "vangogh-zouave",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG/1280px-The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG",
+   "title": "The Zouave (drawing)",
+   "artist": "Vincent van Gogh",
+   "year": "1888",
+   "tags": [
+    "soldier",
+    "portrait",
+    "veterans"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1666,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Zouave_by_Vincent_van_Gogh,_1888,_pen_and_ink.JPG",
+   "reflection": true
+  },
+  {
+   "id": "vangogh-cafe",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Vincent_van_Gogh._Caf%C3%A9_Terrace_at_Night._1888._Reed_pen_and_ink_over_pencil_on_laid_paper%2C_%2865.4_x_47.1_cm%29._Dallas_Museum_of_Art.jpg",
+   "title": "Café Terrace at Night",
+   "artist": "Vincent van Gogh",
+   "year": "1888",
+   "tags": [
+    "night",
+    "city",
+    "leisure"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1672,
+   "commons": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh._Café_Terrace_at_Night._1888._Reed_pen_and_ink_over_pencil_on_laid_paper,_(65.4_x_47.1_cm)._Dallas_Museum_of_Art.jpg",
+   "reflection": true
+  },
+  {
+   "id": "vangogh-montmajour",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Landschap_bij_de_abdij_van_Montmajour_te_Arles%2C_RP-T-1962-65.jpg/1280px-Landschap_bij_de_abdij_van_Montmajour_te_Arles%2C_RP-T-1962-65.jpg",
+   "title": "Hill with the Ruins of Montmajour",
+   "artist": "Vincent van Gogh",
+   "year": "1888",
+   "tags": [
+    "ruins",
+    "landscape"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1031,
+   "commons": "https://commons.wikimedia.org/wiki/File:Landschap_bij_de_abdij_van_Montmajour_te_Arles,_RP-T-1962-65.jpg",
+   "reflection": true
+  },
+  {
+   "id": "vangogh-nursery",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Nursery_on_Schenkweg_MET_DP108508.jpg/1280px-Nursery_on_Schenkweg_MET_DP108508.jpg",
+   "title": "Nursery on Schenkweg",
+   "artist": "Vincent van Gogh",
+   "year": "1882",
+   "tags": [
+    "garden",
+    "work"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 650,
+   "commons": "https://commons.wikimedia.org/wiki/File:Nursery_on_Schenkweg_MET_DP108508.jpg",
+   "reflection": true
+  },
+  {
+   "id": "ensor-cathedral",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/James_Ensor%2C_The_Cathedral_%281886%29_etching%2C_25_x_19_cm.%2C_Museum_of_Fine_Arts%2C_Ghent.jpg",
+   "title": "The Cathedral",
+   "artist": "James Ensor",
+   "year": "1886",
+   "tags": [
+    "crowd",
+    "faith",
+    "city"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1708,
+   "commons": "https://commons.wikimedia.org/wiki/File:James_Ensor,_The_Cathedral_(1886)_etching,_25_x_19_cm.,_Museum_of_Fine_Arts,_Ghent.jpg",
+   "reflection": true
   }
  ]
 }
