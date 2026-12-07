@@ -1,0 +1,143 @@
+/* Pax front end. Editions come from the live feed in the Pax GitHub repo,
+   which the scheduled writer updates three times a day. */
+(async()=>{
+const REPO="https://raw.githubusercontent.com/condoclub99/pax/main/";
+const $=id=>document.getElementById(id);
+const esc=t=>String(t==null?"":t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:"#";
+const RN=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV"];
+const TYPES={Morning:{key:"morning",at:"10:00 AM ET",h:10},Afternoon:{key:"afternoon",at:"3:00 PM ET",h:15},Evening:{key:"evening",at:"8:00 PM ET",h:20}};
+const KEY2TYPE={morning:"Morning",afternoon:"Afternoon",evening:"Evening"};
+
+/* Older stories named their art by key; these files ship with the site. */
+const LOCAL={sanromano:["sanromano.jpg","The Battle of San Romano","Paolo Uccello, c. 1438","50% 50%"],knight:["knight.jpg","Knight, Death and the Devil","Albrecht Dürer, 1513","50% 40%"],ambassadors:["ambassadors.jpg","The Ambassadors","Hans Holbein the Younger, 1533","50% 28%"],athens:["athens.jpg","The School of Athens","Raphael, 1511","50% 40%"],vitruvian:["vitruvian.jpg","Vitruvian Man","Leonardo da Vinci, c. 1490","50% 40%"],moneylender:["moneylender.jpg","The Moneylender and His Wife","Quentin Matsys, 1514","50% 45%"],vesalius:["vesalius.jpg","De humani corporis fabrica","Andreas Vesalius, 1543","50% 62%"],mantegna:["mantegna.jpg","Lamentation of Christ","Andrea Mantegna, c. 1480","50% 30%"],babel:["babel.jpg","The Tower of Babel","Pieter Bruegel the Elder, 1563","50% 40%"],adam:["adam.jpg","The Creation of Adam","Michelangelo, c. 1512","42% 50%"],melencolia:["melencolia.jpg","Melencolia I","Albrecht Dürer, 1514","50% 34%"],pieta:["pieta.jpg","Pietà","Michelangelo, 1498–99","50% 30%"],primavera:["primavera.jpg","Primavera","Sandro Botticelli, c. 1480","50% 40%"],jerome:["jerome.jpg","Saint Jerome in His Study","Albrecht Dürer, 1514","50% 45%"]};
+const artOf=x=>{ // -> {src,title,by,pos}
+  const a=x&&x.art;
+  if(a&&a.src){const src=/^https:\/\//.test(a.src)?a.src:(/^art\//.test(a.src)?a.src:"art/melencolia.jpg");return{src,title:a.title||"",by:[a.artist,a.year].filter(Boolean).join(", "),pos:a.pos||"50% 40%"}}
+  const L=LOCAL[(x&&x.a)||"melencolia"]||LOCAL.melencolia;return{src:"art/"+L[0],title:L[1],by:L[2],pos:L[3]}};
+
+/* ---- data ---- */
+const bust=()=>"?t="+Math.floor(Date.now()/120000);
+async function getJSON(paths){for(const p of paths){try{const r=await fetch(p,{cache:"no-cache"});if(r.ok)return await r.json()}catch(e){}}return null}
+let feed=await getJSON([REPO+"data/feed.json"+bust(),"data/feed.json"]);
+if(!feed||!Array.isArray(feed.editions)||!feed.editions.length){const old=await getJSON(["editions.json"]);feed={editions:(old&&old.editions)||[]}}
+const ALL=new Map();
+const add=list=>(list||[]).forEach(e=>{if(e&&e.id&&Array.isArray(e.stories))ALL.set(e.id,e)});
+add(feed.editions);
+let EDS=[];const resort=()=>{EDS=[...ALL.values()].sort((a,b)=>b.id.localeCompare(a.id))};resort();
+let allLoaded=false;
+async function loadAll(){if(allLoaded)return;allLoaded=true;const months=await getJSON([REPO+"data/months.json"+bust()]);
+  if(Array.isArray(months))await Promise.all(months.map(m=>getJSON([REPO+"data/archive/"+encodeURIComponent(m)+".json"+bust()]).then(d=>add(d&&d.editions))));resort()}
+if(!EDS.length){$("list").innerHTML="<li class='note'>The edition could not load. Refresh to try again.</li>"}
+
+const latest=EDS[0];
+const day=latest?latest.date:"";
+const todays=t=>EDS.find(e=>e.date===day&&e.edition===t);
+const byId=id=>ALL.get(id);
+const etHour=()=>+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",hourCycle:"h23"}).format(new Date());
+
+let kept=[];try{kept=JSON.parse(localStorage.getItem("pax-kept")||"[]")}catch(e){}
+const saveKept=()=>{try{localStorage.setItem("pax-kept",JSON.stringify(kept))}catch(e){};$("keptN").textContent=kept.length?kept.length+" saved":"Saved"};
+
+const row=(ed,i)=>{const s=ed.stories[i],a=artOf(s);return `<li><a class="row" href="#s-${esc(ed.id)}-${i+1}"><span class="rn">${RN[i]||i+1}</span><span><span class="kick">${esc(s.k)}${s.m?" · "+esc(s.m)+" min":""}</span><h3>${esc(s.h)}</h3><p>${esc(s.d)}</p></span><img src="${esc(a.src)}" alt="" style="object-position:${esc(a.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`};
+const CC="https://condoclub.pages.dev/";
+const WING=`<img class="logo" src="${CC}images/ANGEL_LOGO_WING.jpg" alt="" width="30" height="30">`;
+const SPON=`<li style="border:0"><a class="ad" href="${CC}#p-overcomer-tracksuit" target="_blank" rel="noopener sponsored"><img src="${CC}images/IMG_1451.jpg" alt="Model wearing the Overcomer tracksuit by a window" loading="lazy"><span><span class="lbl">Presented by</span><span class="wm">${WING}CONDO CLUB</span><em>Come on up.</em><p>The Overcomer set: heavyweight brushed fleece, cut, washed and finished by hand in limited runs. $295.</p><span class="cta">Shop the collection →</span></span></a></li>`;
+const SPON_S=`<a class="ad small" href="${CC}" target="_blank" rel="noopener sponsored"><img src="${CC}images/IMG_1452.jpg" alt="Model in the Overcomer hoodie" loading="lazy"><span><span class="lbl">Pax is presented by</span><span class="wm">${WING}CONDO CLUB</span><p>Luxury streetwear made by hand in small runs. <span class="cta">Shop now →</span></p></span></a>`;
+
+/* ---- front page: one edition ---- */
+let shown=latest;
+function front(ed){shown=ed;if(!ed)return;
+  const p=artOf({art:ed.plate,a:ed.plate&&ed.plate.a||"melencolia"});
+  $("plateImg").src=p.src;$("plateImg").alt=p.title;$("plateImg").style.objectPosition=p.pos;$("plateImg").referrerPolicy="no-referrer";
+  $("plateCap").innerHTML=`<i>${esc(p.title)}</i><span>${esc(p.by)}</span>`;
+  $("date").textContent=ed.label||"";
+  $("ledeH").textContent=`The ${ed.edition} Edition`;
+  const mins=ed.stories.reduce((t,s)=>t+(+s.m||1),0);
+  $("ledeN").textContent=ed.stories.length+" stories · "+mins+" min";
+  const rows=ed.stories.map((s,i)=>row(ed,i));rows.splice(Math.min(5,rows.length),0,SPON);$("list").innerHTML=rows.join("");
+  const otd=$("otd");if(ed.otd){otd.innerHTML="<b>On this day</b>"+esc(ed.otd);otd.hidden=false}else otd.hidden=true;
+  const names=[...new Set(ed.stories.flatMap(s=>(s.src||[]).map(x=>x.n)).filter(Boolean))].slice(0,6);
+  $("srcNote").textContent=names.length?`Written by Pax from reporting by ${names.join(", ")} and other outlets. Every story lists its sources.`:"";
+}
+
+const views=["front","story","later","patron"].map(id=>$(id));
+const show=id=>views.forEach(v=>v.hidden=v.id!==id);
+const tabs=[...document.querySelectorAll(".tabs button")];
+const press=k=>tabs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.ed===k));
+const isToday=ed=>ed&&ed.date===day;
+const backOf=ed=>isToday(ed)?{h:TYPES[ed.edition]?TYPES[ed.edition].key:"front",t:`The ${ed.edition} Edition`}:{h:"archive",t:"The archive"};
+
+function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kept.includes(key),n=ed.stories.length,b=backOf(ed);
+ $("story").innerHTML=`<button class="back" data-go="${b.h}">← ${esc(b.t)}</button>
+ <figure><img src="${esc(a.src)}" alt="${esc(a.title)}" style="object-position:${esc(a.pos)}" referrerpolicy="no-referrer"><figcaption class="cap"><i>${esc(a.title)}</i><span>${esc(a.by)}</span></figcaption></figure>
+ <span class="kick">${RN[i]||i+1} · ${esc(s.k)}</span><h2>${esc(s.h)}</h2><p class="dek">${esc(s.d)}</p>
+ <div class="meta"><span>${esc(ed.edition)} Edition · ${esc(ed.label)}${s.m?" · "+esc(s.m)+" min read":""}</span><button id="keep" aria-pressed="${on}">${on?"Kept":"Keep"}</button></div>
+ <div class="body">${(s.b||[]).map(p=>String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`).join("")}</div>
+ ${s.w||s.x?`<div class="box">${s.w?`<h3>Why it matters</h3><p>${esc(s.w)}</p>`:""}${s.x?`<h3>What to watch</h3><p>${esc(s.x)}</p>`:""}</div>`:""}
+ <p class="srcs"><b>Sources</b><br>${(s.src&&s.src.length?s.src:[{n:"Source",u:s.u}]).map(x=>`<a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join(" · ")}</p>
+ ${SPON_S}
+ <div class="pager">${i>0?`<button data-go="s-${esc(ed.id)}-${i}"><span>Previous</span><b>${esc(ed.stories[i-1].h)}</b></button>`:"<span></span>"}${i<n-1?`<button data-go="s-${esc(ed.id)}-${i+2}"><span>Next</span><b>${esc(ed.stories[i+1].h)}</b></button>`:`<button data-go="${b.h}"><span>Finished</span><b>Back to ${esc(b.t)}</b></button>`}</div>`;
+ $("keep").onclick=e=>{const k=kept.indexOf(key);k<0?kept.push(key):kept.splice(k,1);saveKept();const now=kept.includes(key);e.target.textContent=now?"Kept":"Keep";e.target.setAttribute("aria-pressed",now)};
+}
+
+const LATER={Morning:["melencolia.jpg","Melencolia I","The Morning Edition","The day's biggest stories in full: war and diplomacy, markets, medicine, engineering and culture."],
+ Afternoon:["primavera.jpg","Primavera","The Afternoon Edition","What changed since morning: breaking news, updates to the day's stories and how the markets are moving."],
+ Evening:["jerome.jpg","Saint Jerome in His Study","The Evening Edition","How the day ended, with the stories still developing overnight."]};
+function later(t){const L=LATER[t],T=TYPES[t],h=etHour(),soon=h>=T.h-1&&h<T.h+3;
+ $("later").innerHTML=`<div class="fr"><img src="art/${L[0]}" alt="${L[1]}"></div><p class="cap"><i>${L[1]}</i></p><h2>${L[2]}</h2><p class="when">${soon?"Publishing shortly":"Arrives at "+T.at}</p><p>${L[3]}</p><p>Free, like every Pax edition.</p>${latest?`<a class="btn" href="#front">Read the latest edition</a><br>`:""}<a class="btn ghost" href="#patron">Support Pax</a>`}
+function adView(){$("later").innerHTML=`<div class="fr"><img src="art/ambassadors.jpg" alt="The Ambassadors" style="object-position:50% 28%"></div><p class="cap"><i>The Ambassadors</i></p><h2>Advertise with Pax</h2><p>Pax reaches readers who follow world affairs, markets, medicine and engineering, three times a day.</p><div class="tiers" style="text-align:left;margin-top:16px"><div class="tier"><h3>The Morning slot <span>10 AM</span></h3><ul><li>The largest edition</li><li>One sponsor, placed in the middle of the edition</li></ul></div><div class="tier"><h3>Afternoon and Evening slots <span>3 PM · 8 PM</span></h3><ul><li>Shorter editions, one sponsor each</li><li>Sold by the day or the week</li></ul></div></div><p class="note">Rates are priced per 1,000 readers and open once Pax reaches its first 2,500 readers.</p>`}
+
+let q="",sec="All";
+async function archiveView(){
+ const paint=()=>{const SECTIONS=["All",...new Set(EDS.flatMap(e=>e.stories.map(s=>String(s.k||"").split(" · ")[0])).filter(Boolean))];
+ $("later").innerHTML=`<h2>The Archive</h2><p>Every story Pax has published, by edition. Search by word, or choose a section.</p>
+ <input id="aq" class="search" type="search" placeholder="Search the archive" value="${esc(q)}" aria-label="Search the archive">
+ <div class="chips">${SECTIONS.map(x=>`<button data-sec="${esc(x)}" aria-pressed="${x===sec}">${esc(x)}</button>`).join("")}</div>
+ <div id="ares" style="text-align:left"></div>`;
+ const draw=()=>{const t=q.toLowerCase();let total=0;
+  const html=EDS.map(ed=>{const idx=ed.stories.map((s,i)=>i).filter(i=>{const s=ed.stories[i];return (sec==="All"||String(s.k||"").startsWith(sec))&&(!t||[s.h,s.d,s.k,...(s.b||[])].join(" ").toLowerCase().includes(t))});total+=idx.length;
+   return idx.length?`<h3 class="adate">${esc(ed.label)} · ${esc(ed.edition)}</h3><ol class="list">${idx.map(i=>row(ed,i)).join("")}</ol>`:""}).join("");
+  $("ares").innerHTML=`<p class="note" style="text-align:center">${total} ${total===1?"story":"stories"} in ${EDS.length} ${EDS.length===1?"edition":"editions"}</p>`+(html||`<p style="text-align:center">No stories match.</p>`)};
+ $("aq").oninput=e=>{q=e.target.value;draw()};
+ document.querySelectorAll(".chips button").forEach(b=>b.onclick=()=>{sec=b.dataset.sec;document.querySelectorAll(".chips button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
+ draw()};
+ paint();if(!allLoaded){await loadAll();if(location.hash==="#archive")paint()}}
+async function keptView(){const paint=()=>{const items=kept.map(k=>{const m=k.match(/^(.+)-(\d+)$/),ed=m&&byId(m[1]);return ed&&ed.stories[m[2]-1]?row(ed,m[2]-1):""}).join("");
+ $("later").innerHTML=`<h2>Kept</h2>${items?`<ol class="list" style="text-align:left">${items}</ol>`:`<p>Tap Keep on any story to save it here.</p>`}<p class="note">Saved on this device only.</p>`};
+ paint();if(!allLoaded&&kept.length){await loadAll();if(location.hash==="#kept")paint()}}
+
+async function route(){const h=location.hash.slice(1)||"front";let m;
+ if((m=h.match(/^s-(.+)-(\d+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed&&ed.stories[m[2]-1]){story(ed,+m[2]-1);show("story");press(isToday(ed)?TYPES[ed.edition].key:"archive");scrollTo(0,0);return}}
+ if((m=h.match(/^story-(\d+)$/))&&latest&&latest.stories[m[1]-1]){story(latest,+m[1]-1);show("story");press(TYPES[latest.edition].key);scrollTo(0,0);return}
+ if(KEY2TYPE[h]){const t=KEY2TYPE[h],ed=todays(t);if(ed){front(ed);show("front")}else{later(t);show("later")}press(h)}
+ else if(h==="kept"){keptView();show("later");press("kept")}
+ else if(h==="archive"){archiveView();show("later");press("archive")}
+ else if(h==="advertise"){adView();show("later");press("")}
+ else if(h==="patron"){show("patron");press("")}
+ else{front(latest);show("front");press(latest&&TYPES[latest.edition]?TYPES[latest.edition].key:"morning")}
+ scrollTo(0,0)}
+tabs.forEach(b=>b.onclick=()=>location.hash=b.dataset.ed);
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g)location.hash=g.dataset.go});
+document.addEventListener("keydown",e=>{const m=location.hash.match(/^#s-(.+)-(\d+)$/);if(!m||e.target.tagName==="INPUT")return;const ed=byId(m[1]),i=+m[2];if(!ed)return;if(e.key==="ArrowRight"&&i<ed.stories.length)location.hash=`s-${ed.id}-${i+1}`;if(e.key==="ArrowLeft"&&i>1)location.hash=`s-${ed.id}-${i-1}`});
+/* mark each tab published or not */
+for(const [t,T] of Object.entries(TYPES)){const b=tabs.find(x=>x.dataset.ed===T.key);if(b&&!todays(t))b.querySelector("span").textContent=t+(etHour()<T.h?" · soon":"")}
+
+const per=[...document.querySelectorAll(".tog button")];
+per.forEach(b=>b.onclick=()=>{per.forEach(x=>x.setAttribute("aria-pressed",x===b));$("pPrice").textContent=b.dataset.per==="yr"?"$60 a year":"$6 a month"});
+document.querySelectorAll(".tier .btn").forEach(b=>b.onclick=()=>{$("msg").textContent=b.dataset.t==="Reader"?"You already have every edition, free.":b.dataset.t+" opens at public launch."});
+const themeBtn=$("themeBtn"),tc=document.querySelector('meta[name="theme-color"]');
+const paintTheme=()=>{const dk=document.documentElement.dataset.theme==="dark";themeBtn.setAttribute("aria-label",dk?"Switch to light mode":"Switch to dark mode");tc.content=dk?"#10151f":"#ffffff"};
+themeBtn.onclick=()=>{const dk=document.documentElement.dataset.theme!=="dark";if(dk)document.documentElement.dataset.theme="dark";else delete document.documentElement.dataset.theme;try{localStorage.setItem("pax-theme",dk?"dark":"light")}catch(e){};paintTheme()};paintTheme();
+const sheet=$("sheet");
+let deferred=null;const addBtn=$("addBtn");
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;addBtn.textContent="Install Pax"});
+addBtn.onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null}else sheet.hidden=false};
+if(matchMedia("(display-mode: standalone)").matches||navigator.standalone)document.querySelector(".install").hidden=true;
+window.addEventListener("appinstalled",()=>{document.querySelector(".install").hidden=true});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+$("sheetX").onclick=()=>sheet.hidden=true;
+/* pick up a new edition if the page stays open */
+setInterval(async()=>{if(document.hidden)return;const f=await getJSON([REPO+"data/feed.json"+bust()]);if(f&&f.editions&&f.editions[0]&&latest&&f.editions[0].id!==latest.id)location.reload()},10*60*1000);
+window.addEventListener("hashchange",route);saveKept();route();
+})();

@@ -1,0 +1,131 @@
+# Pax edition runbook
+
+Pax publishes three free editions a day, built around public-domain art. A scheduled Claude task follows this runbook each time. Follow it exactly. No one reviews the edition before it goes live, so accuracy comes first.
+
+## 0. Which edition
+
+Work out the current time in America/New_York.
+
+| Run starts (ET) | Edition | Stories | Words per story |
+|---|---|---|---|
+| before 12:00 | Morning | 8 | 450–650 |
+| 12:00–17:59 | Afternoon | 5 | 300–450 |
+| 18:00 or later | Evening | 6 | 300–450 |
+
+- Use today's ET date. Look in `data/feed.json`. If an edition of this type already exists for today, stop and publish nothing, unless the person who started the run asked for a redo.
+
+## 1. Know what Pax already said
+
+Read `data/feed.json`, which holds the newest editions.
+
+- Don't repeat a story from today's earlier editions or from yesterday's evening edition.
+- The exception is a real new development. Then lead with what's new and point back briefly.
+- Afternoon and Evening editions focus on what changed since the morning.
+
+## 2. Find the stories
+
+Pax covers the following, with roughly this mix for the Morning edition:
+
+- **World / war / diplomacy:** 3 stories.
+- **U.S. politics and policy:** 1 story.
+- **Markets and the economy:** 1 story.
+- **Health and medical breakthroughs:** 1 story.
+- **Science, engineering, space or technology (including AI):** 1–2 stories.
+- **Culture:** 1 story when there's a worthwhile one, such as music, art, film or a notable death.
+
+Search the web for the last 12 hours of news. The goal is the stories that matter most, not the most-clicked ones.
+
+- **Go wide first:** run several searches across the desks, for example "world news today", "Ukraine", "Middle East", "markets today", "FDA approval", "NASA" and "AI".
+- **Then go deep:** for each chosen story, read at least 2 independent reputable outlets in full with WebFetch, plus primary documents where they exist, such as a court ruling, a company filing, a study or an official statement.
+- **Reputable outlets:** Reuters, AP, BBC, Al Jazeera, NPR, PBS, The Guardian, Financial Times, Bloomberg, CNBC, Nikkei, DW, France 24, Euronews, STAT, Nature, Science, NASA, IEEE Spectrum, Ars Technica, TechCrunch, and official government or agency sites.
+- **Skip:** anything you can't confirm in two places, rumors, partisan blogs, and press releases presented as news.
+- If a site blocks WebFetch, use another outlet.
+
+## 3. Write each story (house style)
+
+Pax reads like a calm, literate newspaper.
+
+**Voice**
+- Plain language and short paragraphs, neutral and specific.
+- No hype, no opinion, no "slams", "breaking" or clickbait.
+- Explain the background a smart reader might not know.
+
+**Originality and copyright**
+- Write every sentence yourself.
+- Never copy or closely paraphrase an outlet's sentences.
+- At most one short direct quote per story, under 15 words, attributed to the person who said it.
+- Attribute claims in the text, for example "according to Reuters" or "the health ministry said".
+
+**Accuracy**
+- Every fact must come from the sources you read in this run.
+- Never invent numbers, names, quotes or dates.
+- If sources disagree, say so.
+- Write dates as weekdays or dates ("on Sunday", "December 6"). Never write "today" or "yesterday", because readers see the edition later.
+
+**Structure** (fields are in step 5)
+- **k (kicker):** "Section · Subject". Section is one of World, War, Diplomacy, Politics, Markets, Economy, Health, Science, Space, Technology, Engineering, Climate, Culture or Justice. Example: "War · Ukraine".
+- **h (headline):** under 70 characters, sentence case, no full stop.
+- **d (dek):** one sentence of about 15–25 words that says why the story matters.
+- **b (body):** 4–8 paragraphs. Morning stories get one or two "## Subheading" lines, written as their own array items. Afternoon and Evening stories get one at most.
+- **w ("Why it matters"):** 1–2 sentences.
+- **x ("What to watch"):** 1–2 sentences on what comes next, with dates where known.
+- **src:** 2–5 sources, each {"n": outlet name, "u": exact article URL you read}.
+
+## 4. Choose the art
+
+Open `art-library.json` and pick one artwork per story by its `tags`. The art should echo the story's theme without being literal or crass.
+
+- **Fits:** a war story gets Goya, Callot or Uccello. A summit gets The Ambassadors or The Surrender of Breda. Medicine gets Rembrandt's Anatomy Lesson or Vesalius. AI gets Dürer's Draughtsman, Melencolia or The Creation of Adam. A flood gets Doré's Deluge.
+- **Never** use religious or death imagery for a light story.
+- **No repeats:** no artwork twice in one edition. Avoid any id listed in the first 30 entries of `data/art-used.json`, if a fitting alternative exists.
+- **Plate:** the edition's "plate", its big top image, is the art id for the lead story, or a different fitting work.
+- **Use the library only.** Never invent an art id or image URL.
+- **Optional:** if you're sure of a fitting public-domain work that's missing, you may add it to `art-library.json`. Only do this with a Wikimedia Commons file you've confirmed through the Commons API. It must be in the public domain, with a direct `upload.wikimedia.org` or `thumb.wikimedia.org` URL at 1280 px wide, and the same fields as the other entries.
+
+## 5. Write the edition file
+
+Write `/tmp/edition.json` as ONE object:
+
+```json
+{
+  "edition": "Morning",
+  "date": "2026-12-07",
+  "plate": "goya-ravages",
+  "otd": "Optional one or two sentences on an art or history anniversary for this date, morning only, only if verified.",
+  "stories": [
+    {
+      "k": "War · Ukraine",
+      "h": "Headline here",
+      "d": "One-sentence dek.",
+      "b": ["Paragraph one…", "Paragraph two…", "## A subheading", "Paragraph three…"],
+      "w": "Why it matters…",
+      "x": "What to watch…",
+      "src": [{"n": "Reuters", "u": "https://www.reuters.com/…"}, {"n": "BBC News", "u": "https://www.bbc.com/news/…"}],
+      "art": "callot-battle"
+    }
+  ]
+}
+```
+
+Order the stories by importance, with the lead story first.
+
+## 6. Publish
+
+```bash
+cd <repo>
+python3 tools/publish.py /tmp/edition.json --dry-run   # fix every error it lists, then:
+python3 tools/publish.py /tmp/edition.json
+git add -A && git commit -m "Pax: <Edition> edition, <date>" && git push
+```
+
+- If a push is rejected because the remote moved, run `git pull --rebase`, then push again.
+- The site (pax.99thcondo.workers.dev) reads `data/feed.json` from GitHub, so the edition is live within about 5 minutes. Nothing else needs deploying.
+
+## 7. Report
+
+End the run with a short summary:
+- the edition published,
+- its headlines,
+- any story you dropped and why.
+
+If you couldn't publish (no GitHub access, the publish script failed, or not enough confirmed news), say exactly what went wrong instead.

@@ -1,0 +1,1286 @@
+{
+ "note": "Public-domain artworks Pax may use. src is either a file in this site (art/...) or a Wikimedia Commons image. Pick by tags; avoid any id used in the last 10 editions.",
+ "art": [
+  {
+   "id": "goya-ravages",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Plate_30_from_%27The_Disasters_of_War%27_%28Los_Desastres_de_la_Guerra%29-%27Ravages_of_war%27_%28Estragos_de_la_guerra%29_MET_DP817367.jpg/1280px-Plate_30_from_%27The_Disasters_of_War%27_%28Los_Desastres_de_la_Guerra%29-%27Ravages_of_war%27_%28Estragos_de_la_guerra%29_MET_DP817367.jpg",
+   "title": "Ravages of War, from The Disasters of War",
+   "artist": "Francisco Goya",
+   "year": "1810–20",
+   "tags": [
+    "war",
+    "conflict",
+    "civilians",
+    "disaster",
+    "humanitarian"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 927,
+   "commons": "https://commons.wikimedia.org/wiki/File:Plate_30_from_'The_Disasters_of_War'_(Los_Desastres_de_la_Guerra)-'Ravages_of_war'_(Estragos_de_la_guerra)_MET_DP817367.jpg"
+  },
+  {
+   "id": "uccello-sanromano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/San_Romano_Battle_%28Paolo_Uccello%2C_London%29_01.jpg/1280px-San_Romano_Battle_%28Paolo_Uccello%2C_London%29_01.jpg",
+   "title": "The Battle of San Romano",
+   "artist": "Paolo Uccello",
+   "year": "c. 1438",
+   "tags": [
+    "war",
+    "military",
+    "battle",
+    "defense"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 724,
+   "commons": "https://commons.wikimedia.org/wiki/File:San_Romano_Battle_(Paolo_Uccello,_London)_01.jpg"
+  },
+  {
+   "id": "callot-battle",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Battle_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg/1280px-Battle_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg",
+   "title": "Battle, from The Miseries of War",
+   "artist": "Jacques Callot",
+   "year": "1633",
+   "tags": [
+    "war",
+    "military",
+    "battle",
+    "conflict"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 573,
+   "commons": "https://commons.wikimedia.org/wiki/File:Battle_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg"
+  },
+  {
+   "id": "callot-hospital",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Hospital_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg/1280px-Hospital_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg",
+   "title": "Hospital, from The Miseries of War",
+   "artist": "Jacques Callot",
+   "year": "1633",
+   "tags": [
+    "war",
+    "humanitarian",
+    "refugees",
+    "health",
+    "aid"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 562,
+   "commons": "https://commons.wikimedia.org/wiki/File:Hospital_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg"
+  },
+  {
+   "id": "callot-looting",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Looting_a_Monastery_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg/1280px-Looting_a_Monastery_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg",
+   "title": "Looting a Monastery, from The Miseries of War",
+   "artist": "Jacques Callot",
+   "year": "1633",
+   "tags": [
+    "war",
+    "crime",
+    "conflict",
+    "unrest"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 566,
+   "commons": "https://commons.wikimedia.org/wiki/File:Looting_a_Monastery_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg"
+  },
+  {
+   "id": "altdorfer-issus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Albrecht_Altdorfer%2C_The_Battle_of_Alexander_at_Issus.jpg/1280px-Albrecht_Altdorfer%2C_The_Battle_of_Alexander_at_Issus.jpg",
+   "title": "The Battle of Alexander at Issus",
+   "artist": "Albrecht Altdorfer",
+   "year": "1529",
+   "tags": [
+    "war",
+    "military",
+    "geopolitics",
+    "empire"
+   ],
+   "pos": "50% 30%",
+   "w": 1280,
+   "h": 1688,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Altdorfer,_The_Battle_of_Alexander_at_Issus.jpg"
+  },
+  {
+   "id": "rubens-anghiari",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Peter_Paul_Ruben%27s_copy_of_the_lost_Battle_of_Anghiari.jpg",
+   "title": "The Battle of Anghiari, after Leonardo",
+   "artist": "Peter Paul Rubens",
+   "year": "c. 1603",
+   "tags": [
+    "war",
+    "military",
+    "battle",
+    "fury"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 930,
+   "commons": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Ruben's_copy_of_the_lost_Battle_of_Anghiari.jpg"
+  },
+  {
+   "id": "dore-tchernaya",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Battle_of_the_Tchernaya_ILN0-1855-0929-0023.jpg/1280px-Battle_of_the_Tchernaya_ILN0-1855-0929-0023.jpg",
+   "title": "The Battle of the Tchernaya",
+   "artist": "Gustave Doré",
+   "year": "1855",
+   "tags": [
+    "war",
+    "military",
+    "battle",
+    "russia",
+    "europe"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 950,
+   "commons": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Tchernaya_ILN0-1855-0929-0023.jpg"
+  },
+  {
+   "id": "dore-jericho",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/046.The_Walls_of_Jericho_Fall_Down.jpg/1280px-046.The_Walls_of_Jericho_Fall_Down.jpg",
+   "title": "The Walls of Jericho Fall Down",
+   "artist": "Gustave Doré",
+   "year": "1866",
+   "tags": [
+    "war",
+    "collapse",
+    "middle east",
+    "siege",
+    "faith"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1614,
+   "commons": "https://commons.wikimedia.org/wiki/File:046.The_Walls_of_Jericho_Fall_Down.jpg"
+  },
+  {
+   "id": "velazquez-breda",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1280px-Velazquez-The_Surrender_of_Breda.jpg",
+   "title": "The Surrender of Breda",
+   "artist": "Diego Velázquez",
+   "year": "c. 1635",
+   "tags": [
+    "diplomacy",
+    "peace",
+    "ceasefire",
+    "negotiation",
+    "treaty"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1056,
+   "commons": "https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg"
+  },
+  {
+   "id": "david-alps",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/David_-_Napoleon_crossing_the_Alps_-_Malmaison1.jpg",
+   "title": "Napoleon Crossing the Alps",
+   "artist": "Jacques-Louis David",
+   "year": "1800",
+   "tags": [
+    "power",
+    "leader",
+    "ambition",
+    "military",
+    "politics"
+   ],
+   "pos": "50% 35%",
+   "w": 1280,
+   "h": 1501,
+   "commons": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison1.jpg"
+  },
+  {
+   "id": "david-tuileries",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+   "title": "The Emperor Napoleon in His Study",
+   "artist": "Jacques-Louis David",
+   "year": "1812",
+   "tags": [
+    "power",
+    "leader",
+    "government",
+    "politics",
+    "policy"
+   ],
+   "pos": "50% 25%",
+   "w": 1280,
+   "h": 2135,
+   "commons": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "holbein-henry",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Portrait_of_King_Henry_VIII.jpg",
+   "title": "Portrait of King Henry VIII, after Holbein",
+   "artist": "Hans Holbein the Younger (follower)",
+   "year": "16th century",
+   "tags": [
+    "power",
+    "leader",
+    "monarchy",
+    "royals",
+    "politics"
+   ],
+   "pos": "50% 30%",
+   "w": 1280,
+   "h": 1600,
+   "commons": "https://commons.wikimedia.org/wiki/File:Portrait_of_King_Henry_VIII.jpg"
+  },
+  {
+   "id": "charles-v",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_of_Emperor_Charles_V_MET_DP879923.jpg/1280px-Portrait_of_Emperor_Charles_V_MET_DP879923.jpg",
+   "title": "Portrait of Emperor Charles V",
+   "artist": "Lucas Vorsterman",
+   "year": "c. 1620–30",
+   "tags": [
+    "power",
+    "empire",
+    "leader",
+    "europe",
+    "trade"
+   ],
+   "pos": "50% 30%",
+   "w": 1280,
+   "h": 1681,
+   "commons": "https://commons.wikimedia.org/wiki/File:Portrait_of_Emperor_Charles_V_MET_DP879923.jpg"
+  },
+  {
+   "id": "raphael-athens",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+   "title": "The School of Athens",
+   "artist": "Raphael",
+   "year": "1511",
+   "tags": [
+    "education",
+    "ideas",
+    "science",
+    "philosophy",
+    "summit",
+    "diplomacy"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 993,
+   "commons": "https://commons.wikimedia.org/wiki/File:\"The_School_of_Athens\"_by_Raffaello_Sanzio_da_Urbino.jpg"
+  },
+  {
+   "id": "mengs-history",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Anton_Raphael_Mengs%2C_The_Triumph_of_History_over_Time_%28Allegory_of_the_Museum_Clementinum%29%2C_ceiling_fresco_in_the_Camera_dei_Papiri%2C_Vatican_Library%2C_1772_-_M0tty.jpg/1280px-thumbnail.jpg",
+   "title": "The Triumph of History over Time",
+   "artist": "Anton Raphael Mengs",
+   "year": "1772",
+   "tags": [
+    "history",
+    "anniversary",
+    "memory",
+    "culture"
+   ],
+   "pos": "50% 35%",
+   "w": 1280,
+   "h": 1859,
+   "commons": "https://commons.wikimedia.org/wiki/File:Anton_Raphael_Mengs,_The_Triumph_of_History_over_Time_(Allegory_of_the_Museum_Clementinum),_ceiling_fresco_in_the_Camera_dei_Papiri,_Vatican_Library,_1772_-_M0tty.jpg"
+  },
+  {
+   "id": "bruegel-proverbs",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg/1280px-Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg",
+   "title": "Netherlandish Proverbs",
+   "artist": "Pieter Bruegel the Elder",
+   "year": "1559",
+   "tags": [
+    "society",
+    "crowd",
+    "politics",
+    "economy",
+    "chaos"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 906,
+   "commons": "https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "bruegel-babel",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/WLANL_-_jankie_-_De_toren_van_Babel%2C_Pieter_Bruegel_de_Oude_%28circa_1565%29.jpg/1280px-WLANL_-_jankie_-_De_toren_van_Babel%2C_Pieter_Bruegel_de_Oude_%28circa_1565%29.jpg",
+   "title": "The Tower of Babel",
+   "artist": "Pieter Bruegel the Elder",
+   "year": "c. 1563",
+   "tags": [
+    "engineering",
+    "construction",
+    "ambition",
+    "technology",
+    "ai"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1030,
+   "commons": "https://commons.wikimedia.org/wiki/File:WLANL_-_jankie_-_De_toren_van_Babel,_Pieter_Bruegel_de_Oude_(circa_1565).jpg"
+  },
+  {
+   "id": "delacroix-liberty",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg/1280px-Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg",
+   "title": "Liberty Leading the People",
+   "artist": "Eugène Delacroix",
+   "year": "1830",
+   "tags": [
+    "protest",
+    "revolution",
+    "democracy",
+    "election",
+    "unrest"
+   ],
+   "pos": "50% 35%",
+   "w": 1280,
+   "h": 1013,
+   "commons": "https://commons.wikimedia.org/wiki/File:Eugène_Delacroix_-_La_liberté_guidant_le_peuple.jpg"
+  },
+  {
+   "id": "goya-thirdmay",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_%28cropped%29.jpg/1280px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_%28cropped%29.jpg",
+   "title": "The Third of May 1808",
+   "artist": "Francisco Goya",
+   "year": "1814",
+   "tags": [
+    "war",
+    "execution",
+    "repression",
+    "human rights",
+    "violence"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 853,
+   "commons": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_(cropped).jpg"
+  },
+  {
+   "id": "dore-deluge",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Gustave_Dor%C3%A9_-_The_Holy_Bible_-_Plate_I%2C_The_Deluge.jpg/1280px-Gustave_Dor%C3%A9_-_The_Holy_Bible_-_Plate_I%2C_The_Deluge.jpg",
+   "title": "The Deluge",
+   "artist": "Gustave Doré",
+   "year": "1866",
+   "tags": [
+    "flood",
+    "disaster",
+    "climate",
+    "storm",
+    "weather"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1669,
+   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_Doré_-_The_Holy_Bible_-_Plate_I,_The_Deluge.jpg"
+  },
+  {
+   "id": "rembrandt-storm",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Rembrandt_van_Rijn_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_P21s24_-_private_collection.jpg/1280px-Rembrandt_van_Rijn_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_P21s24_-_private_collection.jpg",
+   "title": "The Storm on the Sea of Galilee",
+   "artist": "Rembrandt",
+   "year": "1633",
+   "tags": [
+    "storm",
+    "sea",
+    "shipping",
+    "crisis",
+    "weather"
+   ],
+   "pos": "50% 35%",
+   "w": 1280,
+   "h": 1591,
+   "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_P21s24_-_private_collection.jpg"
+  },
+  {
+   "id": "hokusai-wave",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg",
+   "title": "The Great Wave off Kanagawa",
+   "artist": "Katsushika Hokusai",
+   "year": "c. 1831",
+   "tags": [
+    "sea",
+    "tsunami",
+    "earthquake",
+    "japan",
+    "asia",
+    "disaster"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 860,
+   "commons": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+  },
+  {
+   "id": "dore-albatross",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg/1280px-Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
+   "title": "The Albatross, from The Rime of the Ancient Mariner",
+   "artist": "Gustave Doré",
+   "year": "1876",
+   "tags": [
+    "sea",
+    "shipping",
+    "arctic",
+    "climate",
+    "omen"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 1668,
+   "commons": "https://commons.wikimedia.org/wiki/File:Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg"
+  },
+  {
+   "id": "rembrandt-tulp",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg/1280px-Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg",
+   "title": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+   "artist": "Rembrandt",
+   "year": "1632",
+   "tags": [
+    "health",
+    "medicine",
+    "surgery",
+    "research",
+    "science"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 961,
+   "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg"
+  },
+  {
+   "id": "leonardo-flying",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Leonardo_da_vinci%2C_Drawing_of_a_flying_machine.jpg",
+   "title": "Drawing of a Flying Machine",
+   "artist": "Leonardo da Vinci",
+   "year": "c. 1485",
+   "tags": [
+    "aviation",
+    "engineering",
+    "invention",
+    "technology",
+    "space",
+    "drones"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 689,
+   "commons": "https://commons.wikimedia.org/wiki/File:Leonardo_da_vinci,_Drawing_of_a_flying_machine.jpg"
+  },
+  {
+   "id": "wright-airpump",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby%2C_1768.jpg/1280px-An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby%2C_1768.jpg",
+   "title": "An Experiment on a Bird in the Air Pump",
+   "artist": "Joseph Wright of Derby",
+   "year": "1768",
+   "tags": [
+    "science",
+    "research",
+    "ethics",
+    "experiment",
+    "biotech"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 959,
+   "commons": "https://commons.wikimedia.org/wiki/File:An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby,_1768.jpg"
+  },
+  {
+   "id": "wright-orrery",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wright_of_Derby%2C_The_Orrery.jpg/1280px-Wright_of_Derby%2C_The_Orrery.jpg",
+   "title": "A Philosopher Lecturing on the Orrery",
+   "artist": "Joseph Wright of Derby",
+   "year": "c. 1766",
+   "tags": [
+    "science",
+    "space",
+    "astronomy",
+    "education",
+    "physics"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 898,
+   "commons": "https://commons.wikimedia.org/wiki/File:Wright_of_Derby,_The_Orrery.jpg"
+  },
+  {
+   "id": "vermeer-astronomer",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg/1280px-Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+   "title": "The Astronomer",
+   "artist": "Johannes Vermeer",
+   "year": "c. 1668",
+   "tags": [
+    "space",
+    "astronomy",
+    "science",
+    "discovery"
+   ],
+   "pos": "50% 35%",
+   "w": 1280,
+   "h": 1454,
+   "commons": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg"
+  },
+  {
+   "id": "galileo-moon",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Galileos_Original_Moon_Drawings_%283053656871%29.jpg",
+   "title": "Drawings of the Moon",
+   "artist": "Galileo Galilei",
+   "year": "1609",
+   "tags": [
+    "space",
+    "moon",
+    "astronomy",
+    "nasa",
+    "discovery"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 1203,
+   "commons": "https://commons.wikimedia.org/wiki/File:Galileos_Original_Moon_Drawings_(3053656871).jpg"
+  },
+  {
+   "id": "flammarion",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_Flammarion_Engraving_%28ca._1888%29.jpg/1280px-The_Flammarion_Engraving_%28ca._1888%29.jpg",
+   "title": "The Flammarion Engraving",
+   "artist": "Unknown artist",
+   "year": "1888",
+   "tags": [
+    "space",
+    "discovery",
+    "science",
+    "frontier",
+    "physics"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 1072,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Flammarion_Engraving_(ca._1888).jpg"
+  },
+  {
+   "id": "piranesi-tower",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/The_Round_Tower%2C_from_%27Carceri_d%27invenzione%27_%28Imaginary_Prisons%29_MET_37.45.3.27.R.jpg",
+   "title": "The Round Tower, from the Imaginary Prisons",
+   "artist": "Giovanni Battista Piranesi",
+   "year": "c. 1749",
+   "tags": [
+    "engineering",
+    "infrastructure",
+    "prison",
+    "industry",
+    "surveillance"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1681,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Round_Tower,_from_'Carceri_d'invenzione'_(Imaginary_Prisons)_MET_37.45.3.27.R.jpg"
+  },
+  {
+   "id": "piranesi-prison",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kerker_met_gevangenen_op_uitstekend_platform_Kerkers_%28serietitel%29_Invenzioni_Capric_di_Carceri_all_Acqua_Forte_%28serietitel%29%2C_RP-P-1957-173.jpg/1280px-Kerker_met_gevangenen_op_uitstekend_platform_Kerkers_%28serietitel%29_Invenzioni_Capric_di_Carceri_all_Acqua_Forte_%28serietitel%29%2C_RP-P-1957-173.jpg",
+   "title": "Prisoners on a Projecting Platform, from the Imaginary Prisons",
+   "artist": "Giovanni Battista Piranesi",
+   "year": "c. 1749–61",
+   "tags": [
+    "prison",
+    "justice",
+    "engineering",
+    "detention"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 973,
+   "commons": "https://commons.wikimedia.org/wiki/File:Kerker_met_gevangenen_op_uitstekend_platform_Kerkers_(serietitel)_Invenzioni_Capric_di_Carceri_all_Acqua_Forte_(serietitel),_RP-P-1957-173.jpg"
+  },
+  {
+   "id": "durer-draughtsman",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Draughtsman_Making_a_Perspective_Drawing_of_a_Reclining_Woman_MET_DT248024.jpg/1280px-Draughtsman_Making_a_Perspective_Drawing_of_a_Reclining_Woman_MET_DT248024.jpg",
+   "title": "Draughtsman Making a Perspective Drawing",
+   "artist": "Albrecht Dürer",
+   "year": "1525",
+   "tags": [
+    "technology",
+    "ai",
+    "computing",
+    "invention",
+    "imaging"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 478,
+   "commons": "https://commons.wikimedia.org/wiki/File:Draughtsman_Making_a_Perspective_Drawing_of_a_Reclining_Woman_MET_DT248024.jpg"
+  },
+  {
+   "id": "piranesi-ripa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Porto_di_Ripa_Grande_te_Rome_Veduta_del_Porto_di_Ripa_Grande_%28titel_op_object%29_Gezichten_op_Rome_%28serietitel%29_Vedute_di_Roma_disegnate_ed_incise_da_Giambattista_Piranesi_architetto_Ve%28nez%29iano_%28serietitel%29%2C_RP-P-1941-606.jpg/1280px-thumbnail.jpg",
+   "title": "The Port of Ripa Grande, Rome",
+   "artist": "Giovanni Battista Piranesi",
+   "year": "c. 1750",
+   "tags": [
+    "trade",
+    "shipping",
+    "ports",
+    "economy",
+    "supply chain"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 864,
+   "commons": "https://commons.wikimedia.org/wiki/File:Porto_di_Ripa_Grande_te_Rome_Veduta_del_Porto_di_Ripa_Grande_(titel_op_object)_Gezichten_op_Rome_(serietitel)_Vedute_di_Roma_disegnate_ed_incise_da_Giambattista_Piranesi_architetto_Ve(nez)iano_(serietitel),_RP-P-1941-606.jpg"
+  },
+  {
+   "id": "reymerswaele-tax",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Reymerswaele_Two_tax_collectors_01.jpg/1280px-Reymerswaele_Two_tax_collectors_01.jpg",
+   "title": "Two Tax Collectors",
+   "artist": "Marinus van Reymerswaele",
+   "year": "1540s",
+   "tags": [
+    "money",
+    "tax",
+    "budget",
+    "finance",
+    "greed"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1470,
+   "commons": "https://commons.wikimedia.org/wiki/File:Reymerswaele_Two_tax_collectors_01.jpg"
+  },
+  {
+   "id": "massys-moneylender",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg/1280px-Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg",
+   "title": "The Moneylender and His Wife",
+   "artist": "Quentin Matsys",
+   "year": "1514",
+   "tags": [
+    "money",
+    "markets",
+    "banking",
+    "finance",
+    "economy"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 1205,
+   "commons": "https://commons.wikimedia.org/wiki/File:Massysm_Quentin_—_The_Moneylender_and_his_Wife_—_1514.jpg"
+  },
+  {
+   "id": "bruegel-carnival",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Fight_Between_Carnival_and_Lent.jpg/1280px-The_Fight_Between_Carnival_and_Lent.jpg",
+   "title": "The Fight Between Carnival and Lent",
+   "artist": "Pieter Bruegel the Elder",
+   "year": "1559",
+   "tags": [
+    "economy",
+    "society",
+    "consumers",
+    "holidays",
+    "culture"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 933,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Fight_Between_Carnival_and_Lent.jpg"
+  },
+  {
+   "id": "michelangelo-light",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Michelangelo_-_Sistine_Chapel_ceiling_-_1st_bay.jpg/1280px-Michelangelo_-_Sistine_Chapel_ceiling_-_1st_bay.jpg",
+   "title": "The Separation of Light from Darkness, Sistine Chapel",
+   "artist": "Michelangelo",
+   "year": "1508–12",
+   "tags": [
+    "faith",
+    "religion",
+    "vatican",
+    "creation"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 378,
+   "commons": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Sistine_Chapel_ceiling_-_1st_bay.jpg"
+  },
+  {
+   "id": "durer-hands",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project_%28cropped_4x5%29.jpg/1280px-Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project_%28cropped_4x5%29.jpg",
+   "title": "Praying Hands",
+   "artist": "Albrecht Dürer",
+   "year": "1508",
+   "tags": [
+    "faith",
+    "religion",
+    "grief",
+    "hope",
+    "vigil"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1597,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_Praying_Hands,_1508_-_Google_Art_Project_(cropped_4x5).jpg"
+  },
+  {
+   "id": "rembrandt-prodigal",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg",
+   "title": "The Return of the Prodigal Son",
+   "artist": "Rembrandt",
+   "year": "c. 1668",
+   "tags": [
+    "family",
+    "reconciliation",
+    "hostages",
+    "return",
+    "faith"
+   ],
+   "pos": "50% 35%",
+   "w": 1280,
+   "h": 1642,
+   "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg"
+  },
+  {
+   "id": "dore-judas",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Gustave_Dor%C3%A9_-_The_Holy_Bible_-_Plate_CXLI%2C_The_Judas_Kiss.jpg/1280px-Gustave_Dor%C3%A9_-_The_Holy_Bible_-_Plate_CXLI%2C_The_Judas_Kiss.jpg",
+   "title": "The Judas Kiss",
+   "artist": "Gustave Doré",
+   "year": "1866",
+   "tags": [
+    "betrayal",
+    "politics",
+    "scandal",
+    "espionage",
+    "trial"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1630,
+   "commons": "https://commons.wikimedia.org/wiki/File:Gustave_Doré_-_The_Holy_Bible_-_Plate_CXLI,_The_Judas_Kiss.jpg"
+  },
+  {
+   "id": "holbein-creation",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hans_Holbein_-_Dance_of_Death-_The_Creation_-_1929.144_-_Cleveland_Museum_of_Art.jpg/1280px-Hans_Holbein_-_Dance_of_Death-_The_Creation_-_1929.144_-_Cleveland_Museum_of_Art.jpg",
+   "title": "The Creation, from The Dance of Death",
+   "artist": "Hans Holbein the Younger",
+   "year": "1526",
+   "tags": [
+    "death",
+    "mortality",
+    "creation",
+    "beginning"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1847,
+   "commons": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_-_Dance_of_Death-_The_Creation_-_1929.144_-_Cleveland_Museum_of_Art.jpg"
+  },
+  {
+   "id": "bruegel-death",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pieter_Bruegel_the_Elder_-_The_Triumph_of_Death_-_WGA3389.jpg/1280px-Pieter_Bruegel_the_Elder_-_The_Triumph_of_Death_-_WGA3389.jpg",
+   "title": "The Triumph of Death",
+   "artist": "Pieter Bruegel the Elder",
+   "year": "c. 1562",
+   "tags": [
+    "death",
+    "pandemic",
+    "disaster",
+    "war",
+    "famine"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 898,
+   "commons": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Triumph_of_Death_-_WGA3389.jpg"
+  },
+  {
+   "id": "durer-horsemen",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Durer_Revelation_Four_Riders.jpg/1280px-Durer_Revelation_Four_Riders.jpg",
+   "title": "The Four Horsemen, from The Apocalypse",
+   "artist": "Albrecht Dürer",
+   "year": "c. 1498",
+   "tags": [
+    "war",
+    "famine",
+    "pandemic",
+    "crisis",
+    "apocalypse"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1815,
+   "commons": "https://commons.wikimedia.org/wiki/File:Durer_Revelation_Four_Riders.jpg"
+  },
+  {
+   "id": "durer-hare",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg",
+   "title": "Young Hare",
+   "artist": "Albrecht Dürer",
+   "year": "1502",
+   "tags": [
+    "nature",
+    "animals",
+    "wildlife",
+    "environment",
+    "conservation"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 1414,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_Hare,_1502_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "durer-turf",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Albrecht_D%C3%BCrer_-_The_Large_Piece_of_Turf%2C_1503_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_The_Large_Piece_of_Turf%2C_1503_-_Google_Art_Project.jpg",
+   "title": "The Large Piece of Turf",
+   "artist": "Albrecht Dürer",
+   "year": "1503",
+   "tags": [
+    "nature",
+    "environment",
+    "agriculture",
+    "climate",
+    "plants"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 1644,
+   "commons": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_The_Large_Piece_of_Turf,_1503_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "bruegel-hunters",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+   "title": "Hunters in the Snow",
+   "artist": "Pieter Bruegel the Elder",
+   "year": "1565",
+   "tags": [
+    "winter",
+    "weather",
+    "cold",
+    "energy",
+    "rural"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 911,
+   "commons": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "durer-rhino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/The_Rhinoceros_%28NGA_1964.8.697%29_enhanced.png/1280px-The_Rhinoceros_%28NGA_1964.8.697%29_enhanced.png",
+   "title": "The Rhinoceros",
+   "artist": "Albrecht Dürer",
+   "year": "1515",
+   "tags": [
+    "animals",
+    "africa",
+    "wildlife",
+    "exploration",
+    "conservation"
+   ],
+   "pos": "50% 50%",
+   "w": 1280,
+   "h": 1010,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Rhinoceros_(NGA_1964.8.697)_enhanced.png"
+  },
+  {
+   "id": "caravaggio-musicians",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/The_Musicians_MET_DP-687-001.jpg/1280px-The_Musicians_MET_DP-687-001.jpg",
+   "title": "The Musicians",
+   "artist": "Caravaggio",
+   "year": "1595",
+   "tags": [
+    "music",
+    "culture",
+    "entertainment",
+    "awards",
+    "arts"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 994,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Musicians_MET_DP-687-001.jpg"
+  },
+  {
+   "id": "caravaggio-lute",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_Lute_Player-Caravaggio_%28Hermitage%29.jpg/1280px-The_Lute_Player-Caravaggio_%28Hermitage%29.jpg",
+   "title": "The Lute Player",
+   "artist": "Caravaggio",
+   "year": "c. 1596",
+   "tags": [
+    "music",
+    "culture",
+    "arts",
+    "celebrity"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1014,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Lute_Player-Caravaggio_(Hermitage).jpg"
+  },
+  {
+   "id": "vermeer-painting",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg/1280px-Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg",
+   "title": "The Art of Painting",
+   "artist": "Johannes Vermeer",
+   "year": "c. 1666–68",
+   "tags": [
+    "arts",
+    "culture",
+    "museums",
+    "media",
+    "film"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1521,
+   "commons": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "botticelli-venus",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/1280px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+   "title": "The Birth of Venus",
+   "artist": "Sandro Botticelli",
+   "year": "c. 1485",
+   "tags": [
+    "arts",
+    "beauty",
+    "fashion",
+    "culture",
+    "italy"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 804,
+   "commons": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+  },
+  {
+   "id": "goya-sleep",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/The_sleep_of_reason_produces_monsters_LACMA_63.11.43.jpg/1280px-The_sleep_of_reason_produces_monsters_LACMA_63.11.43.jpg",
+   "title": "The Sleep of Reason Produces Monsters",
+   "artist": "Francisco Goya",
+   "year": "1799",
+   "tags": [
+    "misinformation",
+    "ai",
+    "fear",
+    "politics",
+    "conspiracy"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1826,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_sleep_of_reason_produces_monsters_LACMA_63.11.43.jpg"
+  },
+  {
+   "id": "dore-newgate",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Newgate-prison-exercise-yard.jpg/1280px-Newgate-prison-exercise-yard.jpg",
+   "title": "Newgate: Exercise Yard",
+   "artist": "Gustave Doré",
+   "year": "1872",
+   "tags": [
+    "prison",
+    "justice",
+    "crime",
+    "courts",
+    "punishment"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 1728,
+   "commons": "https://commons.wikimedia.org/wiki/File:Newgate-prison-exercise-yard.jpg"
+  },
+  {
+   "id": "blake-nebuchadnezzar",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/William_Blake_-_Nebuchadnezzar_%28Tate_Britain%29.jpg/1280px-William_Blake_-_Nebuchadnezzar_%28Tate_Britain%29.jpg",
+   "title": "Nebuchadnezzar",
+   "artist": "William Blake",
+   "year": "c. 1795–1805",
+   "tags": [
+    "downfall",
+    "madness",
+    "power",
+    "leader",
+    "scandal"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 916,
+   "commons": "https://commons.wikimedia.org/wiki/File:William_Blake_-_Nebuchadnezzar_(Tate_Britain).jpg"
+  },
+  {
+   "id": "blake-ancient",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Ancient_of_Days_by_William_Blake.jpg/1280px-The_Ancient_of_Days_by_William_Blake.jpg",
+   "title": "The Ancient of Days",
+   "artist": "William Blake",
+   "year": "1794",
+   "tags": [
+    "science",
+    "creation",
+    "design",
+    "engineering",
+    "physics"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1783,
+   "commons": "https://commons.wikimedia.org/wiki/File:The_Ancient_of_Days_by_William_Blake.jpg"
+  },
+  {
+   "id": "blake-newton",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Newton-WilliamBlake.jpg/1280px-Newton-WilliamBlake.jpg",
+   "title": "Newton",
+   "artist": "William Blake",
+   "year": "c. 1795–1805",
+   "tags": [
+    "science",
+    "math",
+    "physics",
+    "research",
+    "computing"
+   ],
+   "pos": "50% 45%",
+   "w": 1280,
+   "h": 985,
+   "commons": "https://commons.wikimedia.org/wiki/File:Newton-WilliamBlake.jpg"
+  },
+  {
+   "id": "blake-dragon",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/William_Blake_-_The_Great_Red_Dragon_and_the_Woman_Clothed_with_the_Sun_-_Google_Art_Project.jpg/1280px-William_Blake_-_The_Great_Red_Dragon_and_the_Woman_Clothed_with_the_Sun_-_Google_Art_Project.jpg",
+   "title": "The Great Red Dragon and the Woman Clothed with the Sun",
+   "artist": "William Blake",
+   "year": "c. 1805",
+   "tags": [
+    "crisis",
+    "threat",
+    "conflict",
+    "fear",
+    "evil"
+   ],
+   "pos": "50% 35%",
+   "w": 1280,
+   "h": 1572,
+   "commons": "https://commons.wikimedia.org/wiki/File:William_Blake_-_The_Great_Red_Dragon_and_the_Woman_Clothed_with_the_Sun_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "blake-job",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Book_of_Job_Plate_20.jpg",
+   "title": "Job and His Daughters, from the Book of Job",
+   "artist": "William Blake",
+   "year": "1825",
+   "tags": [
+    "recovery",
+    "restoration",
+    "family",
+    "hope",
+    "faith"
+   ],
+   "pos": "50% 40%",
+   "w": 1280,
+   "h": 1688,
+   "commons": "https://commons.wikimedia.org/wiki/File:Book_of_Job_Plate_20.jpg"
+  },
+  {
+   "id": "melencolia",
+   "src": "art/melencolia.jpg",
+   "title": "Melencolia I",
+   "artist": "Albrecht Dürer",
+   "year": "1514",
+   "tags": [
+    "science",
+    "mind",
+    "technology",
+    "ai",
+    "thinking",
+    "research"
+   ],
+   "pos": "50% 34%",
+   "local": true
+  },
+  {
+   "id": "knight",
+   "src": "art/knight.jpg",
+   "title": "Knight, Death and the Devil",
+   "artist": "Albrecht Dürer",
+   "year": "1513",
+   "tags": [
+    "war",
+    "courage",
+    "danger",
+    "military"
+   ],
+   "pos": "50% 40%",
+   "local": true
+  },
+  {
+   "id": "ambassadors",
+   "src": "art/ambassadors.jpg",
+   "title": "The Ambassadors",
+   "artist": "Hans Holbein the Younger",
+   "year": "1533",
+   "tags": [
+    "diplomacy",
+    "summit",
+    "geopolitics",
+    "foreign policy"
+   ],
+   "pos": "50% 28%",
+   "local": true
+  },
+  {
+   "id": "athens",
+   "src": "art/athens.jpg",
+   "title": "The School of Athens",
+   "artist": "Raphael",
+   "year": "1511",
+   "tags": [
+    "education",
+    "ideas",
+    "philosophy"
+   ],
+   "pos": "50% 40%",
+   "local": true
+  },
+  {
+   "id": "vitruvian",
+   "src": "art/vitruvian.jpg",
+   "title": "Vitruvian Man",
+   "artist": "Leonardo da Vinci",
+   "year": "c. 1490",
+   "tags": [
+    "health",
+    "body",
+    "engineering",
+    "design",
+    "science"
+   ],
+   "pos": "50% 40%",
+   "local": true
+  },
+  {
+   "id": "moneylender",
+   "src": "art/moneylender.jpg",
+   "title": "The Moneylender and His Wife",
+   "artist": "Quentin Matsys",
+   "year": "1514",
+   "tags": [
+    "money",
+    "markets",
+    "banking"
+   ],
+   "pos": "50% 45%",
+   "local": true
+  },
+  {
+   "id": "vesalius",
+   "src": "art/vesalius.jpg",
+   "title": "De humani corporis fabrica",
+   "artist": "Andreas Vesalius",
+   "year": "1543",
+   "tags": [
+    "health",
+    "medicine",
+    "anatomy",
+    "research"
+   ],
+   "pos": "50% 62%",
+   "local": true
+  },
+  {
+   "id": "mantegna",
+   "src": "art/mantegna.jpg",
+   "title": "Lamentation of Christ",
+   "artist": "Andrea Mantegna",
+   "year": "c. 1480",
+   "tags": [
+    "grief",
+    "death",
+    "mourning",
+    "tragedy"
+   ],
+   "pos": "50% 30%",
+   "local": true
+  },
+  {
+   "id": "babel",
+   "src": "art/babel.jpg",
+   "title": "The Tower of Babel",
+   "artist": "Pieter Bruegel the Elder",
+   "year": "1563",
+   "tags": [
+    "engineering",
+    "ambition",
+    "technology",
+    "construction"
+   ],
+   "pos": "50% 40%",
+   "local": true
+  },
+  {
+   "id": "adam",
+   "src": "art/adam.jpg",
+   "title": "The Creation of Adam",
+   "artist": "Michelangelo",
+   "year": "c. 1512",
+   "tags": [
+    "creation",
+    "ai",
+    "biotech",
+    "life",
+    "breakthrough"
+   ],
+   "pos": "42% 50%",
+   "local": true
+  },
+  {
+   "id": "sanromano",
+   "src": "art/sanromano.jpg",
+   "title": "The Battle of San Romano",
+   "artist": "Paolo Uccello",
+   "year": "c. 1438",
+   "tags": [
+    "war",
+    "battle"
+   ],
+   "pos": "50% 50%",
+   "local": true
+  },
+  {
+   "id": "pieta",
+   "src": "art/pieta.jpg",
+   "title": "Pietà",
+   "artist": "Michelangelo",
+   "year": "1498–99",
+   "tags": [
+    "grief",
+    "mourning",
+    "faith"
+   ],
+   "pos": "50% 30%",
+   "local": true
+  },
+  {
+   "id": "primavera",
+   "src": "art/primavera.jpg",
+   "title": "Primavera",
+   "artist": "Sandro Botticelli",
+   "year": "c. 1480",
+   "tags": [
+    "spring",
+    "culture",
+    "nature",
+    "beauty"
+   ],
+   "pos": "50% 40%",
+   "local": true
+  },
+  {
+   "id": "jerome",
+   "src": "art/jerome.jpg",
+   "title": "Saint Jerome in His Study",
+   "artist": "Albrecht Dürer",
+   "year": "1514",
+   "tags": [
+    "study",
+    "reading",
+    "scholarship",
+    "evening"
+   ],
+   "pos": "50% 45%",
+   "local": true
+  }
+ ]
+}
