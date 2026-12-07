@@ -12,7 +12,9 @@ Work out the current time in America/New_York.
 | 12:00–17:59 | Afternoon | 5 | 300–450 |
 | 18:00 or later | Evening | 6 | 300–450 |
 
-- Use today's ET date. Look in `data/feed.json`. If an edition of this type already exists for today, stop and publish nothing, unless the person who started the run asked for a redo.
+- Use today's ET date. Look in `data/feed.json`. If an edition of this type already exists for today, stop and publish nothing, unless one of these is true:
+  - the person who started the run asked for a redo;
+  - it's the Morning edition and the existing one was `published` before 07:00 ET. A test run overnight doesn't count as the morning paper, so write a fresh Morning edition. Publishing replaces the old one because it has the same id.
 
 ## 1. Know what Pax already said
 
