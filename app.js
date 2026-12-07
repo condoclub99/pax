@@ -24,7 +24,7 @@ if(!feed||!Array.isArray(feed.editions)||!feed.editions.length){const old=await 
 const ALL=new Map();
 const add=list=>(list||[]).forEach(e=>{if(e&&e.id&&Array.isArray(e.stories))ALL.set(e.id,e)});
 add(feed.editions);
-let EDS=[];const resort=()=>{EDS=[...ALL.values()].sort((a,b)=>b.id.localeCompare(a.id))};resort();
+const edKey=id=>String(id).replace(/-am$/,"-1").replace(/-pm$/,"-2").replace(/-ev$/,"-3");let EDS=[];const resort=()=>{EDS=[...ALL.values()].sort((a,b)=>edKey(b.id).localeCompare(edKey(a.id)))};resort();
 let allLoaded=false;
 async function loadAll(){if(allLoaded)return;allLoaded=true;const months=await getJSON([REPO+"data/months.json"+bust()]);
   if(Array.isArray(months))await Promise.all(months.map(m=>getJSON([REPO+"data/archive/"+encodeURIComponent(m)+".json"+bust()]).then(d=>add(d&&d.editions))));resort()}

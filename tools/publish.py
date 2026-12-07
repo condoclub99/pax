@@ -21,6 +21,11 @@ TYPES = {"Morning": "am", "Afternoon": "pm", "Evening": "ev"}
 MIN_WORDS = {"Morning": 380, "Afternoon": 260, "Evening": 260}
 COUNT = {"Morning": (6, 12), "Afternoon": (3, 8), "Evening": (3, 9)}
 
+def order_key(e):
+    """Sort key so a day's editions run Morning < Afternoon < Evening (plain id order puts -pm after -ev)."""
+    d, _, t = str(e.get("id", "")).partition("-")
+    return (d, {"am": 1, "pm": 2, "ev": 3}.get(t, 0))
+
 def load(p, default):
     try:
         with open(p, encoding="utf-8") as f:
@@ -203,7 +208,7 @@ def main():
     mp = os.path.join(ARCH, month + ".json")
     m = load(mp, {"editions": []})
     m["editions"] = [e for e in m["editions"] if e.get("id") != ed["id"]] + [ed]
-    m["editions"].sort(key=lambda e: e["id"], reverse=True)
+    m["editions"].sort(key=order_key, reverse=True)
     save(mp, m)
 
     months = sorted({f[:-5] for f in os.listdir(ARCH) if re.match(r"^\d{4}-\d{2}\.json$", f)}, reverse=True)
@@ -211,7 +216,7 @@ def main():
     allr = []
     for mo in months[:2]:
         allr += load(os.path.join(ARCH, mo + ".json"), {"editions": []})["editions"]
-    allr.sort(key=lambda e: e["id"], reverse=True)
+    allr.sort(key=order_key, reverse=True)
     save(os.path.join(DATA, "feed.json"), {"updated": ed["published"], "editions": allr[:9]})
 
     used = [s["art"]["id"] for s in stories if isinstance(s.get("art"), dict)]
