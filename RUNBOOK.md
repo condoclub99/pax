@@ -6,15 +6,17 @@ Pax publishes three free editions a day, built around public-domain art. A sched
 
 Work out the current time in America/New_York.
 
+Pax publishes at **8 AM, 1 PM and 5 PM ET**. The scheduled runs start about 30 minutes earlier.
+
 | Run starts (ET) | Edition | Stories | Words per story |
 |---|---|---|---|
-| before 12:00 | Morning | 8 | 450–650 |
-| 12:00–17:59 | Afternoon | 5 | 300–450 |
-| 18:00 or later | Evening | 6 | 300–450 |
+| before 11:00 | Morning (8 AM) | 8 | 450–650 |
+| 11:00–14:59 | Afternoon (1 PM) | 5 | 300–450 |
+| 15:00 or later | Evening (5 PM) | 6, plus the daily Reflection (step 4b) | 300–450 |
 
 - Use today's ET date. Look in `data/feed.json`. If an edition of this type already exists for today, stop and publish nothing, unless one of these is true:
   - the person who started the run asked for a redo;
-  - it's the Morning edition and the existing one was `published` before 07:00 ET. A test run overnight doesn't count as the morning paper, so write a fresh Morning edition. Publishing replaces the old one because it has the same id.
+  - it's the Morning edition and the existing one was `published` before 06:00 ET. A test run overnight doesn't count as the morning paper, so write a fresh Morning edition. Publishing replaces the old one because it has the same id.
 
 ## 1. Know what Pax already said
 
@@ -84,6 +86,30 @@ Open `art-library.json` and pick one artwork per story by its `tags`. The art sh
 - **Use the library only.** Never invent an art id or image URL.
 - **Optional:** if you're sure of a fitting public-domain work that's missing, you may add it to `art-library.json`. Only do this with a Wikimedia Commons file you've confirmed through the Commons API. It must be in the public domain, with a direct `upload.wikimedia.org` or `thumb.wikimedia.org` URL at 1280 px wide, and the same fields as the other entries.
 
+## 4b. The daily Reflection (Evening edition only)
+
+Every Evening edition carries one **Reflection**: a longer, calm essay that steps back from the headlines. It appears on the site's Reflections page.
+
+- **Theme:** pick one human question raised by the day's news, such as power and restraint, grief, ambition and its costs, mercy, truth, work, or the fear of new technology.
+- **Shape:** 650–950 words in 6–10 paragraphs, with one or two "## Subheading" lines.
+  - Open with a concrete scene or fact from today's reporting.
+  - Widen to history, philosophy and literature.
+  - Describe the plate, the artwork, and what it shows about the theme.
+  - Return to the present.
+- **Thinkers and texts:** draw on public-domain ones, such as Marcus Aurelius, Seneca, Augustine, Montaigne, Pascal, Shakespeare, Ecclesiastes, Lincoln, Douglass and Emerson.
+  - Name the work you're drawing from.
+  - Paraphrase in your own words. Use at most one short quotation, under 15 words, from a work written before 1929.
+- **Facts:** the same accuracy rules apply as for stories. Any fact from the news needs a source in `src`. Don't invent quotes or history.
+- **Tone:** reflective, humane and nonpartisan. No preaching, no telling the reader what to believe, no self-help clichés.
+- **Fields** (inside `"reflection"` in the edition file):
+  - `k`: "Reflection · Theme"
+  - `h`: title, under 70 characters
+  - `d`: a one-sentence dek
+  - `b`: the paragraphs
+  - `q`: one closing question for the reader to sit with
+  - `art`: a library id, not used elsewhere in the edition, and chosen with extra care
+  - `src`: 1–4 sources
+
 ## 5. Write the edition file
 
 Write `/tmp/edition.json` as ONE object:
@@ -106,6 +132,20 @@ Write `/tmp/edition.json` as ONE object:
       "art": "callot-battle"
     }
   ]
+}
+```
+
+For the Evening edition, add a `"reflection"` object next to `"stories"`:
+
+```json
+"reflection": {
+  "k": "Reflection · Restraint",
+  "h": "What the strong owe the weak",
+  "d": "One-sentence dek.",
+  "b": ["Paragraph…", "## A subheading", "Paragraph…"],
+  "q": "One closing question for the reader.",
+  "art": "velazquez-breda",
+  "src": [{"n": "Reuters", "u": "https://www.reuters.com/…"}]
 }
 ```
 

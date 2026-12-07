@@ -6,7 +6,7 @@ const $=id=>document.getElementById(id);
 const esc=t=>String(t==null?"":t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//.test(u||"")?u:"#";
 const RN=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV"];
-const TYPES={Morning:{key:"morning",at:"10:00 AM ET",h:10},Afternoon:{key:"afternoon",at:"3:00 PM ET",h:15},Evening:{key:"evening",at:"8:00 PM ET",h:20}};
+const TYPES={Morning:{key:"morning",at:"8:00 AM ET",h:8},Afternoon:{key:"afternoon",at:"1:00 PM ET",h:13},Evening:{key:"evening",at:"5:00 PM ET",h:17}};
 const KEY2TYPE={morning:"Morning",afternoon:"Afternoon",evening:"Evening"};
 
 /* Older stories named their art by key; these files ship with the site. */
@@ -83,10 +83,10 @@ function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kep
 
 const LATER={Morning:["melencolia.jpg","Melencolia I","The Morning Edition","The day's biggest stories in full: war and diplomacy, markets, medicine, engineering and culture."],
  Afternoon:["primavera.jpg","Primavera","The Afternoon Edition","What changed since morning: breaking news, updates to the day's stories and how the markets are moving."],
- Evening:["jerome.jpg","Saint Jerome in His Study","The Evening Edition","How the day ended, with the stories still developing overnight."]};
+ Evening:["jerome.jpg","Saint Jerome in His Study","The Evening Edition","How the day ended, the stories still developing overnight, and the day's Reflection."]};
 function later(t){const L=LATER[t],T=TYPES[t],h=etHour(),soon=h>=T.h-1&&h<T.h+3;
  $("later").innerHTML=`<div class="fr"><img src="art/${L[0]}" alt="${L[1]}"></div><p class="cap"><i>${L[1]}</i></p><h2>${L[2]}</h2><p class="when">${soon?"Publishing shortly":"Arrives at "+T.at}</p><p>${L[3]}</p><p>Free, like every Pax edition.</p>${latest?`<a class="btn" href="#front">Read the latest edition</a><br>`:""}<a class="btn ghost" href="#patron">Support Pax</a>`}
-function adView(){$("later").innerHTML=`<div class="fr"><img src="art/ambassadors.jpg" alt="The Ambassadors" style="object-position:50% 28%"></div><p class="cap"><i>The Ambassadors</i></p><h2>Advertise with Pax</h2><p>Pax reaches readers who follow world affairs, markets, medicine and engineering, three times a day.</p><div class="tiers" style="text-align:left;margin-top:16px"><div class="tier"><h3>The Morning slot <span>10 AM</span></h3><ul><li>The largest edition</li><li>One sponsor, placed in the middle of the edition</li></ul></div><div class="tier"><h3>Afternoon and Evening slots <span>3 PM · 8 PM</span></h3><ul><li>Shorter editions, one sponsor each</li><li>Sold by the day or the week</li></ul></div></div><p class="note">Rates are priced per 1,000 readers and open once Pax reaches its first 2,500 readers.</p>`}
+function adView(){$("later").innerHTML=`<div class="fr"><img src="art/ambassadors.jpg" alt="The Ambassadors" style="object-position:50% 28%"></div><p class="cap"><i>The Ambassadors</i></p><h2>Advertise with Pax</h2><p>Pax reaches readers who follow world affairs, markets, medicine and engineering, three times a day.</p><div class="tiers" style="text-align:left;margin-top:16px"><div class="tier"><h3>The Morning slot <span>8 AM</span></h3><ul><li>The largest edition</li><li>One sponsor, placed in the middle of the edition</li></ul></div><div class="tier"><h3>Afternoon and Evening slots <span>1 PM · 5 PM</span></h3><ul><li>Shorter editions, one sponsor each</li><li>Sold by the day or the week</li></ul></div></div><p class="note">Rates are priced per 1,000 readers and open once Pax reaches its first 2,500 readers.</p>`}
 
 let q="",sec="All";
 async function archiveView(){
@@ -107,10 +107,29 @@ async function keptView(){const paint=()=>{const items=kept.map(k=>{const m=k.ma
  $("later").innerHTML=`<h2>Kept</h2>${items?`<ol class="list" style="text-align:left">${items}</ol>`:`<p>Tap Keep on any story to save it here.</p>`}<p class="note">Saved on this device only.</p>`};
  paint();if(!allLoaded&&kept.length){await loadAll();if(location.hash==="#kept")paint()}}
 
+/* ---- Reflections: one essay a day, carried by the Evening edition ---- */
+const refl=()=>EDS.filter(e=>e.reflection&&e.reflection.h);
+function essay(ed){const r=ed.reflection,a=artOf(r),list=refl().filter(e=>e.id!==ed.id).slice(0,12);
+ const mins=r.m||Math.max(1,Math.round((r.b||[]).join(" ").split(/\s+/).length/230));
+ $("story").innerHTML=`<button class="back" data-go="reflections">← Reflections</button>
+ <figure><img src="${esc(a.src)}" alt="${esc(a.title)}" style="object-position:${esc(a.pos)}" referrerpolicy="no-referrer"><figcaption class="cap"><i>${esc(a.title)}</i><span>${esc(a.by)}</span></figcaption></figure>
+ <span class="kick">${esc(r.k||"Reflection")}</span><h2>${esc(r.h)}</h2><p class="dek">${esc(r.d)}</p>
+ <div class="meta"><span>The Reflection · ${esc(ed.label)} · ${mins} min read</span></div>
+ <div class="body">${(r.b||[]).map(p=>String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`).join("")}</div>
+ ${r.q?`<div class="box"><h3>To sit with</h3><p>${esc(r.q)}</p></div>`:""}
+ ${r.src&&r.src.length?`<p class="srcs"><b>Sources</b><br>${r.src.map(x=>`<a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join(" · ")}</p>`:""}
+ ${SPON_S}
+ ${list.length?`<div class="lede"><h2>Earlier Reflections</h2><span>${list.length}</span></div><ol class="list">${list.map(e=>{const x=e.reflection,b=artOf(x);return `<li><a class="row" href="#r-${esc(e.id)}"><span class="rn">✦</span><span><span class="kick">${esc(e.label)}</span><h3>${esc(x.h)}</h3><p>${esc(x.d)}</p></span><img src="${esc(b.src)}" alt="" style="object-position:${esc(b.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`}).join("")}</ol>`:""}`}
+async function reflectionsView(){if(!allLoaded)await loadAll();const r=refl();
+ if(r.length){essay(r[0]);show("story");return true}
+ $("later").innerHTML=`<div class="fr"><img src="art/jerome.jpg" alt="Saint Jerome in His Study"></div><p class="cap"><i>Saint Jerome in His Study</i></p><h2>Reflections</h2><p class="when">The first Reflection arrives at 5:00 PM ET</p><p>Each evening, one longer essay steps back from the headlines: a single theme from the day's news, set beside a work of art and the thinkers who wrestled with the same question.</p>`;show("later");return false}
+
 async function route(){const h=location.hash.slice(1)||"front";let m;
  if((m=h.match(/^s-(.+)-(\d+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed&&ed.stories[m[2]-1]){story(ed,+m[2]-1);show("story");press(isToday(ed)?TYPES[ed.edition].key:"archive");scrollTo(0,0);return}}
+ if((m=h.match(/^r-(.+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed&&ed.reflection){essay(ed);show("story");press("reflections");scrollTo(0,0);return}}
  if((m=h.match(/^story-(\d+)$/))&&latest&&latest.stories[m[1]-1]){story(latest,+m[1]-1);show("story");press(TYPES[latest.edition].key);scrollTo(0,0);return}
  if(KEY2TYPE[h]){const t=KEY2TYPE[h],ed=todays(t);if(ed){front(ed);show("front")}else{later(t);show("later")}press(h)}
+ else if(h==="reflections"){await reflectionsView();press("reflections")}
  else if(h==="kept"){keptView();show("later");press("kept")}
  else if(h==="archive"){archiveView();show("later");press("archive")}
  else if(h==="advertise"){adView();show("later");press("")}

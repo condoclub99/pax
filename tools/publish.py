@@ -120,6 +120,35 @@ def main():
         s["m"] = max(1, round(n / 230))
         s.pop("a", None)
 
+    # ---- the daily Reflection (required with the Evening edition)
+    r = ed.get("reflection")
+    if t == "Evening" and not r:
+        errs.append("Evening editions must include the daily reflection")
+    if r:
+        if t != "Evening":
+            errs.append("only the Evening edition carries a reflection")
+        for k in ("k", "h", "d", "b", "q", "art", "src"):
+            if not r.get(k):
+                errs.append(f"reflection: missing {k}")
+        if not str(r.get("k", "")).startswith("Reflection · "):
+            errs.append('reflection: k must look like "Reflection · Theme"')
+        if isinstance(r.get("b"), list):
+            n = words(r)
+            if n < 600:
+                errs.append(f"reflection: body is {n} words; it needs at least 600")
+            if any((not isinstance(p, str)) or "http" in p for p in r["b"]):
+                errs.append("reflection: paragraphs must be plain text")
+            r["m"] = max(1, round(n / 230))
+        good = [x for x in (r.get("src") or []) if isinstance(x, dict) and x.get("n") and str(x.get("u", "")).startswith("https://")]
+        if not good:
+            errs.append("reflection: needs at least 1 source with a name and https link")
+        r["src"] = good
+        ra = resolve_art(r.get("art"), "reflection") if r.get("art") else None
+        if ra:
+            if ra["id"] in seen_art:
+                errs.append(f"reflection: art {ra['id']} is already used in this edition")
+            seen_art.add(ra["id"]); r["art"] = ra
+
     plate = ed.get("plate") or (stories[0].get("art") if stories else None)
     p = resolve_art(plate, "plate") if plate else None
     if p:
@@ -156,6 +185,8 @@ def main():
     save(os.path.join(DATA, "feed.json"), {"updated": ed["published"], "editions": allr[:9]})
 
     used = [s["art"]["id"] for s in stories if isinstance(s.get("art"), dict)]
+    if isinstance(ed.get("reflection"), dict) and isinstance(ed["reflection"].get("art"), dict):
+        used.append(ed["reflection"]["art"]["id"])
     used_log["recent"] = (used + [x for x in used_log.get("recent", []) if x not in used])[:80]
     save(os.path.join(DATA, "art-used.json"), used_log)
     print(f"PUBLISHED {ed['id']} · {len(stories)} stories · {sum(s['m'] for s in stories)} min. Now commit and push.")
