@@ -1,6 +1,249 @@
 {
- "updated": "2026-12-07T13:04:37+00:00",
+ "updated": "2026-12-07T17:40:43+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-07",
+   "plate": {
+    "id": "rembrandt-threetrees",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Three_Trees_-_Etching_-_600dpi.jpg/1280px-The_Three_Trees_-_Etching_-_600dpi.jpg",
+    "title": "The Three Trees",
+    "artist": "Rembrandt",
+    "year": "1643",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Iran",
+     "h": "Iran says its leader has not approved nuclear talks with the U.S.",
+     "d": "Tehran’s refusal to put its nuclear programme on the table, while repeating its price for reopening Hormuz, leaves little room for a negotiated end to the war.",
+     "b": [
+      "Iran’s top nuclear official said on Monday that Supreme Leader Mojtaba Khamenei has not authorized any negotiations with the United States over the country’s nuclear programme. Mohammad Eslami, who heads the Atomic Energy Organization of Iran, made the remarks on state television, according to Reuters and AFP. He said Washington was insisting that any talks cover the nuclear file.",
+      "Eslami also rejected the charge that Iran had thrown out United Nations inspectors. He said the International Atomic Energy Agency pulled its own staff out early in the war, Reuters reported. The agency has had no access to Iranian sites since June 2025, leaving the world with little independent view of what remains of the programme.",
+      "At his weekly briefing, Foreign Ministry spokesman Esmaeil Baghaei dismissed the latest American sanctions as a sign that Washington is “desperate,” AFP reported. The measures he referred to were imposed by the U.S. Treasury last month against more than two dozen exchange houses and individuals accused of running a shadow banking network for Tehran.",
+      "## The price of the strait",
+      "Baghaei said Iran’s offer on the Strait of Hormuz still stands. Tehran says it would reopen the waterway within two days if the United States unfreezes Iranian assets, lifts oil sanctions, ends its naval blockade of Iranian ports and halts the war on every front. Washington has not accepted those terms.",
+      "Shipping in the area remained under threat on Monday. The British maritime agency UKMTO reported that an unidentified projectile struck a tanker, causing no damage and no injuries to the crew, according to Reuters. Iran’s navy separately said a tanker caught fire after hitting a mine in the eastern part of the strait; that claim could not be independently confirmed.",
+      "Iran also said a change of government in Israel would make no difference to it, according to the Times of Israel. In Israel, caretaker Defence Minister Israel Katz accused opposition leader Gadi Eisenkot of rushing to form a government to block a new operation against Iran. Eisenkot’s Yashar party called the claim a lie and said he had told Netanyahu and President Trump he would back joint action.",
+      "The war began with American and Israeli strikes on February 28. Since then the United States has blockaded Iran’s ports, Iran has closed Hormuz, and the Iranian rial has fallen to a record low of about 3 million to the dollar, AFP reported."
+     ],
+     "w": "If the supreme leader keeps nuclear talks off the table while Washington insists on them, the two sides have no agreed agenda, and the strait that carries much of the world’s oil stays shut.",
+     "x": "Watch for any U.S. response to Eslami’s remarks and for further attacks on tankers; Israel’s Knesset must vote on Eisenkot’s government by December 14.",
+     "src": [
+      {
+       "n": "Reuters via The Jerusalem Post",
+       "u": "https://www.jpost.com/middle-east/iran-news/article-917420"
+      },
+      {
+       "n": "AFP via Arab News",
+       "u": "https://www.arabnews.com/middle-east/iran-nuclear-chief-says-supreme-leader-does-not-allow-nuclear-talks-3015560"
+      },
+      {
+       "n": "AFP via Arab News",
+       "u": "https://www.arabnews.com/middle-east/iran-says-us-sanctions-wont-raise-diplomatic-leverage-3015539"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/iran-says-change-in-israeli-government-makes-no-difference-to-it/"
+      }
+     ],
+     "art": {
+      "id": "vandevelde-fleet",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg/1280px-A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg",
+      "title": "A Large Dutch Ship with a Fleet at Sea",
+      "artist": "Willem van de Velde the Elder",
+      "year": "c. 1672",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.jpost.com/middle-east/iran-news/article-917420",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "Europe drops its ceasefire-first demand as Britain pledges missiles",
+     "d": "European governments now say they will discuss Ukraine’s future security before the guns fall silent, hoping to coax Russia back to talks the Kremlin says won’t resume this year.",
+     "b": [
+      "European governments have abandoned one of their firmest positions on the war in Ukraine. An EU spokesperson, Paula Pinho, said on Monday that Europe is now ready to discuss the continent’s wider security arrangements before a ceasefire is agreed, according to Euronews. Until now, European capitals had insisted that a truce must come first.",
+      "The group behind the shift includes France, Germany, Britain, Italy, Poland and the EU’s own institutions. The aim is to give Moscow a reason to join four-way talks with Ukraine, the United States and Europe, and a roadmap for easing sanctions could be part of the offer, Euronews reported. No date has been set, and the United States did not sign the joint statement. Pinho said the next move “needs to come from Russia.”",
+      "The Kremlin’s answer was cool. It said it was too early to call the peace process stalled but that no new round of talks is planned before New Year.",
+      "## Britain’s pledge",
+      "In London, Prime Minister Andy Burnham announced what he called a significant new package of Storm Shadow cruise missiles for Ukraine, with deliveries starting in January. He gave no number. Speaking on Monday at the fifth parliamentary summit of the Crimea Platform, he pointed to more than £10 billion in additional support and £3 billion a year in military aid, according to the British government’s text of the speech and the Kyiv Independent. He said he would soon host President Volodymyr Zelensky at Downing Street.",
+      "Zelensky arrived in Britain unannounced on Sunday and met Defence Secretary Wes Streeting to discuss air defence, drones and joint missile production, the Kyiv Independent and Radio Free Europe reported. As Pax noted on Sunday evening, he also told the Telegraph he wants Britain’s nuclear umbrella extended to Ukraine after the war. Burnham’s speech did not address that request, and no British response has been published.",
+      "On the battlefield, Ukraine’s commander, Mykhailo Drapatiy, says the front has stabilized. Russian forces gained less than 20 square kilometres last month, according to figures from the Institute for the Study of War cited by Radio Free Europe."
+     ],
+     "w": "By offering to talk about security before a truce, Europe is trying to break a deadlock that has frozen diplomacy, while Britain’s missiles signal it will keep arming Kyiv in the meantime.",
+     "x": "The Kremlin says no talks before New Year; Storm Shadow deliveries begin in January, and Zelensky’s Downing Street visit has not yet been dated.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks"
+      },
+      {
+       "n": "GOV.UK",
+       "u": "https://www.gov.uk/government/speeches/pm-speech-at-the-international-crimea-platform-7-december-2026"
+      },
+      {
+       "n": "The Kyiv Independent",
+       "u": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/"
+      },
+      {
+       "n": "Radio Free Europe/Radio Liberty",
+       "u": "https://www.rferl.org/amp/zelenskyy-crimea-summit-burnham-britain-trump-putin-boss/33914407.html"
+      }
+     ],
+     "art": {
+      "id": "velazquez-breda",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1280px-Velazquez-The_Surrender_of_Breda.jpg",
+      "title": "The Surrender of Breda",
+      "artist": "Diego Velázquez",
+      "year": "c. 1635",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks",
+     "m": 2
+    },
+    {
+     "k": "World · Cyprus",
+     "h": "Pro-reunification party wins the Turkish Cypriot election",
+     "d": "The centre-left CTP’s victory ends nationalist rule in northern Cyprus and puts both of its top offices in the hands of politicians who favour a reunited island.",
+     "b": [
+      "Voters in the Turkish Cypriot north of Cyprus handed the pro-reunification Republican Turkish Party, known as the CTP, a clear victory in Sunday’s parliamentary election. The party won 25 of the 50 seats, one short of a majority, according to AFP and Hürriyet Daily News. The nationalist National Unity Party, or UBP, which had governed and backed Ankara’s call for two separate states on the island, fell to 18 seats.",
+      "The CTP took a little over 40 percent of the vote to about 31.6 percent for the UBP, with small variations between counts reported by AFP and Turkish media. The TDP and the YDP won three seats each and the DP one. Turnout was about 71 percent of the 227,642 registered voters, Hürriyet reported. For the first time, parliamentary and local elections were held on the same day, and the CTP also led the local races.",
+      "Outgoing prime minister Ünal Üstel of the UBP conceded defeat. “We respect the decision made by our people,” he said, according to Hürriyet. CTP leader Sıla Usar İncirli is expected to begin forming a government; a coalition with the three-seat TDP would give her a majority.",
+      "Turkey, the only country that recognizes the north as a state, offered its congratulations. Vice President Cevdet Yılmaz called İncirli, and the Turkish foreign ministry promised close coordination with the new government while restating Turkey’s role as a guarantor power, AFP reported.",
+      "## A new opening",
+      "Cyprus has been divided since Turkey’s 1974 invasion. The north declared independence in 1983. United Nations-led reunification talks collapsed in 2017 and have not resumed.",
+      "The result matters because the north’s president, Tufan Erhürman, elected in October 2025, also supports a federal solution. For the first time in years, the presidency and the largest party in parliament are aligned behind talks, according to AFP and Turkish Minute."
+     ],
+     "w": "A government in the north that favours reunification removes one obstacle to reviving talks on one of Europe’s longest-running frozen conflicts, which also shapes relations between Turkey, Greece and the EU.",
+     "x": "Coalition talks begin this week; on December 10, UN Secretary-General António Guterres meets Erhürman and Cypriot President Nikos Christodoulides in New York.",
+     "src": [
+      {
+       "n": "AFP via Arab News",
+       "u": "https://www.arabnews.pk/world/north-cyprus-pro-unification-party-wins-most-seats-in-election-3009201"
+      },
+      {
+       "n": "Hürriyet Daily News",
+       "u": "https://www.hurriyetdailynews.com/ctp-wins-turkish-cypriot-parliamentary-election-230239"
+      },
+      {
+       "n": "Turkish Minute",
+       "u": "https://turkishminute.com/2026/12/07/pro-reunification-party-wins-most-seats-in-turkish-cypriot-election/"
+      }
+     ],
+     "art": {
+      "id": "piranesi-rimini",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Plate_16-_The_Bridge_at_Rimini_built_by_the_Emperors_Augustus_and_Tiberius_%28Ponte_di_Rimino_fabbricato_da_Augusto_e_da_Tiberio_Imperatori%29%2C_from_Antichit%C3%A0_Romane_fuori_di_Roma_MET_DP827954.jpg/1280px-thumbnail.jpg",
+      "title": "The Bridge at Rimini",
+      "artist": "Giovanni Battista Piranesi",
+      "year": "c. 1748",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.arabnews.pk/world/north-cyprus-pro-unification-party-wins-most-seats-in-election-3009201",
+     "m": 1
+    },
+    {
+     "k": "Markets · Technology",
+     "h": "Tech stocks slide as Nvidia and Tesla fall ahead of the Fed",
+     "d": "A sharp drop in two of the market’s biggest names pulled Wall Street lower at the start of a week expected to bring an interest-rate increase.",
+     "b": [
+      "Technology shares led U.S. stocks lower on Monday morning. By about 11:20 a.m. Eastern, the S&P 500 was down 1 percent, the Nasdaq composite had lost 1.5 percent and the Dow Jones Industrial Average was off about 245 points, or 0.5 percent, according to the Associated Press. The Dow had briefly traded higher after the open.",
+      "Tesla fell roughly 11 to 12 percent after its talks to merge with SpaceX, the rocket company also led by Elon Musk, ended without a deal. Reuters and the AP reported that the two sides could not agree on terms including valuation.",
+      "Nvidia, the chipmaker at the centre of the artificial-intelligence boom, dropped about 7 percent, adding to a fall of nearly 8 percent on Friday. The company has delayed its quarterly report to regulators and disclosed material weaknesses in its internal financial controls, Reuters reported. The Philadelphia semiconductor index fell 5 percent, and memory maker Micron lost about 9 percent.",
+      "Not everything fell. Communication-services stocks rose nearly 2 percent, helped by gains at Meta and Alphabet, according to Reuters. Shares of Modexus jumped about 37 percent after Bloomberg reported that Samsung was in talks to buy the company for about $15 billion.",
+      "## Waiting on the Fed",
+      "Investors are bracing for the Federal Reserve’s decision on Wednesday. Markets have fully priced in a quarter-point rate increase, according to Dow Jones and Reuters, as the central bank tries to contain inflation driven partly by the war with Iran. Bets on a larger half-point move faded after Friday’s report showed employers cut 6,000 jobs in November, far weaker than forecast. The unemployment rate fell to 4 percent, but only because the labour force shrank, and job figures for September and October were revised down by a combined 78,000, according to Saxo.",
+      "The 10-year Treasury yield held near 5 percent, and the two-year yield was about 4.8 percent. Oil was little changed by late morning after Brent crude rose as much as 1.3 percent overnight, to nearly $93 a barrel, on fresh tanker attacks in the Gulf, according to ICIS and the AP."
+     ],
+     "w": "With Treasury yields near 5 percent and the Fed still raising rates, investors have less patience for setbacks at the companies that powered the market’s gains.",
+     "x": "The Fed announces its decision on Wednesday, December 9, and November consumer prices follow on Thursday; Nvidia’s chief executive is due at a House Intelligence Committee hearing on December 10.",
+     "src": [
+      {
+       "n": "AP via The Korea Times",
+       "u": "https://www.koreatimes.co.kr/world/20261208/market-turmoil-hits-tech-again-as-nasdaq-slides-13-and-tesla-tumbles-12"
+      },
+      {
+       "n": "Reuters via Lufkin Daily News",
+       "u": "https://lufkindailynews.com/news_reuters/business/nasdaq-s-p-500-slip-as-ai-growth-worries-mount-tesla-tumbles/article_a65baafd-cd33-5be9-90d6-90bf33657540.html"
+      },
+      {
+       "n": "Dow Jones via MarketScreener",
+       "u": "https://www.marketscreener.com/news/u-s-treasury-yields-edge-up-fed-s-wednesday-policy-decision-awaited-ce7851d3d98cff21"
+      },
+      {
+       "n": "Saxo",
+       "u": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+      }
+     ],
+     "art": {
+      "id": "durer-nemesis",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg/1280px-Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg",
+      "title": "Nemesis (The Great Fortune)",
+      "artist": "Albrecht Dürer",
+      "year": "c. 1502",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.koreatimes.co.kr/world/20261208/market-turmoil-hits-tech-again-as-nasdaq-slides-13-and-tesla-tumbles-12",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin steadies near $47,000 as big holders back a quantum-safe plan",
+     "d": "After its worst week in years, bitcoin found its footing as major institutions pledged to fund new protections against code-breaking threats.",
+     "b": [
+      "Bitcoin traded around $47,300 late on Monday morning, up about 1.5 percent over 24 hours but still roughly 20 percent lower than a week earlier, according to CoinDesk. Reuters had it near $46,600 earlier in the session. Ether was about $1,450 to $1,460, up around 1 percent, according to both outlets. Over the weekend bitcoin fell to roughly $41,000, its lowest level since January 2024.",
+      "The slide began last week, when AI companies reported that unreleased models had found flaws in widely used encryption, and the U.S. National Security Agency urged a faster move to post-quantum cryptography. As Pax reported on Sunday evening, prices recovered somewhat once the AI labs played down any immediate danger.",
+      "Monday’s support came from a new group calling itself the Bitcoin Security Consortium. BlackRock, Fidelity Digital Assets, Coinbase, Strategy, ARK, Anchorage, Block, Blockstream and Galaxy said they would fund, review and test a developer plan to add quantum-resistant signatures to bitcoin, The Block reported. Draft proposals are due at the end of January.",
+      "## Policy and outflows",
+      "Policy remains a source of uncertainty. Reuters reported, citing people familiar with the matter, that the NSA is weighing broad restrictions on cryptography research that uses AI. Investors are also waiting for the Federal Reserve, which is widely expected to raise rates on Wednesday; higher rates tend to weigh on speculative assets.",
+      "Large investors have been pulling money out. U.S. spot bitcoin exchange-traded funds lost $1.8 billion last week, the second-largest weekly outflow on record, according to SoSoValue data cited by The Block. Ether funds lost $364.6 million, their tenth straight week of withdrawals. Standard Chartered halved its end-2027 bitcoin forecast to $100,000, Reuters reported.",
+      "Some analysts say the threat is manageable but real. “Your bank deposits, if hacked, will still be there tomorrow,” Brent Donnelly of Spectra Markets told Reuters, contrasting them with crypto holdings."
+     ],
+     "w": "Bitcoin’s value rests on its cryptography, so a credible plan to upgrade it matters as much to investors as any price move.",
+     "x": "The Fed decides on rates on Wednesday, December 9; the consortium’s draft proposals are due at the end of January.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
+      },
+      {
+       "n": "Reuters via Investing.com",
+       "u": "https://www.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-5069843"
+      },
+      {
+       "n": "Reuters via Kitco",
+       "u": "https://www.kitco.com/news/off-the-wire/2026-12-07/dollar-gives-back-some-gains-traders-look-fed"
+      },
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113"
+      },
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+      }
+     ],
+     "art": {
+      "id": "blake-newton",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Newton-WilliamBlake.jpg/1280px-Newton-WilliamBlake.jpg",
+      "title": "Newton",
+      "artist": "William Blake",
+      "year": "c. 1795–1805",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+     "m": 1
+    }
+   ],
+   "id": "20261207-pm",
+   "label": "Monday, December 7, 2026",
+   "published": "2026-12-07T17:40:43+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-07",
