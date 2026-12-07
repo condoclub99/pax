@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:41:38+00:00",
+ "updated": "2026-12-07T12:25:59+00:00",
  "editions": [
   {
    "edition": "Morning",
@@ -360,6 +360,248 @@
    "id": "20261207-am",
    "label": "Monday, December 7, 2026",
    "published": "2026-12-07T11:41:38+00:00"
+  },
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-06",
+   "plate": {
+    "id": "bruegel-hunters",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+    "title": "Hunters in the Snow",
+    "artist": "Pieter Bruegel the Elder",
+    "year": "1565",
+    "pos": "50% 45%"
+   },
+   "stories": [
+    {
+     "k": "War · Gaza",
+     "h": "Israel kills Hamas's military chief as storms flood Gaza's tent camps",
+     "d": "A targeted strike in Gaza City and a week of winter rain show how little the year-old ceasefire has changed life in the enclave.",
+     "b": [
+      "Israel said on Sunday, December 6, that it had killed Nafez Sabih, the head of Hamas's military wing, in a strike on Gaza City. In a joint statement, Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz called him the fifth commander of the armed wing that Israel has killed since October 2023.",
+      "According to Al Jazeera, the strike hit an apartment in a residential tower in the al-Sahaba neighbourhood. Palestinian Civil Defence said at least six people were killed, among them a child. A relative confirmed Sabih's death to the broadcaster, while Hamas made no immediate comment. The Times of Israel also reported the killing, citing the Israeli military.",
+      "Sabih's two predecessors were killed within weeks of each other in May: Izz al-Din al-Haddad in mid-May and Mohammed Odeh on May 26. \"No Hamas leader will be immune,\" the Israeli leaders said on Sunday. Katz separately said Israeli forces now hold nearly 70 percent of Gaza as a security zone.",
+      "The ceasefire that began in October 2025 has never fully held. Palestinian authorities say near-daily Israeli attacks have killed at least 1,744 people since it took effect.",
+      "## A fourth winter in tents",
+      "The strike came after days of heavy rain. A storm that began on Wednesday, December 2, flooded or damaged more than 20,000 tents, according to Gaza's government media office, figures carried by Reuters, Al Jazeera and the Times of Israel. Water poured into hospital departments, schools suspended classes, and Al Jazeera reported that a five-year-old boy drowned in a farm pond north of Khan Younis. Civil Defence officials warned that more than 2,000 war-damaged buildings, many still occupied, could collapse.",
+      "The United Nations says roughly 65 percent of Gazans now live in tents or makeshift shelters. Who is to blame for the shortfall is disputed. The UN's humanitarian coordinator, Ramiz Alakbarov, told Reuters that about 150,000 tents were waiting outside Gaza for Israeli approval and that fewer than 10,000 got in during November. COGAT, the Israeli agency that handles aid, says it has let in more than 103,000 tents.",
+      "Rebuilding remains frozen. Israel says reconstruction can begin only once Hamas is fully disarmed, and the two sides have not agreed on disarmament or an Israeli withdrawal."
+     ],
+     "w": "The killing of another top commander and the flooding of tent camps show a ceasefire that has stopped neither the strikes nor the suffering.",
+     "x": "Watch for whether Hamas names a successor or retaliates. Israel approved a UNICEF plan for drainage pumps on December 1, but aid groups say repairs will take weeks once the equipment arrives.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+      },
+      {
+       "n": "Reuters (via BusinessDay)",
+       "u": "https://www.businessday.co.za/world/middle-east/2026-12-02-hospitals-in-gaza-swamped-as-rain-overwhelms-enclave/"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen"
+      }
+     ],
+     "art": {
+      "id": "robert-aqueduct",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Aqueduct_in_Ruins_MET_DP230529.jpg/1280px-Aqueduct_in_Ruins_MET_DP230529.jpg",
+      "title": "Aqueduct in Ruins",
+      "artist": "Hubert Robert",
+      "year": "18th century",
+      "pos": "50% 40%"
+     },
+     "u": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+     "m": 2
+    },
+    {
+     "k": "War · Saudi Arabia",
+     "h": "Houthi drone hits Riyadh's Faisaliah Tower, a skyline landmark",
+     "d": "The strike on one of the Saudi capital's best-known buildings shows Yemen's Houthis can now reach the heart of Riyadh almost at will.",
+     "b": [
+      "A drone launched by Yemen's Houthi movement struck the Faisaliah Tower in Riyadh on Sunday, December 6. A Reuters reporter saw the drone fly low over the city before it hit the building's east-facing side, Al Jazeera reported. The tower, crowned by a glass orb, holds offices, a luxury mall and residences, and is one of the capital's most recognisable sights.",
+      "Saudi civil defence described the damage as minor. Turki al-Maliki, spokesman for the Saudi-led coalition fighting the Houthis, said early assessments found no injuries. Reuters said it could not determine how badly the building was hit.",
+      "Houthi military spokesman Yahya Saree said on Telegram that the attack answered Saudi \"aggression\" against Sanaa, the Yemeni capital the group controls. The Houthis had warned they would target a landmark skyscraper and the headquarters of the state oil company, Aramco, if Sanaa was bombed. On Saturday, al-Maliki had told civilians to leave a site in Sanaa ahead of a military response. Houthi-affiliated media later reported strikes on a Yemen Oil Company site in the city.",
+      "The Gulf Cooperation Council's secretary-general, Jasem AlBudaiwi, condemned the drone strike as terrorism and called for international accountability.",
+      "## A capital under fire",
+      "It was the second building in central Riyadh hit in four days. Early on Thursday, December 3, debris from an intercepted Houthi missile tore into the upper floors of the Taawanyah Tower in the Olaya business district, a few blocks from the Faisaliah. Saudi civil defence said four people, two Saudis and two Egyptians, suffered minor to moderate injuries. AFP described it as the first strike of the war to hit the city centre. In late November, attacks damaged towers in Riyadh's financial district, injuring 11 people in one of them.",
+      "Yemen's civil war reignited in July after years of uneasy truce, against the backdrop of the U.S.-Israeli war with Iran. Saudi Arabia backs Yemen's government, which is trying to win back ground the Houthis took in a September offensive along the western coast. The World Health Organization counted 2,260 people killed and more than 10,500 wounded in Yemen's fighting as of mid-November."
+     ],
+     "w": "Repeated hits on Riyadh's skyline undercut Saudi Arabia's image as a safe hub for business and tourism, and raise the risk of a wider Gulf war.",
+     "x": "Watch whether the coalition widens its strikes on Sanaa, and whether the Houthis follow through on threats against Aramco's headquarters.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+      },
+      {
+       "n": "Al-Monitor (AFP)",
+       "u": "https://www.al-monitor.com/originals/2026/12/attack-hits-heart-saudi-capital-first-time-houthi-war"
+      }
+     ],
+     "art": {
+      "id": "piranesi-tower",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/The_Round_Tower%2C_from_%27Carceri_d%27invenzione%27_%28Imaginary_Prisons%29_MET_37.45.3.27.R.jpg",
+      "title": "The Round Tower, from the Imaginary Prisons",
+      "artist": "Giovanni Battista Piranesi",
+      "year": "c. 1749",
+      "pos": "50% 40%"
+     },
+     "u": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+     "m": 2
+    },
+    {
+     "k": "World · Lebanon",
+     "h": "Hezbollah vows to keep protesting as Lebanon pursues explosives case",
+     "d": "The government's decision to send a Hezbollah weapons case to the country's top security court has set off days of street protests and clashes in Beirut.",
+     "b": [
+      "Hezbollah's leader, Naim Qassem, said on Saturday, December 5, that his supporters would keep up their protests indefinitely, using what he called peaceful, political and popular means. In a televised speech reported by the Times of Israel, citing news agencies, he said Hezbollah did not want a clash with the army but held the government responsible for whatever followed.",
+      "The protests began early in the week, after the cabinet referred a case involving Hezbollah explosives to the Judicial Council on Tuesday, December 1. The council is Lebanon's highest court for crimes against state security, and its rulings cannot be appealed. The Associated Press said the move could lead to the first public trial of Hezbollah members.",
+      "The case dates to October 5, when authorities seized explosives from a vehicle at Dahr al-Baidar, on the mountain road linking the Bekaa Valley to Beirut. Reports put the load at between hundreds of kilograms and about 780 kilograms. Hezbollah has said the explosives were its own and meant for use against Israeli forces occupying parts of southern Lebanon. Thirteen people have been charged or detained.",
+      "## Days of anger",
+      "Since the referral, Hezbollah supporters have blocked roads across Beirut, including the airport road. A soldier was killed on December 1 when a car hit him during the unrest, and on Friday, December 4, a grenade and gunfire wounded soldiers near the airport road, according to Al Jazeera and The National. Prime Minister Nawaf Salam said on Saturday that 80 soldiers and security personnel had been hurt since Tuesday and that the rioting had to stop. A senior Hezbollah official, Wafiq Safa, warned that the group's \"strategic patience has ended.\"",
+      "The dispute goes to the heart of Lebanon's postwar politics. The government banned Hezbollah's military activities in March, and a U.S.-brokered framework with Israel signed in July calls for the group to disarm. Israel says it will not withdraw from the land it holds in the south until that happens. Hezbollah says it will not give up its weapons while Israel stays."
+     ],
+     "w": "The case is the Lebanese state's most direct challenge yet to Hezbollah's armed status, and how it ends will shape whether the country can disarm the group without violence.",
+     "x": "A Judicial Council investigator is expected to be named soon, opening the way to a trial. Hezbollah says its supporters will stay on the streets until the case is dropped.",
+     "src": [
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/hezbollah-chief-vows-protests-to-continue-accuses-beirut-of-cowing-to-israel-and-us/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/04/hezbollah-calls-for-day-of-anger-as-protests-over-explosives-case-enter-fourth-day/"
+      },
+      {
+       "n": "AP (via AJC)",
+       "u": "https://www.ajc.com/news/2026/12/hezbollah-supporters-block-beirut-roads-as-tension-rises-over-weapons-case/"
+      }
+     ],
+     "art": {
+      "id": "boccioni-riot",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Study_for_%22The_Riot%22_MET_DP-1563-001.jpg/1280px-Study_for_%22The_Riot%22_MET_DP-1563-001.jpg",
+      "title": "Study for The Riot",
+      "artist": "Umberto Boccioni",
+      "year": "1910",
+      "pos": "50% 40%"
+     },
+     "u": "https://www.timesofisrael.com/hezbollah-chief-vows-protests-to-continue-accuses-beirut-of-cowing-to-israel-and-us/",
+     "m": 1
+    },
+    {
+     "k": "Health · Ebola",
+     "h": "Trial begins for the first vaccine built for Congo's Ebola strain",
+     "d": "Six months after the outbreak began, a vaccine designed for the rare Bundibugyo virus is being tested where the epidemic is worst.",
+     "b": [
+      "Health workers in Bunia, in the Democratic Republic of Congo, gave the first doses of a new Ebola vaccine to volunteers on Monday, November 30. It is the first vaccine designed specifically against the Bundibugyo strain of the virus to be tested in Congo, according to the University of Oxford and the Associated Press. Bunia, the capital of Ituri province, sits at the centre of the outbreak.",
+      "The vaccine, known as ChAdOx1 BDBV, was developed by researchers at Oxford with the Serum Institute of India. It uses the same chimpanzee adenovirus platform as the Oxford-AstraZeneca COVID-19 vaccine. The vaccine-research coalition CEPI funded its development, Al Jazeera reported.",
+      "Speed has been the story. First tests in people began in Oxford in July, followed by a study in Uganda in October. Oxford said the Serum Institute manufactured and stockpiled about 620,000 doses in two weeks.",
+      "## Testing it in the field",
+      "The vaccine is part of a larger trial called Tumaini, Swahili for \"hope\". It uses ring vaccination, offering shots to the contacts of confirmed patients and to others at high risk. Steve Ahuka, a field manager in Congo's response, said 200 volunteers would be vaccinated for now. WHO's representative in Congo, Catherine Smallwood, said results could come quickly: \"If it is highly effective, we can obtain results fairly quickly.\"",
+      "The need is great. Since the outbreak was declared in May, more than 12,000 people have been infected and about 6,000 have died, making it the deadliest Ebola outbreak in Congo's history, according to AP. No vaccine or treatment is licensed for Bundibugyo; the existing Ebola vaccine, Ervebo, targets a different strain.",
+      "Fighting remains the main obstacle. On Sunday, December 6, WHO Director-General Tedros Adhanom Ghebreyesus warned that conflict was derailing the response in Ituri, Haut-Uele and North Kivu, Al Jazeera reported, after two drivers moving Ebola supplies were killed in an attack."
+     ],
+     "w": "A working vaccine would give health workers their first tool to stop Bundibugyo spreading, not just to treat and isolate the sick.",
+     "x": "WHO hopes for first effectiveness results in January 2027. A second candidate, Moderna's mRNA-1469, is expected to join the trial in Congo.",
+     "src": [
+      {
+       "n": "University of Oxford",
+       "u": "https://www.ox.ac.uk/news/2026-11-30-oxford-developed-vaccine-becomes-first-vaccine-specifically-designed-against"
+      },
+      {
+       "n": "AP (via AJC)",
+       "u": "https://www.ajc.com/news/2026/12/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
+      }
+     ],
+     "art": {
+      "id": "hooke-micrographia",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HookeFlea01.jpg/1280px-HookeFlea01.jpg",
+      "title": "Micrographia",
+      "artist": "Robert Hooke",
+      "year": "1665",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ox.ac.uk/news/2026-11-30-oxford-developed-vaccine-becomes-first-vaccine-specifically-designed-against",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin falls below $50,000 as quantum-computing fears hit crypto",
+     "d": "A government warning about future code-breaking machines, heavy fund outflows and a tech-stock slide pushed bitcoin to its lowest level in over two years.",
+     "b": [
+      "Bitcoin fell below $50,000 on Friday, December 4, touching a low of $48,900, according to The Block. That left it down more than 7 percent over 24 hours and nearly 18 percent over the week. Bloomberg said it was bitcoin's lowest level in more than two years, and that the total value of all cryptocurrencies dropped below $2 trillion for the first time since 2024. Earlier on Friday, Fortune's price tracker had bitcoin at about $51,156, down 3.25 percent on the day and roughly a third lower than a month before.",
+      "Ether, the second-largest cryptocurrency, slipped below $1,550 on Friday, down about 2 percent on the day, The Block reported. Bloomberg said it had fallen as much as 11 percent on Thursday.",
+      "The slide was sharp because the week began with a rally. On Tuesday, December 1, bitcoin climbed above $60,000, Bloomberg reported, before a sell-off on Thursday that knocked as much as 14 percent off its price.",
+      "## Why it fell",
+      "The trigger was a worry about the future. On Wednesday, December 2, the U.S. National Security Agency urged national security systems to move faster to post-quantum cryptography, encryption designed to withstand quantum computers, according to both Bloomberg and The Block. Bitcoin's security rests on digital signatures that a powerful enough quantum computer could, in theory, break. The Block reported that nine Bitcoin developers called quantum-safe signatures their top priority, with proposals due by the end of January, and that Standard Chartered cut its long-term bitcoin price forecasts, citing AI and quantum risks.",
+      "Investors pulled money out as prices fell. U.S. spot bitcoin funds lost $716 million on Thursday, The Block reported, and more than $1 billion in leveraged bets were wiped out in a day. The analytics firm Glassnode called Thursday bitcoin's \"largest capitulation day ever\", meaning a wave of selling at a loss.",
+      "Wider markets offered no support. AI-linked stocks led a 2.4 percent drop in the Nasdaq on Friday, according to the AP, after a report showed U.S. employers cut 6,000 jobs in November."
+     ],
+     "w": "The rout shows that crypto's long-term weak point, the encryption that secures it, can move prices as sharply as interest rates or regulation.",
+     "x": "The Federal Reserve announces its rate decision on Wednesday, December 9, with a hike widely expected. Bitcoin developers' quantum-resistance proposals are due by the end of January.",
+     "src": [
+      {
+       "n": "The Block",
+       "u": "https://theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
+      },
+      {
+       "n": "Bloomberg",
+       "u": "https://news.bgov.com/crypto/bitcoin-rout-deepens-as-ai-quantum-fears-shake-crypto"
+      },
+      {
+       "n": "Bloomberg",
+       "u": "https://news.bgov.com/crypto/bitcoin-hits-two-year-low-on-ai-cryptography-security-fears"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-04-2026/"
+      },
+      {
+       "n": "AP (via AJC)",
+       "u": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+      }
+     ],
+     "art": {
+      "id": "hogarth-southsea",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/William_Hogarth%2C_The_South_Sea_Scheme%2C_1721%2C_NGA_30435.jpg/1280px-William_Hogarth%2C_The_South_Sea_Scheme%2C_1721%2C_NGA_30435.jpg",
+      "title": "The South Sea Scheme",
+      "artist": "William Hogarth",
+      "year": "1721",
+      "pos": "50% 40%"
+     },
+     "u": "https://theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+     "m": 2
+    }
+   ],
+   "id": "20261206-pm",
+   "label": "Sunday, December 6, 2026",
+   "published": "2026-12-07T12:25:59+00:00"
   },
   {
    "edition": "Morning",
