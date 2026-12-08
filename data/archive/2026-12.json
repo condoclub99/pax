@@ -1,6 +1,394 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-08",
+   "plate": {
+    "id": "brueghel-birdtrap",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg",
+    "title": "Winter Landscape with a Bird Trap",
+    "artist": "Pieter Brueghel the Younger",
+    "year": "1630s",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Strait of Hormuz",
+     "h": "Qatar accuses Iran of hitting one of its gas tankers near Hormuz",
+     "d": "An attack on a Qatari liquefied natural gas carrier draws one of the war's main mediators closer to the fighting and adds to the danger in a vital shipping lane.",
+     "b": [
+      "Qatar on Tuesday condemned what it described as an Iranian attack on the Umm Salal, a liquefied natural gas tanker owned by Qatar Gas Transport Company, the shipping firm known as Nakilat. The company said on Monday evening that the vessel had been struck by an unidentified object while sailing through the Gulf, Reuters reported. Nakilat said no crew members were hurt, though the ship was damaged, according to Al Jazeera.",
+      "Qatar's Foreign Ministry called the attack a serious escalation and a flagrant violation of international law and the United Nations Charter, according to Reuters. It called on Iran to stop hostile acts against its neighbours immediately and said Qatar reserved the right to take all necessary measures in response. Al Jazeera reported that the ministry also accused Iran of threatening maritime security, the freedom of international trade and the stability of global energy supplies. Agence France-Presse noted that Doha did not say exactly when or where the tanker was hit. Iran had not publicly answered the accusation in the reports Pax reviewed.",
+      "## A crowded and dangerous waterway",
+      "The incident followed a series of explosions at sea. Iran's army and its Revolutionary Guards said on Monday that four oil tankers had struck mines and caught fire in the Strait of Hormuz, AFP and Al Jazeera reported. On Tuesday, Iran's navy said another tanker had caught fire after hitting a mine in a restricted area east of the strait. The navy said the waterway would not reopen until Iran's demands were met, including the lifting of the American naval blockade of Iranian ports and relief from sanctions.",
+      "The International Maritime Organization has recorded at least 150 incidents involving commercial ships in the region since March, according to Al Jazeera. In normal times about a fifth of the world's oil passes through the strait, AFP noted, which is why every new attack is felt in energy markets far from the Gulf.",
+      "Fighting also continued elsewhere on the Arabian Peninsula. Al Jazeera's live coverage on Tuesday reported coalition air strikes on ports in Yemen, where the Saudi-backed government is fighting the Houthi movement. On Sunday a Houthi drone hit the Faisaliah Tower in Riyadh; Saudi civil defence said the damage was limited and no one was injured.",
+      "## A mediator under pressure",
+      "The attack is awkward for diplomacy because Qatar has been one of the few channels between Washington and Tehran. Days earlier, Qatar's prime minister and foreign minister, Sheikh Mohammed bin Abdulrahman Al Thani, met Iran's foreign minister, Abbas Araghchi, on the sidelines of the Doha Forum to discuss how to keep the conflict from widening, Al Jazeera reported. Qatar has been working with Pakistan and other partners toward a negotiated end to the war.",
+      "In Washington, President Donald Trump sounded unmoved. He said Iran has “no oil” and that the United States no longer needs to deal with Tehran, according to Al Jazeera. Iran, for its part, said it wants an agreement that brings real peace, while warning that it is prepared to fight back hard if attacked."
+     ],
+     "w": "Qatar's gas cargoes help supply energy markets far beyond the Gulf, and Qatar is one of the few go-betweens with Tehran; an attack on its shipping raises the cost of the war and strains the diplomacy that might end it.",
+     "x": "Watch whether Qatar takes any step beyond its statement, whether Iran responds to the accusation, and whether more tankers are hit in and around the strait this week.",
+     "src": [
+      {
+       "n": "Reuters (via Arab News)",
+       "u": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-lng-tanker-as-dangerous-escalation-3015623"
+      },
+      {
+       "n": "Al Jazeera (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/qatar-strongly-condemns-iran-attacks-121623156.html"
+      },
+      {
+       "n": "AFP (via Daily Sabah)",
+       "u": "https://www.dailysabah.com/world/mid-east/qatar-slams-iran-attack-on-lng-tanker-as-dangerous-escalation"
+      },
+      {
+       "n": "Al Jazeera live, December 8",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      },
+      {
+       "n": "Al Jazeera live, December 6",
+       "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+      }
+     ],
+     "art": {
+      "id": "dore-albatross",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg/1280px-Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
+      "title": "The Albatross, from The Rime of the Ancient Mariner",
+      "artist": "Gustave Doré",
+      "year": "1876",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-lng-tanker-as-dangerous-escalation-3015623",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russia hits 11 Ukrainian regions as Zelensky seeks U.S. pressure",
+     "d": "Overnight drone attacks struck power and water sites while Kyiv weighed a White House threat to end all support if Congress lets the government shut down.",
+     "b": [
+      "Russia attacked energy and civilian sites in 11 Ukrainian regions overnight into Tuesday, Ukraine's government said, hours after President Volodymyr Zelensky urged the United States to lean harder on Moscow.",
+      "Ukraine's air force said Russia launched 129 drones from 6 p.m. on Monday, including Shahed-type attack drones, Gerbera drones and decoys, the Ukrainian news site LB.ua reported. By 8 a.m., 96 had been shot down or disabled, while drones had hit 15 locations and debris had fallen at eight more. The attack was still under way at that hour.",
+      "Prime Minister Serhii Koretskyi said Russia struck power generation facilities in the Kherson and Zaporizhzhia regions, electrical substations in the Chernihiv, Sumy, Kharkiv and Dnipropetrovsk regions, and a water supply facility in the Kharkiv region, according to LB.ua and UA.NEWS. A drone hit a five-storey apartment building in Poltava, injuring eight people, among them a child. One person was killed in Kherson and three energy workers were injured in the Dnipropetrovsk region. Some customers lost electricity in seven regions, and a clinic in Zaporizhzhia and a college building in Mykolaiv were damaged.",
+      "## Kyiv looks to Washington and Europe",
+      "Speaking at the Crimea Platform summit in London on Monday, Zelensky said the United States could stop the war if it put pressure on “the aggressor,” and argued that Russia was weaker on the battlefield than it had been in years, Agence France-Presse reported. He confirmed that he had not been invited to next week's Group of 20 summit in the United States, which a Russian delegation is due to attend.",
+      "His appeal came as President Donald Trump warned on social media that if Democrats force a government shutdown this week, American troops would be moved out of Europe, including Ukraine and NATO countries, and there would be no further foreign aid, including to Ukraine. A senior Pentagon official told USA Today that the administration was completely serious, and that a cutoff would cover intelligence sharing, munitions and logistical support. Trump has already stopped authorising new military aid, AFP noted; the United States now sells weapons that European governments buy and pass on to Kyiv.",
+      "European governments are trying to fill the gap. Norway has set aside more than 8.5 billion dollars for Ukraine next year, and the Netherlands will add 380 million dollars to PURL, the programme through which allies buy American weapons for Ukraine, AFP reported. Britain pledged more Storm Shadow cruise missiles on Monday.",
+      "Zelensky has also pressed for faster deliveries of air defences. In an address last week he said the Pentagon had not yet approved anti-ballistic interceptors for Ukraine, according to USA Today. Asked by a British newspaper whether Trump was his friend, he said he was not sure."
+     ],
+     "w": "Russia is again targeting Ukraine's power grid as winter sets in, just as Kyiv faces the possible loss of American intelligence and logistical support over a budget fight in Washington.",
+     "x": "Congress must pass funding by the end of Friday, December 11; the G20 summit in the United States follows next week, with Russia attending and Ukraine not invited.",
+     "src": [
+      {
+       "n": "AFP (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/ukraines-zelensky-urges-us-pressure-030112093.html"
+      },
+      {
+       "n": "LB.ua",
+       "u": "https://en.lb.ua/news/2026/12/08/53404_russia_attacks_ukraine_overnight.html"
+      },
+      {
+       "n": "LB.ua",
+       "u": "https://en.lb.ua/news/2026/12/08/53428_russian_attacks_recorded_11.html"
+      },
+      {
+       "n": "UA.NEWS",
+       "u": "https://ua.news/en/war-vs-rf/rosiia-atakuvala-tsivilnu-infrastrukturu-v-11-oblastiakh-ukrayini"
+      },
+      {
+       "n": "USA Today (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/trump-threatens-troop-withdrawals-ending-193735037.html"
+      }
+     ],
+     "art": {
+      "id": "brueghel-winterriver",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pieter_Brueghel_%28II%29_-_Winter_landscape_with_a_river.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_landscape_with_a_river.jpg",
+      "title": "Winter Landscape with a River",
+      "artist": "Pieter Brueghel the Younger",
+      "year": "c. 1600",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/politics/articles/ukraines-zelensky-urges-us-pressure-030112093.html",
+     "m": 2
+    },
+    {
+     "k": "World · Israel",
+     "h": "Eisenkot readies a Knesset vote on a minority government",
+     "d": "Israel's opposition leader is days from replacing Benjamin Netanyahu, but his coalition would hold well under half the seats and depend on parties outside it.",
+     "b": [
+      "Gadi Eisenkot, the former army chief who leads Israel's opposition, is preparing to put his new government to a confidence vote in the Knesset this week, a step that would end Benjamin Netanyahu's long tenure as prime minister. Bloomberg reported that the vote could come on Wednesday, Thursday or Sunday, and the Jerusalem Post reported on Tuesday that Eisenkot plans to swear in his government on Thursday. The legal deadline is days away; Al Jazeera put it at Sunday, December 13, while the Jerusalem Post said December 14.",
+      "Eisenkot told President Isaac Herzog on Sunday, hours before his mandate ran out, that he had formed what he calls an emergency government. It rests on four parties: his own Yashar, Yair Lapid's Yesh Atid, Avigdor Liberman's Yisrael Beiteinu and Yair Golan's Democrats. Bloomberg counts 47 of the Knesset's 120 seats behind it, which it called the smallest minority government in Israel's history; Al Jazeera put the figure at 46.",
+      "## Depending on others",
+      "Bloomberg described the support of two Arab parties, Ra'am and the Joint List, as critical, even though neither will sit in the cabinet. Both oppose Netanyahu and have said they are willing to work with Eisenkot, according to Bloomberg and Al Jazeera. The ultra-Orthodox United Torah Judaism, with seven seats, is still debating whether to join. The main obstacle is Eisenkot's support for ending military-service exemptions for religious students.",
+      "According to Bloomberg, Lapid is expected to become foreign minister, Liberman defence minister and Golan national security minister in place of Itamar Ben-Gvir, while Liran Avisar Ben-Horin could become Israel's first female finance minister. The Jerusalem Post reported that Eisenkot intends to replace the heads of the Mossad and the Shin Bet. One Yashar lawmaker, Chili Tropper, was reported to be weighing resignation from the Knesset rather than supporting a government that relies on Arab or ultra-Orthodox parties.",
+      "## Netanyahu fights on",
+      "Netanyahu, 77, remains caretaker prime minister until a new government wins approval. His Likud party said Eisenkot never wanted unity and accused him of leaning on what it called terror-supporting partners. Thousands of Netanyahu's supporters rallied outside the Knesset after he called an emergency protest, Al Jazeera reported. Finance Minister Bezalel Smotrich said Eisenkot was choosing a government that “relies on Israel's enemies.”",
+      "A new government would change course on several fronts. Eisenkot has pledged to curb settler violence in the occupied West Bank and to keep President Donald Trump's Gaza peace plan moving, and he rejects Netanyahu's view that renewed war with Iran is imminent and necessary, Bloomberg reported. Trump, who endorsed Netanyahu before the October 27 election, spoke with Eisenkot last week and described the call as very respectful.",
+      "If the Knesset rejects the government, the Jerusalem Post noted, Herzog could give Netanyahu another chance to form one, and failing that Israel would head to yet another election."
+     ],
+     "w": "A change of government would close the Netanyahu era and could shift Israel's approach to Iran, Gaza and the West Bank in the middle of a regional war.",
+     "x": "The Knesset confidence vote is expected between Wednesday, December 9, and the weekend; watch whether United Torah Judaism joins and whether any of Eisenkot's allies break ranks.",
+     "src": [
+      {
+       "n": "Bloomberg (via News Tribune)",
+       "u": "https://www.newstribune.com/news/2026/dec/08/eisenkot-sets-up-vote-on-fragile-coalition-to/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+      },
+      {
+       "n": "The Jerusalem Post",
+       "u": "https://www.jpost.com/israel-election-2026/2026-12-08/live-updates-917460"
+      }
+     ],
+     "art": {
+      "id": "david-tuileries",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+      "title": "The Emperor Napoleon in His Study",
+      "artist": "Jacques-Louis David",
+      "year": "1812",
+      "pos": "50% 25%"
+     },
+     "good": false,
+     "u": "https://www.newstribune.com/news/2026/dec/08/eisenkot-sets-up-vote-on-fragile-coalition-to/",
+     "m": 2
+    },
+    {
+     "k": "Politics · Shutdown",
+     "h": "Iran war limits stall talks to avert a U.S. shutdown",
+     "d": "Senate Democrats want new offensive operations against Iran barred in return for their votes, and the president is threatening to pull troops from abroad if funding lapses.",
+     "b": [
+      "Congress has until 11:59 p.m. on Friday, December 11, to pass a funding bill or see the federal government shut down, and the talks have snagged on an unusual demand: limits on the war with Iran.",
+      "The Senate's first vote on a funding bill, planned for Monday evening, was postponed by unanimous consent at the request of Senator Jon Husted, an Ohio Republican, until Majority Leader John Thune and Minority Leader Chuck Schumer agree on a new time, Alhurra reported. Thune had said last week that negotiators needed bill text over the weekend to make the deadline. No agreement was announced.",
+      "## What Democrats want",
+      "Democratic senators Tammy Duckworth of Illinois, Tim Kaine of Virginia and Jeff Merkley of Oregon are pressing for language that would bar the Pentagon from military operations against Iran without approval from Congress, including the naval blockade of Iranian ports. Kaine's office said exceptions would cover defending against attacks, intelligence work, support to allies that does not involve combat, and evacuating Americans. The restriction would be paired with part of the money the administration has requested to replenish depleted stocks of munitions. Kaine told the Associated Press, “To use the power of the purse to stop a war is unusual.”",
+      "Duckworth has said she will oppose even a three-month extension of funding unless her amendment is included or at least gets a vote. Republicans need Democratic votes to pass spending bills in the Senate. Some appear open to limits on offensive action; Senator Josh Hawley of Missouri said he does not support offensive operations in Iran, the Kyiv Post reported, citing the AP. Many Republicans, though, are reluctant to give up the blockade, and House Majority Leader Steve Scalise opposes any new restrictions on the president's military authority. Secretary of State Marco Rubio has warned that limits could encourage Iran to attack.",
+      "## Trump's warning",
+      "President Donald Trump raised the stakes on Monday. In a social media post, he said that if Democrats force a shutdown, American troops would be moved out of Asia, Europe, including Ukraine and NATO countries, and Africa, and that there would be no further foreign aid, including to Ukraine. A senior Pentagon official told USA Today that the administration was completely serious and would pull nearly all American troops out of NATO countries. Al Jazeera noted that it is unclear whether the president can withhold aid that Congress has approved. White House representatives are taking part directly in the negotiations, the Kyiv Post reported.",
+      "Shutdowns have become a regular feature of Washington. The government closed for a record 43 days last year, and a partial shutdown of the Department of Homeland Security earlier this year lasted 76 days, according to Alhurra. The pressure on the White House is likely to grow: Democrats take control of the House in January, and Representative Gregory Meeks, expected to lead its Foreign Affairs Committee, said on ABC that the war would be an early priority."
+     ],
+     "w": "The standoff tests whether Congress will use its control of spending to rein in a war it never authorised, with federal operations and American commitments abroad riding on the outcome.",
+     "x": "Watch for a rescheduled Senate vote this week; current funding runs out at 11:59 p.m. on Friday, December 11.",
+     "src": [
+      {
+       "n": "Alhurra",
+       "u": "https://alhurra.com/en/59958"
+      },
+      {
+       "n": "Kyiv Post (citing AP)",
+       "u": "https://www.kyivpost.com/post/92193"
+      },
+      {
+       "n": "USA Today (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/trump-threatens-troop-withdrawals-ending-193735037.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+      }
+     ],
+     "art": {
+      "id": "holbein-more",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg/1280px-Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg",
+      "title": "Sir Thomas More",
+      "artist": "Hans Holbein the Younger",
+      "year": "1527",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://alhurra.com/en/59958",
+     "m": 2
+    },
+    {
+     "k": "Markets · Federal Reserve",
+     "h": "Fed opens its final meeting of 2026 with a hike all but certain",
+     "d": "Investors have fully priced a quarter-point increase on Wednesday, so attention has shifted to how far the central bank intends to go in 2027.",
+     "b": [
+      "The Federal Reserve begins a two-day policy meeting on Tuesday, and markets treat an interest-rate increase as a foregone conclusion. Futures traders put the odds of a quarter-point rise, which would lift the Fed's target range to between 4 and 4.25 percent, at about 95 percent, according to CME FedWatch data cited by CoinDesk. The decision is due on Wednesday afternoon, December 9.",
+      "Stock futures rose early on Tuesday after two days of losses. On Friday the Nasdaq Composite had fallen 2.4 percent, CoinDesk reported, as an AI-related sell-off met the disappointing November jobs report. Futures on the Dow Jones Industrial Average gained 0.2 percent, on the S&P 500 0.5 percent and on the Nasdaq 100 0.9 percent, Yahoo Finance reported, as chipmakers recovered from a sell-off driven by worries about artificial intelligence. Yahoo Finance said traders regard an increase of at least a quarter point as locked in because inflation remains stubborn and the labour market steady. The yield on the 10-year Treasury note hovered around 5 percent, and U.S. crude traded near 82 dollars a barrel, according to Yahoo Finance market data.",
+      "## Looking past Wednesday",
+      "With the December move expected, analysts say the real signal will come from the Fed's new economic projections and from Chair Kevin Warsh's news conference. Futures now price two more quarter-point increases in 2027, down from three before Friday's jobs report, CoinDesk reported. That report showed employers cut 6,000 jobs in November, even as the unemployment rate fell to 4.0 percent.",
+      "Forecasters disagree on what follows. Enrique Díaz-Alvarez, chief economist at the payments company Ebury, told CoinDesk, “We still see December as the last hike of the cycle.” The bank ING, by contrast, expects at least one more increase next year.",
+      "Higher American rates have lifted the dollar. The dollar index has reached its highest level since early 2025 and has gained more than 3 percent this quarter, CoinDesk reported. A stronger dollar makes imports cheaper for Americans but raises the cost of dollar debts for borrowers abroad.",
+      "## A busy week for investors",
+      "The Labor Department publishes the consumer price index for November on Thursday, December 10, which will show whether price pressures are easing. Tuesday's own calendar is light, with a survey of small-business sentiment, trade figures and productivity data, Yahoo Finance said. Several companies report results on Tuesday, among them the chip-design software maker Synopsys, AutoZone, Casey's General Stores, SailPoint, GameStop and Lululemon, according to Yahoo Finance.",
+      "Tesla remains in focus after its merger talks with SpaceX collapsed. Its shares fell more than 10 percent to 367.84 dollars in Monday morning trading, the Associated Press reported, after the two companies said in a securities filing that their special committees could not agree on terms, including valuation, and had ended discussions."
+     ],
+     "w": "Another increase would raise borrowing costs for households and companies, and the Fed's projections for 2027 will signal how long that squeeze is meant to last.",
+     "x": "The Fed's decision, projections and Warsh's news conference arrive on Wednesday afternoon, December 9; November consumer prices follow on Thursday, December 10.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+      },
+      {
+       "n": "AP (via PBS NewsHour)",
+       "u": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
+      }
+     ],
+     "art": {
+      "id": "klee-dice",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg/1280px-Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg",
+      "title": "Still Life with Dice",
+      "artist": "Paul Klee",
+      "year": "1923",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+     "m": 2
+    },
+    {
+     "k": "Health · Blood disorders",
+     "h": "Trial results point to gains against sickle cell and myeloma",
+     "d": "Studies released ahead of the year's biggest blood-disease meeting show a daily pill easing sickle cell crises and immune therapies holding cancers back for longer.",
+     "b": [
+      "Researchers have released results from a series of large trials that will be presented at the American Society of Hematology's annual meeting, held from December 12 to 15 in New Orleans, and several show real progress against difficult blood diseases. The findings were published as abstracts and summarised on December 7 by the specialist outlets Targeted Oncology and CURE. They have not yet been presented in full, and details may change.",
+      "## A pill for sickle cell disease",
+      "One of the meeting's late-breaking studies, a phase 3 trial called HIBISCUS, tested etavopivat, a once-daily pill, in 385 people with sickle cell disease, an inherited disorder in which misshapen red blood cells clog blood vessels and cause sudden, severe pain. Patients taking the drug had 27 percent fewer of these pain crises a year than those on a placebo, Targeted Oncology reported. Nearly half, 48.7 percent, had a meaningful rise in hemoglobin by week 24, compared with 7.2 percent on placebo, and the median time before a first crisis was 38.4 weeks against 20.9. The drug did not significantly improve fatigue.",
+      "Another late-breaking trial, called APOLLO, found that a drug called bitopertin allowed people with protoporphyria, a rare inherited condition that makes sunlight painful, to spend about 12 more hours a month outdoors in the sun without pain.",
+      "## Progress in multiple myeloma",
+      "Several studies concern multiple myeloma, a cancer of the plasma cells in bone marrow. In the MagnetisMM-32 trial of 523 patients whose disease had come back, the immune therapy elranatamab cut the risk of the cancer progressing or the patient dying by 59 percent compared with standard treatments. After a year, 74.1 percent of patients on elranatamab were alive without their disease advancing, against 48.3 percent. Side effects included a common, mostly mild immune reaction and more frequent serious infections, according to Targeted Oncology.",
+      "CURE highlighted the AQUILA trial, led by Dr. S. Vincent Rajkumar of the Mayo Clinic, which tested early treatment with the antibody daratumumab in 390 people with high-risk smoldering myeloma, a precancerous stage that often turns into active cancer. After about seven years, 87.8 percent of treated patients were alive, compared with 78.7 percent of those who were only monitored, which CURE described as a 48 percent lower risk of death. The median time before the disease advanced was 82.5 months, against 34.9.",
+      "In children and young adults with severe aplastic anemia, a rare failure of the bone marrow, an early transplant from an unrelated donor left 87.4 percent free of treatment failure after a year, compared with 39.1 percent of those given drugs that suppress the immune system, Targeted Oncology reported. Survival was the same in both groups, and the trial was small, with 53 patients, because it closed early when enrolment was slow."
+     ],
+     "w": "If the results hold up, people with sickle cell disease could gain a simple daily pill against painful crises, and doctors could begin treating myeloma earlier and keep it in check for longer.",
+     "x": "Full results will be presented in New Orleans from December 12 to 15; CURE reported that an FDA decision on the myeloma cell therapy anito-cel is expected by December 23.",
+     "src": [
+      {
+       "n": "Targeted Oncology",
+       "u": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
+      },
+      {
+       "n": "CURE",
+       "u": "https://www.curetoday.com/view/8-multiple-myeloma-studies-patients-should-know-at-ash-2026"
+      }
+     ],
+     "art": {
+      "id": "leonardo-heartstudies",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Leonardo_da_Vinci_-_RCIN_919104%2C_Recto_Studies_of_the_heart%2C_lungs%2C_liver%2C_spleen%2C_etc.jpg",
+      "title": "Studies of the Heart",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1511",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
+     "m": 2
+    },
+    {
+     "k": "Science · Asteroid Bennu",
+     "h": "Bennu samples reveal life-linked phosphorus bonds formed without life",
+     "d": "Researchers found simple phosphoesters in rock returned by NASA's OSIRIS-REx mission, the first evidence that such bonds can form through ordinary geology.",
+     "b": [
+      "Scientists studying dust and pebbles from the asteroid Bennu have found simple phosphorus compounds that appear to have formed without any help from living things, according to a study published in Nature on December 2. The researchers say no such naturally made compounds had been detected before, on Earth or in material from space.",
+      "The team, led by the biogeochemist Yuta Hirakawa of the Japan Agency for Marine-Earth Science and Technology, found methyl and ethyl phosphoesters, small molecules in which phosphorus is linked to carbon through an oxygen atom. They were present in tiny amounts, roughly 30 to 200 picomoles per gram of rock, according to the paper's abstract. The compounds were more plentiful in a mottled-looking sample than in a mixed batch of Bennu material.",
+      "## Why phosphorus matters",
+      "The same kind of carbon-oxygen-phosphorus link holds together the backbones of DNA and RNA and appears in cell membranes and in ATP, the molecule cells use to carry energy, The Debrief reported. That makes it central to a long-standing puzzle about the origin of life, sometimes called the phosphate problem: phosphorus in rocks is mostly locked in minerals that dissolve poorly in water, so it is hard to explain how it found its way into early chemistry.",
+      "The researchers propose an answer drawn from Bennu's past. Water once circulated through the asteroid's parent body, leaching phosphorus from the rock into salty fluids. As that water evaporated, the fluids became concentrated and the phosphoesters formed; drying out also protected the fragile bonds from being broken down by water. The compounds were most abundant in material containing minerals linked to evaporated ancient brine. In laboratory tests, the team produced methyl phosphates from inorganic phosphate and methanol by drying them, and adding urea, a compound already found in Bennu samples, sharply increased the yield, according to The Debrief.",
+      "## The sample and its limits",
+      "NASA's OSIRIS-REx spacecraft delivered about 4.3 ounces of Bennu rock and dust to Earth on September 24, 2023. Earlier studies of the material found amino acids, the chemical bases used in genetic code, and sugars including ribose. For this study, the team analysed two samples of about 20 milligrams each. Extensive control experiments suggested the compounds were unlikely to be contamination from Earth or a product of the laboratory work, The Debrief reported. The team also found phosphoesters, at much lower levels, in the Murchison meteorite.",
+      "The discovery does not mean that life ever existed on Bennu, or that asteroids seeded life on Earth. It shows that one of life's essential chemical links can arise through ordinary geological processes, given water, phosphorus and time to dry out. The authors suggest looking for similar chemistry on the asteroid Ryugu, on Mars, on the dwarf planet Ceres, in comets and on Saturn's moon Enceladus."
+     ],
+     "w": "The result offers a plausible natural route for phosphorus to enter the chemistry that came before life, one of the hardest steps to explain in the story of how life began.",
+     "x": "Researchers hope to test the idea on samples from the asteroid Ryugu and, in time, on material from Mars, Ceres and the icy moons of the outer solar system.",
+     "src": [
+      {
+       "n": "Nature (press release, Nature Asia)",
+       "u": "https://www.natureasia.com/en/info/press-releases/detail/9493"
+      },
+      {
+       "n": "The Debrief",
+       "u": "https://thedebrief.org/space/nasas-asteroid-bennu-samples-reveal-a-missing-piece-in-the-mystery-of-how-life-began"
+      },
+      {
+       "n": "Astrobiology.com",
+       "u": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/"
+      }
+     ],
+     "art": {
+      "id": "trouvelot-comet",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Trouvelot_-_The_great_comet_of_1881_-_edit_1.jpg/1280px-Trouvelot_-_The_great_comet_of_1881_-_edit_1.jpg",
+      "title": "The Great Comet of 1881",
+      "artist": "Étienne Léopold Trouvelot",
+      "year": "1881",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.natureasia.com/en/info/press-releases/detail/9493",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin steadies near $48,000 as fund buyers return before the Fed",
+     "d": "Investors put money back into bitcoin funds after a brutal week, while U.S. security agencies and the Ethereum Foundation responded to fears about broken cryptography.",
+     "b": [
+      "Bitcoin traded around 47,900 dollars early on Tuesday, up about 1 percent since midnight UTC, CoinDesk reported, as the market steadied after a weekend sell-off that took the largest cryptocurrency to roughly 40,800 dollars, its lowest level since January 2024. Ether hovered near 1,450 dollars, slightly lower over the past 24 hours, according to CoinDesk's market data. The Block's prices on Monday evening showed bitcoin near 47,800 dollars and ether near 1,470.",
+      "Money flowed back into American spot bitcoin exchange-traded funds. They took in a net 214 million dollars on Monday, their first net inflow since the previous Wednesday, according to Farside Investors data cited by CoinDesk. Fidelity's fund drew 340.4 million dollars while BlackRock's lost 119.6 million, and the funds remain about 1.2 billion dollars in the red for December. Options traders were still paying more for protection against further falls than for bets on a rebound, CoinDesk said.",
+      "## The cryptography scare",
+      "Much of the recent turmoil stems from reports that advanced artificial intelligence models had uncovered weaknesses in widely used cryptography. On Saturday, OpenAI and Anthropic said their researchers had found such weaknesses while testing unreleased models but that they posed no immediate threat, The Block reported. The National Security Agency, the Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency have since said in a joint statement that the advances do not present an immediate and widespread threat, according to CoinDesk. Yehuda Lindell, head of cryptography at Coinbase, told CoinDesk, “This is not a panic moment, but neither is it a time for complacency.”",
+      "For some Ethereum users the danger became concrete. On Sunday the Ethereum Foundation warned that BN254, a mathematical curve used to check zero-knowledge proofs in privacy tools, should now be treated as insecure even against ordinary computers, The Block and Decrypt reported. It urged users of the privacy service Tornado Cash, whose code cannot be changed, to withdraw their funds calmly over the coming weeks and to beware of fake recovery services. Tornado Cash's four ether pools held about 306,483 ether, worth roughly 444 million dollars, The Block reported. The foundation said Ethereum's main network and ordinary wallets are not at risk.",
+      "## Forced sellers",
+      "The crash has squeezed companies that borrowed against their bitcoin. CoinDesk counted more than 1,100 bitcoin sold or handed to lenders over the past week by four firms, including the British-listed Smarter Web Company, which sold 805 bitcoin on Monday to repay its credit line with Coinbase in full.",
+      "Traders are also watching the Federal Reserve, which is expected to raise interest rates on Wednesday. Bitcoin has fallen about 43 percent since September, CoinDesk noted, a sharp break from the fourth-quarter gains it has typically posted since 2010."
+     ],
+     "w": "The episode shows that security research and government guidance can now move crypto markets as sharply as monetary policy, with privacy tools on Ethereum the most exposed.",
+     "x": "The Fed decides on Wednesday, December 9; watch fund flows and whether other projects that rely on BN254 announce upgrades.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
+      },
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
+      },
+      {
+       "n": "Decrypt",
+       "u": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
+      }
+     ],
+     "art": {
+      "id": "kandinsky-raster",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Kandinsky_-_Albertina_23493%2C_Raster%2C_1923.jpg",
+      "title": "Grid",
+      "artist": "Wassily Kandinsky",
+      "year": "1923",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+     "m": 2
+    }
+   ],
+   "id": "20261208-am",
+   "label": "Tuesday, December 8, 2026",
+   "published": "2026-12-08T12:49:03+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-07",
    "plate": {
