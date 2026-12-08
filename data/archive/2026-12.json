@@ -1,6 +1,320 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-08",
+   "plate": {
+    "id": "cole-consummation",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg/1280px-Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+    "title": "The Consummation of Empire, from The Course of Empire",
+    "artist": "Thomas Cole",
+    "year": "1836",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Economy · Iran sanctions",
+     "h": "U.S. targets an Iranian oil network as the rial hits a record low",
+     "d": "Washington tightened its squeeze on Tehran’s oil income on Tuesday, while Iran’s currency fell to a new low and peace terms stayed far apart.",
+     "b": [
+      "The U.S. Treasury on Tuesday, December 8, imposed sanctions on a global shipping network it accused of moving Iranian oil, the latest step in a campaign to cut off Tehran’s main source of money as the war in the Gulf continues. According to the Associated Press, the network is tied to Viktor Baranskyi, a former Ukrainian regional lawmaker who later became a Russian national, whose front companies helped carry hundreds of millions of dollars’ worth of Iranian oil.",
+      "The AP said the network includes shell companies linked to Baranskyi’s cousin in Hong Kong, Moldova and Britain, a Ukrainian broker, and shipping firms in Greece and the United Arab Emirates. Treasury also blocked two vessels tied to him, one of them the Bella 1, which the United States seized in January. Gray Media’s Washington bureau reported that companies in the network arranged cargoes on ships connected to Iran’s Revolutionary Guard Corps.",
+      "## Pressure at sea and at home",
+      "Treasury Secretary Scott Bessent said the goal was to end the Iranian threat rather than manage it. He said Iran had already sold the oil it once kept at sea, telling reporters that “Iran has no oil on the water,” the AP reported. He added that Washington was coordinating with Turkey, Pakistan, Europe and Central Asia, and called China a helpful partner. Gray reported that the measures fall under a program named Operation Economic Outcast, launched in August, four months after the U.S. naval blockade of Iranian ports began.",
+      "The strain inside Iran is visible. The AP reported that the rial traded above 3 million to the dollar in exchange shops, a record low, and Bessent said the country was in a depression of its own making.",
+      "Diplomacy remains stuck. Foreign Minister Abbas Araghchi said on Sunday that Tehran’s offer to reopen the Strait of Hormuz within two days still stands if Washington meets seven conditions, including releasing frozen funds, lifting sanctions and ending the blockade, according to Al Jazeera. President Trump has called those terms unacceptable. At the United Nations, the Security Council voted 11 to 2 to hold a meeting on Iran’s nuclear programme over objections from China and Russia; Iran rejected the session, Al Jazeera reported.",
+      "Tension on the water has not eased either. Qatar’s foreign ministry on Tuesday condemned Monday’s attack on its liquefied natural gas carrier Umm Slal as a grave escalation, ABC News reported. The ship’s owner said no crew members were hurt."
+     ],
+     "w": "Squeezing the middlemen who move Iranian oil is Washington’s main lever short of wider fighting, and a collapsing currency raises the cost of the war for Iran’s leaders at home.",
+     "x": "Watch whether Tehran softens any of its seven conditions under the new pressure, and whether more ships are hit in and around the Strait of Hormuz.",
+     "src": [
+      {
+       "n": "Associated Press (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/treasury-imposes-sanctions-ukrainian-turned-144347516.html"
+      },
+      {
+       "n": "Gray News (WNEM)",
+       "u": "https://www.wnem.com/2026/12/08/us-sanctions-shipping-network-over-iranian-oil-treasury-says/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+      }
+     ],
+     "art": {
+      "id": "charles-v",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_of_Emperor_Charles_V_MET_DP879923.jpg/1280px-Portrait_of_Emperor_Charles_V_MET_DP879923.jpg",
+      "title": "Portrait of Emperor Charles V",
+      "artist": "Lucas Vorsterman",
+      "year": "c. 1620–30",
+      "pos": "50% 30%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/politics/articles/treasury-imposes-sanctions-ukrainian-turned-144347516.html",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "U.S. envoys expect a big Russia-Ukraine prisoner swap by Christmas",
+     "d": "A long-promised exchange of prisoners of war appears close, offering a rare concrete result from talks that remain deadlocked over territory.",
+     "b": [
+      "Jared Kushner, one of President Trump’s envoys on the war in Ukraine, said on Tuesday, December 8, that Washington expects Russia and Ukraine to complete a large-scale exchange of prisoners of war before Christmas. He made the comment in a post on X after a morning call with Yuri Ushakov, a senior foreign-policy aide to Vladimir Putin, in which fellow envoy Steve Witkoff also took part, according to UNITED24 Media and Ukrainska Pravda.",
+      "Kushner did not give a number, but the outline of a deal has existed for weeks. The Kyiv Post reported that U.S., Ukrainian and Russian negotiators agreed on a swap in principle when they met in Abu Dhabi on November 10 and 11, their first three-way round since February. President Volodymyr Zelensky later said each side would release roughly 1,200 to 1,300 people. On November 19, Kremlin spokesman Dmitry Peskov said the exchange had reached the final stages of coordination, the Kyiv Post reported.",
+      "## Talks about what comes after",
+      "Kushner said the call also covered recent contacts between Russia and European governments and ideas for a security arrangement after the war, which he said could lay the groundwork for a lasting peace, according to the Kyiv Post. UNITED24 and Ukrainska Pravda both reported that military representatives of the United States, Ukraine, the European Union, NATO and five large European countries, Britain, France, Germany, Italy and Poland, will meet in Brussels in the coming days to discuss postwar security and support for Kyiv.",
+      "The schedule has slipped before. A senior Ukrainian official had named late November or early December as realistic dates for the first returns, the Kyiv Post noted, and the Abu Dhabi round produced no breakthrough on territory, the central dispute.",
+      "Washington’s own budget fight could also reach the front. CBS News reported that the Pentagon is preparing to halt military support for Ukraine and withdraw forces from Europe if U.S. government funding lapses at the end of this week."
+     ],
+     "w": "A large exchange would bring home well over a thousand captives on each side if the figures discussed hold, and would show that the U.S.-brokered channel can still deliver results.",
+     "x": "Watch for the Brussels meeting of military officials in the coming days, and whether the swap takes place before December 25.",
+     "src": [
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/92420"
+      },
+      {
+       "n": "UNITED24 Media",
+       "u": "https://united24media.com/war-in-ukraine/us-envoy-kushner-expects-massive-ukraine-russia-prisoner-swap-before-christmas-25064"
+      },
+      {
+       "n": "Ukrainska Pravda (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/us-special-envoy-expects-large-182900309.html"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+      }
+     ],
+     "art": {
+      "id": "rembrandt-prodigal",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg",
+      "title": "The Return of the Prodigal Son",
+      "artist": "Rembrandt",
+      "year": "c. 1668",
+      "pos": "50% 35%"
+     },
+     "good": false,
+     "u": "https://www.kyivpost.com/post/92420",
+     "m": 1
+    },
+    {
+     "k": "Politics · Shutdown",
+     "h": "House Republicans offer a stopgap to fund the government to March",
+     "d": "With funding set to run out at the end of Friday, the House will vote on a short-term bill while the Senate chases a broader deal.",
+     "b": [
+      "House Republican leaders on Tuesday, December 8, released a short-term spending bill that would keep the federal government funded through March 19, 2027, and Speaker Mike Johnson said the chamber would vote on it Wednesday. Current funding expires at the end of Friday, December 11, and a shutdown could begin early Saturday, according to CBS News and the USA Today Network.",
+      "The measure, a continuing resolution, would extend spending largely at current levels, CBS reported. It also carries full-year funding through September 30, 2027, for military construction, veterans’ programs and Congress’s own operations. According to Democrats on the House Appropriations Committee, it renews homelessness grants, lets families in the WIC nutrition program recertify remotely, and holds back money for the VA’s electronic health records system until lawmakers get more information.",
+      "## No new money for the Iran war",
+      "The bill does not include extra funding for the war with Iran. Rosa DeLauro, the committee’s top Democrat, said Democrats had defeated a Republican effort to attach a defense supplemental of more than $235 billion. Johnson called the bill the simplest nonpartisan way to avoid a shutdown and said Republicans would not be held responsible if one happens.",
+      "The Senate is aiming for something bigger. Majority Leader John Thune has been talking with Democratic leader Chuck Schumer about a package that could include supplemental defense money and the farm bill, CBS reported, and Thune listed the annual defense policy bill and a surveillance law renewal among items that need to get done. Senate Democrats want an amendment barring Pentagon spending on the Iran conflict except for defense; Thune said the administration is open to limits that do not block its ability to respond. Johnson said “a lot of questions” remain about the Senate’s plan.",
+      "Pressure is coming from the White House too. President Trump on Monday threatened to cut off all foreign aid and pull U.S. forces from parts of the world, according to CBS, which also reported that the Pentagon is preparing to stop military support for Ukraine if funding lapses. Senate Democratic whip Dick Durbin said neither party in the Senate wants a shutdown. Both chambers must pass the same bill before the president can sign it."
+     ],
+     "w": "A lapse would disrupt federal services and paychecks days before the holidays and, according to Pentagon planning reported by CBS, could interrupt U.S. support for Ukraine.",
+     "x": "The House votes on Wednesday, December 9; the Senate must then act before funding expires at the end of Friday, December 11.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+      },
+      {
+       "n": "USA Today Network (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/next-government-shutdown-vote-house-201531874.html"
+      },
+      {
+       "n": "House Appropriations Committee Democrats",
+       "u": "https://democrats-appropriations.house.gov/news/press-releases/house-releases-government-funding-package"
+      }
+     ],
+     "art": {
+      "id": "bruegel-proverbs",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg/1280px-Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg",
+      "title": "Netherlandish Proverbs",
+      "artist": "Pieter Bruegel the Elder",
+      "year": "1559",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
+     "m": 2
+    },
+    {
+     "k": "Markets · Federal Reserve",
+     "h": "Stocks rise as the Fed opens a meeting expected to end in a rate hike",
+     "d": "Wall Street gained on the eve of a Federal Reserve decision that markets see as nearly certain to raise borrowing costs again.",
+     "b": [
+      "U.S. stocks closed higher on Tuesday, December 8, as the Federal Reserve began a two-day meeting that investors expect to end with an increase in interest rates. The Dow Jones Industrial Average rose 0.6% to 50,738, the S&P 500 gained 0.5% to 7,257 and the Nasdaq Composite added 0.8% to 24,026, according to Kiplinger, which described a choppy session.",
+      "Cable companies led the gains. Charter Communications jumped 11.5% and Comcast 8.6% after AT&T’s chief executive said the fourth quarter is usually a weak one for broadband, remarks analysts read as good news for AT&T’s rivals. IBM rose 6.8%, the best performer in the Dow, as analysts tied it to demand for quantum-resistant encryption after a warning from the National Security Agency last week.",
+      "Software and cybersecurity shares also rallied during the session, Yahoo Finance reported, with SailPoint up more than 10% after results that matched forecasts. Nvidia slipped 0.8% after the Justice Department charged three people with conspiring to divert AI technology to China, according to Kiplinger; Yahoo noted the chipmaker had lost about 16% over four sessions. Tesla fell about 3% during the day, extending a recent slide.",
+      "## A hike, and then what",
+      "The Fed is widely expected to raise its benchmark rate by a quarter of a percentage point when the meeting ends on Wednesday afternoon. Fed funds futures put the odds of that move at about 95%, CoinDesk reported, and markets are pricing roughly two more increases in the first quarter of 2027. Yahoo said traders see the hike as all but locked in because inflation has stayed high while the job market holds steady. The central bank, led by Chair Kevin Warsh, will also publish fresh economic projections.",
+      "The decision comes under political pressure. President Trump called on social media over the weekend for a very large rate cut, Kiplinger reported. Oil prices eased for a fourth straight session, with Brent crude near $89 a barrel as supply kept pace with demand, according to Reuters figures cited by Yahoo Finance."
+     ],
+     "w": "Another rate increase while growth cools would make borrowing costlier for households and businesses, and the Fed’s new projections will show how much further it intends to go.",
+     "x": "The Fed announces its decision on Wednesday afternoon, December 9, followed by Warsh’s press conference; November consumer price figures are due on Thursday.",
+     "src": [
+      {
+       "n": "Kiplinger",
+       "u": "https://kiplinger.com/investing/stocks/stocks-rise-as-fed-prepares-for-rate-hike-stock-market-today"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+      }
+     ],
+     "art": {
+      "id": "gris-anis",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg/1280px-Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg",
+      "title": "The Bottle of Anís del Mono",
+      "artist": "Juan Gris",
+      "year": "1914",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://kiplinger.com/investing/stocks/stocks-rise-as-fed-prepares-for-rate-hike-stock-market-today",
+     "m": 1
+    },
+    {
+     "k": "Health · Ebola",
+     "h": "Nigeria declares its Ebola outbreak over without a single local case",
+     "d": "Fast tracing and isolation stopped an imported case of Bundibugyo virus from spreading, a model as a larger outbreak continues in Congo.",
+     "b": [
+      "Nigeria has declared itself free of Ebola after 42 days passed without a new case, ending an outbreak that began with a single traveler and never spread inside the country. Health minister Muhammad Ali Pate announced the end on Monday, December 7, at an international conference on antimicrobial resistance in Abuja, and the World Health Organization welcomed it in a statement on December 8.",
+      "The outbreak was caused by Bundibugyo virus, one of the viruses that cause Ebola disease. According to the WHO and the Nigerian newspaper Leadership, the patient was a 42-year-old woman who traveled from Uganda by way of Addis Ababa and arrived in Nigeria on October 3. She fell ill on October 7, sought care at a private clinic in Abuja four days later, and was confirmed to have the disease on October 20.",
+      "She was flown with her husband to Switzerland for treatment on October 26 and was discharged there on November 11 after two negative tests, Leadership reported, citing the WHO. The 42-day countdown, twice the longest incubation period for Ebola, began on the day she left.",
+      "## How it was contained",
+      "Health workers identified 62 contacts, according to Jide Idris, director-general of the Nigeria Centre for Disease Control. The WHO said all identified contacts completed 21 days of monitoring without developing the disease; Leadership reported that 13 of them had fevers or other symptoms but tested negative for Ebola. Seven suspected cases in other states also tested negative. The WHO said it supported surveillance, contact tracing, laboratory testing and protective equipment, and trained 120 doctors and nurses in the capital territory.",
+      "WHO Director-General Tedros Adhanom Ghebreyesus praised Nigeria for ending the outbreak “with zero secondary transmission of the Bundibugyo virus.” The country’s last Ebola outbreak, in 2014, produced 20 confirmed and probable cases and 8 deaths before it was declared over, Leadership noted.",
+      "The region is not in the clear. The WHO said the Democratic Republic of Congo reported sustained transmission of Bundibugyo virus disease in November, and it urged countries to keep up surveillance at their borders. Nigeria said it will keep its testing and rapid-response capacity in place."
+     ],
+     "w": "Stopping an imported Ebola case with no onward infections shows how quickly detection, contact tracing and isolation can contain a dangerous virus before it takes hold.",
+     "x": "Watch the outbreak in Congo, where the WHO reported sustained Bundibugyo transmission in November, and whether neighboring countries keep new cases out.",
+     "src": [
+      {
+       "n": "WHO Regional Office for Africa",
+       "u": "https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission"
+      },
+      {
+       "n": "Leadership (via AllAfrica)",
+       "u": "https://allafrica.com/stories/202612080073.html"
+      }
+     ],
+     "art": {
+      "id": "dore-dove",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dove_Sent_Forth_from_the_Ark_%2889393604%29.jpg/1280px-Dove_Sent_Forth_from_the_Ark_%2889393604%29.jpg",
+      "title": "The Dove Sent Forth from the Ark",
+      "artist": "Gustave Doré",
+      "year": "1866",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin holds near $47,000 before the Fed as quantum worries linger",
+     "d": "Prices barely moved after the morning, but the push to make Bitcoin safe from future code-breaking now shapes the market’s mood.",
+     "b": [
+      "Bitcoin was little changed on Tuesday, December 8, trading around $47,400 in the late afternoon in New York, roughly flat from a day earlier, according to CoinDesk. Fortune put it at about $47,440 at 8:30 a.m. Eastern time, up about 2% from the same time on Monday. Ether was weaker: CoinDesk’s price data showed it near $1,433, down a little over 1% in 24 hours, after Fortune’s morning check had it at about $1,444.",
+      "Little has changed since the morning, when fund buyers returned. U.S. spot bitcoin exchange-traded funds took in a net $214 million on Monday, their first inflow since the previous Wednesday, according to Farside Investors data cited by CoinDesk. Fidelity’s fund drew money while BlackRock’s saw withdrawals, and the funds remain about $1.2 billion in net outflows for December.",
+      "## Code-breaking fears and the Fed",
+      "The bigger story this month is cryptography. Bitcoin fell more than 20%, to near $40,000, last week after the National Security Agency urged faster adoption of quantum-resistant encryption, CoinDesk reported. A joint statement from the NSA, the cybersecurity agency CISA and the White House’s cyber office said recent advances do not present an immediate and widespread threat. On Tuesday, CoinDesk reported that Anthropic said its usage policy will bar people from using its Claude models to develop ways of breaking widely used cryptography.",
+      "Bitcoin’s developers are responding. Nine prominent contributors, including Pieter Wuille and Matt Corallo, said in a December 3 joint statement that making post-quantum signatures available in Bitcoin is now their top priority, and that they aim to draft proposals by the end of January 2027, according to Bankless. They said they knew of no concrete attacks, and any change would need the support of Bitcoin’s users.",
+      "Traders remain defensive. Options prices show strong demand for protection against further falls, and the CoinMarketCap Fear and Greed Index stood at 4, a reading of extreme fear, CoinDesk reported. A quarter-point Fed rate increase on Wednesday is about 95% priced in. The dollar index is up more than 3% this quarter, while bitcoin is down about 43% since September, according to CoinDesk."
+     ],
+     "w": "Whether Bitcoin can adopt quantum-safe signatures quickly is becoming a test of its decentralized governance, and higher U.S. rates and a firm dollar are weighing on prices meanwhile.",
+     "x": "The Fed decides on Wednesday, December 9, and a large batch of bitcoin options expires on Friday, December 11; developers aim to publish draft proposals by the end of January.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-08-2026/"
+      },
+      {
+       "n": "Bankless",
+       "u": "https://www.bankless.com/read/news/nine-bitcoin-developers-make-post-quantum-signatures-their-top-priority"
+      }
+     ],
+     "art": {
+      "id": "kepler-cosmographicum",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mysterium_Cosmographicum_solar_system_model.jpg/1280px-Mysterium_Cosmographicum_solar_system_model.jpg",
+      "title": "The Solar System Model, from Mysterium Cosmographicum",
+      "artist": "Johannes Kepler",
+      "year": "1596",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Patience",
+    "h": "The discipline of the forty-two days",
+    "d": "Nigeria’s quiet countdown to an Ebola-free day is a reminder that some of the most important work consists of waiting well.",
+    "b": [
+     "On Monday, Nigeria’s health minister stood before a conference in Abuja and announced that the country was free of Ebola. Nothing dramatic had happened to earn the declaration. A single traveler had fallen ill in October and been flown abroad for care, and then, for forty-two days, nothing happened at all. Health workers watched 62 contacts, tested suspected cases and waited. The waiting was the work. Only when the calendar had run twice the length of the virus’s longest incubation could anyone say it was over.",
+     "It is an unglamorous kind of achievement, and it is easy to miss in a week crowded with deadlines. Congress has until the end of Friday to keep the government open. The Federal Reserve will announce on Wednesday a decision that markets have priced for days. Families in Russia and Ukraine are being told that a prisoner exchange may come before Christmas, as they were told in November. Much of public life now runs on countdowns. Most of them reward speed. The one in Nigeria rewarded restraint.",
+     "## A very old idea",
+     "Societies learned long ago that time itself can be a medicine. The word quarantine comes from the Venetian phrase for forty days, the period ships from plague-stricken ports were made to wait at anchor before their crews could come ashore. The number was partly practical and partly symbolic, borrowed from the forty days of Lent and the forty days of the flood. Behind it was a hard-won insight: when you cannot see an enemy, you can still outlast it.",
+     "The Hebrew sage of Ecclesiastes put the broader point in a passage that has outlived empires, insisting there is “a time to every purpose under the heaven.” The line is often read as consolation, but it is also a warning. Purposes pursued out of season fail. A quarantine lifted on day thirty is not a shorter success; it is no success at all.",
+     "Seneca returned again and again to the ways people squander time while complaining that they have too little of it. In On the Shortness of Life, addressed to his friend Paulinus, he argued that our trouble is not a brief span but a restless use of it, always reaching for the next thing. Patience, in this view, is not passivity. It is attention held steady, the refusal to let anxiety decide what the clock has not yet decided.",
+     "## The mountain that does not hurry",
+     "Tonight’s plate is Katsushika Hokusai’s Fine Wind, Clear Weather, often called Red Fuji, from his Thirty-six Views of Mount Fuji, made around 1830. It is one of the simplest images in the series. The great cone fills the sheet, its summit streaked with the last snow, its lower slopes dissolving into a dark band of forest. Above it, rows of small clouds drift across the sky like ripples on water. There are no travelers, no boats, no labor. Even in black and white, the mass of the mountain dominates.",
+     "Hokusai spent years returning to the same mountain, seen from roads, bays and workshops, in fog, wind and snow. The patience is in the series as much as the print. Fuji itself changes only with the light and the season; it is the people around it who hurry. In this sheet the people are gone, and what is left is a stillness that feels less like emptiness than like readiness, as if the morning were holding its breath.",
+     "Marcus Aurelius, in his Meditations, often reminded himself that events unfold according to their nature and that the wise response is to do one’s part without demanding that the world keep a faster schedule. He was a ruler at war, not a hermit, and his patience was a discipline practiced under pressure. It did not mean doing nothing. It meant doing the next right thing and then letting time work.",
+     "The lesson of Abuja is not that waiting is always a virtue. Some deadlines exist precisely to force decisions, and some delays are only avoidance in disguise. The difference lies in what the waiting is for. Nigeria’s health workers were not idle during those forty-two days; they were watching, testing and ready to act. Their patience was a form of vigilance.",
+     "As the week’s other clocks run down, in the Capitol, at the Fed and along the front lines of a long war, it may be worth remembering that the most complete victory of the past few days came from people who were willing to wait until the waiting was done."
+    ],
+    "q": "Which of the deadlines in your own life calls for speed, and which is asking you to wait until the waiting is done?",
+    "art": {
+     "id": "hokusai-redfuji",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Katsushika_Hokusai%2C_published_by_Nishimuraya_Yohachi_%28Eijud%C5%8D%29_-_Fine_Wind%2C_Clear_Weather_%28Gaif%C5%AB_kaisei%29%2C_also_known_as_Red_Fuji%2C_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg/1280px-thumbnail.jpg",
+     "title": "Fine Wind, Clear Weather (Red Fuji)",
+     "artist": "Katsushika Hokusai",
+     "year": "c. 1830",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "WHO Regional Office for Africa",
+      "u": "https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission"
+     },
+     {
+      "n": "Kyiv Post",
+      "u": "https://www.kyivpost.com/post/92420"
+     },
+     {
+      "n": "CBS News",
+      "u": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261208-ev",
+   "label": "Tuesday, December 8, 2026",
+   "published": "2026-12-08T21:43:30+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-08",
    "plate": {
