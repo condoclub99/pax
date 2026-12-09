@@ -1,6 +1,360 @@
 {
- "updated": "2026-12-08T21:43:30+00:00",
+ "updated": "2026-12-09T12:46:09+00:00",
  "editions": [
+  {
+   "edition": "Morning",
+   "date": "2026-12-09",
+   "plate": {
+    "id": "hokusai-wave",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg",
+    "title": "The Great Wave off Kanagawa",
+    "artist": "Katsushika Hokusai",
+    "year": "c. 1831",
+    "pos": "50% 50%"
+   },
+   "stories": [
+    {
+     "k": "War · Saudi Arabia",
+     "h": "Houthi missile hits Riyadh’s Kingdom Tower, injuring 13",
+     "d": "A strike on one of Saudi Arabia’s best-known skyscrapers shows how deeply the Iran war’s regional spillover now reaches into Gulf capitals.",
+     "b": [
+      "A missile fired by Yemen’s Houthi rebels struck the Kingdom Tower in central Riyadh early on Wednesday, December 9, injuring at least 13 people, according to Saudi civil defence authorities. The National, an Abu Dhabi newspaper, reported that the projectile hit at 1:27 a.m. local time and that seven of the injured were Saudi citizens and six were foreign residents. Fox News, citing the civil defence agency, said the foreign residents came from Syria, Egypt, India, Yemen, Tunisia and the Palestinian territories.",
+      "The Saudi-led military coalition that fights the Houthis said its air defences intercepted two ballistic missiles and two cruise missiles launched toward the capital, but that one projectile still reached the tower. Coalition spokesman Major General Turki al-Maliki said a tower had suffered material damage that officials were assessing. Fox News, quoting regional sources, said the missile hit near the top of the building, and that the glass doors of a shop across the street were blown out.",
+      "The attack was announced in advance. On Tuesday the Houthis’ military spokesman, Yahya Saree, urged people to leave the building and the streets around it, and the group described the tower as a legitimate target in retaliation for what it called Saudi crimes against Yemenis, according to Fox News and The National. The rebels also threatened the Riyadh headquarters of the state oil company Aramco, The National reported.",
+      "The 99-storey tower is owned by Prince Alwaleed bin Talal’s Kingdom Holding Company and contains offices, a shopping mall, a Four Seasons hotel, apartments and a mosque. The prince wrote on social media that repairs to the major damage would start the following day. Fox News described the strike as the first reported direct hit on the building in a run of attacks that has struck or showered debris on three other Riyadh towers in recent weeks. The National said a Houthi drone hit the Al Faisaliah Tower on Sunday, causing limited damage and no reported injuries.",
+      "## A widening front",
+      "The strikes on Saudi cities have grown as the war between Iran and the United States and Israel, which began in February, has dragged in its neighbours, Al Jazeera reports. The coalition said it destroyed a ballistic missile launch platform in Yemen’s Saada province late on Tuesday, while a Houthi drone strike on a petrol station in Khamis Mushait injured four people, according to The National. Turkey’s foreign ministry condemned attacks on civilians and civilian infrastructure and called for them to stop.",
+      "Diplomacy is moving in parallel. In Baghdad on Wednesday, Iran’s foreign minister, Abbas Araghchi, told a news conference with his Iraqi counterpart, Fuad Hussein, that the region’s state of “neither war nor peace” has to end, according to AFP. Hussein said Iraq had proposed that a group of regional foreign ministers travel to Tehran and then to Washington, possibly starting in January, and offered to host Gulf states, Iran and Iraq for talks on regional security.",
+      "Araghchi also pressed Iraq to keep its border crossings open for trade. Washington has been urging Baghdad to close most of the crossings as part of its sanctions and naval blockade against Iran, and several were shut temporarily in recent months before reopening, AFP and Al Jazeera reported. The two countries share a border of more than 1,400 kilometres."
+     ],
+     "w": "A direct hit on a landmark in the Saudi capital shows that the war’s spillover now threatens daily life in Gulf cities, raising the stakes for any regional effort to end it.",
+     "x": "Watch for Saudi and coalition retaliation in Yemen, whether the Houthis act on their threat against Aramco, and whether Iraq’s proposed foreign-ministers’ mission to Tehran and Washington starts in January.",
+     "src": [
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/"
+      },
+      {
+       "n": "Fox News (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/houthis-strike-iconic-kingdom-tower-022221194.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters"
+      },
+      {
+       "n": "AFP (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/world/2026/12/09/iran-fm-urges-iraq-to-facilitate-trade-amid-us-pressure-to-close-border-crossings"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups"
+      }
+     ],
+     "art": {
+      "id": "delaunay-eiffel2",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Robert_Delaunay_-_The_Eiffel_Tower%2C_No._2_-_1910-11_-_Philadelphia_Museum_of_Art.jpg",
+      "title": "The Eiffel Tower, No. 2",
+      "artist": "Robert Delaunay",
+      "year": "1910–11",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russian strikes cut power in Ukraine as Kyiv weighs a U.S. aid threat",
+     "d": "Russia’s winter assault on Ukraine’s grid is intensifying just as Washington warns that a U.S. government shutdown could halt American support.",
+     "b": [
+      "Russian missiles and drones struck across Ukraine overnight into Wednesday, December 9, extending a winter campaign against the country’s power system. Ukraine’s air force said Russia launched Iskander-M and S-400 ballistic missiles, Zircon missiles and 76 jet-powered drones, and that air defences had downed or disabled 50 of the drones by 7:30 a.m., according to the Kyiv Independent. Drone hits were recorded at 24 locations.",
+      "Local officials said Russian attacks over the previous day killed four people and injured 41. Strikes on the outskirts of Vinnytsia on Tuesday killed three people and injured 13, and one person was killed and 11 hurt in the Zaporizhzhia region, the Kyiv Independent reported. In the Chernivtsi region, which borders Romania and Moldova, the overnight attack set fires at six sites, including the grounds of a large hypermarket.",
+      "The damage to the grid is spreading. A Russian strike cut electricity across the city of Dnipro on Wednesday morning, its mayor, Borys Filatov, said, and about 285,000 customers lost power in the Chernihiv region on Tuesday, according to The Independent’s live coverage. Ukraine’s energy ministry says Russia has carried out more than 1,500 attacks on power facilities since September.",
+      "## Pressure from Washington",
+      "The bombardment comes as Ukraine’s leaders absorb a warning from President Donald Trump, reported by Pax on Tuesday, that U.S. troops could be moved out of Europe and foreign aid to Ukraine stopped if Congress fails to fund the government by Friday. Defence Secretary Pete Hegseth has prepared a draft memo that would halt all support to Ukraine in that case, Reuters reported, according to The Independent.",
+      "President Volodymyr Zelensky said he hoped the United States would not suspend its aid. “It is not the first time when the president’s administration gives such signals,” he said, according to The Independent. He also urged NATO countries to shoot down Russian missiles flying over western Ukraine, arguing that doing so would be defensive and would not mean attacking anyone.",
+      "Reactions in the West were mixed. NATO Secretary General Mark Rutte told Reuters he had every trust in the U.S. administration and praised its work on NATO and Ukraine. Republican Senator Thom Tillis called the threat to cut off aid a Christmas gift for President Vladimir Putin, The Independent reported. The European Union announced an extra 37 million euros in humanitarian aid for Ukraine.",
+      "Moscow, for its part, shows no sign of softening. The Institute for the Study of War said in its December 8 assessment that the Kremlin is doubling down on its demand that NATO be dismantled as a condition for peace talks. It found that neither Russian nor Ukrainian forces advanced on the battlefield that day, a sign that the front itself remains largely static while the air war over Ukraine’s cities escalates."
+     ],
+     "w": "Russia is trying to break Ukraine’s endurance through the winter while doubts grow about American support, a combination that weakens Kyiv’s hand in any negotiations.",
+     "x": "U.S. government funding expires after midnight on Friday, December 11; a lapse could trigger the Pentagon’s plan to suspend support for Ukraine. Zelensky’s call for NATO help against missiles over western Ukraine awaits a response from allies.",
+     "src": [
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/"
+      },
+      {
+       "n": "The Independent (via Yahoo News)",
+       "u": "https://nz.news.yahoo.com/ukraine-russia-war-latest-power-054450815.html"
+      },
+      {
+       "n": "Kyiv Post (ISW assessment)",
+       "u": "https://www.kyivpost.com/post/92435"
+      }
+     ],
+     "art": {
+      "id": "marc-winter",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg/1280px-Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg",
+      "title": "Woman in a Winter Landscape",
+      "artist": "Franz Marc",
+      "year": "1906",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
+     "m": 2
+    },
+    {
+     "k": "Politics · Shutdown",
+     "h": "House votes on a March stopgap as Iran war limits snag Senate talks",
+     "d": "With funding set to run out after Friday, the two chambers are pursuing different plans, and the Senate’s hinges on whether to restrict money for the Iran war.",
+     "b": [
+      "The House of Representatives is set to vote on Wednesday, December 9, on a short-term bill that would keep the federal government open through March 19, 2027, Reuters reported. Current funding expires after midnight on Friday, December 11. Without a deal, the country would face its fourth shutdown since Donald Trump returned to the White House, Reuters said.",
+      "The House measure, released on Tuesday and first reported by Pax that evening, would largely continue spending at current levels, with extra money for Navy shipbuilding and for military cyber and artificial intelligence programmes, according to Reuters. It also carries full-year funding for Congress, veterans’ programmes and military construction. Reuters said it is expected to draw support from both parties, but it is unclear whether it can pass the Senate.",
+      "## The Senate’s bigger package",
+      "Senate leaders released their own stopgap late on Tuesday, also running to March 19. It includes 12.5 billion dollars for the Federal Aviation Administration, which sought money after a nationwide ground stop last month, Reuters reported. Majority Leader John Thune wants to attach it to a larger year-end package, which Government Executive said could include a five-year farm bill and the annual defence policy bill. Thune scheduled a first procedural vote on Wednesday, before most of the text had been released.",
+      "The main obstacle is the war with Iran, which Reuters described as unpopular and blamed for a jump in energy costs. Senate Democrats, whose votes are needed to pass spending bills, are pressing to limit funding for it. Senator Tammy Duckworth of Illinois is seeking an amendment that would cut off money for offensive operations against Iran. Senator Tim Kaine of Virginia said Democrats were within “shouting distance” of a deal with Republicans and the White House, according to Government Executive.",
+      "Other demands are also in play. Republican Senator Jerry Moran of Kansas said more money for Ukraine must be part of any package. President Trump has warned that a shutdown would lead him to move U.S. troops out of Europe, Asia and Africa and to halt foreign aid, including to Ukraine. Speaker Mike Johnson said House Republicans would not be responsible if the government shuts down.",
+      "A lapse would land just before the holiday season. Senate Republican whip John Barrasso warned that holiday travel would be thrown into disarray, and said about half the staff of the Cybersecurity and Infrastructure Security Agency would not work during a shutdown, Government Executive reported. Military personnel keep working during a lapse, but federal workers missed paychecks during the two most recent shutdowns, Government Executive noted.",
+      "Time is short for another reason. Democrats take control of both chambers in January, Reuters noted, which gives Republicans an incentive to finish year-end business now and gives Democrats leverage to wait."
+     ],
+     "w": "The outcome will decide whether federal services keep running through the holidays and whether Congress uses its spending power to constrain an ongoing war.",
+     "x": "Watch the House vote and the Senate’s first procedural vote on Wednesday. Both chambers must pass the same bill before funding runs out after midnight on Friday, December 11.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+      },
+      {
+       "n": "Government Executive",
+       "u": "https://www.govexec.com/management/2026/12/federal-workers-face-risk-government-shutdown-funding-plans-diverge/417635/"
+      }
+     ],
+     "art": {
+      "id": "holbein-moredrawing",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Thomas_More%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
+      "title": "Thomas More (drawing)",
+      "artist": "Hans Holbein the Younger",
+      "year": "1526–27",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html",
+     "m": 2
+    },
+    {
+     "k": "Markets · Federal Reserve",
+     "h": "Futures slip before a Fed decision expected to raise rates",
+     "d": "The Fed is set to tighten even as hiring weakens, a choice that splits economists and is already rippling through currencies and markets worldwide.",
+     "b": [
+      "U.S. stock futures fell early on Wednesday, December 9, hours before the Federal Reserve announces a decision that investors overwhelmingly expect to raise interest rates. Futures on the S&P 500 were down 0.5% and Nasdaq futures were down 0.8% in early European trading, according to Reuters. Europe’s STOXX 600 index rose 0.3%, while MSCI’s index of Asia-Pacific shares outside Japan fell 0.8% overnight, with chip-equipment maker Tokyo Electron down more than 8%.",
+      "The Fed is widely expected to lift its benchmark rate by a quarter of a percentage point, to a range of 4% to 4.25%, Yahoo Finance and Reuters reported. CME’s FedWatch tool put the chance of a larger, half-point increase at about 5%. The decision is due at 2 p.m. Eastern time, followed by a news conference with Fed Chair Kevin Warsh, according to CoinDesk. Investors will also study policymakers’ projections for where rates go next year.",
+      "## Why a hike, and why some object",
+      "Prices are the reason. Yahoo Finance described the central question as whether inflation, pushed up by the war with Iran, tariffs and the boom in artificial intelligence, will keep accelerating. Harvard economist Jason Furman argued that a hike was clearly warranted, noting that the Fed’s preferred measure of core inflation is running near 3.3%, well above the 2.5% the central bank had forecast a year ago, CoinDesk reported.",
+      "Others think the Fed is moving at the wrong moment. Reuters noted that the hike is expected despite disappointing jobs figures last week. Mark Zandi, chief economist at Moody’s Analytics, said: “The Federal Reserve should hold rates steady this week.” He argued that higher rates cannot fix the causes of inflation, which he listed as tariffs, restrictive immigration policy and the war. David Rosenberg of Rosenberg Research pointed out that the Fed has raised rates right after a fall in payrolls only once in the modern era, in 2005.",
+      "Other central banks are tightening too. New Zealand’s central bank raised its cash rate by a quarter point to 3% on Wednesday, and the Bank of Canada was expected to raise rates later in the day, Reuters reported. The dollar was near a 21-month high, the euro was at about 1.086 dollars and the yen was at about 161 per dollar, near the zone where traders expect Japan might intervene to support its currency.",
+      "Energy remains a pressure point. Brent crude was at about 91 dollars a barrel, up 0.3%, after rising 1% on Tuesday, amid fresh supply disruptions from the Iran war, according to Reuters. Gold rose 0.4% to about 3,773 dollars an ounce.",
+      "Worries about the AI boom also hung over stocks. Nvidia faced a Wednesday deadline to file delayed quarterly results, and its chief executive, Jensen Huang, is due to testify before Congress on Thursday, Reuters reported. A Justice Department indictment alleges that a Singapore-based customer, Megaspeed, diverted sensitive AI technology to China."
+     ],
+     "w": "A rate increase into a weakening job market would show that the Fed sees war- and tariff-driven inflation as the bigger danger, with knock-on effects for borrowing costs and currencies worldwide.",
+     "x": "The Fed’s statement comes at 2 p.m. ET on Wednesday, December 9, with new projections and Warsh’s news conference to follow. Jensen Huang testifies before Congress on Thursday.",
+     "src": [
+      {
+       "n": "Reuters (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/business/2026/12/09/global-stocks-steady-ahead-of-fed-ai-jitters-persist"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
+      },
+      {
+       "n": "Reuters (via Business Recorder)",
+       "u": "https://www.brecorder.com/news/40452697/asian-stocks-slip-as-fed-hike-bets-weigh"
+      }
+     ],
+     "art": {
+      "id": "leger-staircase",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/L%27Escalier%2C_1913_-_Fernand_L%C3%A9ger.jpg/1280px-L%27Escalier%2C_1913_-_Fernand_L%C3%A9ger.jpg",
+      "title": "The Staircase",
+      "artist": "Fernand Léger",
+      "year": "1913",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.freemalaysiatoday.com/category/business/2026/12/09/global-stocks-steady-ahead-of-fed-ai-jitters-persist",
+     "m": 2
+    },
+    {
+     "k": "Health · Malaria",
+     "h": "Malaria deaths rose to 634,000 last year as funding stalled, WHO says",
+     "d": "The World Health Organization warns that drug resistance, new mosquitoes and flat funding are eroding two decades of hard-won progress against malaria.",
+     "b": [
+      "Malaria killed an estimated 634,000 people in 2025 and infected 287 million, the World Health Organization said in its annual World Malaria Report, published on Wednesday, December 9. Reuters, comparing the figures with the previous report, said cases rose by about 9 million and deaths by about 6,000 from 2024. Young children bear the heaviest toll: the WHO estimates that 464,000 of the deaths, or 73%, were children under five.",
+      "WHO Director-General Tedros Adhanom Ghebreyesus said: “This report shows that progress has slowed and is in some cases reversing.” Infection rates stood at 64.2 cases per 1,000 people at risk in 2025, more than four times the level the global strategy had aimed for by that year, the agency said. Reuters reported that the rate has risen 8.8% since 2015.",
+      "The largest increases in cases were in Ethiopia and Nigeria, while Madagascar, Malawi and Pakistan saw large declines, according to Reuters. Most of the burden remains concentrated in Africa.",
+      "## Why progress is slipping",
+      "The WHO points to several threats at once. Partial resistance to artemisinin, the backbone of modern malaria treatment, is confirmed or suspected in 10 African countries, up from eight in the last report. Mosquitoes in 49 countries have shown resistance to at least one insecticide. Anopheles stephensi, an invasive mosquito that thrives in cities as well as the countryside, has been found in nine African countries since 2015. Climate shocks and conflict add to the difficulty, the agency said.",
+      "Money is the other problem. Funding for malaria reached 3.55 billion dollars in 2025, only 38% of what is needed and about the same as in 2015, according to the WHO and Reuters. A WHO official, Arnaud Le Menach, told Reuters that less money weakens the surveillance needed to respond to biological threats such as drug resistance. Eliane Pellaux-Furrer, a WHO technical officer, said most countries are vaccinating below their planned scale, largely because of funding constraints.",
+      "## What has worked",
+      "The report also records real gains. Malaria vaccines are now being rolled out in 25 countries, the WHO said, and newer bed nets, preventive medicines and better diagnostic tests are reaching more people. Georgia, Suriname and East Timor were certified malaria-free in 2025, bringing the total to 47 countries and one territory, Reuters reported. The number of countries where malaria is endemic has fallen from 108 to 80 since 2000, and 13 endemic countries have eliminated the disease since 2015. The WHO also highlighted newly approved rapid tests that can detect parasites which commonly used tests may miss because of gene deletions.",
+      "Over that period, the WHO estimates, prevention and treatment have averted about 2.5 billion cases and 15 million deaths, evidence of what sustained investment can achieve, and of what is at stake if it falters."
+     ],
+     "w": "Malaria remains one of the biggest killers of young children, and the report suggests that without more money and new tools, recent gains could unravel.",
+     "x": "Watch whether donors move to close a funding gap that Reuters put at almost 6 billion dollars, and how quickly vaccine programmes reach their planned scale.",
+     "src": [
+      {
+       "n": "World Health Organization",
+       "u": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows"
+      },
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/malaria-deaths-climb-2025-funding-090248366.html"
+      }
+     ],
+     "art": {
+      "id": "schiele-mother",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Schiele_-_Mutter_mit_Kind_am_Arm_-_1912.jpg",
+      "title": "Mother with Child",
+      "artist": "Egon Schiele",
+      "year": "1912",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+     "m": 2
+    },
+    {
+     "k": "Health · Obesity",
+     "h": "Lilly’s three-hormone drug beats Zepbound in a head-to-head trial",
+     "d": "Retatrutide produced more weight loss than Lilly’s established drug Zepbound in a large late-stage study, though more patients stopped because of side effects.",
+     "b": [
+      "An experimental obesity drug from Eli Lilly helped people lose substantially more weight than the company’s established treatment, Zepbound, in a late-stage trial whose results were announced on Monday, December 7. Lilly said retatrutide is the first medicine to beat Zepbound in a phase 3 head-to-head comparison, according to Proactive Investors and BioPharma Dive.",
+      "The study, called TRIUMPH-5, enrolled 863 adults with class 2 or class 3 obesity, some of whom also had type 2 diabetes, and followed them for 80 weeks, BioPharma Dive reported. Participants took weekly injections of either retatrutide, at up to 12 milligrams, or Zepbound, at up to 15 milligrams, each at the highest dose they could tolerate.",
+      "Among participants without diabetes, those on retatrutide lost 28.9% of their body weight on average, compared with 23.5% for Zepbound, according to figures reported by Proactive Investors. Among those with diabetes, the figures were 22.8% and 17.3%. Half of the people taking retatrutide no longer met the body-mass-index definition of obesity by the end, compared with about a third of those on Zepbound. BioPharma Dive reported that across the whole trial population, people who stayed on treatment as planned lost 26% with retatrutide and 20% with Zepbound.",
+      "## How it works, and the trade-offs",
+      "Zepbound, known chemically as tirzepatide, mimics two gut hormones, GLP-1 and GIP, that curb appetite and help regulate blood sugar. Retatrutide adds a third target, the hormone glucagon, which is why it is sometimes called a triple-G drug. Kenneth Custer, who leads Lilly’s cardiometabolic health business, said it “could be another major advance in obesity care.”",
+      "The extra potency came with more side effects. About 7.9% of people on retatrutide stopped treatment because of adverse events, roughly double the 3.9% on Zepbound. Gastrointestinal problems such as nausea, diarrhoea and vomiting were the most common complaints in both groups, BioPharma Dive reported, and retatrutide users more often reported abnormal skin sensations, urinary tract infections and low blood pressure, according to Proactive Investors. Nausea affected 34.2% of people on retatrutide and 31.8% on Zepbound, while vomiting affected 18.6% and 13.7%. A Leerink Partners analyst, David Risinger, nonetheless described the dropout rate as low, BioPharma Dive reported.",
+      "The results so far are company-reported top-line figures. Lilly said full data will be presented at a medical meeting and submitted to a peer-reviewed journal, and that it plans to apply for approval from the U.S. Food and Drug Administration by the end of March 2027. Retatrutide is not yet approved anywhere. Lilly shares rose more than 1% in premarket trading on Monday, to about 1,440 dollars, Proactive Investors reported.",
+      "Analysts already see large commercial potential. Risinger forecast that annual sales could reach 15 billion dollars by 2032, BioPharma Dive reported."
+     ],
+     "w": "Obesity drives heart disease, diabetes and other chronic illness, and a more effective medicine could help patients for whom current drugs fall short.",
+     "x": "Watch for the full trial data at a medical meeting and Lilly’s application to the FDA, planned by the end of March 2027.",
+     "src": [
+      {
+       "n": "BioPharma Dive",
+       "u": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
+      },
+      {
+       "n": "Proactive Investors (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/science/articles/lillys-retatrutide-drug-beats-zepbound-142600552.html"
+      }
+     ],
+     "art": {
+      "id": "wright-alchemist",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Joseph_Wright_of_Derby_The_Alchemist.jpg/1280px-Joseph_Wright_of_Derby_The_Alchemist.jpg",
+      "title": "The Alchemist Discovering Phosphorus",
+      "artist": "Joseph Wright of Derby",
+      "year": "1771",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+     "m": 2
+    },
+    {
+     "k": "Space · Heliosphere",
+     "h": "NASA’s IMAP finds a wispy ‘filament’ at the solar system’s edge",
+     "d": "The first maps from a new NASA probe suggest the bubble that shields the solar system from cosmic radiation has a scalloped, shifting edge.",
+     "b": [
+      "A NASA spacecraft launched last year has produced its first detailed maps of the outer edge of the solar system, revealing structures that scientists had predicted but never seen. Researchers presented the early results from the Interstellar Mapping and Acceleration Probe, or IMAP, at the American Geophysical Union’s annual meeting in San Francisco, NASA said on Tuesday, December 8.",
+      "IMAP studies the heliosphere, the vast bubble carved out by the solar wind, the stream of charged particles flowing from the Sun. NASA describes the heliosphere as a windsock-shaped shield that protects the solar system from damaging radiation and particles that fill interstellar space. The probe watches it from a vantage point about a million miles from Earth, toward the Sun.",
+      "## Seeing the edge from afar",
+      "No spacecraft can photograph the heliosphere’s boundary directly. Instead, IMAP catches energetic neutral atoms, particles that travel in straight lines from the outer heliosphere toward the inner solar system, and builds maps from their energies and directions, ScienceAlert explained. The technique was pioneered by NASA’s IBEX mission, launched in 2008, but IMAP can map the region with up to 100 times the sensitivity and resolution, according to ScienceAlert.",
+      "The most striking find is a faint, wispy feature that scientists have named the filament. NASA said it suggests that the heliosphere’s edges are scalloped and change over time. Researchers think such features form as the Sun moves from low to high activity during its 11-year cycle, when fast and slow streams of solar wind create vortices that curl outward. NASA called the filament the first evidence of such a vortex, while ScienceAlert described it more cautiously as consistent with one. The idea matches a prediction published more than a decade ago, and scientists plan to keep tracking the filament to confirm its origin.",
+      "The maps showed more. A band of emission known as the ribbon, first seen by IBEX, appears considerably narrower than previously thought, and a broad belt seen by the Cassini spacecraft resolves into several distinct structures, supporting the view that the heliosphere is elongated, ScienceAlert reported. A new structure also appeared in the heliotail, the long downstream region of the bubble. The maps also bear on where the solar system sits: in a region where two clouds of interstellar gas, the Local Interstellar Cloud and the G-cloud, overlap, ScienceAlert reported.",
+      "Eric Zirnstein, an astronomer at the University of Alabama in Huntsville, said the findings could help scientists understand how this region filters out cosmic rays, according to ScienceAlert. Daniel Reisenfeld of Los Alamos National Laboratory said the ribbon’s shape reveals how the galaxy’s magnetic field wraps around the solar system.",
+      "That shielding matters beyond astronomy. Cosmic rays that slip through the heliosphere pose a radiation risk to astronauts and spacecraft, and understanding how the Sun’s bubble changes over time helps scientists judge how well protected Earth’s neighbourhood is as the solar system travels through interstellar space."
+     ],
+     "w": "The heliosphere is part of what makes the solar system habitable, and IMAP gives scientists their sharpest view yet of how that protective barrier behaves.",
+     "x": "IMAP will keep mapping the boundary through the solar cycle; scientists will watch whether the filament moves as predicted, which would confirm it as a vortex.",
+     "src": [
+      {
+       "n": "NASA Scientific Visualization Studio",
+       "u": "https://svs.gsfc.nasa.gov/5693/"
+      },
+      {
+       "n": "ScienceAlert",
+       "u": "https://www.sciencealert.com/a-nasa-probe-has-detected-a-mysterious-structure-at-the-edge-of-the-solar-system"
+      }
+     ],
+     "art": {
+      "id": "flammarion",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_Flammarion_Engraving_%28ca._1888%29.jpg/1280px-The_Flammarion_Engraving_%28ca._1888%29.jpg",
+      "title": "The Flammarion Engraving",
+      "artist": "Unknown artist",
+      "year": "1888",
+      "pos": "50% 50%"
+     },
+     "good": true,
+     "u": "https://svs.gsfc.nasa.gov/5693/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin climbs back above $48,000 hours before the Fed decision",
+     "d": "Crypto prices steadied after a bruising week, but traders say the Fed’s tone and a strong dollar will decide whether the rebound lasts.",
+     "b": [
+      "Bitcoin rose back above 48,000 dollars on Wednesday morning, December 9, as investors positioned for the Federal Reserve’s decision on interest rates. Reuters put the largest cryptocurrency at 48,328 dollars in early European trading, up 1.9%, while CoinGecko data cited by CryptoTicker showed it at 48,270 dollars at 8:40 a.m. UTC, about 1.8% higher than a day earlier.",
+      "Ether lagged. Reuters had it at 1,414 dollars, up 0.6%, and CoinGecko showed about 1,442 dollars, roughly half a percent higher over 24 hours. The same CoinGecko data put bitcoin’s low over the past day at about 46,200 dollars.",
+      "The bounce follows a sharp fall. CoinDesk reported that bitcoin slid over the past week from about 60,000 dollars toward 40,000 dollars, its lowest level in more than two years, a drop that pushed a widely watched momentum gauge into oversold territory. CoinGecko figures cited by CryptoTicker show bitcoin still down about 19% over seven days. Traders often read that as a sign a short-term rebound is possible, though it says little about the longer trend.",
+      "## Why the Fed matters for crypto",
+      "Markets expect the Fed to raise its benchmark rate by a quarter point, to between 4% and 4.25%, at 2 p.m. Eastern time, and futures already price two more quarter-point increases in 2027, according to CoinDesk. Higher rates tend to weigh on bitcoin because they raise the return on safe assets such as Treasury bills and strengthen the dollar. CoinDesk said a signal of fewer future increases, or a softer tone from Chair Kevin Warsh, could lift prices.",
+      "Some economists think the Fed is making an error. Ole Hansen, head of commodity strategy at Saxo Bank, told CoinDesk the central bank was about to make a big mistake, comparing it with the European Central Bank’s rate increases in 2011, which were reversed within months. Mark Zandi of Moody’s Analytics told CoinDesk that higher rates cannot address inflation driven by tariffs, tighter immigration and the war with Iran. Others, such as Harvard’s Jason Furman, argue that inflation running well above target leaves the Fed little choice.",
+      "The dollar is part of the story. It traded near a 21-month high against major currencies on Wednesday, Reuters reported, a level that tends to tighten financial conditions for riskier assets around the world. Central banks in New Zealand and, it was expected, Canada were also raising rates.",
+      "Worries about cryptography also linger. CoinDesk pointed to a December 2 advisory from the U.S. National Security Agency urging a faster move to quantum-resistant encryption, a reminder of long-standing concerns about the code that secures bitcoin. CoinDesk noted that quantum computers do not pose an immediate threat to bitcoin, but that full protection would require future changes to the network’s rules."
+     ],
+     "w": "Crypto has become sensitive to central-bank policy and the dollar, so the Fed’s decision is likely to set the tone for bitcoin and ether into year-end.",
+     "x": "The Fed statement is due at 2 p.m. ET on Wednesday, with Warsh’s news conference afterward; traders will watch whether bitcoin holds above about 46,200 dollars, its low of the past day.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
+      },
+      {
+       "n": "Reuters (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/business/2026/12/09/global-stocks-steady-ahead-of-fed-ai-jitters-persist"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/bitcoin-price-first-etf-inflow-since-wednesday-48200-fed-day/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange"
+      }
+     ],
+     "art": {
+      "id": "gris-checkerboard",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Juan_Gris_-_Damier_et_cartes_%C3%A0_jouer_%28Checkerboard_and_Playing_Cards%29_%281916%29.jpg",
+      "title": "Checkerboard and Playing Cards",
+      "artist": "Juan Gris",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+     "m": 2
+    }
+   ],
+   "id": "20261209-am",
+   "label": "Wednesday, December 9, 2026",
+   "published": "2026-12-09T12:46:09+00:00"
+  },
   {
    "edition": "Evening",
    "date": "2026-12-08",
@@ -2427,532 +2781,6 @@
    "id": "20261206-pm",
    "label": "Sunday, December 6, 2026",
    "published": "2026-12-07T12:25:59+00:00"
-  },
-  {
-   "edition": "Morning",
-   "date": "2026-12-05",
-   "plate": {
-    "id": "durer-celestial",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Celestial_Map-_Northern_Hemisphere_MET_DP102235.jpg/1280px-The_Celestial_Map-_Northern_Hemisphere_MET_DP102235.jpg",
-    "title": "The Celestial Map, Northern Hemisphere",
-    "artist": "Albrecht Dürer",
-    "year": "1515",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "War · The Gulf",
-     "h": "At Doha, a war with no exit plan",
-     "d": "Nine months into the U.S.–Iran war, the region's leaders say nobody can describe how it ends.",
-     "b": [
-      "The Doha Forum opened in Qatar's capital on Saturday with the U.S.–Iran war at the top of the agenda and no one able to answer the most basic question about it: how does it end? Presidents, foreign ministers and the outgoing head of the United Nations took the stage one after another. The worry they shared was not that the war was escalating but that it had settled into a pattern with no endpoint. The fighting isn't intense enough to force a settlement, and it isn't quiet enough to call peace.",
-      "The host made that plain. Qatar's prime minister and foreign minister, Sheikh Mohammed bin Abdulrahman Al Thani, has spent most of this year shuttling between Washington and Tehran. He told the opening session that the mediation effort is meeting serious resistance and sometimes stalls completely. He said Qatar, Pakistan and other partners were still doing all they could, that the two sides were talking more usefully than a few months ago, and that Qatar would not walk away. He also said mediators can only bring the parties to the table. Making peace is up to them.",
-      "## A mediator under fire",
-      "Qatar's position is unusual. It is trying to broker an end to a war that has hit its own territory. Iranian missiles have struck sites in Qatar since the first days of the conflict, and the closure of the Strait of Hormuz has squeezed the gas exports the Qatari economy depends on. Sheikh Mohammed acknowledged that awkwardness on stage, saying it is hard to mediate a conflict you are living inside. He used the moment to criticize major powers for what he called selective accountability: applying international rules to some countries and excusing others.",
-      "A day before the forum opened, Qatar adopted what it calls the Doha Declaration, a set of principles meant to protect mediators and mediation itself during armed conflict. It is a sign of how central the role has become to Qatar's foreign policy, and of how exposed that role now is.",
-      "## Iran: 'none of its goals'",
-      "Iran's foreign minister, Abbas Araghchi, attended in person and struck a defiant note. He argued that Washington had failed on its own terms, saying the United States set out to force regime change and unconditional surrender and achieved neither. He also warned that the situation remains volatile, saying events could spiral out of control at any moment. That warning landed hours after a U.S. F-16 went down near the Strait of Hormuz, in an incident still under investigation.",
-      "António Guterres, in one of his last major appearances as U.N. secretary-general, laid out what a settlement would have to include. He called for an end to hostilities on the basis of international law and for full freedom of navigation through Hormuz. He said Iran has the right to enrich uranium for civilian use if international inspectors can verify it. He suggested that a deal on the strait and the nuclear program could unlock the other disputes between the two countries. He also condemned Israel's continuing strikes in Gaza and settler violence in the occupied West Bank, and warned against annexation.",
-      "## How the war got here",
-      "The war began on Feb. 28, when the United States and Israel launched strikes on Iran after nuclear talks broke down. Iran answered with missile attacks across the Gulf and closed the Strait of Hormuz to shipping in March. A 14-point memorandum of understanding, brokered by Pakistan and announced in mid-June, briefly halted the fighting. But the deal never settled the hardest questions, including the order in which the U.S. naval blockade would be lifted, Iran's nuclear program addressed and frozen Iranian funds released. It soon unraveled.",
-      "Since then the conflict has become what some analysts call \"no war, no peace\": a U.S. blockade of Iranian shipping, a closed strait, periodic strikes, and diplomacy that advances in small steps and then stalls. Russia's foreign minister, Sergey Lavrov, and Syria's president, Ahmad al-Sharaa, were also among the speakers on Saturday. Their presence was a reminder of how many capitals now have a stake in the outcome."
-     ],
-     "w": "Qatar is one of the few governments both Washington and Tehran still talk through. When its own prime minister says the talks are stuck, there are few other channels left, and the risk grows that a single incident, like Friday's F-16 crash, decides events instead of diplomats.",
-     "x": "Whether Araghchi holds meetings on the sidelines with U.S. or Gulf officials. Also watch how Washington responds once it determines what brought down the F-16, and whether any new sequencing proposal on the blockade, the nuclear program and frozen funds comes out of Doha.",
-     "u": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
-     "src": [
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856"
-      },
-      {
-       "n": "Al-Ahram",
-       "u": "https://english.ahram.org.eg/News/571549.aspx"
-      }
-     ],
-     "m": 3,
-     "art": {
-      "id": "friedrich-seaofice",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Caspar_David_Friedrich_-_Das_Eismeer.jpg/1280px-Caspar_David_Friedrich_-_Das_Eismeer.jpg",
-      "title": "The Sea of Ice",
-      "artist": "Caspar David Friedrich",
-      "year": "1823–24",
-      "pos": "50% 40%"
-     }
-    },
-    {
-     "k": "War · Red Sea",
-     "h": "Saudi Arabia and the Houthis trade strikes",
-     "d": "A missile hit a Saudi island port as Riyadh was targeted for a third night. Near Hormuz, a U.S. F-16 went down.",
-     "b": [
-      "The war between Saudi Arabia and Yemen's Houthi rebels escalated again on Saturday. A Houthi ballistic missile struck a pier at the port on Farasan, the largest Saudi island in the Red Sea, off the kingdom's southwestern coast. The Saudi-led coalition said the missile hit a truck on the pier and caused limited damage but no injuries. It also said it had stopped a separate attempt to hit a power station on the island.",
-      "Hours earlier, Saudi air defenses shot down a ballistic missile and a drone aimed at the Riyadh region. It was the third straight night the capital had been targeted. On Friday evening, air-raid sirens and the sound of interceptions interrupted a concert in Riyadh by the Syrian singer Assala Nasri. The coalition's spokesman, Turki al-Maliki, said the attacks on civilian sites would be answered, and the coalition later announced what it called a decisive military response. The Houthis, for their part, said a Saudi airstrike had hit a factory, and Houthi-run media reported new strikes on areas under the group's control.",
-      "## A truce that is gone",
-      "For more than four years, this front was largely quiet. A U.N.-brokered truce in April 2022 halted most of the fighting between the Houthis and the Saudi-led coalition that has backed Yemen's government since 2015. That calm broke this summer. Saudi strikes in July were followed by Houthi missile and drone fire into the kingdom, and over August and September the Houthis seized much of Yemen's Red Sea coast from government-aligned forces.",
-      "The tempo has picked up sharply in the past two weeks. In late November, after a coalition strike on the rebel-held port of Hodeidah, the Houthis hit the Saudi port of Jizan. A drone also struck a tower in Riyadh's financial district, injuring at least 11 people. On Nov. 29, the coalition bombed the Ras Isa oil port north of Hodeidah, and the Houthis said they answered with attacks on Jeddah port and gas facilities in Saudi Arabia's Eastern Province. Pakistan, which signed a joint defense pact with Saudi Arabia and Turkey in August, has since sent troops to help defend the kingdom.",
-      "## Why the Red Sea matters more now",
-      "The Iran war has raised the stakes. With the Strait of Hormuz closed, Saudi Arabia has relied far more on its Red Sea coast, and on pipelines to ports like Yanbu, to keep oil moving to market. That makes the kingdom's western ports and energy sites a pressure point, and the Houthis, who are backed by Iran, have aimed at exactly those targets.",
-      "## An F-16 down near Hormuz",
-      "On the other side of the Arabian Peninsula, the U.S. military is investigating why one of its F-16 fighter jets went down near the Strait of Hormuz on Friday. U.S. Central Command said the pilot ejected near the coast of Oman and is in good condition. According to reports, an uncrewed drone boat picked the pilot up in less than an hour, the second time this year such a vessel has rescued an American aircrew in the area.",
-      "What brought the plane down is disputed. President Donald Trump said the pilot was in great shape but that it wasn't clear whether the jet was shot down or had a mechanical failure. CBS News, citing a U.S. official, reported that a surface-to-air missile was believed responsible. Iran's state-linked Mehr news agency first claimed Iranian air defenses had downed the jet, then withdrew the claim. On Saturday, Iran's joint military command claimed its radar data showed the F-16 was hit by another American F-16. On the same day, Iran's Revolutionary Guard navy said it had seized an unmanned U.S. vessel in the strait.",
-      "It is not the first U.S. aircraft lost in the war. An F-15E went down over Iran in April, and both crew members were eventually recovered. In June, an Apache helicopter was hit by a drone off Oman."
-     ],
-     "w": "Two fronts that were once separate, the Gulf and the Red Sea, are now feeding each other. Every Houthi strike on a Saudi port hits the route the kingdom is using to get around the closed Strait of Hormuz.",
-     "x": "The coalition's promised retaliation in Yemen, and whether the Houthis carry out threats against Saudi energy infrastructure. Also watch the findings of the F-16 investigation: if Washington concludes Iran shot the jet down, pressure for a U.S. response will rise.",
-     "u": "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate",
-     "src": [
-      {
-       "n": "Middle East Eye",
-       "u": "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate"
-      },
-      {
-       "n": "CNBC",
-       "u": "https://www.cnbc.com/2026/12/05/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-houthis.html"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
-      },
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c"
-      }
-     ],
-     "m": 3,
-     "art": {
-      "id": "hiroshige-shower",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C5%8Chashi_Atake_no_y%C5%ABdachi-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%A4%A7%E3%81%AF%E3%81%97%E3%81%82%E3%81%9F%E3%81%91%E3%81%AE%E5%A4%95%E7%AB%8B-Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake_%28%C5%8Chashi_Atake_no_y%C5%ABdachi%29%2C_from_the_series_One_Hundred_Famous_Views_of_Edo_%28Meisho_Edo_hyakkei%29_MET_DP123602.jpg/1280px-thumbnail.jpg",
-      "title": "Sudden Shower over Shin-Ōhashi Bridge",
-      "artist": "Utagawa Hiroshige",
-      "year": "1857",
-      "pos": "50% 40%"
-     }
-    },
-    {
-     "k": "Geopolitics · Gaza",
-     "h": "A peace force for Gaza within two months",
-     "d": "The head of the Board of Peace says international troops could enter Gaza in 30 to 60 days, more than a year into a fragile ceasefire.",
-     "b": [
-      "An international stabilization force for Gaza should be on the ground within the next 30 to 60 days, and possibly sooner. That is the timeline Nickolay Mladenov, who leads the U.S.-created Board of Peace overseeing the ceasefire, gave in an interview with the Associated Press in Doha on Friday. He also said training for a vetted Palestinian police force is expected to start in Egypt very soon.",
-      "Both steps matter because they are preconditions for the next stage of the plan. Once troops and police are in place, a committee of Palestinian technocrats is supposed to enter Gaza in phases and take over day-to-day governance from Hamas. On Saturday, speaking on the sidelines of the Doha Forum, Mladenov said the force's first and most important job will be to support that committee as it begins collecting Hamas's weapons.",
-      "## The decision that unlocked it",
-      "The new timeline follows a decision that had been holding everything up. On Nov. 29, Israel's security cabinet approved the deployment of the International Stabilization Force inside Gaza and signed an agreement with the Board of Peace on the force's status. Mladenov called it the first decision that had to be made before anything else could move.",
-      "The initial deployment will be modest. According to the Board of Peace, it will focus on guarding fixed sites and supply routes and preparing infrastructure for disarmament. Morocco has agreed to send several hundred soldiers to the ruins of Rafah in southern Gaza, where the board is planning a pilot temporary housing project funded by the United Arab Emirates. Formal agreements are also in place with Kosovo and Albania, and talks continue with Kazakhstan, Uganda and Burundi. Israel's foreign minister, Gideon Saar, has named Morocco and Uganda as troop contributors. Turkey, which offered troops, was excluded after Israel objected.",
-      "## What is still missing",
-      "Israel's approval covered the troops but not the other pieces. It did not authorize the new Palestinian police or the entry of the technocratic committee, formally the National Committee for the Administration of Gaza. Israel has vetted several thousand Palestinian police recruits, but it has so far kept them from leaving Gaza for several weeks of training in Egypt. Israel has also rejected a proposal, which Hamas accepted, that would link gradual disarmament to staged Israeli withdrawals.",
-      "In a briefing to the U.N. Security Council on Nov. 30, Mladenov spread the blame. He said Israel's near-daily airstrikes were costing civilian lives, and that a ceasefire in which people are still being killed is not one Gazans can feel. He also said Hamas had not stopped its military activity, and that its presence in and around hospitals was unacceptable. On July 30, Palestinian factions agreed to disarm permanently under a verification process and hand authority to a technocratic administration. That commitment, he said, has not yet been tested in practice.",
-      "## Money and rubble",
-      "Reconstruction has barely begun. Israel says rebuilding should wait until Hamas is disarmed. The Board of Peace is seeking $2.45 billion for its first six months of recovery projects but has secured only about $280 million. The United States has pledged $10 billion, but only a small share has been transferred.",
-      "The ceasefire took effect in October 2025 under President Donald Trump's 20-point plan, which the U.N. Security Council endorsed in Resolution 2803. More than a year later, Mladenov has framed the choice in stark terms: Gaza either disarms, rebuilds and reconnects with the world, or it rearms with another war ahead. At the Doha Forum on Saturday, Guterres added his own warning, condemning what he called the collective punishment of Palestinians."
-     ],
-     "w": "The stabilization force is the hinge of the whole Gaza plan. Without it, there is no disarmament, no handover from Hamas, and no reconstruction money at scale. A firm 30-to-60-day window is the most concrete timeline the plan has had in months.",
-     "x": "Whether Israel lets the vetted police recruits travel to Egypt for training, and when the first Moroccan troops actually cross into Rafah. Also watch whether pledged reconstruction money starts to arrive.",
-     "u": "https://www.newarab.com/news/international-force-could-enter-gaza-month-bop-head",
-     "src": [
-      {
-       "n": "The New Arab",
-       "u": "https://www.newarab.com/news/international-force-could-enter-gaza-month-bop-head"
-      },
-      {
-       "n": "The Times of Israel",
-       "u": "https://www.timesofisrael.com/top-board-of-peace-envoy-israel-must-stop-gaza-airstrikes-hamas-must-stop-using-hospitals/"
-      },
-      {
-       "n": "Arab News",
-       "u": "https://www.arabnews.pk/middle-east/collapse-of-gaza-ceasefire-would-leave-no-peace-plan-to-return-to-board-of-peace-chief-warns-3008546"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/gaza-ceasefire-interview-mladenov-board-peace-a9a26a15dae6dd493e525a98005a4f46"
-      }
-     ],
-     "m": 3,
-     "art": {
-      "id": "ambassadors",
-      "src": "art/ambassadors.jpg",
-      "title": "The Ambassadors",
-      "artist": "Hans Holbein the Younger",
-      "year": "1533",
-      "pos": "50% 28%"
-     }
-    },
-    {
-     "k": "Politics · Washington",
-     "h": "A shutdown deadline becomes a fight over the war",
-     "d": "Federal money runs out Friday night. Democrats want any deal to rein in the Iran war, and Republicans are listening.",
-     "b": [
-      "The federal government runs out of money at 11:59 p.m. next Friday, Dec. 11. For the first time since the Iran war began in February, Democrats believe they have real leverage over how it is fought. Republicans still control both chambers of Congress until Jan. 3. But any spending bill needs 60 votes in the Senate, which means Republicans need Democratic votes to keep the government open. Democrats are making the war the price of those votes.",
-      "## The proposal on the table",
-      "The plan drawing the most interest comes from three Democratic senators: Tammy Duckworth of Illinois, Tim Kaine of Virginia and Jeff Merkley of Oregon. It would bar the Pentagon from spending money from the stopgap bill on offensive military operations against Iran unless Congress votes to authorize them. Enforcing the U.S. naval blockade of Iranian ports would count as offensive under the plan. The bill would still allow defensive operations to protect U.S. troops and facilities, and the administration would have to tell Congress within three days whenever it spent money on that.",
-      "The idea is designed to be a compromise. It doesn't cut off all war funding, which most Republicans and the White House reject outright. Instead, it ties the war's continuation to a vote Congress has never taken. Sen. Jack Reed of Rhode Island, the top Democrat on the Armed Services Committee, has called it a great start.",
-      "## Republicans signal room to deal",
-      "Some Republicans have responded with interest rather than refusal. Senate Majority Leader John Thune of South Dakota has said he sees a possible \"landing spot,\" and that he hopes to finalize a deal over the weekend. His price is money to replenish the munitions the war has used up, and he has called a blanket ban short-sighted. Susan Collins of Maine, who chairs the Appropriations Committee, has said she is open to reasonable limits on using new money for offensive operations in Iran. Thune has already filed cloture on the bill that would carry a deal, setting up a procedural vote early next week.",
-      "The likely vehicle is a continuing resolution, a short-term bill that extends current spending into early next year, probably March. Both parties would add a few wins of their own. In the background is President Donald Trump's request for about $350 billion in new Pentagon spending, which many lawmakers in both parties consider too much to settle in a stopgap.",
-      "## Democrats are not united",
-      "Democrats come into the fight emboldened by sweeping wins in November's midterm elections, which will hand them both chambers in January. Their caucus is split on how hard to push. Sen. Chris Van Hollen of Maryland, who lost a challenge to Chuck Schumer for party leader on Tuesday, and Sen. Bernie Sanders of Vermont have said they won't back any bill that keeps funding the war without congressional approval. Others, especially in the House, are wary of taking the blame for a shutdown just before Christmas and of starting their majority in the middle of one. Some progressives argue it would be smarter to wait until January, when Democrats will control the agenda outright.",
-      "Schumer has said there is still time to reach an agreement. Congress has passed none of its 12 annual spending bills for the fiscal year that began Oct. 1, and has passed three war powers resolutions on Iran without enough support to force an end to the fighting.",
-      "## Shutdown fatigue",
-      "Washington has been here many times. The record 43-day shutdown ran from Oct. 1 to Nov. 12, 2025, and a partial shutdown this year left the Department of Homeland Security unfunded for 76 days. A lapse next week would be the fourth shutdown of Trump's second term, and it would hit just as holiday air travel peaks."
-     ],
-     "w": "This is Congress's most direct attempt yet to use the power of the purse to shape the Iran war. Whatever language survives will show whether lawmakers can restrain a war that Congress never authorized.",
-     "x": "Whether legislative text is released this weekend, how the Senate procedural vote goes early next week, and whether the House can pass whatever the Senate agrees to before Friday at midnight.",
-     "u": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html",
-     "src": [
-      {
-       "n": "Yahoo News",
-       "u": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
-      },
-      {
-       "n": "The Washington Times",
-       "u": "https://www.washingtontimes.com/news/2026/dec/3/negotiations-avert-shutdown-hinge-pausing-war-iran/"
-      },
-      {
-       "n": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
-      },
-      {
-       "n": "States Newsroom",
-       "u": "https://idahocapitalsun.com/?p=33502"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba"
-      }
-     ],
-     "m": 3,
-     "art": {
-      "id": "athens",
-      "src": "art/athens.jpg",
-      "title": "The School of Athens",
-      "artist": "Raphael",
-      "year": "1511",
-      "pos": "50% 40%"
-     }
-    },
-    {
-     "k": "Technology · Security",
-     "h": "Britain's spy chief warns of an age of cyber disruption",
-     "d": "MI6's Blaise Metreweli told the Doha Forum that AI's dangers are real and asked the world to agree on rules before it is too late.",
-     "b": [
-      "The head of Britain's foreign intelligence service used one of the world's biggest diplomatic stages on Saturday to warn that artificial intelligence is already reshaping conflict, and that the world should brace for a long stretch of serious cyber disruption. Blaise Metreweli, chief of MI6, told the Doha Forum that AI is being used to speed up conflict and spread mistrust, even as it offers enormous potential to improve lives. Her conclusion was blunt: the danger is real.",
-      "Metreweli framed the moment as three forces pulling on each other: conflict, technology and trust. MI6 adopted AI early, she said, and now watches closely how states and rogue groups use and misuse it. The agency talks with AI labs and takes part in debates about safety and national control of the technology. That, she argued, gives it an unusually clear view of both the promise and the peril.",
-      "## What MI6 is watching",
-      "She listed the risks the service is tracking. One is rogue actors using AI to help develop chemical, biological or autonomous weapons. Another is attacks on critical national infrastructure. A third is threats to the cryptography that secures banking, trade and communications across the global economy. She described a race already under way, with cyber defenders working to patch weaknesses that AI tools have found before attackers can exploit them. That race, she said, means a period of broad, complex disruption is coming, and individuals, companies and governments should prepare now by following their national cyber agencies' guidance.",
-      "She also raised a more speculative danger: AI systems that improve themselves faster than people can follow. She called for safeguards so that AI's abilities never outrun human oversight. Her point was that autonomy should be granted in stages and earned, never assumed, and that a human should always answer for serious consequences.",
-      "## Three asks",
-      "Metreweli made three specific requests. First, frontier AI developers should give independent testers access to their models before release, as a standard practice rather than a favor. She compared it to how new aircraft and medicines are approved, and pointed out that a released model cannot be called back. Second, industry should contribute more to defense, especially for models with serious offensive potential. She contrasted global AI spending of more than £2 trillion a year with roughly £80 million for Britain's AI Security Institute. Third, humans must stay at the key decision points in how AI systems are built, aligned and used.",
-      "## Room for China",
-      "Notably, she held out a hand to Beijing. She described Chinese labs as being at the cutting edge and said China has a useful voice on managing AI risk. She suggested the two sides could find common ground on practical measures, such as crisis hotlines, incident reporting and shared testing, without agreeing on everything. Britain, she said, will use its G20 presidency to push for a global agreement on what she called AI for good. Because a model released anywhere can pose a risk everywhere, no country can make the technology safe alone.",
-      "## Who she is",
-      "Metreweli became the first woman to lead MI6, formally founded in 1909, when she took over late last year. She joined the service as a case officer in 1999 and most recently ran its technology and innovation division, the real-life version of Q in the James Bond films. In her first public speech last December, she warned that the world was operating in a space between peace and war. Saturday's speech carried that theme into AI, where she argued that regulation will always lag behind and that companies and governments need a working moral framework before they are forced into one."
-     ],
-     "w": "When the head of an intelligence agency publicly asks AI companies to accept outside testing and calls for a deal that includes China, it signals that Western security services now see AI risk as a near-term threat, not a theoretical one.",
-     "x": "Whether major AI labs commit to pre-release testing by independent evaluators, and whether Britain's G20 push produces even a narrow agreement with China on incident reporting or crisis hotlines.",
-     "u": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/",
-     "src": [
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/"
-      },
-      {
-       "n": "ITV News",
-       "u": "https://www.itv.com/news/2026-12-05/mi6-chief-calls-for-safeguards-to-stop-ai-slipping-out-of-human-control"
-      },
-      {
-       "n": "The Record",
-       "u": "https://therecord.media/mi6-chief-speech-russia-threats-warning"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e"
-      }
-     ],
-     "m": 3,
-     "art": {
-      "id": "vitruvian",
-      "src": "art/vitruvian.jpg",
-      "title": "Vitruvian Man",
-      "artist": "Leonardo da Vinci",
-      "year": "c. 1490",
-      "pos": "50% 40%"
-     }
-    },
-    {
-     "k": "Markets · Technology",
-     "h": "Nvidia misses its SEC filing deadline",
-     "d": "The world's most valuable chipmaker says its leaders failed to set the right \"tone at the top\" and asked for more time to file its quarterly report.",
-     "b": [
-      "Nvidia missed a federal deadline on Friday to file its quarterly report. In the filing explaining why, the company made an extraordinary admission about itself: its senior management, it said, failed to set an appropriate tone at the top. The disclosure came the day after CEO Jensen Huang testified before the Senate Banking Committee. It widens a crisis that began in November with reports about Huang's personal relationships and has since drawn in Congress, the Justice Department and, reportedly, the Securities and Exchange Commission.",
-      "## What the filing says",
-      "Companies that can't file a quarterly report on time submit a short notice asking for an extension. Nvidia's, signed by finance chief Colette Kress, covers the quarter that ended Oct. 25. It asks for the standard five extra days, and the company expects to file by Wednesday.",
-      "The notice disclosed what auditors call material weaknesses in Nvidia's internal control over financial reporting. A material weakness means a company's safeguards are flawed enough that a serious accounting error might not be caught in time. Nvidia identified several. Senior managers did not report personal relationships as the company's code of conduct and conflict-of-interest policy require. Information about those relationships did not reach the people responsible for financial reporting, so they could not judge whether it needed to be disclosed, including as a related-party matter. And reports to the company's internal \"Speak Up\" hotline about a former executive were never escalated, partly because company policy didn't say when they should be.",
-      "Nvidia said it has found no errors in its past financial statements. But it told investors to stop relying on its earlier conclusions that its controls were effective. That covers last year's annual report and the two quarterly reports since, along with its auditor PwC's opinion on those controls.",
-      "## The investigations",
-      "Nvidia's board began an independent investigation on Nov. 8. According to the filing, it is examining four things. The first is Huang's relationship with a former executive of Megaspeed International, a Singapore company, and whether it broke U.S. law or company policy. The businesswoman, Alice Huang, is suspected of links to Chinese intelligence, and the Justice and Commerce departments are investigating Megaspeed over possible export-control violations. The second is Huang's relationships with Nvidia employees. The third is the conduct of Ajay Puri, Nvidia's former head of worldwide sales, who had a relationship with, and later married, a former sales leader at Super Micro Computer. Puri resigned in July. Super Micro's co-founder and others were accused earlier this year of smuggling chips to China. The fourth is possible violations of export controls generally.",
-      "The company is also re-examining certain shipments of controlled products in Taiwan for compliance with U.S. rules, and reviewing its public disclosures in light of recent congressional hearings. Several congressional committees are looking into allegations that advanced AI chips reached China indirectly, despite U.S. restrictions.",
-      "## A month of turmoil",
-      "The timeline has been dizzying. Huang, who co-founded Nvidia in 1993 and built it into the world's most valuable chipmaker, resigned on Nov. 12 after reports of extramarital relationships. Kress stepped in as interim CEO and reported strong quarterly results on Nov. 17, but said the company would delay its quarterly filing. About a week after Huang's resignation, the board reversed course and reinstated him, citing input from senior U.S. government officials. Huang has received public support from business leaders and from President Donald Trump. According to Semafor, internal disagreement over the filing's wording, along with Huang's Senate testimony, contributed to the decision to miss the deadline."
-     ],
-     "w": "Nvidia's chips power most of the world's AI systems, and its stock carries enormous weight in investors' retirement accounts. A company that size admitting its own leadership undermined its financial controls is rare, and it raises the stakes of every investigation now under way.",
-     "x": "Whether Nvidia files its full quarterly report by Wednesday, and what new risk disclosures it contains. Also watch for any SEC action, and the findings of the board's investigation into Huang.",
-     "u": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-     "src": [
-      {
-       "n": "TechCrunch",
-       "u": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-      },
-      {
-       "n": "Nvidia filing (SEC Form 12b-25)",
-       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
-      },
-      {
-       "n": "CFO Dive",
-       "u": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/"
-      },
-      {
-       "n": "Semafor",
-       "u": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270"
-      }
-     ],
-     "m": 3,
-     "art": {
-      "id": "moneylender",
-      "src": "art/moneylender.jpg",
-      "title": "The Moneylender and His Wife",
-      "artist": "Quentin Matsys",
-      "year": "1514",
-      "pos": "50% 45%"
-     }
-    },
-    {
-     "k": "Healthcare · Blood",
-     "h": "A broader definition of iron deficiency",
-     "d": "New hematology guidelines raise the blood-test cutoffs for diagnosing iron deficiency. Millions more people may now qualify for treatment.",
-     "b": [
-      "Iron deficiency is one of the most common health problems on Earth, and one of the most often missed. New guidelines from the American Society of Hematology aim to change that by redefining what counts as low iron. The guidelines are the society's first on diagnosing the condition. They were published online in September in the journal Blood Advances and are now starting to reach doctors' offices. Their central change is simple: the blood-test cutoffs are higher, so more people will be diagnosed.",
-      "The society estimates that about 10 million adults in the United States and some 2 billion people worldwide have iron deficiency. In high-risk groups, up to 70% of cases may go undiagnosed. Many patients live with symptoms for months or years before getting an answer. Patients and advocates told reporters the change was long overdue.",
-      "## What iron does, and what goes wrong",
-      "The body needs iron to make hemoglobin, the protein in red blood cells that carries oxygen. When iron stores run low, people can feel exhausted, weak or dizzy. They may have trouble concentrating, get short of breath, notice a racing heartbeat, or suffer headaches and pale skin. Left untreated, iron deficiency can progress to iron-deficiency anemia, which can cause serious complications. People at higher risk include those who are pregnant or menstruating, young children, and people with digestive disorders, restrictive diets, blood loss or other chronic conditions.",
-      "## The new numbers",
-      "Doctors usually diagnose iron deficiency with a blood test for ferritin, a protein that reflects how much iron the body has stored. For years, labs and clinics have used different thresholds. Many follow the World Health Organization's cutoff of 15 nanograms per milliliter for healthy adults. The new guidelines conclude that those older cutoffs, while precise, miss many people whose low iron is causing real problems.",
-      "For adults who are not pregnant or menstruating, the panel now suggests diagnosing iron deficiency at a ferritin level of 30 or below instead of 15. For people with symptoms or ongoing risk factors, a cutoff of 50 may be appropriate. For menstruating people, the suggested threshold is also 30, and the panel advises against using 15. For pregnancy, the panel made its only strong recommendation: do not use a cutoff of 15 or lower. For children aged 9 months to 4 years, the threshold rises from 12 to 20.",
-      "There is separate guidance for people with inflammation from conditions like cancer, inflammatory bowel disease or infection. Inflammation pushes ferritin up and can hide a deficiency, so for those patients the panel suggests a ferritin level under 100 or a transferrin saturation below 20%.",
-      "## Why it changed",
-      "The panel based its recommendations on a systematic review of 79 studies covering more than 264,000 people. The guideline's chair, Dr. Jacquelyn Powers, a hematologist at Texas Children's Hospital and Baylor College of Medicine, has explained that the panel weighed the WHO's 15 against a growing body of evidence that 30 better reflects the body's actual needs. She said she hopes patients will feel empowered to ask for the testing they need, and that health systems will adopt the new cutoffs. ASH's president, Dr. Robert Negrin, has called iron deficiency one of the most common yet most neglected conditions in the world.",
-      "Screening itself remains a gap. Neither the U.S. Preventive Services Task Force nor the American College of Obstetricians and Gynecologists currently recommends routine iron screening in pregnancy. ASH plans to publish guidance on treatment in 2027."
-     ],
-     "w": "People whose ferritin came back \"normal\" under the old cutoffs, often just above 15, may now meet the definition of iron deficiency. For many, that means a treatable explanation for years of fatigue.",
-     "x": "Whether labs update their reference ranges to match, and whether insurers cover testing and treatment at the new thresholds. ASH's treatment guidelines are due in 2027.",
-     "u": "https://www.eurekalert.org/news-releases/1144115",
-     "src": [
-      {
-       "n": "American Society of Hematology (EurekAlert)",
-       "u": "https://www.eurekalert.org/news-releases/1144115"
-      },
-      {
-       "n": "Contemporary OB/GYN",
-       "u": "https://www.contemporaryobgyn.net/view/faq-ash-iron-deficiency-ferritin-thresholds-diagnosis"
-      },
-      {
-       "n": "HCPLive",
-       "u": "https://www.hcplive.com/view/why-ash-s-new-guidelines-raise-ferritin-thresholds-with-jacquelyn-powers-md-ms"
-      },
-      {
-       "n": "Healio",
-       "u": "https://www.healio.com/news/hematology-oncology/20261022/ash-guideline-for-iron-deficiency-diagnosis-huge-step-forward"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/iron-deficiency-ferritin-test-standard-e7f2c8f75748e84ad0dbf93016cb4f85"
-      }
-     ],
-     "m": 2,
-     "art": {
-      "id": "vesalius",
-      "src": "art/vesalius.jpg",
-      "title": "De humani corporis fabrica",
-      "artist": "Andreas Vesalius",
-      "year": "1543",
-      "pos": "50% 62%"
-     }
-    },
-    {
-     "k": "Healthcare · Cost",
-     "h": "One in three households skipped care over cost",
-     "d": "A survey of nearly 22,000 Americans finds cost keeping people from doctors across every kind of insurance and income.",
-     "b": [
-      "About one in three American adults say they or someone in their household went without medical care they needed in the past three months because they couldn't afford it. That is roughly 87 million people. The finding comes from a large new survey by the West Health-Gallup Center on Healthcare in America, released this week. It is one of the clearest measures yet of how rising costs are changing whether Americans seek care at all.",
-      "Gallup and West Health surveyed 21,772 adults in all 50 states and Washington, D.C., between May 18 and July 5. They asked about 21 aspects of health care, from costs to access to quality.",
-      "## Insured, and still skipping care",
-      "The most striking result is how far the problem reaches beyond the uninsured. About 6 in 10 uninsured adults reported skipping care in the previous three months because of cost. But the rate was also 39% among people on Medicaid and 39% among people who buy their own coverage, a group that has faced steep premium increases this year. Even many people with job-based insurance and higher incomes reported going without care.",
-      "The survey also found that about half of adults had made a financial sacrifice in the past year to pay for medical care, such as cutting back on gas, groceries or other necessities. An estimated 29% said they had turned down a test, procedure or evaluation their doctor recommended because they couldn't afford it.",
-      "## Why now",
-      "Several pressures are converging. Enhanced Affordable Care Act tax credits expired at the end of 2025, raising premiums and deductibles for millions of people who buy coverage on the marketplaces. Federal Medicaid cuts threaten coverage for millions more. And household budgets have been squeezed by higher gasoline and energy prices since the Iran war began. Earlier Gallup research found that the share of \"cost secure\" Americans, those who can reliably afford quality care, fell to 49% last year from a peak of 61% in 2022, the lowest since Gallup began tracking it.",
-      "Researchers note that cost now worries households well into the middle class. In earlier West Health-Gallup surveys, about a quarter of adults in households earning $90,000 to $120,000 said they were making trade-offs to pay for care, as did about 11% of those earning $240,000 or more.",
-      "## What going without looks like",
-      "Behind the percentages are hard choices. The Associated Press profiled a 27-year-old woman in Milwaukee who relies on a feeding tube. To stretch her supply, she now reuses formula bags for days, far beyond the recommended 24 hours, despite the risk of infection. Others in Gallup's surveys describe rationing prescriptions, delaying checkups until symptoms become emergencies, or borrowing money to cover bills.",
-      "Doctors warn that skipped care rarely saves money in the long run. Conditions caught late are usually harder and more expensive to treat, and that cost tends to land on hospitals, insurers and taxpayers."
-     ],
-     "w": "When one in three households skips needed care, the effects show up later as sicker patients, emergency-room visits and higher costs for everyone. Affordability has also become one of the most powerful issues in American politics.",
-     "x": "Whether the incoming Democratic majority in Congress moves to restore the expired ACA tax credits, and how Medicaid cuts affect enrollment and access in 2027.",
-     "u": "https://www.bostonglobe.com/2026/12/03/nation/medical-care-costs-gallup-poll/",
-     "src": [
-      {
-       "n": "The Boston Globe",
-       "u": "https://www.bostonglobe.com/2026/12/03/nation/medical-care-costs-gallup-poll/"
-      },
-      {
-       "n": "WUSF",
-       "u": "https://www.wusf.org/health-news-florida/2026-12-04/about-1-in-3-americans-skipped-recent-medical-care-because-of-costs-gallup-poll-finds"
-      },
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/news/healthcare-costs-affordability-gallup-poll-2026/"
-      },
-      {
-       "n": "West Health Institute (EurekAlert)",
-       "u": "https://www.eurekalert.org/news-releases/1119134"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a"
-      }
-     ],
-     "m": 2,
-     "art": {
-      "id": "steen-physician",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Jan_Steen_-_Physician_and_a_Woman_Patient.JPG",
-      "title": "The Physician and a Woman Patient",
-      "artist": "Jan Steen",
-      "year": "1660",
-      "pos": "50% 40%"
-     }
-    },
-    {
-     "k": "Engineering · Autos",
-     "h": "Ford recalls 704,000 vehicles over carbon monoxide",
-     "d": "A cracking part in the exhaust system can let carbon monoxide into the cabin. The fix won't be ready until next summer.",
-     "b": [
-      "Ford is recalling 704,152 small SUVs in the United States because carbon monoxide from the exhaust can leak into the passenger cabin, a defect that can cause injury or death. The recall, filed with the National Highway Traffic Safety Administration, covers certain 2020 to 2022 Ford Escape and 2021 to 2024 Ford Bronco Sport models with the 1.5-liter engine. Ford says it is aware of two deaths potentially related to the problem.",
-      "## What is going wrong",
-      "The problem is in the catalytic converter, the part of the exhaust system that turns the most harmful gases from the engine into less dangerous ones before they leave the tailpipe. On affected vehicles, the converter's inlet cone, the funnel-shaped section where the exhaust pipe joins the converter body, can crack. A crack lets untreated exhaust escape before it is cleaned up, and some of it can find its way into the cabin. The risk is highest when the vehicle sits idling, because the car isn't moving air through the cabin and exhaust can build up around it.",
-      "Beyond the two deaths, Ford has reported isolated cases of occupants suffering headaches, dizziness, nausea or fainting. Those are classic signs of carbon monoxide poisoning. Carbon monoxide is invisible and has no smell or taste. It displaces oxygen in the blood and can cause severe illness or death within minutes in an enclosed space.",
-      "## Which vehicles",
-      "The recall covers Escapes built from Nov. 19, 2018, through Dec. 29, 2022, and Bronco Sports built from Feb. 1, 2020, through Nov. 8, 2024, but only those with the 1.5-liter engine. Escapes and Bronco Sports with other engines are not included. NHTSA logged the recall on Nov. 24 under campaign number 26V782000. Ford's internal number is 26S84.",
-      "## No fix yet",
-      "The hardest part for owners is the wait. Ford is still developing a remedy and doesn't expect it to be ready until around August 2027. The company plans to mail interim letters starting Dec. 11 to warn owners, with a second letter once the repair is available. Until then, Ford is advising owners to take three precautions:",
-      "Contact a Ford dealer right away if you smell exhaust inside the vehicle, hear the exhaust getting louder, or see the check-engine light come on. Never let the engine idle in a closed garage or other enclosed space. And treat headaches, dizziness or nausea while driving as a warning sign: get out into fresh air.",
-      "Owners can check whether their vehicle is included by entering its 17-character vehicle identification number at NHTSA's recall site, nhtsa.gov/recalls, or by calling Ford customer service at 1-866-436-7332.",
-      "## A heavy recall year",
-      "The campaign adds to a long run of recalls for Ford, which led all automakers in recalls last year. In June, the company recalled more than 250,000 Focus compacts because their engines could stall without warning. Across U.S. industries, product recalls have reached their highest level since 2007, according to one recent report."
-     ],
-     "w": "Carbon monoxide gives no warning you can see or smell, and the fix is many months away. More than 700,000 households need to know now whether their vehicle is affected and how to stay safe in the meantime.",
-     "x": "Whether NHTSA presses Ford for an interim fix sooner than August 2027, and whether more injuries or deaths are linked to the defect.",
-     "u": "https://fordauthority.com/2026/12/700k-ford-bronco-sport-escape-suvs-recalled-after-two-deaths/",
-     "src": [
-      {
-       "n": "Ford Authority",
-       "u": "https://fordauthority.com/2026/12/700k-ford-bronco-sport-escape-suvs-recalled-after-two-deaths/"
-      },
-      {
-       "n": "Kelley Blue Book",
-       "u": "https://kbb.com/car-news/ford-recalls-plus-700000-over-carbon-monoxide-risk"
-      },
-      {
-       "n": "The Truth About Cars",
-       "u": "https://www.thetruthaboutcars.com/cars/news-blog/ford-recalls-704-152-escapes-bronco-sports-over-exhaust-leak-45137287"
-      },
-      {
-       "n": "NHTSA recall lookup",
-       "u": "https://www.nhtsa.gov/recalls"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1"
-      }
-     ],
-     "m": 2,
-     "art": {
-      "id": "babel",
-      "src": "art/babel.jpg",
-      "title": "The Tower of Babel",
-      "artist": "Pieter Bruegel the Elder",
-      "year": "1563",
-      "pos": "50% 40%"
-     }
-    },
-    {
-     "k": "Science · Space",
-     "h": "Gaia's map of the Milky Way, beyond compare",
-     "d": "The retired telescope's biggest data release yet charts nearly 2 billion stars, thousands of possible planets and a record haul of hidden black holes.",
-     "b": [
-      "Europe's Gaia space telescope stopped observing last year. This week it delivered the richest portrait of our galaxy ever made. The European Space Agency released Gaia's fourth data release on Wednesday, Dec. 2: more than 400 terabytes of measurements, built from about 1.5 trillion observations of some 2.8 billion stars, galaxies and other objects. It maps the positions, distances, motions and properties of nearly 2 billion stars in three dimensions.",
-      "Despite headlines calling it the final map, it isn't quite. This release covers Gaia's first 66 months of observations, from 2014 to 2020, or about half of the mission. A fifth and final release, drawing on all 11 years of data, is planned for the early 2030s.",
-      "## A record number of hidden black holes",
-      "Among the headline discoveries are 23 new dormant black holes. These are black holes that don't swallow gas and so give off no light, making them nearly impossible to find directly. Gaia detected them by measuring the slight wobble each one causes in a companion star as the two orbit each other. Before this release, Gaia had found three such objects. The new total of 26 is the largest collection ever assembled.",
-      "All the new black holes are more than five times the mass of the sun, and the heaviest is about 37 times. The closest is about 650 light-years away, closer than any black hole known before. Scientists say they still don't understand how these quiet black holes form, which makes the catalog a new field of research in itself.",
-      "## Thousands of possible worlds",
-      "The same wobble technique turned up thousands of possible planets around other stars. One count puts the candidates at around 8,200, almost all larger than Jupiter, including more than 1,000 that pass in front of their stars. Hundreds are described as close to confirmed. The data amounts to the first broad census of giant planets in temperate orbits, the kind that are hard to spot with other methods. Gaia's onboard spectrometer also detected 36 planets directly. Notable finds include a possible planet orbiting a pair of stars, and a system where two other planets appear to still be forming.",
-      "## A map that moves",
-      "Earlier Gaia releases were mostly snapshots. This one includes measurements repeated over years, so astronomers can see how stars move, brighten and dim over time. Scientists have described it as the static map becoming a movie. The release includes properties for 36 million stars, speeds toward or away from us for 85 million, and some seven billion individual spectra. It reveals the three-dimensional shape and warped disk of the Large Magellanic Cloud, a neighboring galaxy, for the first time, and tracks tens of thousands of stars in the Andromeda and Triangulum galaxies. Closer to home, it holds the largest catalog of asteroid spectra yet, suspected moons around asteroids, and the most precise comet positions on record.",
-      "## Why Gaia matters",
-      "Gaia launched in December 2013 with a goal of surveying about a billion stars to learn how the Milky Way formed and evolved. It ended up measuring roughly twice that. Its earlier releases have become some of the most cited data in astronomy, used in thousands of studies. ESA's director of science, Carole Mundell, said the release fulfills the vision ESA's member states had decades ago. Researchers at University College London, which helped build the mission's spectrometer, note that much of the new catalog has not yet been explored."
-     ],
-     "w": "Almost every branch of astronomy, from planets to black holes to the history of the galaxy, will draw on this release for years. The black hole catalog alone opens a population scientists could barely study before.",
-     "x": "Confirmations of the new planet candidates by follow-up telescopes, studies of the nearest dormant black hole, and the final Gaia release with all 11 years of data in the early 2030s.",
-     "u": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond",
-     "src": [
-      {
-       "n": "University College London",
-       "u": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
-      },
-      {
-       "n": "EarthSky",
-       "u": "https://earthsky.org/?p=567379"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/americas/gaia-space-telescope-reveals-nearly-2-billion-stars-in-most-detailed-3d-map-of-milky-way-1.500768788"
-      },
-      {
-       "n": "Newsweek",
-       "u": "https://newsweek.com/new-landmark-map-of-milky-way-released-what-it-reveals-12786410"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://apnews.com/article/gaia-telescope-milky-way-european-space-agency-42889bec400d26921e33048c1b4d2ffd"
-      }
-     ],
-     "m": 2,
-     "art": {
-      "id": "adam",
-      "src": "art/adam.jpg",
-      "title": "The Creation of Adam",
-      "artist": "Michelangelo",
-      "year": "c. 1512",
-      "pos": "42% 50%"
-     }
-    }
-   ],
-   "id": "20261205-am",
-   "label": "Saturday, December 5, 2026",
-   "published": "2026-12-07T07:43:24+00:00"
   }
  ]
 }

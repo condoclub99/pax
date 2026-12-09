@@ -1,6 +1,360 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-09",
+   "plate": {
+    "id": "hokusai-wave",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg",
+    "title": "The Great Wave off Kanagawa",
+    "artist": "Katsushika Hokusai",
+    "year": "c. 1831",
+    "pos": "50% 50%"
+   },
+   "stories": [
+    {
+     "k": "War · Saudi Arabia",
+     "h": "Houthi missile hits Riyadh’s Kingdom Tower, injuring 13",
+     "d": "A strike on one of Saudi Arabia’s best-known skyscrapers shows how deeply the Iran war’s regional spillover now reaches into Gulf capitals.",
+     "b": [
+      "A missile fired by Yemen’s Houthi rebels struck the Kingdom Tower in central Riyadh early on Wednesday, December 9, injuring at least 13 people, according to Saudi civil defence authorities. The National, an Abu Dhabi newspaper, reported that the projectile hit at 1:27 a.m. local time and that seven of the injured were Saudi citizens and six were foreign residents. Fox News, citing the civil defence agency, said the foreign residents came from Syria, Egypt, India, Yemen, Tunisia and the Palestinian territories.",
+      "The Saudi-led military coalition that fights the Houthis said its air defences intercepted two ballistic missiles and two cruise missiles launched toward the capital, but that one projectile still reached the tower. Coalition spokesman Major General Turki al-Maliki said a tower had suffered material damage that officials were assessing. Fox News, quoting regional sources, said the missile hit near the top of the building, and that the glass doors of a shop across the street were blown out.",
+      "The attack was announced in advance. On Tuesday the Houthis’ military spokesman, Yahya Saree, urged people to leave the building and the streets around it, and the group described the tower as a legitimate target in retaliation for what it called Saudi crimes against Yemenis, according to Fox News and The National. The rebels also threatened the Riyadh headquarters of the state oil company Aramco, The National reported.",
+      "The 99-storey tower is owned by Prince Alwaleed bin Talal’s Kingdom Holding Company and contains offices, a shopping mall, a Four Seasons hotel, apartments and a mosque. The prince wrote on social media that repairs to the major damage would start the following day. Fox News described the strike as the first reported direct hit on the building in a run of attacks that has struck or showered debris on three other Riyadh towers in recent weeks. The National said a Houthi drone hit the Al Faisaliah Tower on Sunday, causing limited damage and no reported injuries.",
+      "## A widening front",
+      "The strikes on Saudi cities have grown as the war between Iran and the United States and Israel, which began in February, has dragged in its neighbours, Al Jazeera reports. The coalition said it destroyed a ballistic missile launch platform in Yemen’s Saada province late on Tuesday, while a Houthi drone strike on a petrol station in Khamis Mushait injured four people, according to The National. Turkey’s foreign ministry condemned attacks on civilians and civilian infrastructure and called for them to stop.",
+      "Diplomacy is moving in parallel. In Baghdad on Wednesday, Iran’s foreign minister, Abbas Araghchi, told a news conference with his Iraqi counterpart, Fuad Hussein, that the region’s state of “neither war nor peace” has to end, according to AFP. Hussein said Iraq had proposed that a group of regional foreign ministers travel to Tehran and then to Washington, possibly starting in January, and offered to host Gulf states, Iran and Iraq for talks on regional security.",
+      "Araghchi also pressed Iraq to keep its border crossings open for trade. Washington has been urging Baghdad to close most of the crossings as part of its sanctions and naval blockade against Iran, and several were shut temporarily in recent months before reopening, AFP and Al Jazeera reported. The two countries share a border of more than 1,400 kilometres."
+     ],
+     "w": "A direct hit on a landmark in the Saudi capital shows that the war’s spillover now threatens daily life in Gulf cities, raising the stakes for any regional effort to end it.",
+     "x": "Watch for Saudi and coalition retaliation in Yemen, whether the Houthis act on their threat against Aramco, and whether Iraq’s proposed foreign-ministers’ mission to Tehran and Washington starts in January.",
+     "src": [
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/"
+      },
+      {
+       "n": "Fox News (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/houthis-strike-iconic-kingdom-tower-022221194.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters"
+      },
+      {
+       "n": "AFP (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/world/2026/12/09/iran-fm-urges-iraq-to-facilitate-trade-amid-us-pressure-to-close-border-crossings"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups"
+      }
+     ],
+     "art": {
+      "id": "delaunay-eiffel2",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Robert_Delaunay_-_The_Eiffel_Tower%2C_No._2_-_1910-11_-_Philadelphia_Museum_of_Art.jpg",
+      "title": "The Eiffel Tower, No. 2",
+      "artist": "Robert Delaunay",
+      "year": "1910–11",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.thenationalnews.com/news/gulf/2026/12/09/at-least-13-injured-as-houthi-attack-damages-landmark-saudi-tower/",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russian strikes cut power in Ukraine as Kyiv weighs a U.S. aid threat",
+     "d": "Russia’s winter assault on Ukraine’s grid is intensifying just as Washington warns that a U.S. government shutdown could halt American support.",
+     "b": [
+      "Russian missiles and drones struck across Ukraine overnight into Wednesday, December 9, extending a winter campaign against the country’s power system. Ukraine’s air force said Russia launched Iskander-M and S-400 ballistic missiles, Zircon missiles and 76 jet-powered drones, and that air defences had downed or disabled 50 of the drones by 7:30 a.m., according to the Kyiv Independent. Drone hits were recorded at 24 locations.",
+      "Local officials said Russian attacks over the previous day killed four people and injured 41. Strikes on the outskirts of Vinnytsia on Tuesday killed three people and injured 13, and one person was killed and 11 hurt in the Zaporizhzhia region, the Kyiv Independent reported. In the Chernivtsi region, which borders Romania and Moldova, the overnight attack set fires at six sites, including the grounds of a large hypermarket.",
+      "The damage to the grid is spreading. A Russian strike cut electricity across the city of Dnipro on Wednesday morning, its mayor, Borys Filatov, said, and about 285,000 customers lost power in the Chernihiv region on Tuesday, according to The Independent’s live coverage. Ukraine’s energy ministry says Russia has carried out more than 1,500 attacks on power facilities since September.",
+      "## Pressure from Washington",
+      "The bombardment comes as Ukraine’s leaders absorb a warning from President Donald Trump, reported by Pax on Tuesday, that U.S. troops could be moved out of Europe and foreign aid to Ukraine stopped if Congress fails to fund the government by Friday. Defence Secretary Pete Hegseth has prepared a draft memo that would halt all support to Ukraine in that case, Reuters reported, according to The Independent.",
+      "President Volodymyr Zelensky said he hoped the United States would not suspend its aid. “It is not the first time when the president’s administration gives such signals,” he said, according to The Independent. He also urged NATO countries to shoot down Russian missiles flying over western Ukraine, arguing that doing so would be defensive and would not mean attacking anyone.",
+      "Reactions in the West were mixed. NATO Secretary General Mark Rutte told Reuters he had every trust in the U.S. administration and praised its work on NATO and Ukraine. Republican Senator Thom Tillis called the threat to cut off aid a Christmas gift for President Vladimir Putin, The Independent reported. The European Union announced an extra 37 million euros in humanitarian aid for Ukraine.",
+      "Moscow, for its part, shows no sign of softening. The Institute for the Study of War said in its December 8 assessment that the Kremlin is doubling down on its demand that NATO be dismantled as a condition for peace talks. It found that neither Russian nor Ukrainian forces advanced on the battlefield that day, a sign that the front itself remains largely static while the air war over Ukraine’s cities escalates."
+     ],
+     "w": "Russia is trying to break Ukraine’s endurance through the winter while doubts grow about American support, a combination that weakens Kyiv’s hand in any negotiations.",
+     "x": "U.S. government funding expires after midnight on Friday, December 11; a lapse could trigger the Pentagon’s plan to suspend support for Ukraine. Zelensky’s call for NATO help against missiles over western Ukraine awaits a response from allies.",
+     "src": [
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/"
+      },
+      {
+       "n": "The Independent (via Yahoo News)",
+       "u": "https://nz.news.yahoo.com/ukraine-russia-war-latest-power-054450815.html"
+      },
+      {
+       "n": "Kyiv Post (ISW assessment)",
+       "u": "https://www.kyivpost.com/post/92435"
+      }
+     ],
+     "art": {
+      "id": "marc-winter",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg/1280px-Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg",
+      "title": "Woman in a Winter Landscape",
+      "artist": "Franz Marc",
+      "year": "1906",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
+     "m": 2
+    },
+    {
+     "k": "Politics · Shutdown",
+     "h": "House votes on a March stopgap as Iran war limits snag Senate talks",
+     "d": "With funding set to run out after Friday, the two chambers are pursuing different plans, and the Senate’s hinges on whether to restrict money for the Iran war.",
+     "b": [
+      "The House of Representatives is set to vote on Wednesday, December 9, on a short-term bill that would keep the federal government open through March 19, 2027, Reuters reported. Current funding expires after midnight on Friday, December 11. Without a deal, the country would face its fourth shutdown since Donald Trump returned to the White House, Reuters said.",
+      "The House measure, released on Tuesday and first reported by Pax that evening, would largely continue spending at current levels, with extra money for Navy shipbuilding and for military cyber and artificial intelligence programmes, according to Reuters. It also carries full-year funding for Congress, veterans’ programmes and military construction. Reuters said it is expected to draw support from both parties, but it is unclear whether it can pass the Senate.",
+      "## The Senate’s bigger package",
+      "Senate leaders released their own stopgap late on Tuesday, also running to March 19. It includes 12.5 billion dollars for the Federal Aviation Administration, which sought money after a nationwide ground stop last month, Reuters reported. Majority Leader John Thune wants to attach it to a larger year-end package, which Government Executive said could include a five-year farm bill and the annual defence policy bill. Thune scheduled a first procedural vote on Wednesday, before most of the text had been released.",
+      "The main obstacle is the war with Iran, which Reuters described as unpopular and blamed for a jump in energy costs. Senate Democrats, whose votes are needed to pass spending bills, are pressing to limit funding for it. Senator Tammy Duckworth of Illinois is seeking an amendment that would cut off money for offensive operations against Iran. Senator Tim Kaine of Virginia said Democrats were within “shouting distance” of a deal with Republicans and the White House, according to Government Executive.",
+      "Other demands are also in play. Republican Senator Jerry Moran of Kansas said more money for Ukraine must be part of any package. President Trump has warned that a shutdown would lead him to move U.S. troops out of Europe, Asia and Africa and to halt foreign aid, including to Ukraine. Speaker Mike Johnson said House Republicans would not be responsible if the government shuts down.",
+      "A lapse would land just before the holiday season. Senate Republican whip John Barrasso warned that holiday travel would be thrown into disarray, and said about half the staff of the Cybersecurity and Infrastructure Security Agency would not work during a shutdown, Government Executive reported. Military personnel keep working during a lapse, but federal workers missed paychecks during the two most recent shutdowns, Government Executive noted.",
+      "Time is short for another reason. Democrats take control of both chambers in January, Reuters noted, which gives Republicans an incentive to finish year-end business now and gives Democrats leverage to wait."
+     ],
+     "w": "The outcome will decide whether federal services keep running through the holidays and whether Congress uses its spending power to constrain an ongoing war.",
+     "x": "Watch the House vote and the Senate’s first procedural vote on Wednesday. Both chambers must pass the same bill before funding runs out after midnight on Friday, December 11.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+      },
+      {
+       "n": "Government Executive",
+       "u": "https://www.govexec.com/management/2026/12/federal-workers-face-risk-government-shutdown-funding-plans-diverge/417635/"
+      }
+     ],
+     "art": {
+      "id": "holbein-moredrawing",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Thomas_More%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
+      "title": "Thomas More (drawing)",
+      "artist": "Hans Holbein the Younger",
+      "year": "1526–27",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html",
+     "m": 2
+    },
+    {
+     "k": "Markets · Federal Reserve",
+     "h": "Futures slip before a Fed decision expected to raise rates",
+     "d": "The Fed is set to tighten even as hiring weakens, a choice that splits economists and is already rippling through currencies and markets worldwide.",
+     "b": [
+      "U.S. stock futures fell early on Wednesday, December 9, hours before the Federal Reserve announces a decision that investors overwhelmingly expect to raise interest rates. Futures on the S&P 500 were down 0.5% and Nasdaq futures were down 0.8% in early European trading, according to Reuters. Europe’s STOXX 600 index rose 0.3%, while MSCI’s index of Asia-Pacific shares outside Japan fell 0.8% overnight, with chip-equipment maker Tokyo Electron down more than 8%.",
+      "The Fed is widely expected to lift its benchmark rate by a quarter of a percentage point, to a range of 4% to 4.25%, Yahoo Finance and Reuters reported. CME’s FedWatch tool put the chance of a larger, half-point increase at about 5%. The decision is due at 2 p.m. Eastern time, followed by a news conference with Fed Chair Kevin Warsh, according to CoinDesk. Investors will also study policymakers’ projections for where rates go next year.",
+      "## Why a hike, and why some object",
+      "Prices are the reason. Yahoo Finance described the central question as whether inflation, pushed up by the war with Iran, tariffs and the boom in artificial intelligence, will keep accelerating. Harvard economist Jason Furman argued that a hike was clearly warranted, noting that the Fed’s preferred measure of core inflation is running near 3.3%, well above the 2.5% the central bank had forecast a year ago, CoinDesk reported.",
+      "Others think the Fed is moving at the wrong moment. Reuters noted that the hike is expected despite disappointing jobs figures last week. Mark Zandi, chief economist at Moody’s Analytics, said: “The Federal Reserve should hold rates steady this week.” He argued that higher rates cannot fix the causes of inflation, which he listed as tariffs, restrictive immigration policy and the war. David Rosenberg of Rosenberg Research pointed out that the Fed has raised rates right after a fall in payrolls only once in the modern era, in 2005.",
+      "Other central banks are tightening too. New Zealand’s central bank raised its cash rate by a quarter point to 3% on Wednesday, and the Bank of Canada was expected to raise rates later in the day, Reuters reported. The dollar was near a 21-month high, the euro was at about 1.086 dollars and the yen was at about 161 per dollar, near the zone where traders expect Japan might intervene to support its currency.",
+      "Energy remains a pressure point. Brent crude was at about 91 dollars a barrel, up 0.3%, after rising 1% on Tuesday, amid fresh supply disruptions from the Iran war, according to Reuters. Gold rose 0.4% to about 3,773 dollars an ounce.",
+      "Worries about the AI boom also hung over stocks. Nvidia faced a Wednesday deadline to file delayed quarterly results, and its chief executive, Jensen Huang, is due to testify before Congress on Thursday, Reuters reported. A Justice Department indictment alleges that a Singapore-based customer, Megaspeed, diverted sensitive AI technology to China."
+     ],
+     "w": "A rate increase into a weakening job market would show that the Fed sees war- and tariff-driven inflation as the bigger danger, with knock-on effects for borrowing costs and currencies worldwide.",
+     "x": "The Fed’s statement comes at 2 p.m. ET on Wednesday, December 9, with new projections and Warsh’s news conference to follow. Jensen Huang testifies before Congress on Thursday.",
+     "src": [
+      {
+       "n": "Reuters (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/business/2026/12/09/global-stocks-steady-ahead-of-fed-ai-jitters-persist"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
+      },
+      {
+       "n": "Reuters (via Business Recorder)",
+       "u": "https://www.brecorder.com/news/40452697/asian-stocks-slip-as-fed-hike-bets-weigh"
+      }
+     ],
+     "art": {
+      "id": "leger-staircase",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/L%27Escalier%2C_1913_-_Fernand_L%C3%A9ger.jpg/1280px-L%27Escalier%2C_1913_-_Fernand_L%C3%A9ger.jpg",
+      "title": "The Staircase",
+      "artist": "Fernand Léger",
+      "year": "1913",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.freemalaysiatoday.com/category/business/2026/12/09/global-stocks-steady-ahead-of-fed-ai-jitters-persist",
+     "m": 2
+    },
+    {
+     "k": "Health · Malaria",
+     "h": "Malaria deaths rose to 634,000 last year as funding stalled, WHO says",
+     "d": "The World Health Organization warns that drug resistance, new mosquitoes and flat funding are eroding two decades of hard-won progress against malaria.",
+     "b": [
+      "Malaria killed an estimated 634,000 people in 2025 and infected 287 million, the World Health Organization said in its annual World Malaria Report, published on Wednesday, December 9. Reuters, comparing the figures with the previous report, said cases rose by about 9 million and deaths by about 6,000 from 2024. Young children bear the heaviest toll: the WHO estimates that 464,000 of the deaths, or 73%, were children under five.",
+      "WHO Director-General Tedros Adhanom Ghebreyesus said: “This report shows that progress has slowed and is in some cases reversing.” Infection rates stood at 64.2 cases per 1,000 people at risk in 2025, more than four times the level the global strategy had aimed for by that year, the agency said. Reuters reported that the rate has risen 8.8% since 2015.",
+      "The largest increases in cases were in Ethiopia and Nigeria, while Madagascar, Malawi and Pakistan saw large declines, according to Reuters. Most of the burden remains concentrated in Africa.",
+      "## Why progress is slipping",
+      "The WHO points to several threats at once. Partial resistance to artemisinin, the backbone of modern malaria treatment, is confirmed or suspected in 10 African countries, up from eight in the last report. Mosquitoes in 49 countries have shown resistance to at least one insecticide. Anopheles stephensi, an invasive mosquito that thrives in cities as well as the countryside, has been found in nine African countries since 2015. Climate shocks and conflict add to the difficulty, the agency said.",
+      "Money is the other problem. Funding for malaria reached 3.55 billion dollars in 2025, only 38% of what is needed and about the same as in 2015, according to the WHO and Reuters. A WHO official, Arnaud Le Menach, told Reuters that less money weakens the surveillance needed to respond to biological threats such as drug resistance. Eliane Pellaux-Furrer, a WHO technical officer, said most countries are vaccinating below their planned scale, largely because of funding constraints.",
+      "## What has worked",
+      "The report also records real gains. Malaria vaccines are now being rolled out in 25 countries, the WHO said, and newer bed nets, preventive medicines and better diagnostic tests are reaching more people. Georgia, Suriname and East Timor were certified malaria-free in 2025, bringing the total to 47 countries and one territory, Reuters reported. The number of countries where malaria is endemic has fallen from 108 to 80 since 2000, and 13 endemic countries have eliminated the disease since 2015. The WHO also highlighted newly approved rapid tests that can detect parasites which commonly used tests may miss because of gene deletions.",
+      "Over that period, the WHO estimates, prevention and treatment have averted about 2.5 billion cases and 15 million deaths, evidence of what sustained investment can achieve, and of what is at stake if it falters."
+     ],
+     "w": "Malaria remains one of the biggest killers of young children, and the report suggests that without more money and new tools, recent gains could unravel.",
+     "x": "Watch whether donors move to close a funding gap that Reuters put at almost 6 billion dollars, and how quickly vaccine programmes reach their planned scale.",
+     "src": [
+      {
+       "n": "World Health Organization",
+       "u": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows"
+      },
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/malaria-deaths-climb-2025-funding-090248366.html"
+      }
+     ],
+     "art": {
+      "id": "schiele-mother",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Schiele_-_Mutter_mit_Kind_am_Arm_-_1912.jpg",
+      "title": "Mother with Child",
+      "artist": "Egon Schiele",
+      "year": "1912",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+     "m": 2
+    },
+    {
+     "k": "Health · Obesity",
+     "h": "Lilly’s three-hormone drug beats Zepbound in a head-to-head trial",
+     "d": "Retatrutide produced more weight loss than Lilly’s established drug Zepbound in a large late-stage study, though more patients stopped because of side effects.",
+     "b": [
+      "An experimental obesity drug from Eli Lilly helped people lose substantially more weight than the company’s established treatment, Zepbound, in a late-stage trial whose results were announced on Monday, December 7. Lilly said retatrutide is the first medicine to beat Zepbound in a phase 3 head-to-head comparison, according to Proactive Investors and BioPharma Dive.",
+      "The study, called TRIUMPH-5, enrolled 863 adults with class 2 or class 3 obesity, some of whom also had type 2 diabetes, and followed them for 80 weeks, BioPharma Dive reported. Participants took weekly injections of either retatrutide, at up to 12 milligrams, or Zepbound, at up to 15 milligrams, each at the highest dose they could tolerate.",
+      "Among participants without diabetes, those on retatrutide lost 28.9% of their body weight on average, compared with 23.5% for Zepbound, according to figures reported by Proactive Investors. Among those with diabetes, the figures were 22.8% and 17.3%. Half of the people taking retatrutide no longer met the body-mass-index definition of obesity by the end, compared with about a third of those on Zepbound. BioPharma Dive reported that across the whole trial population, people who stayed on treatment as planned lost 26% with retatrutide and 20% with Zepbound.",
+      "## How it works, and the trade-offs",
+      "Zepbound, known chemically as tirzepatide, mimics two gut hormones, GLP-1 and GIP, that curb appetite and help regulate blood sugar. Retatrutide adds a third target, the hormone glucagon, which is why it is sometimes called a triple-G drug. Kenneth Custer, who leads Lilly’s cardiometabolic health business, said it “could be another major advance in obesity care.”",
+      "The extra potency came with more side effects. About 7.9% of people on retatrutide stopped treatment because of adverse events, roughly double the 3.9% on Zepbound. Gastrointestinal problems such as nausea, diarrhoea and vomiting were the most common complaints in both groups, BioPharma Dive reported, and retatrutide users more often reported abnormal skin sensations, urinary tract infections and low blood pressure, according to Proactive Investors. Nausea affected 34.2% of people on retatrutide and 31.8% on Zepbound, while vomiting affected 18.6% and 13.7%. A Leerink Partners analyst, David Risinger, nonetheless described the dropout rate as low, BioPharma Dive reported.",
+      "The results so far are company-reported top-line figures. Lilly said full data will be presented at a medical meeting and submitted to a peer-reviewed journal, and that it plans to apply for approval from the U.S. Food and Drug Administration by the end of March 2027. Retatrutide is not yet approved anywhere. Lilly shares rose more than 1% in premarket trading on Monday, to about 1,440 dollars, Proactive Investors reported.",
+      "Analysts already see large commercial potential. Risinger forecast that annual sales could reach 15 billion dollars by 2032, BioPharma Dive reported."
+     ],
+     "w": "Obesity drives heart disease, diabetes and other chronic illness, and a more effective medicine could help patients for whom current drugs fall short.",
+     "x": "Watch for the full trial data at a medical meeting and Lilly’s application to the FDA, planned by the end of March 2027.",
+     "src": [
+      {
+       "n": "BioPharma Dive",
+       "u": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
+      },
+      {
+       "n": "Proactive Investors (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/science/articles/lillys-retatrutide-drug-beats-zepbound-142600552.html"
+      }
+     ],
+     "art": {
+      "id": "wright-alchemist",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Joseph_Wright_of_Derby_The_Alchemist.jpg/1280px-Joseph_Wright_of_Derby_The_Alchemist.jpg",
+      "title": "The Alchemist Discovering Phosphorus",
+      "artist": "Joseph Wright of Derby",
+      "year": "1771",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+     "m": 2
+    },
+    {
+     "k": "Space · Heliosphere",
+     "h": "NASA’s IMAP finds a wispy ‘filament’ at the solar system’s edge",
+     "d": "The first maps from a new NASA probe suggest the bubble that shields the solar system from cosmic radiation has a scalloped, shifting edge.",
+     "b": [
+      "A NASA spacecraft launched last year has produced its first detailed maps of the outer edge of the solar system, revealing structures that scientists had predicted but never seen. Researchers presented the early results from the Interstellar Mapping and Acceleration Probe, or IMAP, at the American Geophysical Union’s annual meeting in San Francisco, NASA said on Tuesday, December 8.",
+      "IMAP studies the heliosphere, the vast bubble carved out by the solar wind, the stream of charged particles flowing from the Sun. NASA describes the heliosphere as a windsock-shaped shield that protects the solar system from damaging radiation and particles that fill interstellar space. The probe watches it from a vantage point about a million miles from Earth, toward the Sun.",
+      "## Seeing the edge from afar",
+      "No spacecraft can photograph the heliosphere’s boundary directly. Instead, IMAP catches energetic neutral atoms, particles that travel in straight lines from the outer heliosphere toward the inner solar system, and builds maps from their energies and directions, ScienceAlert explained. The technique was pioneered by NASA’s IBEX mission, launched in 2008, but IMAP can map the region with up to 100 times the sensitivity and resolution, according to ScienceAlert.",
+      "The most striking find is a faint, wispy feature that scientists have named the filament. NASA said it suggests that the heliosphere’s edges are scalloped and change over time. Researchers think such features form as the Sun moves from low to high activity during its 11-year cycle, when fast and slow streams of solar wind create vortices that curl outward. NASA called the filament the first evidence of such a vortex, while ScienceAlert described it more cautiously as consistent with one. The idea matches a prediction published more than a decade ago, and scientists plan to keep tracking the filament to confirm its origin.",
+      "The maps showed more. A band of emission known as the ribbon, first seen by IBEX, appears considerably narrower than previously thought, and a broad belt seen by the Cassini spacecraft resolves into several distinct structures, supporting the view that the heliosphere is elongated, ScienceAlert reported. A new structure also appeared in the heliotail, the long downstream region of the bubble. The maps also bear on where the solar system sits: in a region where two clouds of interstellar gas, the Local Interstellar Cloud and the G-cloud, overlap, ScienceAlert reported.",
+      "Eric Zirnstein, an astronomer at the University of Alabama in Huntsville, said the findings could help scientists understand how this region filters out cosmic rays, according to ScienceAlert. Daniel Reisenfeld of Los Alamos National Laboratory said the ribbon’s shape reveals how the galaxy’s magnetic field wraps around the solar system.",
+      "That shielding matters beyond astronomy. Cosmic rays that slip through the heliosphere pose a radiation risk to astronauts and spacecraft, and understanding how the Sun’s bubble changes over time helps scientists judge how well protected Earth’s neighbourhood is as the solar system travels through interstellar space."
+     ],
+     "w": "The heliosphere is part of what makes the solar system habitable, and IMAP gives scientists their sharpest view yet of how that protective barrier behaves.",
+     "x": "IMAP will keep mapping the boundary through the solar cycle; scientists will watch whether the filament moves as predicted, which would confirm it as a vortex.",
+     "src": [
+      {
+       "n": "NASA Scientific Visualization Studio",
+       "u": "https://svs.gsfc.nasa.gov/5693/"
+      },
+      {
+       "n": "ScienceAlert",
+       "u": "https://www.sciencealert.com/a-nasa-probe-has-detected-a-mysterious-structure-at-the-edge-of-the-solar-system"
+      }
+     ],
+     "art": {
+      "id": "flammarion",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_Flammarion_Engraving_%28ca._1888%29.jpg/1280px-The_Flammarion_Engraving_%28ca._1888%29.jpg",
+      "title": "The Flammarion Engraving",
+      "artist": "Unknown artist",
+      "year": "1888",
+      "pos": "50% 50%"
+     },
+     "good": true,
+     "u": "https://svs.gsfc.nasa.gov/5693/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin climbs back above $48,000 hours before the Fed decision",
+     "d": "Crypto prices steadied after a bruising week, but traders say the Fed’s tone and a strong dollar will decide whether the rebound lasts.",
+     "b": [
+      "Bitcoin rose back above 48,000 dollars on Wednesday morning, December 9, as investors positioned for the Federal Reserve’s decision on interest rates. Reuters put the largest cryptocurrency at 48,328 dollars in early European trading, up 1.9%, while CoinGecko data cited by CryptoTicker showed it at 48,270 dollars at 8:40 a.m. UTC, about 1.8% higher than a day earlier.",
+      "Ether lagged. Reuters had it at 1,414 dollars, up 0.6%, and CoinGecko showed about 1,442 dollars, roughly half a percent higher over 24 hours. The same CoinGecko data put bitcoin’s low over the past day at about 46,200 dollars.",
+      "The bounce follows a sharp fall. CoinDesk reported that bitcoin slid over the past week from about 60,000 dollars toward 40,000 dollars, its lowest level in more than two years, a drop that pushed a widely watched momentum gauge into oversold territory. CoinGecko figures cited by CryptoTicker show bitcoin still down about 19% over seven days. Traders often read that as a sign a short-term rebound is possible, though it says little about the longer trend.",
+      "## Why the Fed matters for crypto",
+      "Markets expect the Fed to raise its benchmark rate by a quarter point, to between 4% and 4.25%, at 2 p.m. Eastern time, and futures already price two more quarter-point increases in 2027, according to CoinDesk. Higher rates tend to weigh on bitcoin because they raise the return on safe assets such as Treasury bills and strengthen the dollar. CoinDesk said a signal of fewer future increases, or a softer tone from Chair Kevin Warsh, could lift prices.",
+      "Some economists think the Fed is making an error. Ole Hansen, head of commodity strategy at Saxo Bank, told CoinDesk the central bank was about to make a big mistake, comparing it with the European Central Bank’s rate increases in 2011, which were reversed within months. Mark Zandi of Moody’s Analytics told CoinDesk that higher rates cannot address inflation driven by tariffs, tighter immigration and the war with Iran. Others, such as Harvard’s Jason Furman, argue that inflation running well above target leaves the Fed little choice.",
+      "The dollar is part of the story. It traded near a 21-month high against major currencies on Wednesday, Reuters reported, a level that tends to tighten financial conditions for riskier assets around the world. Central banks in New Zealand and, it was expected, Canada were also raising rates.",
+      "Worries about cryptography also linger. CoinDesk pointed to a December 2 advisory from the U.S. National Security Agency urging a faster move to quantum-resistant encryption, a reminder of long-standing concerns about the code that secures bitcoin. CoinDesk noted that quantum computers do not pose an immediate threat to bitcoin, but that full protection would require future changes to the network’s rules."
+     ],
+     "w": "Crypto has become sensitive to central-bank policy and the dollar, so the Fed’s decision is likely to set the tone for bitcoin and ether into year-end.",
+     "x": "The Fed statement is due at 2 p.m. ET on Wednesday, with Warsh’s news conference afterward; traders will watch whether bitcoin holds above about 46,200 dollars, its low of the past day.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
+      },
+      {
+       "n": "Reuters (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/business/2026/12/09/global-stocks-steady-ahead-of-fed-ai-jitters-persist"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/bitcoin-price-first-etf-inflow-since-wednesday-48200-fed-day/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange"
+      }
+     ],
+     "art": {
+      "id": "gris-checkerboard",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Juan_Gris_-_Damier_et_cartes_%C3%A0_jouer_%28Checkerboard_and_Playing_Cards%29_%281916%29.jpg",
+      "title": "Checkerboard and Playing Cards",
+      "artist": "Juan Gris",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+     "m": 2
+    }
+   ],
+   "id": "20261209-am",
+   "label": "Wednesday, December 9, 2026",
+   "published": "2026-12-09T12:46:09+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-08",
    "plate": {
