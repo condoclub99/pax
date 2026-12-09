@@ -1,6 +1,306 @@
 {
- "updated": "2026-12-09T17:37:17+00:00",
+ "updated": "2026-12-09T21:39:12+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2026-12-09",
+   "plate": {
+    "id": "hasui-inokashira",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Remaining_Snow_at_Inokashira.jpg/1280px-Remaining_Snow_at_Inokashira.jpg",
+    "title": "Remaining Snow at Inokashira",
+    "artist": "Kawase Hasui",
+    "year": "1920",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Markets · Federal Reserve",
+     "h": "Fed lifts rates to 4–4.25% and signals more increases next year",
+     "d": "The central bank raised borrowing costs for the second time this year despite the president’s demands for cuts, and its officials expect to keep going in 2027.",
+     "b": [
+      "The Federal Reserve raised its benchmark interest rate by a quarter of a percentage point on Wednesday, December 9, to a range of 4% to 4.25%, Fox Business and Yahoo Finance reported. The vote was 12 to 0. It was the Fed’s second increase of 2026, after a September move that was its first rate rise since July 2023.",
+      "The decision itself surprised no one. CME’s FedWatch tool put the odds of a quarter-point increase near 95% in the hours before the announcement, according to The Block. The more important signal was the outlook. The median projection of Fed policymakers shows the rate rising to 4.6% by the end of 2027, Chair Kevin Warsh said, which implies about two more quarter-point increases. The Block reported that all but one participant expected further hikes next year.",
+      "## Inflation before growth",
+      "The Fed’s statement described an economy expanding at a strong pace, with job gains keeping up with the growth of the workforce and unemployment little changed, while inflation stayed elevated. It named geopolitical developments as one source of uncertainty. Officials raised their forecast for core inflation in 2027 to 2.7% and expect growth of about 2.5% next year, according to Yahoo Finance.",
+      "At his news conference, Warsh called inflation “among the most regressive and unfair burdens for our fellow Americans,” and said the increase would help bring prices back toward the Fed’s 2% goal. Seeking Alpha reported that he expects changes in the new year to the dot plot, the chart that maps officials’ individual rate forecasts.",
+      "The move puts the Fed at odds with President Donald Trump, who has demanded far lower rates. Yahoo Finance, citing The New York Times, reported that a Trump aide, Natalie Harp, emailed Fed officials before the meeting calling current rates unfair. Yahoo’s live coverage reported that Warsh said he had not received the email.",
+      "Markets wobbled and then steadied. The S&P 500 was down about 0.7% in mid-afternoon trading, according to Yahoo Finance, but stocks ended the day roughly flat, CoinDesk reported. The yield on the 10-year Treasury note slipped to about 4.93%, and the dollar rose about 0.4% to near a two-year high, according to CoinDesk."
+     ],
+     "w": "Higher U.S. rates raise the cost of mortgages, car loans and business credit and pull money toward the dollar worldwide, and the new projections suggest no relief soon.",
+     "x": "Watch the next U.S. inflation reports and whether Warsh’s promised changes to the dot plot arrive at the Fed’s first meeting of 2027.",
+     "src": [
+      {
+       "n": "Fox Business",
+       "u": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+      },
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+      },
+      {
+       "n": "Seeking Alpha",
+       "u": "https://seekingalpha.com/news/4680910-the-fed-expects-to-change-the-dot-plot-in-the-new-year-warsh-press-conference"
+      }
+     ],
+     "art": {
+      "id": "caravaggio-matthew",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Calling_of_Saint_Matthew_by_Carvaggio.jpg",
+      "title": "The Calling of Saint Matthew",
+      "artist": "Caravaggio",
+      "year": "1599–1600",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+     "m": 2
+    },
+    {
+     "k": "Economy · Iran",
+     "h": "Iran shuts down for a day to save gas as the U.S. blockade bites",
+     "d": "A nationwide holiday to conserve fuel shows how war damage and an American naval blockade are straining a country that sits on vast reserves of natural gas.",
+     "b": [
+      "Iran closed government offices and public facilities across the country on Wednesday, December 9, after the government declared a one-day public holiday to conserve fuel, AFP reported. Schools and universities moved classes online and sports facilities shut, according to RTÉ, which carried the AFP and Reuters report. Morning traffic in Tehran was lighter than usual.",
+      "Government spokeswoman Fatemeh Mohajerani announced the holiday on Tuesday on state television. Ynet reported that she said it was also meant to slow a surge in influenza that has already closed dozens of schools. Accounts of how far the closure reached differ. Ynet said many businesses stayed shut, while AFP journalists in Tehran saw some cafes, shops and grocery stores open, ABC News of Australia reported.",
+      "## A gas giant running short",
+      "Iran holds the world’s second-largest natural gas reserves, Ynet noted, yet it has long struggled with winter shortages, and similar holidays were declared in earlier winters. Officials have warned of a daily gas shortfall of 250 million to 300 million cubic metres, rising to 430 million on the coldest days, according to AFP. They say U.S.-Israeli strikes on gas facilities during the war, which began in February, have deepened the gap.",
+      "Economic pressure is mounting at the same time. The United States enforces a naval blockade of Iranian ports that, Ynet reported, has halted oil exports and badly cut government revenue. The rial fell to a record low of about 3 million to the dollar last week, and inflation reached 88% in October, Ynet said. Treasury Secretary Scott Bessent, announcing sanctions on Tuesday against a shipping network accused of moving Iranian oil past the blockade, said Washington expects Iran’s economy to shrink by 25% between March 2026 and March 2027, Al Jazeera reported. He warned that the next 100 days of the campaign would be harsher: “The next 100 will be a reckoning.”",
+      "Foreign Minister Abbas Araghchi called the sanctions harmful and described them as the price of Iran’s sovereignty, ABC reported. Tehran has offered to reopen the Strait of Hormuz within two days if Washington unfreezes Iranian assets, lifts oil sanctions, ends the blockade and halts the war on all fronts."
+     ],
+     "w": "An energy crunch in one of the world’s largest gas producers measures how far the war and blockade have worn down Iran’s economy, which bears on both its staying power and its willingness to bargain.",
+     "x": "Watch whether more closures follow as temperatures fall, and whether Tehran’s conditional offer on the Strait of Hormuz draws any response from Washington.",
+     "src": [
+      {
+       "n": "RTÉ (AFP/Reuters)",
+       "u": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/"
+      },
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876"
+      },
+      {
+       "n": "Ynet News",
+       "u": "https://www.ynetnews.com/article/h1t893lxqe"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
+      }
+     ],
+     "art": {
+      "id": "malevich-blacksquare",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png",
+      "title": "Black Square",
+      "artist": "Kazimir Malevich",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russia says its troops near Zaporizhzhia city; Ukraine denies it",
+     "d": "Moscow’s top general told Putin that Orikhiv had fallen, but Ukrainian officials and independent mappers say the front line is still far from the regional capital.",
+     "b": [
+      "Russia’s top military commander, Gen. Valery Gerasimov, told President Vladimir Putin in a televised meeting on Wednesday, December 9, that Russian forces had captured the front-line town of Orikhiv and were less than 2 kilometres from the outskirts of Zaporizhzhia, a city of about 700,000 people, the Associated Press reported. Gerasimov said the plan was for troops to reach the city’s suburbs this month, and claimed that Russia now controls more than 85% of the Zaporizhzhia region.",
+      "Putin welcomed the report and said the rest of the region should be taken, according to AP and the Kyiv Post. He said only 8% of the Donetsk region remained under Ukrainian control and called seizing all of it one of Russia’s highest priorities. He also ordered continued strikes on Ukraine’s defence industry and supply routes, the Kyiv Post reported.",
+      "## A disputed map",
+      "Ukraine rejected the claims. “Orikhiv is not captured. Our defenders are holding their lines,” said Mikhail Semikin, acting head of the Zaporizhzhia regional military administration, according to the Kyiv Independent. Ukraine’s General Staff answered with sarcasm, thanking Gerasimov for misleading Putin and saying his reported gains were inflated many times over.",
+      "Independent mapping supports Kyiv’s account. DeepState, a Ukrainian open-source monitoring project, shows Orikhiv in Ukrainian hands and Russian forces at least 30 kilometres from Zaporizhzhia city, the Kyiv Post reported, and the Institute for the Study of War found no confirmed Russian advances near Orikhiv in its December 8 assessment. AP said it could not verify the Russian claims. The Kyiv Independent noted that Russian soldiers have at times slipped into Orikhiv before being cleared out, and the Kyiv Post recalled earlier disputed Gerasimov claims about the city of Kupiansk.",
+      "Fighting continued elsewhere. Russia’s defence ministry said it hit military-related targets in the Kyiv and Zaporizhzhia regions overnight, including the Zaporizhstal steel works, AP reported. The mayor of Brovary, near Kyiv, said several industrial sites were damaged but no one was hurt. Diplomacy remains stalled. U.S. envoys Jared Kushner and Steve Witkoff still hope for a large prisoner exchange by Christmas, as Pax reported on Tuesday, but Russian Deputy Foreign Minister Sergei Ryabkov told the TASS news agency there was no understanding on when talks would resume, according to AP."
+     ],
+     "w": "Zaporizhzhia is a regional capital and industrial centre, so a real threat to it would change the shape of the war; an inflated claim shows how Moscow wants the battlefield to look before any talks.",
+     "x": "Watch independent maps for movement around Orikhiv, this week’s meeting of U.S., European, Ukrainian and NATO military officials in Brussels, and whether the prisoner exchange happens before Christmas.",
+     "src": [
+      {
+       "n": "Associated Press via ABC News",
+       "u": "https://abcnews.com/Business/wireStory/russian-military-claims-troops-closing-major-ukrainian-city-138783378"
+      },
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/92492"
+      },
+      {
+       "n": "The Kyiv Independent",
+       "u": "https://www.yahoo.com/news/world/articles/russian-military-claims-capture-orikhiv-174548823.html"
+      }
+     ],
+     "art": {
+      "id": "menzel-rolling",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG/1280px-Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG",
+      "title": "The Iron Rolling Mill",
+      "artist": "Adolph Menzel",
+      "year": "1872–75",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Business/wireStory/russian-military-claims-troops-closing-major-ukrainian-city-138783378",
+     "m": 2
+    },
+    {
+     "k": "Politics · Shutdown",
+     "h": "House passes a stopgap to March 19 as the Senate holds out for more",
+     "d": "With funding due to lapse after Friday, the House sent the Senate a bare-bones bill, while Senate Republicans keep pressing for a larger package snagged on the Iran war.",
+     "b": [
+      "The House of Representatives passed a short-term spending bill on Wednesday, December 9, by 344 votes to 74, CBS News and NPR reported. The measure would keep most federal agencies funded at current levels through March 19, 2027, avoiding a partial shutdown when current funding runs out at midnight on Friday, December 11.",
+      "The bill also carries full-year funding for veterans’ programmes, military construction and the legislative branch, CBS said. It drew support from both parties: Rosa DeLauro, the senior Democrat on the House Appropriations Committee, backed it, NPR reported. House Democratic leader Hakeem Jeffries pointed out that it leaves out the billions in extra defence money Republicans had wanted, according to CBS.",
+      "## The Senate’s wider plan",
+      "The Senate is chasing a bigger deal. Majority Leader John Thune wants to combine government funding with the annual defence policy bill, a farm bill, a set of health measures and an extension of a warrantless surveillance programme, CBS reported. A Senate proposal also includes 12.5 billion dollars for air traffic control, according to The National News Desk. “The conversations continue, and hopefully will be fruitful,” Thune said, according to CBS, declining to say when the Senate might switch to the House bill.",
+      "The main obstacle is the war with Iran. Democrats are pushing an amendment that would bar Pentagon funding for the conflict except for defensive purposes, CBS reported, and negotiators were still talking about it on Wednesday. Speaker Mike Johnson called the House bill the responsible option and said the House would consider a Senate package if one emerged. Tom Cole, the Republican chairman of the House Appropriations Committee, urged senators simply to take up the House bill.",
+      "The stakes reach beyond Washington. On Monday, President Donald Trump warned on social media that a shutdown would force him to pull troops from Asia and Europe and stop foreign aid, including to Ukraine, NPR reported. Time is short in other ways too: Democrats take control of the House on January 3, The National News Desk noted."
+     ],
+     "w": "A lapse would interrupt pay for many federal workers and, by the president’s own warning, could disrupt U.S. support for Ukraine at a critical point in the war.",
+     "x": "Both chambers must pass the same bill before midnight on Friday, December 11; watch whether Senate Republicans fall back on the House bill or seek a short patch.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+      },
+      {
+       "n": "NPR (via News Beep)",
+       "u": "https://www.newsbeep.com/841282/"
+      },
+      {
+       "n": "The National News Desk",
+       "u": "https://abcnews4.com/news/nation-world/house-passes-stopgap-bill-as-congress-races-to-avoid-shutdown-lawmakers-republicans-democrats-senate-speaker-mike-johnson"
+      }
+     ],
+     "art": {
+      "id": "piranesi-wheel",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Print%2C_Carceri_Series%2C_Plate_IX%2C_1745_%28CH_18425249%29.jpg/1280px-Print%2C_Carceri_Series%2C_Plate_IX%2C_1745_%28CH_18425249%29.jpg",
+      "title": "The Giant Wheel, from the Imaginary Prisons",
+      "artist": "Giovanni Battista Piranesi",
+      "year": "1745",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+     "m": 1
+    },
+    {
+     "k": "Health · Breast cancer",
+     "h": "Targeted drug doubles disease control in hard-to-treat breast cancer",
+     "d": "In a large trial, an antibody-drug conjugate held advanced triple-negative breast cancer in check about twice as long as chemotherapy, a rare gain for patients with few options.",
+     "b": [
+      "An experimental targeted drug roughly doubled the time that patients with advanced triple-negative breast cancer lived without their disease worsening, compared with standard chemotherapy, in a phase 3 trial presented at the San Antonio Breast Cancer Symposium, according to OncLive and CancerNetwork. The results were published on Wednesday, December 9, in the New England Journal of Medicine.",
+      "Triple-negative breast cancer lacks the hormone receptors and the HER2 protein that many breast-cancer drugs target, which leaves fewer treatment choices. “Triple-negative breast cancer follows an aggressive course,” said Lei Fan of Fudan University Shanghai Cancer Center, who presented the study.",
+      "The trial, called OptiTROP-Breast03, enrolled 537 patients in China whose cancer had spread or could not be removed surgically, and who had not yet been treated for advanced disease. Their tumours either had low levels of the PD-L1 protein, making immunotherapy unlikely to help, or they had already received an immune checkpoint drug for earlier-stage cancer. They were assigned to sacituzumab tirumotecan every two weeks or to chemotherapy chosen by their doctors, most often nab-paclitaxel.",
+      "The drug is an antibody-drug conjugate, which uses an antibody to carry a toxic payload to cancer cells bearing a protein called TROP2. Median progression-free survival was 12.1 months with the drug against 6.0 months with chemotherapy, a 59% lower risk of progression or death. After a year, 51.3% of patients on the drug had not progressed, compared with 24.1% on chemotherapy. Tumours shrank in 68.9% of patients on the drug and 51.9% on chemotherapy.",
+      "## What is still unknown",
+      "It is too early to say whether the drug helps people live longer. Fewer patients had died in the drug group, 15.0% against 21.1%, but the difference did not meet the strict statistical bar set for this early look, OncLive reported. Serious side effects were about as common in both groups, at 52.1% and 53.3%. Mouth sores and eye-surface problems were more frequent with the drug, and more patients needed dose reductions, but few stopped treatment because of side effects.",
+      "The drug, also known by Merck’s code MK-2870, is being tested worldwide in a separate phase 3 trial, TroFuse-011, alone and with the immunotherapy pembrolizumab, according to OncLive."
+     ],
+     "w": "Patients whose triple-negative cancer is unlikely to respond to immunotherapy have had few strong first-line options; doubling the time before the disease advances could change standard care if survival gains follow.",
+     "x": "Watch for mature survival data from OptiTROP-Breast03 and results from the global TroFuse-011 trial, which will show whether the benefit holds outside China.",
+     "src": [
+      {
+       "n": "OncLive",
+       "u": "https://www.onclive.com/view/sacituzumab-tirumotecan-improves-pfs-in-first-line-advanced-tnbc"
+      },
+      {
+       "n": "CancerNetwork",
+       "u": "https://www.cancernetwork.com/view/sac-tmt-improves-pfs-over-chemotherapy-in-first-line-triple-negative-breast-cancer"
+      }
+     ],
+     "art": {
+      "id": "leonardo-womanhead",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Leonardo_da_Vinci_-_study_of_a_woman%27s_head.jpg",
+      "title": "Study of a Woman’s Head",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1490",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.onclive.com/view/sacituzumab-tirumotecan-improves-pfs-in-first-line-advanced-tnbc",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin dips on the Fed hike, then holds near $50,000",
+     "d": "Crypto prices slipped as the Fed raised rates and signalled more to come, but most of the rebound from last week’s two-year low survived the decision.",
+     "b": [
+      "Bitcoin fell after the Federal Reserve raised interest rates on Wednesday, December 9, then recovered to just above 50,000 dollars by the close of U.S. stock trading, according to CoinDesk. Pax’s afternoon edition reported that it had topped 50,000 dollars before the decision.",
+      "The swing was sharp but brief. Bitcoin peaked near 50,990 dollars just before the 2 p.m. announcement, Bitcoin.com News reported, and fell about 3% to roughly 49,400 dollars in the hour after it, according to The Block. Ether matched that drop, falling to about 1,470 dollars. Price tables on CoinDesk later in the afternoon showed bitcoin near 50,130 dollars, up about 5.7% over 24 hours, and ether near 1,505 dollars, up about 5%.",
+      "## Rates, the dollar and liquidations",
+      "Higher rates tend to weigh on bitcoin because they raise returns on safe assets such as Treasury bills and strengthen the dollar, which rose about 0.4% after the decision to near a two-year high, CoinDesk reported. Fed officials’ forecasts of more increases in 2027 added to that pressure. Matt Mena, a crypto research strategist at 21shares, told The Block that further tightening was largely priced in and that softer economic data could lead markets to expect fewer hikes. He identified 48,000 dollars as a key support level.",
+      "Forced selling amplified the moves. Liquidations across crypto markets topped 471 million dollars over 24 hours, about 318 million of it from bets on falling prices, according to CoinGlass data cited by Bitcoin.com News.",
+      "Politics hangs over the market. President Donald Trump had pressed hard for lower rates. “We don’t need a little rate cut, we need a giant one,” he wrote on Sunday, The Block reported. Worries about quantum computing also linger after recent research on how future machines might break the cryptography that secures bitcoin, though the Bitcoin Security Consortium said no such computer is known to exist and most experts do not expect one before the 2030s, Bitcoin.com News reported."
+     ],
+     "w": "Crypto is trading as a rate-sensitive risk asset, so a Fed committed to further increases limits rallies, while the clash between the White House and the central bank adds volatility.",
+     "x": "Options markets priced a range of roughly 44,000 to 50,500 dollars through Friday’s expiry, according to Bitfinex analysts cited by The Block; watch U.S. inflation data and ETF flows next.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+      },
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+      },
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
+      }
+     ],
+     "art": {
+      "id": "leger-contrast",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg/1280px-Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg",
+      "title": "Contrast of Forms",
+      "artist": "Fernand Léger",
+      "year": "1913",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Prudence",
+    "h": "The thankless work of preparing for winter",
+    "d": "A central bank that disappointed a president and a gas-rich nation that ran short of gas point to an old, unloved virtue: providing for the lean season before it comes.",
+    "b": [
+     "On Wednesday afternoon the Federal Reserve raised interest rates for the second time this year, by a unanimous vote, and its officials signalled that more increases are likely in 2027. Few people cheered. Borrowers will pay more, markets wobbled, and the president had demanded the opposite. Kevin Warsh, the Fed’s chair, made his case in the language of protection: inflation, he argued, weighs most heavily on those with the least, and the bank’s task is to stop it from settling in.",
+     "Half a world away, Iran spent the same day with its government offices dark. The authorities had declared a national holiday to save fuel in a country that sits on some of the largest gas reserves on earth. Officials warned that demand would outrun supply by hundreds of millions of cubic metres a day as winter deepened, a gap that long-standing shortages and then a war had widened. The two stories have little else in common, but both turn on the same question: what a society sets aside in good times, and what happens when the bill arrives.",
+     "## The granaries of Egypt",
+     "The oldest version of the lesson is in the Book of Genesis. Pharaoh dreams of seven fat cows devoured by seven lean ones, and Joseph, summoned from prison to interpret, reads the dream as a forecast: seven years of plenty, then seven of famine. His counsel is not prayer but administration. Take up a fifth of the harvest in the good years, he advises, and store it against the bad. Egypt does so, and when the famine comes, people from other lands travel there to buy grain. Joseph’s real gift is less prophecy than the nerve to set aside part of abundance while it still feels endless.",
+     "Prudence has always had an image problem. Medieval writers called it the charioteer of the virtues, because it steers courage, justice and temperance toward their proper ends. Aristotle, in the Nicomachean Ethics, described practical wisdom as the capacity to deliberate well about what is good for a human life. Yet it rarely looks heroic. It appears as a refusal, a delay, a reserve left untouched. Aesop’s ant, hauling grain through the summer while the grasshopper sings, is not a figure anyone envies until the first frost.",
+     "Homer gave the virtue its most vivid scene. In the twelfth book of the Odyssey, Odysseus knows his ship must pass the Sirens, whose song draws sailors onto the rocks. He has his crew stop their ears with wax and bind him to the mast, with orders to tie him tighter if he pleads to be freed. He does plead, and they obey the earlier man rather than the later one. Economists have long borrowed the story to explain why central banks are kept at arm’s length from elected leaders: a commitment made in calm weather is meant to hold when the music starts.",
+     "## A tree in winter",
+     "Tonight’s artwork is Piet Mondrian’s Gray Tree, painted in 1911, as the Dutch artist was moving from landscape toward the pure abstraction that would make his name. Its subject is a single tree without leaves. Mondrian flattens it into a web of curving branches that spread almost horizontally across the canvas, thinning at the edges into short, rhythmic strokes, while the trunk sits low and nearly disappears into the lattice. The palette is held to grays and blacks. It is already a picture of winter’s economy, with nothing on the canvas that the structure does not need.",
+     "A bare tree is easy to read as a symbol of loss, but it is closer to an emblem of prudence. A deciduous tree sheds its leaves before the cold because it cannot afford to keep them, drawing what it can back into its wood and roots and living through the dark months on reserves laid down in summer. Mondrian’s branches look less like something that has died than like a frame stripped to essentials. The tree made its choices months ago. Winter is only the test.",
+     "None of this settles whether the Fed has judged this moment well; serious economists disagree, and its own officials will revisit the question at every meeting. Nor can a parable capture the full causes of Iran’s shortages, which include war damage and a blockade as well as problems that predate them. What the day’s news offers is narrower and older: a reminder that the most consequential choices are often made long before the cold arrives, by people who will rarely be thanked for them."
+    ],
+    "q": "What are you setting aside in this season for a lean one you cannot yet see?",
+    "art": {
+     "id": "mondrian-graytree",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gray_Tree_1911.jpg/1280px-Gray_Tree_1911.jpg",
+     "title": "Gray Tree",
+     "artist": "Piet Mondrian",
+     "year": "1911",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Fox Business",
+      "u": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+     },
+     {
+      "n": "RTÉ (AFP/Reuters)",
+      "u": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261209-ev",
+   "label": "Wednesday, December 9, 2026",
+   "published": "2026-12-09T21:39:12+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2026-12-09",
@@ -2419,338 +2719,6 @@
    "id": "20261207-am",
    "label": "Monday, December 7, 2026",
    "published": "2026-12-07T11:41:38+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-06",
-   "plate": {
-    "id": "aivazovsky-ninthwave",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Aivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg/1280px-Aivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg",
-    "title": "The Ninth Wave",
-    "artist": "Ivan Aivazovsky",
-    "year": "1850",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · Ukraine",
-     "h": "Zelensky asks Britain to stretch its nuclear umbrella over Ukraine",
-     "d": "On an unannounced visit to Britain, Ukraine's president said written promises will not stop Russia, and asked for nuclear protection instead.",
-     "b": [
-      "Volodymyr Zelensky arrived in Britain on Sunday, December 6, on a trip that had not been announced in advance. He was met by Defence Secretary Wes Streeting and said the two governments would make what he called very important joint decisions, without saying what they were.",
-      "The visit came on the same day The Telegraph published an interview in which Zelensky backed extending Britain's nuclear deterrent to cover Ukraine after the war. Asked whether security guarantees modelled on NATO's Article 5 should include British nuclear protection, he said yes. \"Nobody in Ukraine now trusts in something like just paper,\" he told the newspaper, and warned that without a concrete deterrent Vladimir Putin would attack again.",
-      "## Why paper is a sore point",
-      "Ukraine has heard written promises before. Under the 1994 Budapest Memorandum it gave up the nuclear arsenal it inherited from the Soviet Union in return for security assurances from the United States, Britain and Russia. Russia broke that pledge by seizing Crimea in 2014 and by invading in 2022, a history Kyiv cites whenever guarantees are discussed.",
-      "Britain's deterrent formally covers all NATO members, with a particular focus on the northern European partners in the Joint Expeditionary Force. In September London was reported to have offered to extend its umbrella to nine of them, from Denmark and the Baltic states to Norway and Sweden. All nine are NATO members. Ukraine is not, and the Kyiv Independent reported no response from the British government to Zelensky's remarks.",
-      "In Britain, Zelensky also urged London to hand over roughly 28 billion pounds of frozen Russian assets to fund Ukraine's defence, warned that Russia is preparing hybrid attacks on British financial markets, and said Ukraine would respond if Russian warships act against Ukrainian vessels, including in neutral waters, according to the Ukrainian outlet h.ua. He discussed air defence and ballistic-missile interceptors with Streeting, and said a drone agreement could be signed by the end of the year.",
-      "He visited Ukrainian pilots training alongside British, American and Canadian crews. Britain's Interflex programme has trained more than 60,000 Ukrainians since the full-scale invasion began.",
-      "Peace talks remain stuck. The United States has pushed for guarantees modelled on Article 5, while people familiar with the talks say American negotiators have privately ruled out sending troops or opening bases in postwar Ukraine. Zelensky said he is ready to meet Putin in any acceptable format."
-     ],
-     "w": "Who protects Ukraine after a ceasefire is the question on which any peace deal will stand or fall, and a nuclear guarantee would be the strongest commitment Europe has offered.",
-     "x": "The Crimea Platform's fifth parliamentary summit opens in London on Monday, December 7, with more than 70 delegations expected. Watch for any British reply on the nuclear question and on the frozen assets.",
-     "src": [
-      {
-       "n": "Kyiv Independent",
-       "u": "https://kyivindependent.com/zelensky-endorses-extending-uks-nuclear-deterrent-to-ukraine-as-post-war-guarantee/"
-      },
-      {
-       "n": "Kyiv Independent",
-       "u": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
-      },
-      {
-       "n": "Meduza",
-       "u": "https://meduza.io/en/news/2026/12/07/zelensky-calls-for-ukraine-to-be-covered-by-britain-s-nuclear-umbrella"
-      },
-      {
-       "n": "Ukrainska Pravda",
-       "u": "https://www.pravda.com.ua/eng/news/2026/12/07/8066382/"
-      },
-      {
-       "n": "h.ua",
-       "u": "https://en.h.ua/2026/12/07/zelensky-uk-hybrid-attacks-frozen-assets"
-      }
-     ],
-     "art": {
-      "id": "hollar-london",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Wenceslas_Hollar_-_Wenceslaus_Hollar_%28State_2%29.jpg/1280px-Wenceslas_Hollar_-_Wenceslaus_Hollar_%28State_2%29.jpg",
-      "title": "View of London",
-      "artist": "Wenceslaus Hollar",
-      "year": "1647",
-      "pos": "50% 40%"
-     },
-     "u": "https://kyivindependent.com/zelensky-endorses-extending-uks-nuclear-deterrent-to-ukraine-as-post-war-guarantee/",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Bitcoin climbs back above $46,000 as AI labs play down encryption fears",
-     "d": "Bitcoin and Ether staged their best day in months after OpenAI and Anthropic said the code-breaking weaknesses they found pose no immediate threat.",
-     "b": [
-      "Bitcoin rose about 7.5 percent on Sunday, December 6, trading near $46,576 in the evening (20:21 GMT), according to market data compiled by Freekonomist. It touched $47,247 during the day. On Saturday it had fallen to about $40,880, the bottom of a four-day slide of nearly 30 percent. Even after the bounce it was still down more than 22 percent on the week.",
-      "Ether did better. It climbed about 10 percent to roughly $1,449, which Investing.com called its largest one-day gain since August. Ether's December 5 close of about $1,328 was its lowest of the year. Measured from December 2, Coinbase prices show Ether down about 12 percent against Bitcoin's 21 percent.",
-      "## What frightened the market",
-      "The sell-off began earlier in the week after OpenAI and Anthropic warned that, while testing their AI models, they had separately found weaknesses in the cryptography that protects much of the internet. They reported the findings to the U.S. government. Bitcoin is exposed to any such weakness because control of every coin rests on a cryptographic signature: if those signatures can be forged, ownership can be stolen.",
-      "On Saturday the two companies issued a joint statement saying the flaws are not an immediate threat to the public, and that they are moving the upgrade of their own systems forward to the first half of 2027. They also said they would restrict access to their cryptographic research and keep secret how the weaknesses were found, Al Jazeera reported. Bloomberg and Bitcoin Magazine both tied Sunday's buying to that reassurance. Much of the early move was a short squeeze, as traders betting on further falls were forced to buy back.",
-      "## A national-security question",
-      "The episode has a state dimension. The U.S. National Security Agency has warned that adversaries are already collecting encrypted data to decrypt later, and American and British cybersecurity agencies aim to move to quantum-resistant encryption by the start of 2031.",
-      "Investors are not yet convinced. U.S. spot Bitcoin funds lost about $1.8 billion over the week to Friday, and Ether funds posted a tenth straight week of outflows. A widely watched fear-and-greed gauge stood at 8 out of 100, deep in what it calls extreme fear."
-     ],
-     "w": "The rout showed that Bitcoin's biggest long-term risk may be a technical one, its cryptography, and that a single statement from two AI companies can move an entire asset class.",
-     "x": "Monday's fund flows will be the first test of whether big investors believe the rebound. The Federal Reserve's rate decision on Wednesday, December 9, is the next macro event.",
-     "src": [
-      {
-       "n": "Freekonomist",
-       "u": "https://freekonomist.com/en/news/markets-today-2026-12-06/"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
-      },
-      {
-       "n": "CryptoTicker",
-       "u": "https://cryptoticker.io/en/ethereum-price-rebounds-1440-outperforms-bitcoin/"
-      },
-      {
-       "n": "The Crypto Times",
-       "u": "https://www.cryptotimes.io/2026/12/06/crypto-markets-live-bitcoin-price-surges-above-46k-eth-sol-xrp-jumps/"
-      }
-     ],
-     "art": {
-      "id": "rembrandt-moneychangers",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Christ_Driving_the_Money_Changers_from_the_Temple_MET_DP122681.jpg/1280px-Christ_Driving_the_Money_Changers_from_the_Temple_MET_DP122681.jpg",
-      "title": "Christ Driving the Money Changers from the Temple",
-      "artist": "Rembrandt",
-      "year": "1635",
-      "pos": "50% 40%"
-     },
-     "u": "https://freekonomist.com/en/news/markets-today-2026-12-06/",
-     "m": 2
-    },
-    {
-     "k": "World · Somalia",
-     "h": "Fighting for Baidoa reaches a hospital as Somalia's federal feud turns armed",
-     "d": "Forces loyal to an ousted regional president attacked a city sheltering half a million displaced people, testing Mogadishu's hold on the south.",
-     "b": [
-      "Heavy fighting broke out before dawn on Sunday, December 6, in Baidoa, the effective capital of Somalia's South West State, about 245 kilometres northwest of Mogadishu. Fighters loyal to the state's former president, Abdiaziz Hassan Mohamed Laftagareen, attacked positions held by federal and state troops, according to Garowe Online and Al Jazeera.",
-      "Dr Abdikafi Omar Mohamud of Bay Regional Hospital said one person was killed and 28 were wounded, most of them civilians. Doctors Without Borders said a mortar round struck the hospital grounds and damaged a warehouse of medical supplies without exploding, and that a bullet hit the emergency room. No staff were hurt.",
-      "The two sides gave opposite accounts. Laftagareen's camp said its forces were inside the city. A South West State spokesman said the attackers had been repelled and were being pursued, while admitting the full toll was unclear. Garowe Online reported sporadic gunfire after hours of combat.",
-      "## A dispute over who governs",
-      "Laftagareen had led South West State since 2018. In March the federal government refused to recognise his disputed re-election, and he resigned after federal troops took control of Baidoa on March 30. Sunday's attack was the most serious attempt yet to take the city back. Garowe Online, which is critical of Mogadishu, describes the federal government's own mandate as expired, a reminder that the fight is also about the legitimacy of the centre.",
-      "On Monday the federal government said it had launched a joint offensive with state troops in Baidoa against al-Shabaab and other fighters it accused of joining forces with Laftagareen's men, according to allAfrica. Its claims of heavy al-Shabaab losses could not be independently confirmed.",
-      "Baidoa is more than a political prize. It is home to over half a million people displaced by conflict and drought, and it is one of the country's main hubs for humanitarian aid."
-     ],
-     "w": "Infighting between Mogadishu and the regions drains the forces needed against al-Shabaab and puts one of Somalia's largest aid operations at risk.",
-     "x": "Watch whether the city changes hands, whether aid flights continue, and whether regional powers or the African Union press both sides to talk.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes"
-      },
-      {
-       "n": "Garowe Online",
-       "u": "https://www.garoweonline.com/en/news/somalia/heavy-fighting-rocks-baidoa"
-      },
-      {
-       "n": "Garowe Online",
-       "u": "https://www.garoweonline.com/en/live/heavy-fighting-in-baidoa"
-      },
-      {
-       "n": "allAfrica",
-       "u": "https://allafrica.com/stories/202612070236.html"
-      }
-     ],
-     "art": {
-      "id": "vangogh-montmajour",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Landschap_bij_de_abdij_van_Montmajour_te_Arles%2C_RP-T-1962-65.jpg/1280px-Landschap_bij_de_abdij_van_Montmajour_te_Arles%2C_RP-T-1962-65.jpg",
-      "title": "Hill with the Ruins of Montmajour",
-      "artist": "Vincent van Gogh",
-      "year": "1888",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes",
-     "m": 1
-    },
-    {
-     "k": "Politics · The Gambia",
-     "h": "Barrow wins a third term in The Gambia after his term-limit pledge stalled",
-     "d": "The man who ended Yahya Jammeh's rule won again with under 40 percent, after a split opposition failed to unite against him.",
-     "b": [
-      "Adama Barrow won a third term as president of The Gambia, the Independent Electoral Commission announced on Sunday, December 6, a day after the vote. Final results from all 53 constituencies gave him 309,774 votes, or 39.3 percent, according to the commission's count reported by APA and Bloomberg. Ousainou Darboe of the United Democratic Party, at the head of the Gambia First Coalition, came second with 34.5 percent.",
-      "Bloomberg reported that about 69 percent of the roughly 1.1 million registered voters took part, and that the opposition's failure to rally behind a single candidate helped Barrow win. Gambians still vote by dropping a marble into a drum bearing their chosen candidate's picture, a system adopted in the 1960s for voters who could not read.",
-      "## From reformer to incumbent",
-      "Barrow, 61, took office in 2017 after defeating Yahya Jammeh, whose 22-year rule was marked by widespread abuses. His victory was celebrated as a democratic turning point in West Africa. He was re-elected in 2021.",
-      "His third run has drawn criticism. Barrow had pledged to introduce a two-term limit, but proposals to amend the 1997 constitution failed in parliament in 2020 and again in 2025, so no limit applies. He blames the opposition and says he still supports reform. Analysts quoted by Al Jazeera credited his road-building programme, while voters have complained about rising food prices, long power cuts and youth unemployment.",
-      "The economic strain shows in migration. More than 29,000 people, mostly from The Gambia and Senegal, have reached Spain's Canary Islands this year, according to Spanish authorities cited by Al Jazeera.",
-      "Darboe, 77, conceded defeat, Daily News Egypt reported, sparing the country the dispute that followed the 2021 vote."
-     ],
-     "w": "West Africa has seen several leaders extend their time in power; The Gambia's peaceful vote counts for something, but so does the unfinished promise of term limits.",
-     "x": "Watch whether Barrow revives the constitutional reform in his new term, and whether the opposition accepts the result in full.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
-      },
-      {
-       "n": "Bloomberg",
-       "u": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"
-      },
-      {
-       "n": "APA News",
-       "u": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
-      },
-      {
-       "n": "Daily News Egypt",
-       "u": "https://africa.dailynewsegypt.com/gambia-presidential-election-barrow-wins/"
-      }
-     ],
-     "art": {
-      "id": "hogarth-canvassing",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Canvassing_for_Votes%2C_Plate_II-_Four_Prints_of_an_Election_MET_DP827058.jpg/1280px-Canvassing_for_Votes%2C_Plate_II-_Four_Prints_of_an_Election_MET_DP827058.jpg",
-      "title": "Canvassing for Votes, from An Election",
-      "artist": "William Hogarth",
-      "year": "1757",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
-     "m": 1
-    },
-    {
-     "k": "Engineering · Offshore wind",
-     "h": "China passes 50 gigawatts of offshore wind, half the world's total",
-     "d": "Beijing's sea-based wind fleet crossed a milestone at a time when war in the Gulf has made imported energy look less secure.",
-     "b": [
-      "China's offshore wind capacity has passed 50 gigawatts for the first time, the National Energy Administration said in a statement on Sunday, December 6. The country had 51.27 gigawatts installed at the end of October, roughly half of all the offshore wind power in the world, Bloomberg reported.",
-      "For scale, global offshore capacity stood at about 92 gigawatts at the end of 2025 and is expected to reach around 105 gigawatts by the end of this year, according to industry figures cited by The Edge Singapore. A gigawatt of wind capacity can supply several hundred thousand homes when the wind blows.",
-      "## Halfway to the target",
-      "Beijing aims for 100 gigawatts at sea by the end of 2030. The energy administration said reaching that goal could bring more than 700 billion yuan, about $105 billion, in investment.",
-      "It also flagged a problem. The best near-shore sites, in shallow water close to the coastal cities that need the power, are filling up. Future farms will have to move further out and into deeper water, where turbines cost more to build and connect, and where floating designs, still young worldwide, may be needed.",
-      "## Why it matters beyond China",
-      "The milestone comes as fighting around the Strait of Hormuz has hit oil tankers and unsettled energy markets. For China, the world's largest oil importer, every gigawatt generated at home from wind is fuel it does not have to ship through contested waters. China also dominates the manufacture of turbines and their components, which gives its industry scale that competitors in Europe and the United States struggle to match.",
-      "The figures cover installed capacity, not output, and wind farms produce only part of the time. Even so, the milestone shows how quickly China has kept building through a year of war, high prices and trade tension."
-     ],
-     "w": "Clean power at this scale cuts emissions and dependence on imported fuel at once, and it is reshaping who leads the industries of the energy transition.",
-     "x": "Watch for China's full-year installation data in January, and for whether deep-water and floating projects keep the pace toward the 2030 goal.",
-     "src": [
-      {
-       "n": "Bloomberg",
-       "u": "https://www.bloomberg.com/news/articles/2026-12-07/china-expands-offshore-wind-power-capacity-beyond-50-gigawatts"
-      },
-      {
-       "n": "The Edge Singapore",
-       "u": "https://www.theedgesingapore.com/news/environmental-social-and-governance/china-expands-offshore-wind-power-capacity-beyond-50"
-      },
-      {
-       "n": "OilPrice.com",
-       "u": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Offshore-Wind-Power-Capacity-Smashes-Through-50-GW-Milestone.html"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
-      }
-     ],
-     "art": {
-      "id": "mondrian-x",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Piet_Mondriaan_-_Composition_no._X_%28authentic%29_-_B25_-_Piet_Mondrian%2C_catalogue_raisonn%C3%A9.jpg",
-      "title": "Composition No. X (Pier and Ocean)",
-      "artist": "Piet Mondrian",
-      "year": "1915",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.bloomberg.com/news/articles/2026-12-07/china-expands-offshore-wind-power-capacity-beyond-50-gigawatts",
-     "m": 1
-    },
-    {
-     "k": "Climate · Ecuador",
-     "h": "El Niño rains bury a family home in Ecuador as the toll reaches 45",
-     "d": "A landslide in Santo Domingo province killed five children, as one of the strongest El Niño events on record soaks Ecuador's coast.",
-     "b": [
-      "Five children from one family died when a landslide buried their home in Nuevo Israel, a rural community in Ecuador's Santo Domingo de los Tsáchilas province, about 150 kilometres from Quito, Al Jazeera reported. The slide struck on Saturday night. The national emergency service, ECU 911, confirmed the deaths on Sunday, December 6. Rescuers digging with shovels pulled other members of the family out alive.",
-      "On the coast, a stream overflowed in San Vicente, in Manabí province, sweeping several people away. Crews had recovered at least three bodies and others were missing. Santo Domingo declared three days of mourning.",
-      "## A season of disasters",
-      "Ecuador declared a national red alert for El Niño on August 29. Since then the risk-management agency has counted 45 deaths, and authorities link more than 2,500 incidents, from floods to landslides and erosion, to the event. As of December 4 the agency reported more than 151,000 people affected, nearly 39,000 homes damaged and 57 bridges and 47 health centres hit, according to The Rio Times.",
-      "El Niño is a periodic warming of the Pacific that shifts rainfall around the world, and Ecuador's coast is among the first places to feel it. In November the country's national El Niño committee measured sea-surface temperatures 5.4 degrees Celsius above normal offshore, and has warned the event could rival the catastrophic episodes of 1982–83 and 1997–98.",
-      "The rains fall unevenly. While the coast floods, some reservoirs in the southern highlands have run low, a sensitive matter in a country that depends heavily on hydropower and suffered long blackouts during a drought in 2024.",
-      "Neighbouring Peru has also seen floods and evacuations. Forecasters expect heavy rain to continue through February."
-     ],
-     "w": "This El Niño is testing how well poorer coastal countries can protect people and infrastructure from extreme weather, and its effects on food and power will spread well beyond Ecuador.",
-     "x": "Watch for the peak of the rainy season in January and February, and for whether Ecuador seeks international disaster funding.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
-      },
-      {
-       "n": "The Rio Times",
-       "u": "https://www.riotimesonline.com/ecuador-el-ni-o-rains-have-killed-36-people/"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations"
-      },
-      {
-       "n": "Nature World News",
-       "u": "https://www.natureworldnews.com/articles/73891/20261117/el-nino-floods-ecuador-leave-least-14-dead-reach-galapagos-islands.htm"
-      }
-     ],
-     "art": {
-      "id": "hiroshige-oiso",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tokaido_Oiso.jpg/1280px-Tokaido_Oiso.jpg",
-      "title": "Ōiso on the Tōkaidō",
-      "artist": "Utagawa Hiroshige",
-      "year": "c. 1833",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador",
-     "m": 1
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Promises",
-    "h": "What a promise is worth",
-    "d": "Three stories from one Sunday ask the same old question: when should we believe what powerful people put in writing?",
-    "b": [
-     "Three stories in this edition, from three continents, turn on the same hinge. In London, Ukraine's president said his people no longer trust promises made on paper. In Banjul, a president who once pledged to limit his own time in office won a third term. And in the markets, a statement from two technology companies, saying that a danger was real but not immediate, moved tens of billions of dollars in a day.",
-     "Each is a test of the same thing: how much a promise is worth, and what makes it worth anything at all.",
-     "## The memory of 1994",
-     "Ukraine's distrust has a date. In 1994, in Budapest, it agreed to give up the nuclear weapons it had inherited from the Soviet Union. In return it received assurances, carefully not called guarantees, that its borders would be respected. Twenty years later one of the signatories took Crimea. Eight years after that it invaded.",
-     "The lesson Kyiv drew is not that words are worthless. It is that words without consequences are. A promise binds when breaking it costs more than keeping it. That is why Zelensky now asks not for another signature but for a nuclear umbrella, which is simply a promise with a price attached that no one would want to pay.",
-     "## Promises we make to ourselves",
-     "Adama Barrow's case is different and quieter. When he defeated Yahya Jammeh in 2016, he was the man who would end the era of rulers who never leave. He promised a two-term limit. The reform failed in parliament twice, and he blames others for that, perhaps fairly. But a leader's promise to restrain himself is the hardest kind to keep, because the person who must enforce it is the same person who benefits from forgetting it.",
-     "This is why constitutions exist. They are promises written down so that they no longer depend on the mood of the one who made them. Where such limits are missing, everything rests on character, and character is a thin wall.",
-     "## Trust as a market price",
-     "The crypto story shows the opposite problem. Bitcoin was designed to need no promises at all: its rules are enforced by mathematics rather than by banks or governments. Yet this week its price swung on whether people believed two companies' account of how safe that mathematics still is. Even systems built to replace trust end up depending on it.",
-     "There is no escape from this. Treaties, constitutions and code are all attempts to make promises sturdier than the people who make them. None is perfect. A treaty can be torn up, a constitution amended, and code broken. What makes any of them hold is a habit, built over time, of keeping one's word even when breaking it would pay.",
-     "That habit is slow to build and quick to lose. A country that breaks one treaty finds every later signature discounted. A leader who bends one rule finds the next bend easier. A market that is surprised once demands a higher price for its trust the next time. Credibility behaves like savings: it grows by small deposits and can be spent in an afternoon.",
-     "## What lasts",
-     "The old Roman phrase pacta sunt servanda, agreements must be kept, sits at the root of international law. It is not a description of how the world works. It is an aspiration, repeated because it is so often betrayed.",
-     "For those of us far from summits and elections, the lesson is close to home. Most of the promises that shape our lives are never written down: to a child, a spouse, a patient, a friend. Their worth is not in the wording. It lies in what we are willing to give up to keep them.",
-     "A promise is not made when it is spoken. It is made, over and over, each time keeping it costs something."
-    ],
-    "q": "Which promise in your own life rests on words alone, and what would it take to give it weight?",
-    "art": {
-     "id": "gris-plaque",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Juan_Gris_-_Nature_morte_%C3%A0_la_plaque_%28Still_Life_with_a_Plaque%29_%281917%29.jpg/1280px-Juan_Gris_-_Nature_morte_%C3%A0_la_plaque_%28Still_Life_with_a_Plaque%29_%281917%29.jpg",
-     "title": "Still Life with a Plaque",
-     "artist": "Juan Gris",
-     "year": "1917",
-     "pos": "50% 40%"
-    },
-    "src": [
-     {
-      "n": "Kyiv Independent",
-      "u": "https://kyivindependent.com/zelensky-endorses-extending-uks-nuclear-deterrent-to-ukraine-as-post-war-guarantee/"
-     },
-     {
-      "n": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261206-ev",
-   "label": "Sunday, December 6, 2026",
-   "published": "2026-12-07T13:04:37+00:00"
   }
  ]
 }
