@@ -1,6 +1,218 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-09",
+   "plate": {
+    "id": "kandinsky-line",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Kandinsky_-_Durchgehender_Strich%2C_1923.jpg",
+    "title": "Through-Going Line",
+    "artist": "Wassily Kandinsky",
+    "year": "1923",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Israel",
+     "h": "Ultra-Orthodox deal lifts Eisenkot before Thursday’s Knesset vote",
+     "d": "A pact with United Torah Judaism brings Gadi Eisenkot within reach of replacing Benjamin Netanyahu, but its draft terms could unsettle his own camp.",
+     "b": [
+      "Gadi Eisenkot’s bid to end Benjamin Netanyahu’s long hold on power gained ground on Wednesday, December 9, when the ultra-Orthodox party United Torah Judaism agreed to join his coalition, NBC News reported. Pax reported on Tuesday that the vote was expected this week; it now has a firm time. Knesset Speaker Matan Kahana set the confidence vote and swearing-in for Thursday, December 10, at 2 p.m. local time, according to Al Jazeera and The Media Line.",
+      "Eisenkot, a former army chief of staff, had assembled a four-party bloc of his own Yashar, Yair Lapid’s Yesh Atid, Avigdor Liberman’s Yisrael Beiteinu and Yair Golan’s Democrats, which Al Jazeera counts at 47 of the Knesset’s 120 seats. United Torah Judaism adds seven, taking him to about 54, NBC said. That is still short of the 61 needed for a majority, but Israeli rules let him govern if more lawmakers vote for him than against. The Arab-led Joint List, with 11 seats, will back the government from outside without joining it, its lawmaker Ahmad Tibi confirmed to The Media Line.",
+      "## The price of the deal",
+      "The agreement’s terms are drawing scrutiny. Gilad Malach of the Israel Democracy Institute told NBC that it would grant ultra-Orthodox men an exemption from military service and leave their state-funded school system largely autonomous. Eisenkot campaigned on ending the de facto exemption, and fewer than 10% of ultra-Orthodox men enlist, according to NBC. Any exemption would need the approval of Israel’s Supreme Court, which struck down one sought by Netanyahu in 2024. “In the long run, it’s very problematic,” Malach said.",
+      "The deal has angered some of Eisenkot’s own Yashar lawmakers, who ran on enforcing the draft, NBC reported. One, Chili Tropper, resigned his seat on Tuesday; under Israeli law it passes to another Yashar member. The Media Line, citing Channel 12, said Eisenkot was due to meet reservists’ groups who fear the agreement falls short of their demands.",
+      "Netanyahu, who has led Israel for 19 of the past 30 years, urged supporters to rally outside the Knesset and has called the new coalition a government of destruction, Al Jazeera reported. Defence Minister Israel Katz accused Eisenkot of rushing to take office to block another U.S.-Israeli attack on Iran, a charge Eisenkot’s camp denied."
+     ],
+     "w": "A change of prime minister would reset Israel’s leadership in the middle of the regional war with Iran, while the draft deal tests whether Eisenkot can hold together a coalition built from rivals.",
+     "x": "The Knesset votes at 2 p.m. Israel time on Thursday, December 10; if it passes, Eisenkot takes the oath immediately and Netanyahu becomes opposition leader. Watch for any Yashar defections and a court challenge to the draft terms.",
+     "src": [
+      {
+       "n": "NBC News",
+       "u": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+      },
+      {
+       "n": "The Media Line",
+       "u": "https://themedialine.org/news/knesset-sets-thursday-confidence-vote-and-swearing-in-ceremony-for-eisenkot-government/"
+      }
+     ],
+     "art": {
+      "id": "raphael-castiglione",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg/1280px-Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg",
+      "title": "Portrait of Baldassare Castiglione",
+      "artist": "Raphael",
+      "year": "1514–15",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646",
+     "m": 2
+    },
+    {
+     "k": "War · Pakistan",
+     "h": "Afghanistan claims strikes in Balochistan; Pakistan denies any harm",
+     "d": "Kabul says it hit Pakistani military targets in retaliation for airstrikes, a further turn in a border conflict that has already killed hundreds of civilians.",
+     "b": [
+      "Afghanistan’s Taliban government said its forces struck Pakistani intelligence and military installations in Balochistan province late on Tuesday, December 8, in retaliation for Pakistani airstrikes the night before. The Afghan defence ministry said preliminary reports showed 24 Pakistani personnel killed or wounded, according to AFP and the Press Trust of India.",
+      "Pakistan rejected the account. The Balochistan provincial government said a drone had been brought down by electronic countermeasures and caused no injuries or damage, AFP reported. An account on X linked to the provincial government called the Afghan claim baseless, and the deputy commissioner of Nushki district, Jarullah Kakar, said the disabled drone fell inside the residential compound of a local council chairman, according to PTI. Fox News, citing Reuters, also reported that Pakistan denied any casualties.",
+      "## How the latest round began",
+      "The exchange follows an attack on the Reko Diq copper and gold project in Balochistan’s Chagai district, run by the Canadian miner Barrick. AFP put the death toll at eight civilians, including three foreigners, while PTI reported nine dead; Fox News said the foreigners included two South Africans and an Australian. PTI said the militants took about two dozen workers hostage before a rescue operation that lasted about a day, and that the Balochistan Liberation Front claimed responsibility. Pax reported Pakistan’s first response on Tuesday.",
+      "Accounts of that response still differ. Prime Minister Shehbaz Sharif said 37 militants linked to the mine attack, including several high-value targets, were killed in an overnight airstrike, PTI reported, without naming Afghanistan. AFP said a Pakistani strike on southwestern Afghanistan killed at least three people. Pakistan accuses Kabul of sheltering militants, which the Taliban deny.",
+      "The two neighbours have fought repeatedly since October 2025. AFP reported that Islamabad described the situation as open war in February and has since carried out deadly airstrikes on Afghan cities, including Kabul. United Nations figures cited by AFP show more than 500 civilians killed and over 1,200 wounded in the clashes between October 1, 2025, and September 30, 2026. China has hosted talks between the two governments, but the attacks have continued."
+     ],
+     "w": "Fighting between nuclear-armed Pakistan and Taliban-ruled Afghanistan threatens a major foreign mining investment in Pakistan and adds another active front to an already strained region.",
+     "x": "Watch whether Pakistan answers the Afghan claim with further airstrikes, and whether China or other mediators can revive talks before the violence spreads along the border.",
+     "src": [
+      {
+       "n": "AFP via Yahoo News",
+       "u": "https://sg.news.yahoo.com/pakistan-province-says-no-injuries-085106060.html"
+      },
+      {
+       "n": "The Tribune (PTI)",
+       "u": "https://www.tribuneindia.com/news/world/pakistani-authorities-reject-afghanistans-claim-of-airstrikes-in-balochistan/"
+      },
+      {
+       "n": "Fox News",
+       "u": "https://www.foxnews.com/world/afghanistan-strikes-hit-pakistani-spy-agency-facility-deadly-mine-attack"
+      }
+     ],
+     "art": {
+      "id": "hiroshige-kisoji",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg/1280px-Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg",
+      "title": "Mountains and Rivers on the Kiso Road",
+      "artist": "Utagawa Hiroshige",
+      "year": "1857",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://sg.news.yahoo.com/pakistan-province-says-no-injuries-085106060.html",
+     "m": 1
+    },
+    {
+     "k": "Politics · Germany",
+     "h": "AfD wins its first German state premiership in Saxony-Anhalt",
+     "d": "Ulrich Siegmund becomes the first AfD politician to lead a German state, putting the far-right party in charge of a state’s schools and police.",
+     "b": [
+      "The far-right Alternative for Germany took charge of a German state government for the first time on Tuesday, December 8, when the parliament of Saxony-Anhalt elected Ulrich Siegmund as premier, according to CBS News and deutschland.de, a German government information portal.",
+      "Siegmund fell one vote short of the required majority in the first round, CBS reported. In the second he won 44 votes in the 83-seat assembly, two more than he needed. The AfD holds 39 seats, so at least five votes came from outside the party if all its own members backed him. Neither source said which lawmakers supplied them. The other parties in the chamber are the Christian Democrats with 15 seats, the Left, the Social Democrats and the Greens with eight each, and the Sahra Wagenknecht Alliance with five. Before the vote, all of them had ruled out a coalition with the AfD, deutschland.de reported, though the AfD and the Wagenknecht Alliance had discussed working together on individual projects.",
+      "## A landslide, then a premiership",
+      "The result follows a state election on September 6 in which the AfD won 43.8% of the vote, up from 20.8% in 2021, while the Christian Democrats fell to 17.2% from 37.1%. CBS said it was the party’s best showing in its 13-year history. Siegmund, 36, first entered the state parliament in 2016 and has co-led the AfD group there since 2022. He was briefly a Christian Democrat before joining the AfD, and he replaces the Christian Democrat Sven Schulze.",
+      "Saxony-Anhalt’s domestic intelligence office has classed the state AfD as a confirmed right-wing extremist group since October 2023, a label the party rejects and is fighting in court, deutschland.de said. Nationally, a court in Cologne ruled in February 2026 that the federal intelligence service may not, for now, classify the whole party that way.",
+      "The state has about 2.1 million people. German states run education, culture and policing, while foreign and defence policy stay in Berlin. CBS noted that the AfD will now be able to shape schools, law enforcement and the state’s handling of immigration rules. The party averages about 28% in national polls, according to deutschland.de."
+     ],
+     "w": "Germany’s mainstream parties have long refused to share power with the AfD; a sitting AfD premier tests that firewall and gives the party a record in government to campaign on nationally.",
+     "x": "Watch how Siegmund builds a cabinet and passes laws without a coalition partner, which parties cooperate with him on individual bills, and the AfD’s court fight over its extremist classification.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+      },
+      {
+       "n": "deutschland.de",
+       "u": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election"
+      }
+     ],
+     "art": {
+      "id": "klee-wallpainting",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Popular_Wall-Painting%2C_1922_-_Paul_Klee%2C_MET_DT7801.jpg/1280px-Popular_Wall-Painting%2C_1922_-_Paul_Klee%2C_MET_DT7801.jpg",
+      "title": "Popular Wall-Painting",
+      "artist": "Paul Klee",
+      "year": "1922",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
+     "m": 2
+    },
+    {
+     "k": "Science · Physics",
+     "h": "AI-built proof makes partial headway on a Millennium Prize problem",
+     "d": "Physicists say an AI system has mathematically constructed Yang–Mills theory at short distances, partial progress on one of the hardest problems in physics.",
+     "b": [
+      "An artificial-intelligence model built by OpenAI has produced a rigorous mathematical construction of quantum Yang–Mills theory, the framework behind the strong nuclear force, at least at short distances, Quanta Magazine reported on Wednesday, December 9. Quanta described the work as a partial solution to one of the seven Millennium Prize Problems that the Clay Mathematics Institute set in 2000, each carrying a reward of one million dollars. Only one of the seven had been solved before 2026, by Grigori Perelman in 2003.",
+      "OpenAI handed the result to outside experts. On October 16 it asked the physicist David Gross to take custody of the proof and decide how to release it, according to a statement by the committee he formed with Michael Douglas, Arthur Jaffe, Igor Klebanov and Nikita Nekrasov. The committee wrote that it owed nothing to the company and would release the work only once convinced it was correct. Its first test was whether the proof’s definitions matched standard physics and whether a computer-checkable version, written in the Lean language, faithfully matched the written argument.",
+      "## What was shown, and what was not",
+      "The committee posted the Lean code, more than a million lines long, on November 10 and released an English version of the proof on November 25, Quanta reported. Its summary confirmed that, as the grid used to approximate space shrinks away, the theory’s statistical measurements settle on unique values. Over long distances, though, the proof shows only that those measurements stay within a range. John Imbrie, a mathematician who once worked with Tadeusz Balaban, called that step a bit of a cop-out, and Antti Kupiainen of the University of Helsinki described the method as soft, according to Quanta.",
+      "The more famous half of the Clay problem, proving that the theory has a mass gap, is untouched. The committee’s statement calls confinement and the mass gap very important open challenges. The proof builds on Kenneth Wilson’s lattice approach of 1974 and on Balaban’s renormalisation work at Harvard in the 1980s, which stalled before reaching a full construction, according to the committee and Quanta.",
+      "Mathematicians are now using AI to translate the enormous Lean proof into readable English so that people can check it independently. Researchers were broadly impressed but cautious. “These results are really only scratching the surface,” Roland Bauerschmidt of the University of Bonn told Quanta."
+     ],
+     "w": "A machine-generated proof on a problem this deep, checked by leading physicists, suggests AI can now contribute real advances in mathematics, and it pushes the field to find better ways to verify such work.",
+     "x": "Watch for independent checks of the Lean code, peer-reviewed versions of the proof, and whether the long-distance and mass-gap questions yield next.",
+     "src": [
+      {
+       "n": "Quanta Magazine",
+       "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+      },
+      {
+       "n": "KITP, statement by the shepherding committee",
+       "u": "https://www.kitp.ucsb.edu/sites/default/files/YM_working_group.pdf"
+      }
+     ],
+     "art": {
+      "id": "wright-orrery",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wright_of_Derby%2C_The_Orrery.jpg/1280px-Wright_of_Derby%2C_The_Orrery.jpg",
+      "title": "A Philosopher Lecturing on the Orrery",
+      "artist": "Joseph Wright of Derby",
+      "year": "c. 1766",
+      "pos": "50% 45%"
+     },
+     "good": true,
+     "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin tops $50,000 as short sellers retreat before the Fed",
+     "d": "The largest cryptocurrency has rebounded about a fifth from its weekend low, helped by ETF inflows and forced buying from traders betting on further falls.",
+     "b": [
+      "Bitcoin climbed back above 50,000 dollars on Wednesday, December 9, extending the rebound Pax reported in its morning edition, when it traded near 48,300 dollars. Yahoo Finance said it rose as much as 9.6% over 24 hours to about 50,690 dollars, and CoinDesk recorded 50,767 dollars at 9:44 a.m. Eastern time. CoinCodex put it near 50,600 dollars, up about 8% on the day. Ether rose about 7% to around 1,515 dollars, according to Yahoo Finance; CoinCodex showed about 1,525 dollars.",
+      "The gains recover much of a steep slide. Bitcoin fell to about 40,800 dollars over the weekend, according to Yahoo Finance and CoinCodex, its lowest level in more than two years. CoinDesk said the price had risen about 25% from the lows of Friday evening.",
+      "## Why it rose",
+      "Part of the move was mechanical. About 320 million dollars of bets on falling prices were forcibly closed over 24 hours, according to CoinGlass data cited by Yahoo Finance, which pushes short sellers to buy. Money is also returning to U.S. spot bitcoin exchange-traded funds: they took in about 632 million dollars on Monday and Tuesday, roughly half the 1.25 billion dollars withdrawn on December 3 and 4, according to SoSoValue figures reported by Yahoo Finance. CoinDesk noted that the inflows followed more than 7 billion dollars of withdrawals over six weeks. Yahoo Finance linked the weekend sell-off to fears that advances in AI and quantum computing could one day break the encryption that secures cryptocurrencies.",
+      "Politics hangs over the rally. Investors expect the Federal Reserve to raise its benchmark rate by a quarter point to between 4% and 4.25% at 2 p.m. Eastern time, with Chair Kevin Warsh’s news conference to follow. Higher rates usually weigh on bitcoin by making safe assets more attractive. Both CoinDesk and Yahoo Finance reported, citing CNBC, that a White House aide had emailed Fed governors days before the meeting urging them to lower rates. Several economists told CoinDesk that a hike would be an error. “The FOMC is about to make a big mistake,” said Ole Hansen of Saxo Bank."
+     ],
+     "w": "Bitcoin’s swings now track U.S. monetary policy and ETF flows closely, so the Fed’s decision and its signals about 2027 will shape whether this rebound lasts.",
+     "x": "The Fed announces its decision at 2 p.m. ET on Wednesday, December 9, with new rate projections for 2027; watch whether ETF inflows continue into Thursday.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
+      },
+      {
+       "n": "CoinCodex",
+       "u": "https://coincodex.com/article/96707/bitcoin-price-rebounds-above-50k-ahead-of-fed-decision/"
+      }
+     ],
+     "art": {
+      "id": "klee-rotation",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Rotation%2C_1923_-_Paul_Klee.jpg",
+      "title": "Rotation",
+      "artist": "Paul Klee",
+      "year": "1923",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html",
+     "m": 2
+    }
+   ],
+   "id": "20261209-pm",
+   "label": "Wednesday, December 9, 2026",
+   "published": "2026-12-09T17:37:17+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-09",
    "plate": {
