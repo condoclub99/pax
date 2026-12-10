@@ -68,16 +68,47 @@ const press=k=>tabs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.ed===k));
 const isToday=ed=>ed&&ed.date===day;
 const backOf=ed=>isToday(ed)?{h:TYPES[ed.edition]?TYPES[ed.edition].key:"front",t:`The ${ed.edition} Edition`}:{h:"archive",t:"The archive"};
 
+
+/* ---------- Pax Listen: stories read aloud (OpenAI voices via the pax-voice worker) ---------- */
+const LISTEN={api:"https://pax-voice.99thcondo.workers.dev",free:2,price:"$3.99 a month",link:""};
+const VOICE_NAMES={marin:"Woman",cedar:"Man"};
+let lsAudio=null,lsUrl=null,lsBusy=false;
+const lsGet=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+if(/[?&]listen=all\b/.test(location.search))lsSet("pax-listen-pro",true);
+function lsStop(){if(lsAudio){lsAudio.pause();lsAudio=null}if(lsUrl){URL.revokeObjectURL(lsUrl);lsUrl=null}}
+function listenBar(id,n){const v=lsGet("pax-voice","marin");
+ return `<div class="listen" id="listen" data-ed="${esc(id)}" data-n="${n}"><button class="lsplay" id="lsPlay" aria-label="Listen to this story"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path id="lsIcon" d="M8 5v14l11-7z" fill="currentColor"/></svg><span id="lsTxt">Listen</span></button><span class="lsv" role="group" aria-label="Voice">${Object.entries(VOICE_NAMES).map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===v}">${t}</button>`).join("")}</span><span class="lsmsg" id="lsMsg"></span></div>`}
+function lsPaywall(){const box=$("listen");if(!box)return;box.insertAdjacentHTML("afterend",`<div class="box lspay"><h3>Keep listening with Pax Listen</h3><p>You've heard your ${LISTEN.free} free stories. Pax Listen reads every story and every Reflection aloud, in a woman's or a man's voice, for ${esc(LISTEN.price)}.</p>${LISTEN.link?`<p><a class="cta" href="${esc(LISTEN.link)}" target="_blank" rel="noopener">Subscribe to Pax Listen →</a></p>`:`<p><i>Memberships open soon.</i></p>`}</div>`)}
+function wireListen(){const box=$("listen");if(!box)return;const id=box.dataset.ed,n=box.dataset.n;
+ const icon=on=>$("lsIcon").setAttribute("d",on?"M7 5h4v14H7zM13 5h4v14h-4z":"M8 5v14l11-7z");
+ box.querySelectorAll(".lsv button").forEach(b=>b.onclick=()=>{lsSet("pax-voice",b.dataset.v);box.querySelectorAll(".lsv button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(lsAudio){lsStop();icon(false);$("lsTxt").textContent="Listen"}});
+ $("lsPlay").onclick=async()=>{
+  if(lsAudio&&!lsAudio.paused){lsAudio.pause();icon(false);$("lsTxt").textContent="Resume";return}
+  if(lsAudio){lsAudio.play();icon(true);$("lsTxt").textContent="Pause";return}
+  if(lsBusy)return;const key=id+"-"+n,heard=lsGet("pax-heard",[]),pro=lsGet("pax-listen-pro",false);
+  if(!pro&&!heard.includes(key)&&heard.length>=LISTEN.free){if(!document.querySelector(".lspay"))lsPaywall();return}
+  const v=lsGet("pax-voice","marin");lsBusy=true;$("lsTxt").textContent="Preparing…";$("lsMsg").textContent="The first listen can take up to 30 seconds.";
+  try{const r=await fetch(`${LISTEN.api}/tts?ed=${encodeURIComponent(id)}&n=${n}&v=${v}`);if(!r.ok)throw new Error(r.status);
+   const blob=await r.blob();lsStop();lsUrl=URL.createObjectURL(blob);lsAudio=new Audio(lsUrl);
+   lsAudio.onended=()=>{icon(false);$("lsTxt").textContent="Listen again";lsAudio=null};
+   await lsAudio.play();icon(true);$("lsTxt").textContent="Pause";$("lsMsg").textContent="";
+   if(!heard.includes(key)){heard.push(key);lsSet("pax-heard",heard)}
+  }catch(e){$("lsTxt").textContent="Listen";$("lsMsg").textContent="Audio isn't available right now. Try again in a moment."}
+  lsBusy=false};
+}
 function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kept.includes(key),n=ed.stories.length,b=backOf(ed);
  $("story").innerHTML=`<button class="back" data-go="${b.h}">← ${esc(b.t)}</button>
  <figure><img src="${esc(a.src)}" alt="${esc(a.title)}" style="object-position:${esc(a.pos)}" referrerpolicy="no-referrer"><figcaption class="cap"><i>${esc(a.title)}</i><span>${esc(a.by)}</span></figcaption></figure>
  <span class="kick">${RN[i]||i+1} · ${esc(s.k)}</span><h2>${esc(s.h)}</h2><p class="dek">${esc(s.d)}</p>
  <div class="meta"><span>${esc(ed.edition)} Edition · ${esc(ed.label)}${s.m?" · "+esc(s.m)+" min read":""}</span><button id="keep" aria-pressed="${on}">${on?"Kept":"Keep"}</button></div>
+ ${listenBar(ed.id,i+1)}
  <div class="body">${(s.b||[]).map(p=>String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`).join("")}</div>
  ${s.w||s.x?`<div class="box">${s.w?`<h3>Why it matters</h3><p>${esc(s.w)}</p>`:""}${s.x?`<h3>What to watch</h3><p>${esc(s.x)}</p>`:""}</div>`:""}
  <p class="srcs"><b>Sources</b><br>${(s.src&&s.src.length?s.src:[{n:"Source",u:s.u}]).map(x=>`<a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join(" · ")}</p>
  ${SPON_S}
  <div class="pager">${i>0?`<button data-go="s-${esc(ed.id)}-${i}"><span>Previous</span><b>${esc(ed.stories[i-1].h)}</b></button>`:"<span></span>"}${i<n-1?`<button data-go="s-${esc(ed.id)}-${i+2}"><span>Next</span><b>${esc(ed.stories[i+1].h)}</b></button>`:`<button data-go="${b.h}"><span>Finished</span><b>Back to ${esc(b.t)}</b></button>`}</div>`;
+ wireListen();
  $("keep").onclick=e=>{const k=kept.indexOf(key);k<0?kept.push(key):kept.splice(k,1);saveKept();const now=kept.includes(key);e.target.textContent=now?"Kept":"Keep";e.target.setAttribute("aria-pressed",now)};
 }
 
@@ -115,16 +146,17 @@ function essay(ed){const r=ed.reflection,a=artOf(r),list=refl().filter(e=>e.id!=
  <figure><img src="${esc(a.src)}" alt="${esc(a.title)}" style="object-position:${esc(a.pos)}" referrerpolicy="no-referrer"><figcaption class="cap"><i>${esc(a.title)}</i><span>${esc(a.by)}</span></figcaption></figure>
  <span class="kick">${esc(r.k||"Reflection")}</span><h2>${esc(r.h)}</h2><p class="dek">${esc(r.d)}</p>
  <div class="meta"><span>The Reflection · ${esc(ed.label)} · ${mins} min read</span></div>
+ ${listenBar(ed.id,0)}
  <div class="body">${(r.b||[]).map(p=>String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`).join("")}</div>
  ${r.q?`<div class="box"><h3>To sit with</h3><p>${esc(r.q)}</p></div>`:""}
  ${r.src&&r.src.length?`<p class="srcs"><b>Sources</b><br>${r.src.map(x=>`<a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join(" · ")}</p>`:""}
  ${SPON_S}
- ${list.length?`<div class="lede"><h2>Earlier Reflections</h2><span>${list.length}</span></div><ol class="list">${list.map(e=>{const x=e.reflection,b=artOf(x);return `<li><a class="row" href="#r-${esc(e.id)}"><span class="rn">✦</span><span><span class="kick">${esc(e.label)}</span><h3>${esc(x.h)}</h3><p>${esc(x.d)}</p></span><img src="${esc(b.src)}" alt="" style="object-position:${esc(b.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`}).join("")}</ol>`:""}`}
+ ${list.length?`<div class="lede"><h2>Earlier Reflections</h2><span>${list.length}</span></div><ol class="list">${list.map(e=>{const x=e.reflection,b=artOf(x);return `<li><a class="row" href="#r-${esc(e.id)}"><span class="rn">✦</span><span><span class="kick">${esc(e.label)}</span><h3>${esc(x.h)}</h3><p>${esc(x.d)}</p></span><img src="${esc(b.src)}" alt="" style="object-position:${esc(b.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`}).join("")}</ol>`:""}`;wireListen()}
 async function reflectionsView(){if(!allLoaded)await loadAll();const r=refl();
  if(r.length){essay(r[0]);show("story");return true}
  $("later").innerHTML=`<div class="fr"><img src="art/jerome.jpg" alt="Saint Jerome in His Study"></div><p class="cap"><i>Saint Jerome in His Study</i></p><h2>Reflections</h2><p class="when">The first Reflection arrives at 5:00 PM ET</p><p>Each evening, one longer essay steps back from the headlines: a single theme from the day's news, set beside a work of art and the thinkers who wrestled with the same question.</p>`;show("later");return false}
 
-async function route(){const h=location.hash.slice(1)||"front";let m;
+async function route(){lsStop();const h=location.hash.slice(1)||"front";let m;
  if((m=h.match(/^s-(.+)-(\d+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed&&ed.stories[m[2]-1]){story(ed,+m[2]-1);show("story");press(isToday(ed)?TYPES[ed.edition].key:"archive");scrollTo(0,0);return}}
  if((m=h.match(/^e-(.+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed){front(ed);show("front");press(TYPES[ed.edition]?TYPES[ed.edition].key:"archive");scrollTo(0,0);return}}
  if((m=h.match(/^r-(.+)$/))){if(!byId(m[1]))await loadAll();const ed=byId(m[1]);if(ed&&ed.reflection){essay(ed);show("story");press("reflections");scrollTo(0,0);return}}
