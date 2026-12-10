@@ -1,6 +1,324 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-10",
+   "plate": {
+    "id": "nga-61377",
+    "src": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!1280,1280/0/default.jpg",
+    "title": "Waterloo Bridge, London, at Dusk",
+    "artist": "Claude Monet",
+    "year": "1904",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "World · Israel",
+     "h": "Eisenkot sworn in as Israel’s prime minister, ending Netanyahu’s run",
+     "d": "A 58-50 Knesset vote installs a minority government led by a former army chief and closes an era that shaped Israel for three decades.",
+     "b": [
+      "Gadi Eisenkot became Israel’s prime minister on Thursday evening after the Knesset approved his government by 58 votes to 50, removing Benjamin Netanyahu from office. He was sworn in shortly after the vote, the Associated Press reported. Axios counted 11 abstentions and one member absent.",
+      "Netanyahu has led Israel for 19 of the past 30 years, according to the AP, and is the country’s longest-serving prime minister. Axios reported that he called the incoming cabinet a fraudulent government in his final speech as premier and vowed to lead the opposition. The AP noted that, out of office, he will have fewer ways to delay the next stages of his corruption case.",
+      "## A fragile majority",
+      "Eisenkot, a former military chief of staff who is new to party politics, leads a coalition that the Times of Israel listed as his Yashar party, the Democrats, Yisrael Beytenu, Yesh Atid and United Torah Judaism. The ultra-Orthodox UTJ signed on only on Wednesday. Axios said it was the first time in 27 years that the party had joined a government not led by Likud. The price, according to CBS News and the AP, was postponing major decisions on ending the exemption of ultra-Orthodox men from military service, which Eisenkot had promised to tackle.",
+      "With fewer than 61 of the Knesset’s 120 seats, the government is more exposed to defeat, the AP said. Axios reported that the Arab party Ra’am voted in favor and is expected to join the coalition in the coming weeks, while the Joint List abstained and has offered to act as a safety net. Naftali Bennett, who split from Eisenkot’s bloc last week, voted against.",
+      "In his speech, Eisenkot promised a state commission of inquiry into the October 7, 2023, attack. The AP said he spoke of setting it up within weeks; Axios reported within days. He pledged to work with President Trump on the U.S. plan for Gaza, to curb violence by settlers in the West Bank and to cooperate with Washington to keep Iran from a nuclear weapon. “The elections are over,” he told lawmakers, according to Axios, as he called for healing.",
+      "Trump told reporters he had spoken with Eisenkot many times and expected him to do an excellent job. Eisenkot lost a son in the Gaza war, and Axios noted he is the first Israeli prime minister of Mizrahi descent. Israel held its election on October 27."
+     ],
+     "w": "A change of leader in Israel reshapes the politics of the Gaza ceasefire, the confrontation with Iran and Israel’s strained relations with Washington and Europe.",
+     "x": "Watch how quickly the October 7 inquiry is formed, whether Ra’am formally joins the coalition, and whether the minority government can pass a budget.",
+     "src": [
+      {
+       "n": "PBS NewsHour / AP",
+       "u": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+      },
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+      }
+     ],
+     "art": {
+      "id": "hogarth-chairing",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Chairing_the_Members%2C_Plate_IV-_Four_Prints_of_an_Election_MET_DP827055.jpg/1280px-Chairing_the_Members%2C_Plate_IV-_Four_Prints_of_an_Election_MET_DP827055.jpg",
+      "title": "Chairing the Members, from An Election",
+      "artist": "William Hogarth",
+      "year": "1758",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament",
+     "m": 2
+    },
+    {
+     "k": "Economy · Hormuz",
+     "h": "U.S. presses shipowners to take more risk in the Strait of Hormuz",
+     "d": "Washington wants tankers back on prewar routes through the strait, but it is offering no extra naval protection there to make that safer.",
+     "b": [
+      "American military and energy officials urged shipping companies, oil traders and insurers this week to send more tankers through the Strait of Hormuz, but offered no additional military support for the passage, Reuters reported on Thursday, citing four people familiar with the talks.",
+      "The request came at a closed-door forum in London hosted by U.S. Central Command, which ended on Thursday. Business Standard, citing the Financial Times, and the maritime site Splash247 said about 100 representatives of national oil companies, trading houses, shipowners and insurers attended.",
+      "According to the Financial Times account, officials asked companies to resume regular transits and to move away from the ship-to-ship transfers in the Gulf of Oman that many have used since the war with Iran began. Central Command said it would strengthen protection for those transfers but would not add forces in Hormuz itself. Rear Admiral Adan Cruz of Central Command told participants, “We have to stop attacks on ship-to-ship transfers.”",
+      "## Numbers and nerves",
+      "Central Command said about 4,500 commercial vessels have crossed the strait under U.S. military protection in recent months, carrying more than 2 billion barrels of crude. One source told Reuters that officials cited a 96 percent rate of ships leaving the Gulf without being hit. Thanks to workarounds, Reuters said, oil flows have nearly returned to prewar levels.",
+      "Shipowners remain wary. The National, citing the U.N. maritime agency, counted 150 confirmed attacks on ships since hostilities began; the Financial Times put the number attacked by Iran in the strait this year above 130 and said three ships have been sunk. Insurance costs have soared. Splash247 reported that a Qatari LNG carrier was damaged in an attack on Monday, with no crew hurt, and that a joint maritime security center raised its threat rating for the Gulf of Oman.",
+      "One energy adviser, John Addison, a former Vitol trader who sits on the Energy Department’s advisory board, suggested that owners unwilling to make the crossing could sell their ships to operators with a greater appetite for risk, several outlets reported."
+     ],
+     "w": "Traffic through Hormuz decides how much Gulf oil and gas reaches world markets, which feeds into the fuel prices and inflation now worrying central banks.",
+     "x": "Watch whether transit numbers rise in the coming weeks and whether insurers lower war-risk premiums after the London talks.",
+     "src": [
+      {
+       "n": "Reuters via gCaptain",
+       "u": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/uk/2026/12/10/us-officials-brief-shipping-industry-on-security-in-strait-of-hormuz/"
+      },
+      {
+       "n": "Business Standard (citing the Financial Times)",
+       "u": "https://www.business-standard.com/world-news/take-risk-and-get-oil-through-strait-of-hormuz-us-tells-shipowners-126121000223_1.html"
+      },
+      {
+       "n": "Splash247",
+       "u": "https://splash247.com/washington-urges-shipowners-to-take-more-risks-in-hormuz/"
+      }
+     ],
+     "art": {
+      "id": "nga-210450",
+      "src": "https://api.nga.gov/iiif/d6050269-32e1-49c6-981d-4aaaaa8a9f82/full/!1280,1280/0/default.jpg",
+      "title": "Two Merchant-Men: the \"Geele Fortuÿn,\" Trading in the Baltic, and the \"Liefde,\" Trading in Norway",
+      "artist": "Reinier Nooms, called Zeeman",
+      "year": "c. 1652 /1654",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://gcaptain.com/u-s-presses-for-more-hormuz-transits-but-offers-no-additional-military-support-sources-say",
+     "m": 1
+    },
+    {
+     "k": "World · North Korea",
+     "h": "North Korea fires ballistic missiles for a second straight day",
+     "d": "The launches, coming days after Kim Jong Un’s first state visit to China, end a quiet spell of about 40 days in Pyongyang’s weapons testing.",
+     "b": [
+      "North Korea fired several short-range ballistic missiles toward the sea on Thursday, a day after a similar launch, South Korea’s military said, according to the Associated Press. The Joint Chiefs of Staff in Seoul said the missiles were launched from the capital region at around 4 p.m. local time, AeroTime reported.",
+      "Japan’s Defense Ministry issued an alert at 4:08 p.m. and said about half an hour later that the missile was believed to have already fallen. The first official statements on Thursday did not say how many missiles were fired, how far they flew or exactly where they landed.",
+      "## Wednesday’s longer flights",
+      "More detail is available for Wednesday’s launches. Japan’s Defense Ministry said at least two missiles were fired eastward from inland areas in the afternoon. One flew about 530 kilometers at a peak altitude of roughly 60 kilometers; the other traveled more than 870 kilometers and may have followed an irregular trajectory, Japan said. South Korea’s military put the distance at more than 800 kilometers, according to the AP. Neither missile was confirmed to have entered Japan’s exclusive economic zone, and Tokyo lodged a protest, calling the tests a breach of U.N. Security Council resolutions.",
+      "A South Korean military official told the Yonhap news agency that the North appeared to be testing a longer-range version of its KN-23 missile, AeroTime reported. By Yonhap’s count, Thursday’s launch was the North’s 20th round of missile firings this year. The AP said Wednesday’s tests were the first ballistic launches in about 40 days.",
+      "The timing follows Kim Jong Un’s first state visit to China, where he held two days of talks with President Xi Jinping. The AP said it was his seventh trip to China since taking power in late 2011. The U.S. military said Wednesday’s launches posed no immediate threat to American personnel, territory or allies. Kim has rebuffed President Trump’s offers of renewed diplomacy unless Washington accepts North Korea as a nuclear state, the AP noted.",
+      "Seoul said it had increased surveillance and was sharing information with the United States and Japan."
+     ],
+     "w": "Back-to-back launches after a summit with Xi suggest Pyongyang feels free to keep refining missiles that can strike South Korea and Japan.",
+     "x": "Watch for a North Korean statement naming the weapon, and for any response at the U.N. Security Council or in allied military drills.",
+     "src": [
+      {
+       "n": "Associated Press via WDBO",
+       "u": "https://www.wdbo.com/news/north-korea-performs/ZNNUJUMASY627DCH3BTYNHCSBU/"
+      },
+      {
+       "n": "AeroTime",
+       "u": "https://www.aerotime.aero/articles/north-korea-ballistic-missile-launches-december-2026"
+      }
+     ],
+     "art": {
+      "id": "kandinsky-diagonal",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Kandinsky_-_Diagonal%2C_1923.jpg",
+      "title": "Diagonal",
+      "artist": "Wassily Kandinsky",
+      "year": "1923",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.wdbo.com/news/north-korea-performs/ZNNUJUMASY627DCH3BTYNHCSBU/",
+     "m": 1
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Dow sheds nearly 1,600 points as rate fears and AI doubts collide",
+     "d": "A sticky inflation reading, a hawkish Fed and a stalled AI data center combined to wipe out a wide swath of value in a single session.",
+     "b": [
+      "U.S. stocks suffered a broad and heavy sell-off on Thursday. The Dow Jones Industrial Average fell 1,586.58 points to 49,148.59, a drop of about 3.1 percent, according to figures carried by BNN Bloomberg from The Canadian Press. The S&P 500 lost 211.50 points, about 2.9 percent, to 7,046.57, and the Nasdaq composite fell 729.04 points, about 3 percent, to 23,334.34. Toronto’s main index dropped 833.59 points.",
+      "The slide deepened through the afternoon. Yahoo Finance reported that the VIX, a gauge of expected volatility, jumped more than 27 percent, and that the ICE dollar index rose to its highest level since March 2025.",
+      "## Three worries at once",
+      "The first was inflation. November’s consumer price report showed annual inflation unchanged at 3.7 percent. Prices edged down from October as fuel got cheaper, but costs outside food and energy stayed stubborn. That landed a day after the Federal Reserve raised its key rate by a quarter point and signaled at least two more increases in 2027; traders added to bets on another hike in January, Yahoo Finance said.",
+      "The second was artificial intelligence. Nscale, a data center company backed by Nvidia, began what it called a managed ramp-down of work at its Monarch Compute campus in West Virginia while it sorts out financing. Yahoo Finance said the pause raises questions about a roughly $45 billion commitment from Anthropic tied to the site. Shares of cloud providers CoreWeave and Nebius fell, and Nvidia lost about 5 percent.",
+      "The third was Nvidia’s leadership. Chief executive Jensen Huang returned to Capitol Hill on Thursday afternoon for closed-door testimony before House lawmakers, and the company’s delayed quarterly filing lists the possible loss of Huang as a risk to the business.",
+      "President Trump blamed the Fed for the drop in a social media post, CoinDesk reported. Gold fell $56 to $3,745.80 an ounce, and U.S. crude slipped to $81.91 a barrel."
+     ],
+     "w": "The sell-off shows how much of the market now rests on cheap money and on confidence that the AI building boom can be financed.",
+     "x": "Watch Friday’s trading for signs of steadying, Nvidia’s response to House lawmakers, and the Fed’s next meeting in January.",
+     "src": [
+      {
+       "n": "BNN Bloomberg (The Canadian Press)",
+       "u": "https://bnnbloomberg.ca/markets/2026/12/10/sptsx-composite-down-nearly-600-points-us-stock-markets-also-sink"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+      }
+     ],
+     "art": {
+      "id": "nga-10528",
+      "src": "https://api.nga.gov/iiif/4efb307b-6c77-43fc-8dba-24f5c1a846a0/full/!1280,1280/0/default.jpg",
+      "title": "Thunder Storm (Temps d'orage)",
+      "artist": "Théophile Alexandre Steinlen",
+      "year": "1859",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://bnnbloomberg.ca/markets/2026/12/10/sptsx-composite-down-nearly-600-points-us-stock-markets-also-sink",
+     "m": 1
+    },
+    {
+     "k": "Health · Myeloma",
+     "h": "FDA clears two myeloma drugs for patients earlier in treatment",
+     "d": "Two immune-based antibodies that once were reserved for heavily treated patients can now be used after a single round of earlier therapy.",
+     "b": [
+      "The Food and Drug Administration on Thursday widened the use of two antibody drugs for multiple myeloma, a cancer of plasma cells in the bone marrow, moving them earlier in the course of treatment, OncLive and CURE reported.",
+      "Teclistamab, sold as Tecvayli, can now be given on its own to adults whose myeloma returned or stopped responding after one earlier line of treatment that included two standard drug types, or after two or more lines. When it was first approved in 2022, it was limited to patients who had already tried at least four.",
+      "## Strong trial results",
+      "The decision rests on a phase 3 trial called MajesTEC-9, which enrolled 593 patients. Those on teclistamab had a 71 percent lower risk of their cancer worsening or death than those on standard drug combinations, CURE reported. After 18 months, about 70 percent of the teclistamab group was free of progression, compared with 27 percent of the comparison group. Patients on the drug also had a 40 percent lower risk of death, and 84.5 percent responded, against 54.2 percent.",
+      "Talquetamab, sold as Talvey, was approved in combination with daratumumab, with or without pomalidomide, for adults after at least one earlier line of therapy. In the MonumenTAL-3 trial of 864 patients, the two talquetamab regimens cut the risk of progression or death by 72 percent and 67 percent compared with a standard three-drug regimen. The FDA also converted Talvey’s 2023 accelerated approval for heavily pretreated patients into a full approval.",
+      "Both drugs carry boxed warnings for cytokine release syndrome, a potentially dangerous immune overreaction, and for neurological side effects, and are available only through a restricted safety program. Infections were more common with teclistamab: serious ones affected 41.6 percent of patients, compared with 29.0 percent on standard care, according to OncLive.",
+      "Both drugs were reviewed under Project Orbis, a program in which several countries’ regulators assess cancer medicines together, and both were cleared ahead of the FDA’s target dates."
+     ],
+     "w": "Moving effective immune therapies to earlier relapse could give many more myeloma patients long remissions, though the infection risk demands close monitoring.",
+     "x": "Watch for longer survival data from both trials and for decisions by the other regulators that reviewed the drugs through Project Orbis.",
+     "src": [
+      {
+       "n": "OncLive",
+       "u": "https://www.onclive.com/view/fda-approves-teclistamab-for-early-r-r-myeloma"
+      },
+      {
+       "n": "OncLive",
+       "u": "https://www.onclive.com/view/fda-approves-talquetamab-based-combinations-for-r-r-myeloma"
+      },
+      {
+       "n": "CURE",
+       "u": "https://www.curetoday.com/view/fda-approves-tecvayli-alone-for-relapsed-or-refractory-myeloma"
+      },
+      {
+       "n": "CURE",
+       "u": "https://www.curetoday.com/view/fda-approves-talvey-combination-for-relapsed-or-refractory-myeloma"
+      }
+     ],
+     "art": {
+      "id": "leonardo-heart",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Leonardo_da_Vinci_-_RCIN_919071%2C_Recto_The_heart%2C_bronchi_and_bronchial_vessels.jpg/1280px-Leonardo_da_Vinci_-_RCIN_919071%2C_Recto_The_heart%2C_bronchi_and_bronchial_vessels.jpg",
+      "title": "The Heart, Bronchial Tree and Vessels",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1508",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.onclive.com/view/fda-approves-teclistamab-for-early-r-r-myeloma",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slides toward $47,000 as stocks sink and the dollar climbs",
+     "d": "The afternoon sell-off on Wall Street dragged bitcoin lower again, deepening a slump that has left it far below last year’s record.",
+     "b": [
+      "Bitcoin extended its losses on Thursday afternoon as U.S. stocks fell close to 3 percent. CoinDesk reported that at 2:12 p.m. Eastern time bitcoin was down 4.5 percent at about $47,400. Earlier in the day, Fortune put it at about $48,235 at 8 a.m., and CoinDesk noted that it had climbed to nearly $51,000 on Wednesday before the Federal Reserve’s decision.",
+      "Ether traded near $1,463, down about 2.7 percent over 24 hours, according to CoinDesk’s market data. Fortune had it at about $1,473 in the morning.",
+      "## What changed since the morning",
+      "The main shift was the broader market. After November’s inflation report showed prices up 3.7 percent from a year earlier, the dollar index rose to about 105.4, its highest since March 2025, CoinDesk said. Yahoo Finance, carrying a CryptoProwl report, said the 10-year Treasury yield rose to nearly 5 percent. The Fed raised rates on Wednesday and projects two more increases in 2027.",
+      "The inflation report itself held few surprises. Prices dipped slightly from October as gasoline got cheaper, and core inflation, which strips out food and energy, stood at 2.9 percent, according to the CryptoProwl report. What weighed on traders was the prospect of rates staying higher for longer.",
+      "The slide came despite steadier demand from funds. CoinDesk, citing SoSoValue data, said U.S. spot bitcoin exchange-traded funds had drawn just over $803 million across three straight days of net inflows, though flows for December remain negative.",
+      "Nerves remain frayed after a violent week. CoinDesk’s daily briefing said a 30-day bitcoin volatility index hit a record above 140 percent on Saturday, when the price briefly slid toward $40,000. Bitcoin is now about 62 percent below its October 2025 peak of roughly $126,000, CoinDesk said.",
+      "Jamie Coutts, an analyst quoted by TokenPost, pointed to weakening global liquidity as a drag, describing bitcoin as sensitive to how much cheap money is available."
+     ],
+     "w": "Bitcoin is moving with stocks and against the dollar, so Fed tightening and Wall Street’s AI jitters are now setting its direction.",
+     "x": "Watch Friday’s ETF flow data and whether bitcoin holds above Saturday’s low near $40,000 as markets digest the Fed’s 2027 outlook.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/10/bitcoin-traders-still-have-their-seat-belts-on"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-10-2026/"
+      },
+      {
+       "n": "Yahoo Finance (CryptoProwl)",
+       "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-below-48k-us-193800863.html"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://www.tokenpost.com/news/investing/72339"
+      }
+     ],
+     "art": {
+      "id": "delaunay-threewindows",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Robert_Delaunay_-_The_Three_Windows%2C_the_Tower_and_the_Wheel_-_1912_-_Museum_of_Modern_Art.jpg/1280px-Robert_Delaunay_-_The_Three_Windows%2C_the_Tower_and_the_Wheel_-_1912_-_Museum_of_Modern_Art.jpg",
+      "title": "The Three Windows, the Tower and the Wheel",
+      "artist": "Robert Delaunay",
+      "year": "1912",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Letting go",
+    "h": "The hour when power changes hands",
+    "d": "A parliamentary vote in Jerusalem is a reminder that the hardest test of power is not winning it but giving it up.",
+    "b": [
+     "On Thursday evening, in a chamber of 120 lawmakers, 58 raised their hands for a new government and 50 against it. With that count, Benjamin Netanyahu, who had led Israel for 19 of the past 30 years, stopped being prime minister, and Gadi Eisenkot, a former army chief who lost a son in Gaza, was sworn in. Netanyahu denounced the new cabinet and promised to fight on from the opposition. But he did not refuse the result.",
+     "That last fact is easy to overlook because it is meant to be ordinary. In a working democracy, the loser’s acceptance is the hinge on which everything turns. Elections, coalitions and confidence votes are elaborate machinery, yet all of it rests on a simple, fragile act: someone who holds power agrees to let it go.",
+     "## A season for everything",
+     "The writer of Ecclesiastes saw this long before parliaments existed. “To every thing there is a season,” the King James Version renders him, and he goes on to list the pairs that make up a life: planting and uprooting, keeping and casting away. The Preacher is not cynical about effort. He is honest about time. Whatever we build, we hold for a while.",
+     "Marcus Aurelius, who ruled the Roman world, returned to this thought again and again in his Meditations. He asks himself to picture the busy courts of emperors before him, crowded with ambition and ceremony, and to notice that every one of those people is gone. He wrote it not out of gloom but as a discipline, a way of loosening his grip on an office that could easily have consumed him.",
+     "The Roman historian Livy tells of Cincinnatus, called from his plough to save the city, who laid down supreme command after a short time and went back to his fields. Americans admired George Washington for a similar gesture when he announced in his Farewell Address of 1796 that he would not serve again, and used the occasion to warn his countrymen against faction. When John Adams lost to Thomas Jefferson in 1800, the first transfer of the presidency between rival parties passed without bloodshed. Such moments are rarely joyful for those who leave. Their worth lies in the precedent they set.",
+     "Montaigne knew the temptation from the inside. After two terms as mayor of Bordeaux, he wrote in his essay on managing the will that he had always kept the mayor and Montaigne apart, lending himself to the office without giving himself away. The idea is simple but demanding: a role is something one holds on behalf of others, not something one becomes. Leaders who forget the difference find it hardest to leave, because leaving feels like ceasing to exist. Those who remember it can step down and still recognize themselves the next morning.",
+     "## Time and the seasons",
+     "Claude Lorrain’s etching of 1662, Time, Apollo, and the Seasons, places the figures of its title within one of his wide, luminous landscapes. As so often in Claude’s work, the land and sky are larger than any actor in them. Time is not shown as an enemy here, nor the Seasons as victims; they belong to the same turning world. The scene suggests that change is not a breakdown of order but part of it.",
+     "That is a useful thought on an evening when many Israelis will feel relief and many others grief or anger. A government that commands only 58 votes knows that its own season may be short. The new prime minister has said he wants to heal wounds; the departing one has vowed to return. Both are now bound by the same rule that removed one and raised the other.",
+     "Power changes hands in many places this week, in a parliament, in boardrooms, in markets where fortunes rise and fall in an afternoon. The dignity of these moments rarely lies in the winners’ speeches. It lies in the quieter act of the person who stands up, walks across the room, and takes a seat on the other side."
+    ],
+    "q": "What would it take for you to hand over something you have long held, and to trust the people who receive it?",
+    "art": {
+     "id": "nga-56697",
+     "src": "https://api.nga.gov/iiif/044fb731-8eb0-4eb0-ae35-8d30e3d9d754/full/!1280,1280/0/default.jpg",
+     "title": "Time, Apollo, and the Seasons (Le Temps, Apollon et les Saisons)",
+     "artist": "Claude Lorrain",
+     "year": "1662",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "PBS NewsHour / AP",
+      "u": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+     },
+     {
+      "n": "Axios",
+      "u": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261210-ev",
+   "label": "Thursday, December 10, 2026",
+   "published": "2026-12-10T21:44:02+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-10",
    "plate": {
