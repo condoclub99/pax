@@ -1,6 +1,229 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-10",
+   "plate": {
+    "id": "nga-104243",
+    "src": "https://api.nga.gov/iiif/83544e9a-2499-4d42-aeb1-62dbc2c2392b/full/!1280,1280/0/default.jpg",
+    "title": "Cloud Study: Stormy Sunset",
+    "artist": "John Constable",
+    "year": "1821-1822",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Russia",
+     "h": "Putin sets no end date for the war and vows to take all of Donetsk",
+     "d": "In a four-hour year-end broadcast, Russia’s president claimed momentum on the battlefield, shrugged at stalled U.S.-led talks and warned Europe over Kaliningrad and nuclear arms.",
+     "b": [
+      "Vladimir Putin used his annual year-end news conference and call-in show on Thursday, December 10, to signal that Russia means to keep fighting until it holds all of Ukraine’s Donetsk region. Asked directly when the war would end, he gave no date, according to Reuters, and talked instead about negotiations he said had failed.",
+      "Putin called it inevitable that Russian forces would take the parts of Donetsk that Kyiv still controls, the Associated Press reported, and asked what Ukraine gained by losing soldiers to keep them. According to The Moscow Times, he said Russian troops had seized roughly 8,100 square kilometres this year, up from 6,700 in 2025 and 4,600 in 2024. Western assessments describe the 1,200-kilometre front as close to a stalemate, AP noted.",
+      "The broadcast ran for about four hours. Reuters said the U.S.-led peace talks had restarted but appeared to have stalled again, with no date set for another round. Putin said \"the ball is in the United States’ court,\" The Moscow Times reported, and floated cooperation with Washington on energy for artificial intelligence, gas projects in Alaska and nuclear arms control. He repeated his invitation for President Volodymyr Zelensky to come to Moscow. Zelensky has rejected that idea and says an immediate ceasefire must come first.",
+      "## Warnings for Europe",
+      "Putin claimed Russia’s nuclear arsenal far exceeds NATO’s. AP said the boast concerned battlefield weapons, while Reuters described it as a claim about Russia’s stockpile as a whole. He dismissed France’s nuclear deterrent as not comparable, and said Russia would strengthen its forces in Kaliningrad, its exclave on the Baltic, so that no one would consider seizing it. He also demanded that the French and British leaders personally deny a purported transcript of a call about the war; AP said Emmanuel Macron and Andy Burnham had already rejected it as fake.",
+      "At home, Putin acknowledged strain. He said the economy would grow by only about 1 percent this year, AP reported, and The Moscow Times said he cited year-end inflation of 7.7 percent while calling the economy stable and durable. He admitted a small fuel shortage caused by Ukrainian drone strikes on refineries, and said supplies to Crimea, after damage to the Kerch bridge, were difficult but would not become critical."
+     ],
+     "w": "The remarks suggest Moscow still expects to gain more by fighting than by negotiating, which leaves U.S. mediation little to work with as the year ends.",
+     "x": "Watch whether U.S. mediators set a date for another round of talks, and how Kyiv and European capitals respond to Putin’s renewed claim on all of Donetsk.",
+     "src": [
+      {
+       "n": "Associated Press (via WRAL)",
+       "u": "https://www.wral.com/news/ap/d23c2-putin-is-set-to-hold-his-annual-year-end-news-conference/"
+      },
+      {
+       "n": "Reuters (via Daily Sabah)",
+       "u": "https://www.dailysabah.com/world/europe/putin-offers-no-ukraine-deadline-touts-nukes-in-year-end-presser"
+      },
+      {
+       "n": "The Moscow Times",
+       "u": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500"
+      },
+      {
+       "n": "The Moscow Times (live blog)",
+       "u": "https://www.themoscowtimes.com/2026/12/10/as-it-happened-putin-holds-year-end-press-conference-and-call-in-show-a812494"
+      }
+     ],
+     "art": {
+      "id": "malevich-suprematist",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Suprematist_Painting_%28Malevich%2C_1917%29.jpg/1280px-Suprematist_Painting_%28Malevich%2C_1917%29.jpg",
+      "title": "Suprematist Painting",
+      "artist": "Kazimir Malevich",
+      "year": "1917",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.wral.com/news/ap/d23c2-putin-is-set-to-hold-his-annual-year-end-news-conference/",
+     "m": 2
+    },
+    {
+     "k": "Markets · Inflation",
+     "h": "Stocks slide as inflation holds at 3.7% and an AI data center stalls",
+     "d": "Consumer prices matched forecasts in November, but with the Fed signalling more rate rises, a pause at a large AI construction site rattled investors.",
+     "b": [
+      "U.S. stocks fell sharply on Thursday, December 10, a day after the Federal Reserve raised interest rates, as investors weighed a steady inflation reading and fresh doubts about the money flowing into artificial-intelligence infrastructure.",
+      "The consumer price index slipped 0.1 percent in November from October, and prices were 3.7 percent higher than a year earlier, CBS News reported. That annual rate matched the forecast of economists polled by FactSet. Gasoline prices fell by almost 9 percent over the month, pulling the headline figure down.",
+      "Underlying inflation was firmer. Core prices, which leave out food and energy, were up 2.9 percent from a year earlier, compared with 2.6 percent in September, according to CBS. There is no comparable annual figure for October: the Bureau of Labor Statistics did not collect October 2025 prices during that autumn’s government shutdown.",
+      "## A jittery market",
+      "By late morning the S&P 500 was down about 1.8 percent, the Dow Jones Industrial Average about 2.2 percent and the Nasdaq Composite about 1.7 percent, according to The Motley Fool. The 10-year Treasury yield edged down to about 4.94 percent.",
+      "Caterpillar shares dropped about 6 percent after Nscale, a company building AI data centres, said it would temporarily pause construction at a project in West Virginia while it sorts out financing. Bitcoin Magazine reported that the site is part of a $45 billion computing contract with Anthropic. Caterpillar has profited from the AI building boom by selling power-generation equipment. Nvidia lost about 4 percent amid concern over risks flagged in its delayed quarterly filing, the Fool said.",
+      "The Fed lifted its benchmark rate by a quarter point on Wednesday to a range of 4 to 4.25 percent, its second increase this year, and its officials project more increases in 2027, according to Zacks Investment Research. Fed chair Kevin Warsh said inflation \"has remained too high,\" CBS reported, and Jeff Schulze of the Franklin Templeton Institute told the network that another rise at the January meeting is still the most likely outcome."
+     ],
+     "w": "Inflation near 3.7 percent keeps the Fed on a tightening path, and the market’s reaction shows how sensitive investors are to any sign that the costly AI building boom is struggling to find money.",
+     "x": "Producer prices for November are due on Friday, December 11, and the Fed’s January meeting will show whether officials follow through on another increase.",
+     "src": [
+      {
+       "n": "CBS News (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/economy/policy/articles/u-inflation-eased-november-cpi-134423159.html"
+      },
+      {
+       "n": "The Motley Fool",
+       "u": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+      },
+      {
+       "n": "Zacks (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-10-132300641.html"
+      },
+      {
+       "n": "Bitcoin Magazine",
+       "u": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000"
+      }
+     ],
+     "art": {
+      "id": "nga-106596",
+      "src": "https://api.nga.gov/iiif/51c6780f-3539-4db4-8b7c-07bcf64da194/full/!1280,1280/0/default.jpg",
+      "title": "Imitation",
+      "artist": "John Haberle",
+      "year": "1887",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/economy/policy/articles/u-inflation-eased-november-cpi-134423159.html",
+     "m": 1
+    },
+    {
+     "k": "Politics · Shutdown",
+     "h": "Senate turns to the House stopgap with a Friday shutdown deadline",
+     "d": "After its broader package collapsed, the Senate is heading for a vote on a simpler bill that would keep most of the government funded into March.",
+     "b": [
+      "The Senate is now moving toward a vote on the stopgap spending bill the House passed on Wednesday, December 9, after its own far larger package collapsed. Federal funding runs out at midnight on Friday, December 11. If no new law is in place by then, agencies could begin shutting down on Saturday, December 12, the USA TODAY Network reported, citing the Congressional Research Service.",
+      "The House approved the stopgap by 344 votes to 74. It would keep most agencies running at current levels through March 19, 2027, and give full-year funding to Veterans Affairs, military construction and the legislative branch, according to Government Executive and the USA TODAY Network.",
+      "Majority Leader John Thune had wanted to fold government funding together with the annual defense policy bill, a five-year farm bill, a renewal of FISA surveillance powers and emergency Pentagon money. That plan failed on Wednesday night in a 45-50 procedural vote, 15 short of the 60 votes needed. Democrats refused to back it without limits on funding for offensive military operations against Iran; The Boston Report said they also sought to cut off money for the naval blockade of Iranian ports. The House bill contains no such restrictions.",
+      "## A race against the clock",
+      "Thune has filed to cut off debate on the House bill, setting up a vote on Friday, hours before the deadline. Unless every senator agrees to speed things up, normal Senate procedure could push final passage into the weekend, so funding could lapse briefly even if the bill has the votes. Any change the Senate makes would send it back to the House.",
+      "House Speaker Mike Johnson said the simpler bill \"removes the government shutdown from the equation,\" Government Executive reported. He argued that lawmakers should avoid a shutdown now and take up the defense and farm measures again before the incoming Democratic-controlled Congress, and said the House could stay in session next week if senators strike a broader deal."
+     ],
+     "w": "A short-term bill would avert a shutdown before the holidays but push the fights over defense, farm policy and the Iran war into the next Congress.",
+     "x": "Watch the Senate’s procedural vote on Friday, December 11, and whether senators agree to a quick final vote before midnight.",
+     "src": [
+      {
+       "n": "Government Executive",
+       "u": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
+      },
+      {
+       "n": "USA TODAY Network (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/government-shut-down-friday-latest-145114489.html"
+      },
+      {
+       "n": "The Boston Report",
+       "u": "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
+      }
+     ],
+     "art": {
+      "id": "nga-166463",
+      "src": "https://api.nga.gov/iiif/48b6e029-9d34-4ed3-957e-36e4252d34d2/full/!1280,1280/0/default.jpg",
+      "title": "The House of Representatives",
+      "artist": "Samuel F. B. Morse",
+      "year": "1822, probably reworked 1823",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/",
+     "m": 1
+    },
+    {
+     "k": "Space · Sun",
+     "h": "NASA’s PUNCH mission shows the solar wind in 3D for the first time",
+     "d": "A new movie from four small satellites reveals the flow of particles leaving the Sun in depth, a step toward earlier and sharper warnings of solar storms.",
+     "b": [
+      "Scientists on NASA’s PUNCH mission have released what they describe as the first three-dimensional images of the solar wind, the stream of charged particles that pours off the Sun in every direction. Southwest Research Institute, which built the spacecraft, published the results on Wednesday, December 9.",
+      "The release is a movie covering 40 days starting in September 2025. It shows narrow, spiky jets of solar wind fanning out from the Sun, along with curling coronal mass ejections, the huge clouds of material the Sun flings into space. Features close to the plane of the image are coloured turquoise, while those reaching out toward the viewer appear in orange.",
+      "The depth comes from polarised light. The team measured how strongly the faint sunlight scattered by the solar wind is polarised: highly polarised light comes from material near the plane of the image, and less polarised light from material in front of it, according to SwRI and Open Access Government.",
+      "PUNCH is made up of four small satellites that work together as a single wide-field camera, covering 90 degrees of sky and taking a picture every four minutes. Each frame of the movie combines 12 separate images from the four craft, aligned to within a twenty-fifth of a pixel across a field 4,000 pixels square. The signal is faint, about a thousand times dimmer than the Milky Way, and the team had to strip away background light hundreds of times brighter.",
+      "\"It’s like a sea urchin, with spikes emanating in all directions in 3D,\" said Craig DeForest of SwRI, the mission’s principal investigator. Sarah Gibson of the University Corporation for Atmospheric Research is the project scientist, and the team is making all PUNCH data freely available.",
+      "## Why depth matters",
+      "Coronal mass ejections drive space weather that can damage satellites, disturb power grids and endanger astronauts. DeForest said the 3D view should improve space-weather forecasting, and Open Access Government noted that tracking storms in three dimensions can give forecasters more lead time and a clearer sense of where a storm is heading."
+     ],
+     "w": "Knowing where a solar storm is going, not just that it has left the Sun, could sharpen warnings for satellites, power networks and crews beyond low Earth orbit.",
+     "x": "With the data open to all, forecasters and other researchers can now test the 3D views against real solar storms as the Sun stays active.",
+     "src": [
+      {
+       "n": "Southwest Research Institute (via EurekAlert!)",
+       "u": "https://www.eurekalert.org/news-releases/1155331"
+      },
+      {
+       "n": "Open Access Government",
+       "u": "https://www.openaccessgovernment.org/first-3d-polarised-light-movies-of-solar-wind-from-nasas-punch-mission/217288/"
+      }
+     ],
+     "art": {
+      "id": "cellarius-atlas",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Harmonia_Macrocosmica_Star_Atlas.jpg",
+      "title": "Harmonia Macrocosmica Star Atlas",
+      "artist": "Andreas Cellarius",
+      "year": "1660",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.eurekalert.org/news-releases/1155331",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin falls below $48,000 as the Fed and an AI wobble weigh",
+     "d": "The largest cryptocurrency gave up its midweek rebound as investors absorbed higher U.S. rates, steady inflation and a sell-off in AI-linked stocks.",
+     "b": [
+      "Bitcoin slid back below $48,000 on Thursday, December 10, giving up a bounce that had lifted it above $51,000 on Wednesday. CoinDesk put it just under $48,000, down almost 5 percent since midnight UTC, and Bitcoin Magazine said it touched $47,462 early in the U.S. morning. Ether traded around $1,460 to $1,480, below the $1,500 mark and down about 2 percent over 24 hours, according to FXStreet and CoinDesk’s price data.",
+      "Monetary policy did most of the damage. The Federal Reserve raised its benchmark rate by a quarter point on Wednesday to a range of 4 to 4.25 percent, and most officials expect two or three more increases in 2027, Bitcoin Magazine reported. FXStreet pointed to a broad retreat from risk and a possible shift of money into Treasuries.",
+      "November’s consumer price figures, released at 8:30 a.m. Eastern time, matched forecasts but still jolted the market: on Coinbase, bitcoin jumped to about $48,850 in the minute of the release and then fell back near $48,060, according to Bitcoin Magazine. Stock futures added to the pressure after Nscale, an Nvidia-backed builder of AI data centres, said it would pause work on a West Virginia site while it seeks financing, CoinDesk and Bitcoin Magazine reported.",
+      "## Quantum worries and fund flows",
+      "Fears that future quantum computers could break bitcoin’s cryptography have also hung over the market for weeks. Fed chair Kevin Warsh said regulators were \"alert to those risks,\" Bitcoin Magazine reported, and Coinbase has said all the bitcoin it stores will be quantum-resistant by January 19, 2027.",
+      "Large investors have not fled. U.S. spot bitcoin exchange-traded funds took in $177.1 million on Wednesday, a third straight day of inflows that together reached $809.3 million, according to Farside data cited by Bitcoin Magazine. That follows a record $6.2 billion of outflows in November, and December flows remain about $566 million negative. Bitcoin is still roughly 62 percent below its October 2025 peak near $126,200."
+     ],
+     "w": "Bitcoin is trading like a high-risk asset in a period of rising interest rates, so each signal from the Fed and from the AI boom now moves it sharply.",
+     "x": "Watch whether bitcoin holds near $48,000, a level 21Shares analyst Matt Mena called the one to watch, and November’s producer-price figures due on Friday, December 11.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
+      },
+      {
+       "n": "Bitcoin Magazine",
+       "u": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000"
+      },
+      {
+       "n": "FXStreet",
+       "u": "https://fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-pullback-as-hawkish-fed-weighs-202612101028"
+      }
+     ],
+     "art": {
+      "id": "lissitzky-proun",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/El_Lissitzky_-_Proun_5A.jpg/1280px-El_Lissitzky_-_Proun_5A.jpg",
+      "title": "Proun 5A",
+      "artist": "El Lissitzky",
+      "year": "1923",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
+     "m": 1
+    }
+   ],
+   "id": "20261210-pm",
+   "label": "Thursday, December 10, 2026",
+   "published": "2026-12-10T17:45:28+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-10",
    "plate": {
