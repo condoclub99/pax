@@ -82,7 +82,7 @@ Pax reads like a calm, literate newspaper.
 
 ## 4. Choose the art
 
-Open `art-library.json` and pick one artwork per story by its `tags`. The art should echo the story's theme without being literal or crass.
+The library has about 4,000 works: the original hand-picked set plus about 3,600 from the National Gallery of Art in Washington (ids `nga-…`). **Don't read the whole file.** Search it with `python3 tools/find_art.py WORD WORD … [--deaths] [--reflection] [-n 25]`, which hides graphic works and anything recently used. Add `--deaths` for any story that reports deaths, strikes or casualties. Pick one artwork per story by its tags. The art should echo the story's theme without being literal or crass. Favor the great names and spread picks across eras, media and artists.
 
 - **Fits:** a war story gets Goya, Callot or Uccello. A summit gets The Ambassadors or The Surrender of Breda. Medicine gets Rembrandt's Anatomy Lesson or Vesalius. AI gets Dürer's Draughtsman, Melencolia or The Creation of Adam. A flood gets Doré's Deluge.
 - **Never** use religious or death imagery for a light story.
