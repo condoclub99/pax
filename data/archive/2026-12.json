@@ -1,6 +1,401 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-10",
+   "plate": {
+    "id": "nga-71025",
+    "src": "https://api.nga.gov/iiif/7ce06963-2e5f-4d9e-9a38-3c1b59e80a81/full/!1280,1280/0/default.jpg",
+    "title": "Sunrise in the Catskills",
+    "artist": "Thomas Cole",
+    "year": "1826",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "World · Israel",
+     "h": "Knesset votes on Eisenkot’s government as Netanyahu era nears its end",
+     "d": "A confidence vote set for Thursday evening could remove Benjamin Netanyahu from power, though the new coalition rests on a narrow and fragile tally.",
+     "b": [
+      "Israel’s parliament is due to vote on Thursday, December 10, on whether to approve a new government led by Gadi Eisenkot, a former general, in a session that could end Benjamin Netanyahu’s long hold on power. Proceedings to swear in the government are set to begin at 5:30 p.m. local time, according to The Times of Israel and i24NEWS. Eisenkot will present his cabinet and policy guidelines before lawmakers vote.",
+      "The arithmetic is unusual. Eisenkot’s bloc of parties holds 47 of the Knesset’s 120 seats, The National and The Times of Israel reported, well short of an outright majority. But a new government does not need 61 votes to take office. It needs only more lawmakers voting for it than against it, so abstentions work in its favour.",
+      "The Times of Israel expects the government to win the support of at least 58 lawmakers against 49 or 50 opponents. Ra’am, an Arab-led Islamist party with eight seats, is expected to vote in favour from outside the coalition, while the Joint List, with 11 seats, is expected to abstain. Eisenkot has said Ra’am will not sit in any government he leads, according to Al Jazeera.",
+      "## Last-minute defections",
+      "The ultra-Orthodox United Torah Judaism party, long allied with Netanyahu, is the swing factor. At least five of its seven lawmakers are expected to back the new government, The Times of Israel reported. One of them, Eliakim Stark, is expected to vote against on the instruction of the rabbinic leader of the Belz Hasidic sect, even though he was named to the planned cabinet, according to i24NEWS. Another, Meir Porush, had not said how he would vote.",
+      "There are cracks inside Eisenkot’s own camp too. Elyasaf Peretz, a lawmaker from Eisenkot’s Yashar party, reportedly told him he would vote no, objecting to concessions on military service for ultra-Orthodox men and to reliance on Arab-majority parties, The Times of Israel said. A second Yashar lawmaker, Chili Tropper, resigned from the Knesset rather than oppose the government; his seat passes to Nir Hagbi, a reserve colonel expected to support it.",
+      "The planned cabinet has 25 ministers, 10 of them women, and Liran Avisar Ben Horin is slated to become Israel’s first female finance minister, according to The Times of Israel. Its published guidelines promise a state commission of inquiry into the October 7, 2023, attack, implementation of President Donald Trump’s 20-point plan for Gaza, a crackdown on settler violence in the West Bank, and efforts to stop Iran and its allies from threatening Israel, including by preventing a nuclear-armed Iran.",
+      "## Netanyahu fights on",
+      "Netanyahu, who has led a caretaker government since his bloc fell short in the October 27 election, has urged supporters to protest outside the Knesset and has campaigned to peel away votes, The National reported. Eisenkot rejected his offer of a unity government in which Netanyahu would serve first as prime minister. Channel 13 reported that the Knesset administration told Netanyahu to vacate his parliamentary office by Thursday morning, The National said.",
+      "If the vote fails, President Isaac Herzog would have three days to ask another lawmaker to try to form a government or to declare that none is possible, which would trigger new elections within 90 days, The Times of Israel explained."
+     ],
+     "w": "A change of government in Israel would reshape its handling of the Iran war, Gaza and relations with Washington, and would close a long chapter of Israeli politics dominated by Netanyahu.",
+     "x": "Watch how Stark, Porush and Peretz vote on Thursday evening, whether the new ministers are sworn in the same night, and how quickly the government moves to set up the October 7 inquiry.",
+     "src": [
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/"
+      },
+      {
+       "n": "i24NEWS",
+       "u": "https://i24news.tv/en/news/israel/politics/artc-eisenkot-faces-decisive-knesset-vote-in-bid-to-replace-netanyahu-live-blog"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/amp/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/"
+      }
+     ],
+     "art": {
+      "id": "nga-46523",
+      "src": "https://api.nga.gov/iiif/9eae6258-ec1c-442f-b353-a89cff510113/full/!1280,1280/0/default.jpg",
+      "title": "The Houses of Parliament, Sunset",
+      "artist": "Claude Monet",
+      "year": "1903",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russia fires 105 drones at Ukraine as Kyiv hits an explosives plant",
+     "d": "A night of drone raids in both directions shows the air war deepening even as U.S.-led peace efforts stall and winter sets in.",
+     "b": [
+      "Russia launched 105 attack drones at Ukraine overnight into Thursday, December 10, Ukraine’s air force said, according to the state news agency Ukrinform. The attack began at 6 p.m. on Wednesday and included Shahed-type strike drones, many of them newer jet-powered models, along with Gerbera drones and decoys meant to exhaust air defences.",
+      "By 8 a.m. on Thursday, Ukrainian forces had shot down or electronically jammed 81 of the drones, the air force said. It recorded hits at 14 locations and falling debris at seven more, and said a handful of drones were still in the air, Ukrainska Pravda reported. The drones were launched from Russia’s Oryol region and Millerovo, from occupied parts of the Donetsk region and from Hvardiiske in occupied Crimea. The air force did not give casualty figures for the night.",
+      "The attack followed a hard Wednesday. Ukrinform reported that Russian attacks on the northern city of Chernihiv killed one person and injured more than 30 people, though its reported totals varied between reports. Overnight into Wednesday, Russian strikes on the Zaporizhzhia and Kyiv regions killed at least four people and wounded 41, Euronews reported, citing Ukrainian officials.",
+      "## Ukraine hits back",
+      "Ukrainian drones struck deep inside Russia on the same night. The industrial zone of Nevinnomyssk in Russia’s Stavropol region, home to a large Azot chemical plant, was attacked for the second time in two weeks, Euromaidan Press reported. The plant, owned by EuroChem, makes more than 1.4 million tonnes a year of ammonium nitrate, which is used to make explosives. An earlier raid on November 26 targeted the power station that supplies it.",
+      "Stavropol’s governor, Vladimir Vladimirov, said the raid targeted the city’s industrial zone and that debris fell there without injuring anyone, according to Euromaidan Press. He said a roof caught fire and windows were broken in nearby Mikhaylovsk. In Rostov-on-Don, a 22-storey apartment building was damaged on Wednesday evening, the independent Russian outlet Astra reported. Russia’s defence ministry said its forces downed 122 Ukrainian drones over six regions and nearby seas overnight. Neither side’s claims could be independently verified.",
+      "## Diplomacy on hold",
+      "The exchange of strikes comes as peace efforts led by U.S. envoys Steve Witkoff and Jared Kushner remain stuck, the Associated Press reported. Kushner has called a deal “an incredibly difficult challenge,” while Russia’s deputy foreign minister, Sergei Ryabkov, has said there is no agreement on when talks would resume. U.S., European, Ukrainian and NATO military officials were due to meet in Brussels this week to discuss security arrangements for Ukraine, AP said.",
+      "CIA Director John Ratcliffe has described the front line as close to a strategic stalemate, according to AP. Russia insists otherwise: its top general told President Vladimir Putin on Wednesday that troops were nearing the city of Zaporizhzhia, a claim Ukraine and independent monitors reject, as Pax reported. Kyiv is also watching Washington, where President Donald Trump has threatened to cut foreign aid, including to Ukraine, if the U.S. government shuts down."
+     ],
+     "w": "Both sides are now striking each other’s industry and infrastructure every night, a pattern that raises the human and economic cost of the war while talks remain frozen.",
+     "x": "Watch the outcome of this week’s Brussels security talks, whether a large prisoner exchange happens before Christmas, and whether a U.S. shutdown after Friday interrupts aid to Kyiv.",
+     "src": [
+      {
+       "n": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html"
+      },
+      {
+       "n": "Ukrainska Pravda (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/ukrainian-air-defences-down-81-061400355.html"
+      },
+      {
+       "n": "Euromaidan Press",
+       "u": "https://euromaidanpress.com/2026/12/10/two-raids-in-14-days-drones-return-to-the-russian-town-whose-azot-plant-feeds-explosives-makers-as-a-rostov-on-don-high-rise-is-damaged/"
+      },
+      {
+       "n": "AP (via CP24)",
+       "u": "https://www.cp24.com/news/world/2026/12/09/russian-military-claims-troops-are-closing-in-on-a-major-ukrainian-city-as-putin-vows-more-advances/"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes"
+      }
+     ],
+     "art": {
+      "id": "nga-62641",
+      "src": "https://api.nga.gov/iiif/391cb2aa-b6d1-4417-979c-9e29337ce027/full/!1280,1280/0/default.jpg",
+      "title": "First Snow at Veneux-Nadon",
+      "artist": "Alfred Sisley",
+      "year": "1878",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html",
+     "m": 2
+    },
+    {
+     "k": "Politics · Shutdown",
+     "h": "Senate funding package fails as a Friday shutdown deadline nears",
+     "d": "With federal funding set to lapse at midnight on Friday, the Senate must choose between reviving its broad package and accepting the House’s simpler stopgap.",
+     "b": [
+      "The U.S. Senate failed on Wednesday night, December 9, to advance a sweeping year-end spending package, leaving Congress about two days to avoid a partial government shutdown when funding runs out at midnight on Friday, December 11. The procedural vote was 45 to 50, short of the 60 votes needed to begin debate, Reuters reported. Democrats voted against it and were joined by six Republicans.",
+      "The setback came hours after the House passed its own, narrower bill by 344 votes to 74, as Pax reported on Wednesday. That measure would keep most agencies running at current spending levels through March 19, and would fund veterans’ programmes, military construction and Congress itself for a full year.",
+      "The Senate’s version is far broader. Majority Leader John Thune has tried to fold government funding together with the annual defence policy bill, a farm bill, money for air traffic controllers and a set of health measures, according to Yahoo News. Reuters said both chambers’ bills add money for Navy shipbuilding and for military cyber and artificial intelligence programmes, and that the Senate bill includes 12.5 billion dollars for the Federal Aviation Administration.",
+      "## Why it stalled",
+      "Some Democrats said they could not vote for a package whose full text they had not seen. “The details are not sufficient,” said Senator Tim Kaine of Virginia, according to Yahoo News. Others said they would rather simply pass the House bill. The deeper dispute is over the war with Iran: Democrats have demanded new limits on Pentagon spending for the conflict, which has driven up energy costs, Reuters reported.",
+      "Thune voiced frustration on the Senate floor and switched his own vote to no, a procedural step that lets him bring the package back for another try, Reuters said. He conceded that the House vote probably makes a bigger Senate deal harder to reach, according to Yahoo News. House Speaker Mike Johnson has described the House bill as a fallback and said the chamber would look at a Senate package if one passed.",
+      "Even if senators agree on a plan, time is tight. Finishing before Friday night would require all 100 senators to agree to speed up the usual procedures, NBC News reported. The House has six legislative days left before its holiday recess.",
+      "## What a shutdown would mean",
+      "A lapse would be the fourth government shutdown since Trump returned to office in January 2025, according to Reuters. Trump has warned that a shutdown would lead him to cut off foreign aid, including to Ukraine, and the Pentagon has reportedly begun preparing, Yahoo News reported. Secretary of State Marco Rubio defended the threat on Wednesday, according to NBC News. Aides and experts told NBC that such moves would face legal and congressional obstacles.",
+      "The political calendar adds pressure. Democrats take control of both chambers of Congress in January, Reuters noted, which gives them little reason to accept terms now that they dislike."
+     ],
+     "w": "A shutdown would disrupt federal services and pay just before the holidays, and Trump has tied it to U.S. aid for Ukraine.",
+     "x": "Watch whether Thune brings the package back on Thursday or turns to the House stopgap, and whether all 100 senators agree to a fast-track vote before midnight on Friday.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+      },
+      {
+       "n": "Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+      },
+      {
+       "n": "NBC News",
+       "u": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-deportations-congress-shutdown-live-updates-rcna613652"
+      }
+     ],
+     "art": {
+      "id": "nga-127695",
+      "src": "https://api.nga.gov/iiif/4f95c866-94c7-4b84-b29f-6873321ef55f/full/!1280,1280/0/default.jpg",
+      "title": "George Washington",
+      "artist": "Gilbert Stuart",
+      "year": "c. 1803",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html",
+     "m": 2
+    },
+    {
+     "k": "Markets · Federal Reserve",
+     "h": "Asian stocks rally as investors shrug off the Fed’s rate rise",
+     "d": "Markets took the Federal Reserve’s second increase of the year in stride, but a stronger dollar and a weak yen show the pressure higher U.S. rates still exert.",
+     "b": [
+      "Stock markets across Asia rose on Thursday, December 10, after the U.S. Federal Reserve raised interest rates and signalled more increases to come, a move investors had widely expected. Japan’s Nikkei 225 gained 0.8% to close at 59,814.04, South Korea’s Kospi rose 1.7% to 5,351.09, and Taiwan’s main index added 0.64%, AFP reported. MSCI’s broadest index of Asia-Pacific shares outside Japan was up 0.8%, according to Reuters.",
+      "The Fed lifted its benchmark rate by a quarter of a percentage point on Wednesday to a range of 4% to 4.25%, its second increase of 2026, in a unanimous decision, as Pax reported on Wednesday evening. Its projections pencil in at least two more increases next year, and almost half of policymakers see as many as three, according to AFP.",
+      "Fed Chair Kevin Warsh said policymakers were not behind the curve on inflation. “We think it’s too high,” he said, adding that the Fed was prepared to act, according to AFP. Investors had largely prepared for that message. James Ooi, a strategist at Tiger Brokers, told Reuters that markets were already positioned for a hawkish Fed.",
+      "## Chips lead the way",
+      "Technology shares drove much of the rise. Broadcom forecast revenue above analysts’ expectations, pointing to strong demand for custom chips from Google and other cloud companies, Reuters reported, and its shares rose in after-hours trading. Nvidia rose 2.3% during Wednesday’s session after filing a long-delayed quarterly report, AFP said. In Asia, chip and technology stocks including MediaTek, SoftBank, Samsung Electronics and SK Hynix gained.",
+      "On Wall Street on Wednesday, the S&P 500 ended roughly flat, the Nasdaq Composite rose 0.2% and the Dow Jones Industrial Average slipped by less than 0.1%, according to AFP and Reuters. U.S. stock futures edged lower in Asian trading.",
+      "## Dollar strength",
+      "The Fed’s stance kept the dollar firm. The yen traded near 161 per dollar, its weakest level in about four months, since Japan was suspected of intervening to support its currency, Reuters reported. A Reuters poll found most economists expect the Bank of Japan to raise its own rates by a quarter point this month. The yield on the 10-year Treasury note held near 4.94%.",
+      "Traders in fed funds futures put the chance of another quarter-point increase at the Fed’s late-January meeting at about 75%, according to CME’s FedWatch tool, cited by Reuters. Oil was little changed, with Brent crude near 89.6 dollars a barrel. It had fallen about a dollar on Wednesday after U.S. data showed a larger-than-expected build in crude and fuel stocks, while attacks on shipping in the Strait of Hormuz continued to support prices, Reuters said.",
+      "Tai Hui of JPMorgan Asset Management told AFP he expected future increases to be measured. Christian Scherrmann of Deutsche Asset Management told AFP that the Fed appears to be aiming to bring the economy in to land in 2028 with minimal disruption."
+     ],
+     "w": "Higher U.S. rates ripple through the world economy by strengthening the dollar and raising borrowing costs, which squeezes import-dependent economies such as Japan’s.",
+     "x": "Watch the next U.S. consumer price figures, the Bank of Japan’s December meeting, and the Fed’s next decision in late January, where futures markets see another increase as likely.",
+     "src": [
+      {
+       "n": "Reuters (via Business Standard)",
+       "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+      },
+      {
+       "n": "AFP (via Taipei Times)",
+       "u": "https://taipeitimes.com/News/biz/archives/2026/12/10/2003869239"
+      },
+      {
+       "n": "Reuters (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/business/2026/12/10/asian-markets-stage-relief-rally-after-fed-hike"
+      }
+     ],
+     "art": {
+      "id": "nga-46089",
+      "src": "https://api.nga.gov/iiif/132e789c-27da-4f54-a68d-3e2b691a9448/full/!1280,1280/0/default.jpg",
+      "title": "The Dogana and Santa Maria della Salute, Venice",
+      "artist": "Joseph Mallord William Turner",
+      "year": "1843",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html",
+     "m": 2
+    },
+    {
+     "k": "Justice · Nobel Peace Prize",
+     "h": "Navi Pillay accepts the Nobel Peace Prize with a plea for justice",
+     "d": "The South African jurist, honoured for strengthening international law, used her moment in Oslo to argue that even entrenched injustice can end.",
+     "b": [
+      "Navi Pillay, the South African judge and former United Nations human rights chief, received the Nobel Peace Prize at a ceremony in Oslo City Hall on Thursday, December 10. The ceremony, scheduled to begin at 1 p.m. local time and last about 90 minutes, was streamed live, and South Africa’s The National carried the broadcast for readers at home. In her speech, the 85-year-old recalled that as a young woman she had never expected to see apartheid end in her lifetime, and said its fall showed that “fundamental change is possible and does happen,” Reuters reported.",
+      "The Norwegian Nobel Committee announced the award on October 9, citing her work to promote peace and international law, according to South Africa’s The National. Committee chair Jørgen Watne Frydnes said at the time that the prize was a reminder that the world needs to strengthen international law, according to the Nobel Foundation’s website.",
+      "## A life in the courts",
+      "Pillay’s career traces the arc of modern international justice. She defended political prisoners in apartheid-era South Africa, then served as a judge on the International Criminal Tribunal for Rwanda, and later at the International Criminal Court, AFP reported. She also served as the U.N. High Commissioner for Human Rights.",
+      "Most recently she chaired a U.N. commission of inquiry on the occupied Palestinian territories, which last year accused Israel of committing genocide in Gaza, according to AFP. That work has made the award fiercely contested.",
+      "## A contested award",
+      "Israel’s embassy in Oslo declined its invitation to the ceremony, and Israel’s foreign ministry condemned the choice in harsh language when it was announced, AFP reported. President Donald Trump called the committee highly political. Hours after the prize was announced in October, the United States announced sanctions targeting the operations of the International Criminal Court, AFP said.",
+      "The committee itself has been caught in the dispute. Norway’s Labour Party, which nominated Frydnes, declined to renew his mandate as chair, which ends on December 31, without giving a reason, according to AFP. Trump said the move showed the prize was politically controlled and explained why he had not won it, according to Reuters, which said Frydnes’s ceremony speech did not address the controversy.",
+      "Pillay spoke to reporters in Oslo on Wednesday about her faith in slow-moving courts. She said she believed justice could be delayed but not avoided, that the International Criminal Court would endure, and that she was close to certain Israeli leaders would one day appear before it, AFP reported. In an interview with Reuters on Thursday, she called on governments to support the court as it faces U.S. sanctions.",
+      "At home, some South Africans described her award as a victory over Trump, Reuters reported. Pillay’s own framing was less personal: her life, she said in Oslo, showed that systems which seem permanent can be changed."
+     ],
+     "w": "The prize puts the Nobel committee’s weight behind international courts at a time when they face sanctions from Washington and open defiance from several governments.",
+     "x": "Watch for reaction from Israel and the United States, for any new U.S. measures against the International Criminal Court, and for who replaces Frydnes as committee chair in January.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News UK)",
+       "u": "https://uk.news.yahoo.com/nobel-peace-prize-laureate-pillay-120850406.html"
+      },
+      {
+       "n": "AFP (via Malay Mail)",
+       "u": "https://www.malaymail.com/news/life/2026/12/10/you-get-justice-someday-nobel-winner-pillay-takes-her-prize-and-her-message-to-oslo/246645"
+      },
+      {
+       "n": "The National (South Africa)",
+       "u": "https://thenational.co.za/news/2026-12-10-watch-live-navi-pillay-receives-the-2026-nobel-peace-prize/"
+      },
+      {
+       "n": "NobelPrize.org",
+       "u": "https://www.nobelprize.org/prizes/peace/2026/prize-announcement/"
+      }
+     ],
+     "art": {
+      "id": "nga-168817",
+      "src": "https://api.nga.gov/iiif/543c6df3-90c8-45d9-9705-d91b968d4f4a/full/!1280,1280/0/default.jpg",
+      "title": "Le Défenseur (Counsel for the Defense)",
+      "artist": "Honoré Daumier",
+      "year": "c. 1862/1865",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://uk.news.yahoo.com/nobel-peace-prize-laureate-pillay-120850406.html",
+     "m": 2
+    },
+    {
+     "k": "Technology · Nvidia",
+     "h": "Nvidia admits control failures tied to Huang’s undisclosed ties",
+     "d": "The AI chip giant says its top leadership failed to report key relationships, as regulators, prosecutors and Congress examine possible export violations.",
+     "b": [
+      "Nvidia filed its long-delayed quarterly report on Wednesday, December 9, and disclosed serious weaknesses in its internal controls tied to undisclosed relationships involving its chief executive, Jensen Huang. The company had missed its December 4 filing deadline, as Pax reported last week, and used a five-day extension available under securities rules, CFO Dive reported.",
+      "In the filing with the Securities and Exchange Commission, Nvidia said its disclosure controls were not effective as of October 25, the end of its fiscal third quarter. It listed several material weaknesses. Senior management, it said, failed to set an appropriate tone at the top and failed to report relationships as the company’s conduct and conflict-of-interest rules require. Information about those relationships did not reach the people preparing its financial reports in time, and concerns raised through an internal hotline about a former executive were not passed up the chain.",
+      "Nvidia said the weaknesses did not lead to any misstatement of its financial results. But it said earlier conclusions about its internal controls, including in its last annual report, should no longer be relied on.",
+      "## An investigation at the top",
+      "The filing says Nvidia’s board opened an independent investigation on November 8 into Huang’s relationship with a former executive of Megaspeed International, including whether it broke U.S. law or company policy. The inquiry also covers Huang’s relationships with employees and possible export-control violations. According to the filing, the board accepted Huang’s resignation on November 11, citing a lack of candour, then reinstated him on November 22. CFO Dive reported slightly different dates.",
+      "The SEC, the Justice Department, the Commerce Department and several state authorities are investigating matters including export-control compliance, Huang’s relationships and the company’s disclosures, the filing says. Nvidia is reviewing certain deliveries of controlled products in Taiwan involving one customer and says it will report any violations it finds. Penalties are reasonably possible and could be material, it said, according to the filing and AFP. Shareholders have filed several lawsuits.",
+      "Huang has already testified to House committees and the Senate Banking Committee this month and is due before the House Intelligence Committee on Thursday, December 10, according to the filing.",
+      "## Strong sales, shaken trust",
+      "The business itself is booming. Revenue for the quarter was 115.8 billion dollars, up 103% from a year earlier, and net income reached 65.3 billion dollars, the filing shows. Sales to data centres, driven by demand for artificial intelligence chips, made up 107.6 billion dollars. Nvidia’s shares rose 2.3% on Wednesday, AFP reported.",
+      "Accounting experts say such a delay is extremely rare. “Companies of this size functionally never delay their filings,” Jack Castonguay, an accounting professor at Hofstra University, told CFO Dive. Nvidia says it is appointing a chief compliance officer who reports to the board and is reviewing its conflict-of-interest policy and hotline."
+     ],
+     "w": "Nvidia supplies most of the chips behind the AI boom, so questions about its governance and export compliance matter for markets, for U.S.-China technology policy and for the wider industry.",
+     "x": "Watch Huang’s testimony to the House Intelligence Committee on Thursday, the results of the board’s investigation, and any action by the SEC, Justice Department or Commerce Department.",
+     "src": [
+      {
+       "n": "Nvidia Form 10-Q (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+      },
+      {
+       "n": "CFO Dive",
+       "u": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/"
+      },
+      {
+       "n": "AFP (via Taipei Times)",
+       "u": "https://taipeitimes.com/News/biz/archives/2026/12/10/2003869239"
+      },
+      {
+       "n": "Reuters (via Business Standard)",
+       "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+      }
+     ],
+     "art": {
+      "id": "klee-ghost",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Paul_Klee_-_Gespenst_eines_Genies_%28Ghost_of_a_Genius%29_-_Google_Art_Project.jpg/1280px-Paul_Klee_-_Gespenst_eines_Genies_%28Ghost_of_a_Genius%29_-_Google_Art_Project.jpg",
+      "title": "Ghost of a Genius",
+      "artist": "Paul Klee",
+      "year": "1922",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+     "m": 2
+    },
+    {
+     "k": "Health · Lupus",
+     "h": "FDA approves a B-cell drug that eases flares in the most common lupus",
+     "d": "Roche’s Gazyva becomes a new option for adults with systemic lupus, an autoimmune disease that mostly strikes young women and can damage organs over time.",
+     "b": [
+      "The U.S. Food and Drug Administration has approved Roche’s drug Gazyva, known generically as obinutuzumab, for adults with moderate to severe systemic lupus erythematosus who are already receiving standard treatment, the company announced on Friday, December 4. Systemic lupus is the most common form of the disease.",
+      "Lupus is an autoimmune condition in which the body’s immune system attacks its own tissues, causing inflammation in the skin, joints, kidneys and other organs. It affects more than 200,000 people in the United States and about 3 million worldwide, most of them women between 15 and 44, according to Roche and STAT. Women of colour are disproportionately affected. About half of patients develop kidney inflammation, known as lupus nephritis, within five years, Roche said.",
+      "## What the trial found",
+      "The approval rests on a late-stage trial called ALLEGORY, which enrolled about 300 people and was published in the New England Journal of Medicine. After a year, 76.7% of patients who received Gazyva on top of standard care met the trial’s main measure of improvement, compared with 53.5% of those given a placebo, according to Roche.",
+      "The drug also helped patients cut back on steroids, which carry heavy long-term side effects. Eighty per cent of those on Gazyva were able to reduce their daily steroid dose to 7.5 milligrams or less and keep it there through the end of the year, against 54.1% on placebo. The risk of a disease flare fell by about 42%, Roche reported.",
+      "Serious side effects occurred in 16% of patients on Gazyva and 12% on placebo, with infections and injection-site reactions the most common problems, STAT reported, citing the published study. No patients on the drug stopped treatment because of side effects. Unlike the two other biologic drugs approved for systemic lupus, Gazyva carries a boxed warning about hepatitis B reactivation and a rare brain infection, STAT and Fierce Pharma noted.",
+      "## How it works",
+      "Gazyva is a laboratory-made antibody that attaches to B cells, immune cells that Roche says drive inflammation and disease activity in lupus, and kills them directly. It is already approved for lupus nephritis in more than 65 countries, according to Roche. After an initial course of doses spread over about six months, patients receive it twice a year, Fierce Pharma reported.",
+      "Jay Garg, who leads nephrology and rheumatology at Roche’s Genentech unit, told Fierce Pharma that each flare adds to the damage the disease causes over time. Louise Vetter, chief executive of the Lupus Foundation of America, called the approval “an encouraging development” for patients, according to Roche. Gazyva joins two other biologic drugs approved for the condition, GSK’s Benlysta and AstraZeneca’s Saphnelo.",
+      "European regulators have also backed the drug for systemic lupus, and a final decision by the European Commission is expected soon, Roche said."
+     ],
+     "w": "Lupus has few effective treatments, and a drug that reduces flares and lets patients cut back on steroids could spare many young women years of organ damage.",
+     "x": "Watch for the European Commission’s decision on the drug, its uptake against rival treatments, and longer-term results from the trial’s two-year open-label extension.",
+     "src": [
+      {
+       "n": "Roche",
+       "u": "https://www.roche.com/media/releases/med-cor-2026-12-04"
+      },
+      {
+       "n": "STAT",
+       "u": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/"
+      },
+      {
+       "n": "Fierce Pharma",
+       "u": "https://fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus"
+      }
+     ],
+     "art": {
+      "id": "nga-5931",
+      "src": "https://api.nga.gov/iiif/940b1789-eabf-44fa-b367-a75bec6b33ef/full/!1280,1280/0/default.jpg",
+      "title": "Gathering Fruit",
+      "artist": "Mary Cassatt",
+      "year": "c. 1893",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slips below $49,000 as the Fed’s 2027 outlook sinks in",
+     "d": "After a brief climb past $50,000, bitcoin fell back as traders weighed the prospect of higher U.S. interest rates next year and lingering quantum-security fears.",
+     "b": [
+      "Bitcoin fell to about $48,940 in Asian trading on Thursday, December 10, down 2.1%, while ether slipped 1.5% to about $1,481, according to Reuters. Data from Trading Economics showed a similar picture, with bitcoin down nearly 3% and ether down almost 2% on the day.",
+      "The drop reversed part of a rally that had carried bitcoin above $50,000 around the Federal Reserve’s decision on Wednesday. Early in the Asian session, Reuters price data still showed bitcoin just above that level. On Wednesday morning, before the Fed announced its move, bitcoin had traded near $48,600 after touching a five-day high above $49,000, CoinDesk reported.",
+      "## The Fed’s long shadow",
+      "The Fed raised its benchmark rate by a quarter of a percentage point to a range of 4% to 4.25% and signalled at least two more increases in 2027. Higher interest rates tend to weigh on assets such as bitcoin that pay no income, because safer investments like Treasury bonds become more rewarding. With the increase itself fully expected, CoinDesk said traders were focused on the Fed’s guidance for next year, which pointed to further increases. Traders now see about a 75% chance of another quarter-point rise at the Fed’s late-January meeting, according to CME data cited by Reuters, and the yield on the 10-year Treasury note held near 4.94%.",
+      "The outlook comes as a period of heavy selling eases. Before the Fed meeting, U.S. spot bitcoin exchange-traded funds had drawn more than $600 million of new money over two days, CoinDesk reported, after investors pulled more than $7 billion over the previous six weeks. Bitcoin had just suffered its steepest weekly fall since June 2022, CoinDesk said, and a widely followed sentiment gauge still showed “extreme fear.”",
+      "## The quantum question",
+      "Part of that fear has nothing to do with interest rates. Concern that advances in quantum computing and artificial intelligence could one day break the cryptography that protects bitcoin wallets fuelled a sell-off last week, according to Reuters and CoinDesk. In response, more than 80 crypto firms have pledged to work together on post-quantum security, Reuters reported on Thursday.",
+      "Bitcoin relies on digital signatures that are considered safe against today’s computers. Researchers have long warned that a large, error-corrected quantum computer could in theory derive private keys from public ones, which would expose coins held at addresses whose public keys are already visible on the blockchain. Moving bitcoin to new, quantum-resistant signatures would require broad agreement among the network’s users and developers, a slow process for a system with no central authority.",
+      "Activity in derivatives markets eased ahead of the Fed decision, with liquidations of leveraged positions falling about 20% over 24 hours, CoinDesk reported on Wednesday. Expected swings in bitcoin’s price, measured by options markets, had also dropped by about half from a spike in early December, it said."
+     ],
+     "w": "Crypto prices now move closely with expectations for U.S. interest rates, while the quantum-security debate is becoming a real test of how a decentralised network makes hard changes.",
+     "x": "Watch upcoming U.S. inflation data, daily flows into bitcoin ETFs, and whether the industry’s quantum-security pledge turns into concrete proposals for upgrading bitcoin.",
+     "src": [
+      {
+       "n": "Reuters (via Business Standard)",
+       "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
+      },
+      {
+       "n": "Trading Economics",
+       "u": "https://tradingeconomics.com/ethusd:cur"
+      },
+      {
+       "n": "Reuters (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/business/2026/12/10/asian-markets-stage-relief-rally-after-fed-hike"
+      }
+     ],
+     "art": {
+      "id": "nga-195704",
+      "src": "https://api.nga.gov/iiif/fcb56b21-0973-406a-bd19-77db41646eba/full/!1280,1280/0/default.jpg",
+      "title": "Safe Money",
+      "artist": "Victor Dubreuil",
+      "year": "1898 or later",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html",
+     "m": 2
+    }
+   ],
+   "id": "20261210-am",
+   "label": "Thursday, December 10, 2026",
+   "published": "2026-12-10T12:46:22+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-09",
    "plate": {

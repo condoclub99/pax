@@ -1,6 +1,401 @@
 {
- "updated": "2026-12-09T21:39:12+00:00",
+ "updated": "2026-12-10T12:46:22+00:00",
  "editions": [
+  {
+   "edition": "Morning",
+   "date": "2026-12-10",
+   "plate": {
+    "id": "nga-71025",
+    "src": "https://api.nga.gov/iiif/7ce06963-2e5f-4d9e-9a38-3c1b59e80a81/full/!1280,1280/0/default.jpg",
+    "title": "Sunrise in the Catskills",
+    "artist": "Thomas Cole",
+    "year": "1826",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "World · Israel",
+     "h": "Knesset votes on Eisenkot’s government as Netanyahu era nears its end",
+     "d": "A confidence vote set for Thursday evening could remove Benjamin Netanyahu from power, though the new coalition rests on a narrow and fragile tally.",
+     "b": [
+      "Israel’s parliament is due to vote on Thursday, December 10, on whether to approve a new government led by Gadi Eisenkot, a former general, in a session that could end Benjamin Netanyahu’s long hold on power. Proceedings to swear in the government are set to begin at 5:30 p.m. local time, according to The Times of Israel and i24NEWS. Eisenkot will present his cabinet and policy guidelines before lawmakers vote.",
+      "The arithmetic is unusual. Eisenkot’s bloc of parties holds 47 of the Knesset’s 120 seats, The National and The Times of Israel reported, well short of an outright majority. But a new government does not need 61 votes to take office. It needs only more lawmakers voting for it than against it, so abstentions work in its favour.",
+      "The Times of Israel expects the government to win the support of at least 58 lawmakers against 49 or 50 opponents. Ra’am, an Arab-led Islamist party with eight seats, is expected to vote in favour from outside the coalition, while the Joint List, with 11 seats, is expected to abstain. Eisenkot has said Ra’am will not sit in any government he leads, according to Al Jazeera.",
+      "## Last-minute defections",
+      "The ultra-Orthodox United Torah Judaism party, long allied with Netanyahu, is the swing factor. At least five of its seven lawmakers are expected to back the new government, The Times of Israel reported. One of them, Eliakim Stark, is expected to vote against on the instruction of the rabbinic leader of the Belz Hasidic sect, even though he was named to the planned cabinet, according to i24NEWS. Another, Meir Porush, had not said how he would vote.",
+      "There are cracks inside Eisenkot’s own camp too. Elyasaf Peretz, a lawmaker from Eisenkot’s Yashar party, reportedly told him he would vote no, objecting to concessions on military service for ultra-Orthodox men and to reliance on Arab-majority parties, The Times of Israel said. A second Yashar lawmaker, Chili Tropper, resigned from the Knesset rather than oppose the government; his seat passes to Nir Hagbi, a reserve colonel expected to support it.",
+      "The planned cabinet has 25 ministers, 10 of them women, and Liran Avisar Ben Horin is slated to become Israel’s first female finance minister, according to The Times of Israel. Its published guidelines promise a state commission of inquiry into the October 7, 2023, attack, implementation of President Donald Trump’s 20-point plan for Gaza, a crackdown on settler violence in the West Bank, and efforts to stop Iran and its allies from threatening Israel, including by preventing a nuclear-armed Iran.",
+      "## Netanyahu fights on",
+      "Netanyahu, who has led a caretaker government since his bloc fell short in the October 27 election, has urged supporters to protest outside the Knesset and has campaigned to peel away votes, The National reported. Eisenkot rejected his offer of a unity government in which Netanyahu would serve first as prime minister. Channel 13 reported that the Knesset administration told Netanyahu to vacate his parliamentary office by Thursday morning, The National said.",
+      "If the vote fails, President Isaac Herzog would have three days to ask another lawmaker to try to form a government or to declare that none is possible, which would trigger new elections within 90 days, The Times of Israel explained."
+     ],
+     "w": "A change of government in Israel would reshape its handling of the Iran war, Gaza and relations with Washington, and would close a long chapter of Israeli politics dominated by Netanyahu.",
+     "x": "Watch how Stark, Porush and Peretz vote on Thursday evening, whether the new ministers are sworn in the same night, and how quickly the government moves to set up the October 7 inquiry.",
+     "src": [
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/"
+      },
+      {
+       "n": "i24NEWS",
+       "u": "https://i24news.tv/en/news/israel/politics/artc-eisenkot-faces-decisive-knesset-vote-in-bid-to-replace-netanyahu-live-blog"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/amp/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/"
+      }
+     ],
+     "art": {
+      "id": "nga-46523",
+      "src": "https://api.nga.gov/iiif/9eae6258-ec1c-442f-b353-a89cff510113/full/!1280,1280/0/default.jpg",
+      "title": "The Houses of Parliament, Sunset",
+      "artist": "Claude Monet",
+      "year": "1903",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russia fires 105 drones at Ukraine as Kyiv hits an explosives plant",
+     "d": "A night of drone raids in both directions shows the air war deepening even as U.S.-led peace efforts stall and winter sets in.",
+     "b": [
+      "Russia launched 105 attack drones at Ukraine overnight into Thursday, December 10, Ukraine’s air force said, according to the state news agency Ukrinform. The attack began at 6 p.m. on Wednesday and included Shahed-type strike drones, many of them newer jet-powered models, along with Gerbera drones and decoys meant to exhaust air defences.",
+      "By 8 a.m. on Thursday, Ukrainian forces had shot down or electronically jammed 81 of the drones, the air force said. It recorded hits at 14 locations and falling debris at seven more, and said a handful of drones were still in the air, Ukrainska Pravda reported. The drones were launched from Russia’s Oryol region and Millerovo, from occupied parts of the Donetsk region and from Hvardiiske in occupied Crimea. The air force did not give casualty figures for the night.",
+      "The attack followed a hard Wednesday. Ukrinform reported that Russian attacks on the northern city of Chernihiv killed one person and injured more than 30 people, though its reported totals varied between reports. Overnight into Wednesday, Russian strikes on the Zaporizhzhia and Kyiv regions killed at least four people and wounded 41, Euronews reported, citing Ukrainian officials.",
+      "## Ukraine hits back",
+      "Ukrainian drones struck deep inside Russia on the same night. The industrial zone of Nevinnomyssk in Russia’s Stavropol region, home to a large Azot chemical plant, was attacked for the second time in two weeks, Euromaidan Press reported. The plant, owned by EuroChem, makes more than 1.4 million tonnes a year of ammonium nitrate, which is used to make explosives. An earlier raid on November 26 targeted the power station that supplies it.",
+      "Stavropol’s governor, Vladimir Vladimirov, said the raid targeted the city’s industrial zone and that debris fell there without injuring anyone, according to Euromaidan Press. He said a roof caught fire and windows were broken in nearby Mikhaylovsk. In Rostov-on-Don, a 22-storey apartment building was damaged on Wednesday evening, the independent Russian outlet Astra reported. Russia’s defence ministry said its forces downed 122 Ukrainian drones over six regions and nearby seas overnight. Neither side’s claims could be independently verified.",
+      "## Diplomacy on hold",
+      "The exchange of strikes comes as peace efforts led by U.S. envoys Steve Witkoff and Jared Kushner remain stuck, the Associated Press reported. Kushner has called a deal “an incredibly difficult challenge,” while Russia’s deputy foreign minister, Sergei Ryabkov, has said there is no agreement on when talks would resume. U.S., European, Ukrainian and NATO military officials were due to meet in Brussels this week to discuss security arrangements for Ukraine, AP said.",
+      "CIA Director John Ratcliffe has described the front line as close to a strategic stalemate, according to AP. Russia insists otherwise: its top general told President Vladimir Putin on Wednesday that troops were nearing the city of Zaporizhzhia, a claim Ukraine and independent monitors reject, as Pax reported. Kyiv is also watching Washington, where President Donald Trump has threatened to cut foreign aid, including to Ukraine, if the U.S. government shuts down."
+     ],
+     "w": "Both sides are now striking each other’s industry and infrastructure every night, a pattern that raises the human and economic cost of the war while talks remain frozen.",
+     "x": "Watch the outcome of this week’s Brussels security talks, whether a large prisoner exchange happens before Christmas, and whether a U.S. shutdown after Friday interrupts aid to Kyiv.",
+     "src": [
+      {
+       "n": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html"
+      },
+      {
+       "n": "Ukrainska Pravda (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/ukrainian-air-defences-down-81-061400355.html"
+      },
+      {
+       "n": "Euromaidan Press",
+       "u": "https://euromaidanpress.com/2026/12/10/two-raids-in-14-days-drones-return-to-the-russian-town-whose-azot-plant-feeds-explosives-makers-as-a-rostov-on-don-high-rise-is-damaged/"
+      },
+      {
+       "n": "AP (via CP24)",
+       "u": "https://www.cp24.com/news/world/2026/12/09/russian-military-claims-troops-are-closing-in-on-a-major-ukrainian-city-as-putin-vows-more-advances/"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes"
+      }
+     ],
+     "art": {
+      "id": "nga-62641",
+      "src": "https://api.nga.gov/iiif/391cb2aa-b6d1-4417-979c-9e29337ce027/full/!1280,1280/0/default.jpg",
+      "title": "First Snow at Veneux-Nadon",
+      "artist": "Alfred Sisley",
+      "year": "1878",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html",
+     "m": 2
+    },
+    {
+     "k": "Politics · Shutdown",
+     "h": "Senate funding package fails as a Friday shutdown deadline nears",
+     "d": "With federal funding set to lapse at midnight on Friday, the Senate must choose between reviving its broad package and accepting the House’s simpler stopgap.",
+     "b": [
+      "The U.S. Senate failed on Wednesday night, December 9, to advance a sweeping year-end spending package, leaving Congress about two days to avoid a partial government shutdown when funding runs out at midnight on Friday, December 11. The procedural vote was 45 to 50, short of the 60 votes needed to begin debate, Reuters reported. Democrats voted against it and were joined by six Republicans.",
+      "The setback came hours after the House passed its own, narrower bill by 344 votes to 74, as Pax reported on Wednesday. That measure would keep most agencies running at current spending levels through March 19, and would fund veterans’ programmes, military construction and Congress itself for a full year.",
+      "The Senate’s version is far broader. Majority Leader John Thune has tried to fold government funding together with the annual defence policy bill, a farm bill, money for air traffic controllers and a set of health measures, according to Yahoo News. Reuters said both chambers’ bills add money for Navy shipbuilding and for military cyber and artificial intelligence programmes, and that the Senate bill includes 12.5 billion dollars for the Federal Aviation Administration.",
+      "## Why it stalled",
+      "Some Democrats said they could not vote for a package whose full text they had not seen. “The details are not sufficient,” said Senator Tim Kaine of Virginia, according to Yahoo News. Others said they would rather simply pass the House bill. The deeper dispute is over the war with Iran: Democrats have demanded new limits on Pentagon spending for the conflict, which has driven up energy costs, Reuters reported.",
+      "Thune voiced frustration on the Senate floor and switched his own vote to no, a procedural step that lets him bring the package back for another try, Reuters said. He conceded that the House vote probably makes a bigger Senate deal harder to reach, according to Yahoo News. House Speaker Mike Johnson has described the House bill as a fallback and said the chamber would look at a Senate package if one passed.",
+      "Even if senators agree on a plan, time is tight. Finishing before Friday night would require all 100 senators to agree to speed up the usual procedures, NBC News reported. The House has six legislative days left before its holiday recess.",
+      "## What a shutdown would mean",
+      "A lapse would be the fourth government shutdown since Trump returned to office in January 2025, according to Reuters. Trump has warned that a shutdown would lead him to cut off foreign aid, including to Ukraine, and the Pentagon has reportedly begun preparing, Yahoo News reported. Secretary of State Marco Rubio defended the threat on Wednesday, according to NBC News. Aides and experts told NBC that such moves would face legal and congressional obstacles.",
+      "The political calendar adds pressure. Democrats take control of both chambers of Congress in January, Reuters noted, which gives them little reason to accept terms now that they dislike."
+     ],
+     "w": "A shutdown would disrupt federal services and pay just before the holidays, and Trump has tied it to U.S. aid for Ukraine.",
+     "x": "Watch whether Thune brings the package back on Thursday or turns to the House stopgap, and whether all 100 senators agree to a fast-track vote before midnight on Friday.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+      },
+      {
+       "n": "Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html"
+      },
+      {
+       "n": "NBC News",
+       "u": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-deportations-congress-shutdown-live-updates-rcna613652"
+      }
+     ],
+     "art": {
+      "id": "nga-127695",
+      "src": "https://api.nga.gov/iiif/4f95c866-94c7-4b84-b29f-6873321ef55f/full/!1280,1280/0/default.jpg",
+      "title": "George Washington",
+      "artist": "Gilbert Stuart",
+      "year": "c. 1803",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html",
+     "m": 2
+    },
+    {
+     "k": "Markets · Federal Reserve",
+     "h": "Asian stocks rally as investors shrug off the Fed’s rate rise",
+     "d": "Markets took the Federal Reserve’s second increase of the year in stride, but a stronger dollar and a weak yen show the pressure higher U.S. rates still exert.",
+     "b": [
+      "Stock markets across Asia rose on Thursday, December 10, after the U.S. Federal Reserve raised interest rates and signalled more increases to come, a move investors had widely expected. Japan’s Nikkei 225 gained 0.8% to close at 59,814.04, South Korea’s Kospi rose 1.7% to 5,351.09, and Taiwan’s main index added 0.64%, AFP reported. MSCI’s broadest index of Asia-Pacific shares outside Japan was up 0.8%, according to Reuters.",
+      "The Fed lifted its benchmark rate by a quarter of a percentage point on Wednesday to a range of 4% to 4.25%, its second increase of 2026, in a unanimous decision, as Pax reported on Wednesday evening. Its projections pencil in at least two more increases next year, and almost half of policymakers see as many as three, according to AFP.",
+      "Fed Chair Kevin Warsh said policymakers were not behind the curve on inflation. “We think it’s too high,” he said, adding that the Fed was prepared to act, according to AFP. Investors had largely prepared for that message. James Ooi, a strategist at Tiger Brokers, told Reuters that markets were already positioned for a hawkish Fed.",
+      "## Chips lead the way",
+      "Technology shares drove much of the rise. Broadcom forecast revenue above analysts’ expectations, pointing to strong demand for custom chips from Google and other cloud companies, Reuters reported, and its shares rose in after-hours trading. Nvidia rose 2.3% during Wednesday’s session after filing a long-delayed quarterly report, AFP said. In Asia, chip and technology stocks including MediaTek, SoftBank, Samsung Electronics and SK Hynix gained.",
+      "On Wall Street on Wednesday, the S&P 500 ended roughly flat, the Nasdaq Composite rose 0.2% and the Dow Jones Industrial Average slipped by less than 0.1%, according to AFP and Reuters. U.S. stock futures edged lower in Asian trading.",
+      "## Dollar strength",
+      "The Fed’s stance kept the dollar firm. The yen traded near 161 per dollar, its weakest level in about four months, since Japan was suspected of intervening to support its currency, Reuters reported. A Reuters poll found most economists expect the Bank of Japan to raise its own rates by a quarter point this month. The yield on the 10-year Treasury note held near 4.94%.",
+      "Traders in fed funds futures put the chance of another quarter-point increase at the Fed’s late-January meeting at about 75%, according to CME’s FedWatch tool, cited by Reuters. Oil was little changed, with Brent crude near 89.6 dollars a barrel. It had fallen about a dollar on Wednesday after U.S. data showed a larger-than-expected build in crude and fuel stocks, while attacks on shipping in the Strait of Hormuz continued to support prices, Reuters said.",
+      "Tai Hui of JPMorgan Asset Management told AFP he expected future increases to be measured. Christian Scherrmann of Deutsche Asset Management told AFP that the Fed appears to be aiming to bring the economy in to land in 2028 with minimal disruption."
+     ],
+     "w": "Higher U.S. rates ripple through the world economy by strengthening the dollar and raising borrowing costs, which squeezes import-dependent economies such as Japan’s.",
+     "x": "Watch the next U.S. consumer price figures, the Bank of Japan’s December meeting, and the Fed’s next decision in late January, where futures markets see another increase as likely.",
+     "src": [
+      {
+       "n": "Reuters (via Business Standard)",
+       "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+      },
+      {
+       "n": "AFP (via Taipei Times)",
+       "u": "https://taipeitimes.com/News/biz/archives/2026/12/10/2003869239"
+      },
+      {
+       "n": "Reuters (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/business/2026/12/10/asian-markets-stage-relief-rally-after-fed-hike"
+      }
+     ],
+     "art": {
+      "id": "nga-46089",
+      "src": "https://api.nga.gov/iiif/132e789c-27da-4f54-a68d-3e2b691a9448/full/!1280,1280/0/default.jpg",
+      "title": "The Dogana and Santa Maria della Salute, Venice",
+      "artist": "Joseph Mallord William Turner",
+      "year": "1843",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html",
+     "m": 2
+    },
+    {
+     "k": "Justice · Nobel Peace Prize",
+     "h": "Navi Pillay accepts the Nobel Peace Prize with a plea for justice",
+     "d": "The South African jurist, honoured for strengthening international law, used her moment in Oslo to argue that even entrenched injustice can end.",
+     "b": [
+      "Navi Pillay, the South African judge and former United Nations human rights chief, received the Nobel Peace Prize at a ceremony in Oslo City Hall on Thursday, December 10. The ceremony, scheduled to begin at 1 p.m. local time and last about 90 minutes, was streamed live, and South Africa’s The National carried the broadcast for readers at home. In her speech, the 85-year-old recalled that as a young woman she had never expected to see apartheid end in her lifetime, and said its fall showed that “fundamental change is possible and does happen,” Reuters reported.",
+      "The Norwegian Nobel Committee announced the award on October 9, citing her work to promote peace and international law, according to South Africa’s The National. Committee chair Jørgen Watne Frydnes said at the time that the prize was a reminder that the world needs to strengthen international law, according to the Nobel Foundation’s website.",
+      "## A life in the courts",
+      "Pillay’s career traces the arc of modern international justice. She defended political prisoners in apartheid-era South Africa, then served as a judge on the International Criminal Tribunal for Rwanda, and later at the International Criminal Court, AFP reported. She also served as the U.N. High Commissioner for Human Rights.",
+      "Most recently she chaired a U.N. commission of inquiry on the occupied Palestinian territories, which last year accused Israel of committing genocide in Gaza, according to AFP. That work has made the award fiercely contested.",
+      "## A contested award",
+      "Israel’s embassy in Oslo declined its invitation to the ceremony, and Israel’s foreign ministry condemned the choice in harsh language when it was announced, AFP reported. President Donald Trump called the committee highly political. Hours after the prize was announced in October, the United States announced sanctions targeting the operations of the International Criminal Court, AFP said.",
+      "The committee itself has been caught in the dispute. Norway’s Labour Party, which nominated Frydnes, declined to renew his mandate as chair, which ends on December 31, without giving a reason, according to AFP. Trump said the move showed the prize was politically controlled and explained why he had not won it, according to Reuters, which said Frydnes’s ceremony speech did not address the controversy.",
+      "Pillay spoke to reporters in Oslo on Wednesday about her faith in slow-moving courts. She said she believed justice could be delayed but not avoided, that the International Criminal Court would endure, and that she was close to certain Israeli leaders would one day appear before it, AFP reported. In an interview with Reuters on Thursday, she called on governments to support the court as it faces U.S. sanctions.",
+      "At home, some South Africans described her award as a victory over Trump, Reuters reported. Pillay’s own framing was less personal: her life, she said in Oslo, showed that systems which seem permanent can be changed."
+     ],
+     "w": "The prize puts the Nobel committee’s weight behind international courts at a time when they face sanctions from Washington and open defiance from several governments.",
+     "x": "Watch for reaction from Israel and the United States, for any new U.S. measures against the International Criminal Court, and for who replaces Frydnes as committee chair in January.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News UK)",
+       "u": "https://uk.news.yahoo.com/nobel-peace-prize-laureate-pillay-120850406.html"
+      },
+      {
+       "n": "AFP (via Malay Mail)",
+       "u": "https://www.malaymail.com/news/life/2026/12/10/you-get-justice-someday-nobel-winner-pillay-takes-her-prize-and-her-message-to-oslo/246645"
+      },
+      {
+       "n": "The National (South Africa)",
+       "u": "https://thenational.co.za/news/2026-12-10-watch-live-navi-pillay-receives-the-2026-nobel-peace-prize/"
+      },
+      {
+       "n": "NobelPrize.org",
+       "u": "https://www.nobelprize.org/prizes/peace/2026/prize-announcement/"
+      }
+     ],
+     "art": {
+      "id": "nga-168817",
+      "src": "https://api.nga.gov/iiif/543c6df3-90c8-45d9-9705-d91b968d4f4a/full/!1280,1280/0/default.jpg",
+      "title": "Le Défenseur (Counsel for the Defense)",
+      "artist": "Honoré Daumier",
+      "year": "c. 1862/1865",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://uk.news.yahoo.com/nobel-peace-prize-laureate-pillay-120850406.html",
+     "m": 2
+    },
+    {
+     "k": "Technology · Nvidia",
+     "h": "Nvidia admits control failures tied to Huang’s undisclosed ties",
+     "d": "The AI chip giant says its top leadership failed to report key relationships, as regulators, prosecutors and Congress examine possible export violations.",
+     "b": [
+      "Nvidia filed its long-delayed quarterly report on Wednesday, December 9, and disclosed serious weaknesses in its internal controls tied to undisclosed relationships involving its chief executive, Jensen Huang. The company had missed its December 4 filing deadline, as Pax reported last week, and used a five-day extension available under securities rules, CFO Dive reported.",
+      "In the filing with the Securities and Exchange Commission, Nvidia said its disclosure controls were not effective as of October 25, the end of its fiscal third quarter. It listed several material weaknesses. Senior management, it said, failed to set an appropriate tone at the top and failed to report relationships as the company’s conduct and conflict-of-interest rules require. Information about those relationships did not reach the people preparing its financial reports in time, and concerns raised through an internal hotline about a former executive were not passed up the chain.",
+      "Nvidia said the weaknesses did not lead to any misstatement of its financial results. But it said earlier conclusions about its internal controls, including in its last annual report, should no longer be relied on.",
+      "## An investigation at the top",
+      "The filing says Nvidia’s board opened an independent investigation on November 8 into Huang’s relationship with a former executive of Megaspeed International, including whether it broke U.S. law or company policy. The inquiry also covers Huang’s relationships with employees and possible export-control violations. According to the filing, the board accepted Huang’s resignation on November 11, citing a lack of candour, then reinstated him on November 22. CFO Dive reported slightly different dates.",
+      "The SEC, the Justice Department, the Commerce Department and several state authorities are investigating matters including export-control compliance, Huang’s relationships and the company’s disclosures, the filing says. Nvidia is reviewing certain deliveries of controlled products in Taiwan involving one customer and says it will report any violations it finds. Penalties are reasonably possible and could be material, it said, according to the filing and AFP. Shareholders have filed several lawsuits.",
+      "Huang has already testified to House committees and the Senate Banking Committee this month and is due before the House Intelligence Committee on Thursday, December 10, according to the filing.",
+      "## Strong sales, shaken trust",
+      "The business itself is booming. Revenue for the quarter was 115.8 billion dollars, up 103% from a year earlier, and net income reached 65.3 billion dollars, the filing shows. Sales to data centres, driven by demand for artificial intelligence chips, made up 107.6 billion dollars. Nvidia’s shares rose 2.3% on Wednesday, AFP reported.",
+      "Accounting experts say such a delay is extremely rare. “Companies of this size functionally never delay their filings,” Jack Castonguay, an accounting professor at Hofstra University, told CFO Dive. Nvidia says it is appointing a chief compliance officer who reports to the board and is reviewing its conflict-of-interest policy and hotline."
+     ],
+     "w": "Nvidia supplies most of the chips behind the AI boom, so questions about its governance and export compliance matter for markets, for U.S.-China technology policy and for the wider industry.",
+     "x": "Watch Huang’s testimony to the House Intelligence Committee on Thursday, the results of the board’s investigation, and any action by the SEC, Justice Department or Commerce Department.",
+     "src": [
+      {
+       "n": "Nvidia Form 10-Q (SEC)",
+       "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+      },
+      {
+       "n": "CFO Dive",
+       "u": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/"
+      },
+      {
+       "n": "AFP (via Taipei Times)",
+       "u": "https://taipeitimes.com/News/biz/archives/2026/12/10/2003869239"
+      },
+      {
+       "n": "Reuters (via Business Standard)",
+       "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+      }
+     ],
+     "art": {
+      "id": "klee-ghost",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Paul_Klee_-_Gespenst_eines_Genies_%28Ghost_of_a_Genius%29_-_Google_Art_Project.jpg/1280px-Paul_Klee_-_Gespenst_eines_Genies_%28Ghost_of_a_Genius%29_-_Google_Art_Project.jpg",
+      "title": "Ghost of a Genius",
+      "artist": "Paul Klee",
+      "year": "1922",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+     "m": 2
+    },
+    {
+     "k": "Health · Lupus",
+     "h": "FDA approves a B-cell drug that eases flares in the most common lupus",
+     "d": "Roche’s Gazyva becomes a new option for adults with systemic lupus, an autoimmune disease that mostly strikes young women and can damage organs over time.",
+     "b": [
+      "The U.S. Food and Drug Administration has approved Roche’s drug Gazyva, known generically as obinutuzumab, for adults with moderate to severe systemic lupus erythematosus who are already receiving standard treatment, the company announced on Friday, December 4. Systemic lupus is the most common form of the disease.",
+      "Lupus is an autoimmune condition in which the body’s immune system attacks its own tissues, causing inflammation in the skin, joints, kidneys and other organs. It affects more than 200,000 people in the United States and about 3 million worldwide, most of them women between 15 and 44, according to Roche and STAT. Women of colour are disproportionately affected. About half of patients develop kidney inflammation, known as lupus nephritis, within five years, Roche said.",
+      "## What the trial found",
+      "The approval rests on a late-stage trial called ALLEGORY, which enrolled about 300 people and was published in the New England Journal of Medicine. After a year, 76.7% of patients who received Gazyva on top of standard care met the trial’s main measure of improvement, compared with 53.5% of those given a placebo, according to Roche.",
+      "The drug also helped patients cut back on steroids, which carry heavy long-term side effects. Eighty per cent of those on Gazyva were able to reduce their daily steroid dose to 7.5 milligrams or less and keep it there through the end of the year, against 54.1% on placebo. The risk of a disease flare fell by about 42%, Roche reported.",
+      "Serious side effects occurred in 16% of patients on Gazyva and 12% on placebo, with infections and injection-site reactions the most common problems, STAT reported, citing the published study. No patients on the drug stopped treatment because of side effects. Unlike the two other biologic drugs approved for systemic lupus, Gazyva carries a boxed warning about hepatitis B reactivation and a rare brain infection, STAT and Fierce Pharma noted.",
+      "## How it works",
+      "Gazyva is a laboratory-made antibody that attaches to B cells, immune cells that Roche says drive inflammation and disease activity in lupus, and kills them directly. It is already approved for lupus nephritis in more than 65 countries, according to Roche. After an initial course of doses spread over about six months, patients receive it twice a year, Fierce Pharma reported.",
+      "Jay Garg, who leads nephrology and rheumatology at Roche’s Genentech unit, told Fierce Pharma that each flare adds to the damage the disease causes over time. Louise Vetter, chief executive of the Lupus Foundation of America, called the approval “an encouraging development” for patients, according to Roche. Gazyva joins two other biologic drugs approved for the condition, GSK’s Benlysta and AstraZeneca’s Saphnelo.",
+      "European regulators have also backed the drug for systemic lupus, and a final decision by the European Commission is expected soon, Roche said."
+     ],
+     "w": "Lupus has few effective treatments, and a drug that reduces flares and lets patients cut back on steroids could spare many young women years of organ damage.",
+     "x": "Watch for the European Commission’s decision on the drug, its uptake against rival treatments, and longer-term results from the trial’s two-year open-label extension.",
+     "src": [
+      {
+       "n": "Roche",
+       "u": "https://www.roche.com/media/releases/med-cor-2026-12-04"
+      },
+      {
+       "n": "STAT",
+       "u": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/"
+      },
+      {
+       "n": "Fierce Pharma",
+       "u": "https://fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus"
+      }
+     ],
+     "art": {
+      "id": "nga-5931",
+      "src": "https://api.nga.gov/iiif/940b1789-eabf-44fa-b367-a75bec6b33ef/full/!1280,1280/0/default.jpg",
+      "title": "Gathering Fruit",
+      "artist": "Mary Cassatt",
+      "year": "c. 1893",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slips below $49,000 as the Fed’s 2027 outlook sinks in",
+     "d": "After a brief climb past $50,000, bitcoin fell back as traders weighed the prospect of higher U.S. interest rates next year and lingering quantum-security fears.",
+     "b": [
+      "Bitcoin fell to about $48,940 in Asian trading on Thursday, December 10, down 2.1%, while ether slipped 1.5% to about $1,481, according to Reuters. Data from Trading Economics showed a similar picture, with bitcoin down nearly 3% and ether down almost 2% on the day.",
+      "The drop reversed part of a rally that had carried bitcoin above $50,000 around the Federal Reserve’s decision on Wednesday. Early in the Asian session, Reuters price data still showed bitcoin just above that level. On Wednesday morning, before the Fed announced its move, bitcoin had traded near $48,600 after touching a five-day high above $49,000, CoinDesk reported.",
+      "## The Fed’s long shadow",
+      "The Fed raised its benchmark rate by a quarter of a percentage point to a range of 4% to 4.25% and signalled at least two more increases in 2027. Higher interest rates tend to weigh on assets such as bitcoin that pay no income, because safer investments like Treasury bonds become more rewarding. With the increase itself fully expected, CoinDesk said traders were focused on the Fed’s guidance for next year, which pointed to further increases. Traders now see about a 75% chance of another quarter-point rise at the Fed’s late-January meeting, according to CME data cited by Reuters, and the yield on the 10-year Treasury note held near 4.94%.",
+      "The outlook comes as a period of heavy selling eases. Before the Fed meeting, U.S. spot bitcoin exchange-traded funds had drawn more than $600 million of new money over two days, CoinDesk reported, after investors pulled more than $7 billion over the previous six weeks. Bitcoin had just suffered its steepest weekly fall since June 2022, CoinDesk said, and a widely followed sentiment gauge still showed “extreme fear.”",
+      "## The quantum question",
+      "Part of that fear has nothing to do with interest rates. Concern that advances in quantum computing and artificial intelligence could one day break the cryptography that protects bitcoin wallets fuelled a sell-off last week, according to Reuters and CoinDesk. In response, more than 80 crypto firms have pledged to work together on post-quantum security, Reuters reported on Thursday.",
+      "Bitcoin relies on digital signatures that are considered safe against today’s computers. Researchers have long warned that a large, error-corrected quantum computer could in theory derive private keys from public ones, which would expose coins held at addresses whose public keys are already visible on the blockchain. Moving bitcoin to new, quantum-resistant signatures would require broad agreement among the network’s users and developers, a slow process for a system with no central authority.",
+      "Activity in derivatives markets eased ahead of the Fed decision, with liquidations of leveraged positions falling about 20% over 24 hours, CoinDesk reported on Wednesday. Expected swings in bitcoin’s price, measured by options markets, had also dropped by about half from a spike in early December, it said."
+     ],
+     "w": "Crypto prices now move closely with expectations for U.S. interest rates, while the quantum-security debate is becoming a real test of how a decentralised network makes hard changes.",
+     "x": "Watch upcoming U.S. inflation data, daily flows into bitcoin ETFs, and whether the industry’s quantum-security pledge turns into concrete proposals for upgrading bitcoin.",
+     "src": [
+      {
+       "n": "Reuters (via Business Standard)",
+       "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
+      },
+      {
+       "n": "Trading Economics",
+       "u": "https://tradingeconomics.com/ethusd:cur"
+      },
+      {
+       "n": "Reuters (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/business/2026/12/10/asian-markets-stage-relief-rally-after-fed-hike"
+      }
+     ],
+     "art": {
+      "id": "nga-195704",
+      "src": "https://api.nga.gov/iiif/fcb56b21-0973-406a-bd19-77db41646eba/full/!1280,1280/0/default.jpg",
+      "title": "Safe Money",
+      "artist": "Victor Dubreuil",
+      "year": "1898 or later",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html",
+     "m": 2
+    }
+   ],
+   "id": "20261210-am",
+   "label": "Thursday, December 10, 2026",
+   "published": "2026-12-10T12:46:22+00:00"
+  },
   {
    "edition": "Evening",
    "date": "2026-12-09",
@@ -2359,366 +2754,6 @@
    "id": "20261207-pm",
    "label": "Monday, December 7, 2026",
    "published": "2026-12-07T17:40:43+00:00"
-  },
-  {
-   "edition": "Morning",
-   "date": "2026-12-07",
-   "plate": {
-    "id": "matejko-stanczyk",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jan_Matejko%2C_Sta%C5%84czyk.jpg/1280px-Jan_Matejko%2C_Sta%C5%84czyk.jpg",
-    "title": "Stańczyk",
-    "artist": "Jan Matejko",
-    "year": "1862",
-    "pos": "50% 40%"
-   },
-   "otd": "On December 7, 1941, Japanese aircraft attacked the U.S. Pacific Fleet at Pearl Harbor in Hawaii, drawing the United States into the Second World War.",
-   "stories": [
-    {
-     "k": "World · Israel",
-     "h": "Eisenkot says he has a government that would end Netanyahu's tenure",
-     "d": "A former army chief has assembled a fragile coalition that could replace Israel's longest-serving prime minister within days, if it survives a Knesset vote.",
-     "b": [
-      "Gadi Eisenkot, the former chief of staff of the Israel Defense Forces, told President Isaac Herzog on Sunday evening, December 6, that he had formed a government. He said he would present what would be Israel's 38th government to parliament for a vote of confidence. If it passes, Benjamin Netanyahu, who has led Israel for a total of 19 years, would leave office.",
-      "The announcement came only hours before Eisenkot's mandate to form a coalition ran out at midnight, according to The Jerusalem Post. Herzog had handed him that mandate on November 8, after an election on October 27 in which no party came close to the 61 seats needed for a majority in the 120-member Knesset.",
-      "## A coalition short of a majority",
-      "The arithmetic remains thin. Al Jazeera reported that Eisenkot has 46 confirmed votes, built around his Yashar party, Avigdor Liberman's Yisrael Beiteinu, Yair Lapid's Yesh Atid and Yair Golan's Democrats. Six lawmakers who broke away from Naftali Bennett's camp last week have agreed to join Yashar, the Post said, though talks over their posts were still going on.",
-      "That leaves Eisenkot relying on two outside forces. The first is the Arab parties, which won a record 19 seats, Al Jazeera said. The leaders of Ra'am and the Joint List have pledged to back a government that replaces Netanyahu, according to the Post, either by voting for it or by abstaining, which would let a minority government take office. Eisenkot has said Ra'am will not sit in his cabinet.",
-      "The second is United Torah Judaism, the ultra-Orthodox alliance with seven seats. Its rabbis met on Saturday night without announcing a decision, The Times of Israel reported. The sticking point is military service for yeshiva students. Eisenkot campaigned on universal conscription and has said his government would pass a full conscription law without compromises, while the alliance opposes compulsory service on religious grounds. Hebrew media reports cited by The Times of Israel said he would govern with 47 seats if the party declined.",
-      "Eisenkot framed the move as a necessity. He was quoted by the Post as saying, \"We have no choice but to form an emergency government.\" He said Netanyahu's Likud had rejected a unity government and that his offer to Likud would stand until the vote. Netanyahu had proposed last week to share the premiership by rotation, the Post reported, but the talks collapsed.",
-      "Netanyahu remains caretaker prime minister until a new cabinet is sworn in. He faces charges of fraud, bribery and breach of trust, and has asked courts to postpone his trials so he can attend to his duties, including the war with Iran, Al Jazeera said. He called a protest against any coalition that depends on Palestinian citizens' parties, and thousands rallied outside the Knesset.",
-      "The swearing-in must take place within seven days, and the Post said it was expected this week. The coalition's agreements and guidelines must be filed with parliament at least 24 hours before the session, which the Knesset speaker, Matan Kahana of Yashar, is to schedule."
-     ],
-     "w": "A change of government would end the Netanyahu era in the middle of a regional war and could shift Israel's approach to Iran, Gaza and the courts.",
-     "x": "The Knesset confidence vote must take place within a week, and United Torah Judaism's answer on conscription will decide whether Eisenkot governs with a majority or a minority.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
-      },
-      {
-       "n": "The Jerusalem Post",
-       "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230"
-      },
-      {
-       "n": "The Times of Israel",
-       "u": "https://www.timesofisrael.com/liveblog-december-06-2026/"
-      }
-     ],
-     "art": {
-      "id": "titian-venier",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Titian_-_Portrait_of_the_Doge_Francesco_Venier_-_WGA22975.jpg",
-      "title": "Portrait of Doge Francesco Venier",
-      "artist": "Titian",
-      "year": "1554–56",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
-     "m": 2
-    },
-    {
-     "k": "War · Strait of Hormuz",
-     "h": "U.S. says another American aircraft caused the F-16 loss near Hormuz",
-     "d": "The military's own admission, alongside a fresh wave of tanker attacks and a disabled blockade runner, shows how crowded and dangerous the Gulf has become.",
-     "b": [
-      "The U.S. fighter jet that went down near the Strait of Hormuz on Friday, December 4, was most likely hit by another American aircraft, U.S. Central Command said on Sunday. In a statement reported by ABC News, the command said a preliminary assessment found that the F-16 pilot ejected because of incorrect targeting by another U.S. aircraft, and that a full investigation was under way.",
-      "The pilot ejected near the coast of Oman and was picked up from rough water by an uncrewed surface vessel, ABC reported. Central Command said the incident happened as forces responded to several drone and missile threats launched by Iran's Revolutionary Guards. The pilot was described as being in good condition.",
-      "The explanation settles days of conflicting accounts. Unnamed officials had earlier told CBS News the jet was believed to have been hit by a surface-to-air missile, while others told ABC that friendly fire was suspected. President Donald Trump said on Friday that the cause might have been enemy fire or a fault with the plane, according to Al Jazeera. Iran's military said its own air defence data showed another U.S. jet had fired the missile. An Iranian news agency that first claimed Iran had shot the plane down later withdrew the report. It is not the first such loss: an F-15E went down in April, and its pilot was also rescued, Al Jazeera noted.",
-      "## Pressure on shipping",
-      "The air incident came amid a sharp rise in attacks on tankers. On Sunday, Central Command said a U.S. aircraft used precision munitions to disable the Angola-flagged tanker Fogas in the Gulf of Oman after its crew repeatedly ignored orders while trying to break the blockade of Iranian ports. The command said no crew were hurt and that U.S. forces had redirected 166 commercial vessels and disabled seven since July.",
-      "The British military's maritime agency, UKMTO, counted six incidents involving tankers since Friday, five of them classed as attacks, ABC reported. One tanker was hit by an unknown projectile while at anchor off Khor Fakkan in the United Arab Emirates; its crew was safe. Iran's Revolutionary Guards said on Saturday that five tankers they accused of illicit cargo and unauthorised routes had been struck by explosions and fires, according to Al Jazeera. Earlier in the week the Guards claimed tankers had hit sea mines, a claim CBS said was not independently confirmed. UKMTO also reported an incident involving an LPG tanker and military forces off Sohar, in Oman, with no casualties.",
-      "The war began on February 28 with joint U.S. and Israeli strikes on Iran that killed senior Iranian leaders, including Supreme Leader Ayatollah Ali Khamenei, ABC said. The two sides signed a memorandum of understanding in June, but negotiations have since stalled. Speaking at the Doha Forum, Iran's foreign minister, Abbas Araghchi, said, \"The situation is dangerous, no doubt about that.\""
-     ],
-     "w": "A friendly-fire loss and near-daily tanker strikes show the risks of a blockade enforced in crowded waters that carry much of the world's oil.",
-     "x": "Central Command's full investigation into the F-16 is ongoing; shipping agencies will be watching whether attacks on tankers east of the strait continue at the weekend's pace.",
-     "src": [
-      {
-       "n": "ABC News",
-       "u": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
-      },
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-      }
-     ],
-     "art": {
-      "id": "turner-snowstorm",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg/1280px-Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
-      "title": "Snow Storm: Steam-Boat off a Harbour’s Mouth",
-      "artist": "J. M. W. Turner",
-      "year": "1842",
-      "pos": "50% 40%"
-     },
-     "u": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
-     "m": 2
-    },
-    {
-     "k": "World · Pakistan",
-     "h": "Attack on Pakistan's Reko Diq mine kills eight and halts the project",
-     "d": "A separatist raid on one of the world's largest untapped copper and gold deposits threatens Pakistan's hopes of drawing foreign mining investment.",
-     "b": [
-      "Barrick has suspended all work at the Reko Diq copper and gold project in Pakistan's Balochistan province after a separatist attack that killed eight people, including three foreign workers, according to Reuters and Al Jazeera. The bodies of the foreigners, two South Africans and an Australian, were flown to Karachi and will be sent home after post-mortem examinations, Reuters reported.",
-      "Fighters stormed a camp at the site late on Friday, December 4. Officials told Reuters the assault began with a large car bomb, after which the attackers came in from several sides. The Baloch Liberation Front, a separatist group, claimed responsibility, and a spokesman said explosives had been used to destroy an entrance gate. The provincial government at first blamed a different group, the Baloch Liberation Army, Al Jazeera noted.",
-      "## A day-long standoff",
-      "The siege lasted about 24 hours and ended with the deaths of all seven attackers, both outlets said. Officials told Reuters that 23 workers had been taken hostage. An Australian government spokesperson put the number of hostages at about 30, according to Al Jazeera, so the exact figure remains unclear. Accounts of the number rescued also differ: Prime Minister Shehbaz Sharif said more than 1,000 employees were evacuated, while officials cited by Reuters said more than 1,600 were brought out of a camp that housed 347 foreigners and 1,356 Pakistanis.",
-      "Reports of the dead vary slightly as well. Reuters counted the three foreigners, four Pakistani civilians and a soldier. Al Jazeera said eight civilians and a soldier died. Barrick said four employees and four contractors were among those killed. Balochistan's chief minister, Sarfraz Bugti, said ten civilians and four members of the security forces were wounded.",
-      "Pakistani officials quickly blamed India. Bugti called the raid an act of terrorism by an Indian proxy, and Interior Minister Mohsin Naqvi said on Sunday that he had no doubt India was behind it, Al Jazeera reported. Pakistan regularly accuses India of backing Baloch separatists, and New Delhi denies it. Australia called the raid an appalling terrorist attack, and China said it would firmly support Pakistan against terrorism, according to Reuters.",
-      "Barrick owns half of Reko Diq; three Pakistani state companies hold a quarter and the Balochistan government the rest, Al Jazeera said. The project is not yet producing. Citing security concerns, Barrick had already slowed development in March and extended its review of the project to mid-2027. Mark Hill, the company's chief executive, said, \"We condemn this horrific attack and are devastated by the loss of our colleagues.\"",
-      "Balochistan, Pakistan's largest province and one of its least developed, borders Iran and Afghanistan and is rich in minerals. Separatists accuse Islamabad of exploiting its resources. The attack follows a train bombing in May that killed 24 people and an April raid on another copper and gold site that killed nine, Al Jazeera said."
-     ],
-     "w": "Reuters called the attack a major setback to Pakistan's efforts to attract mining investment, and an analyst told the agency the killings would deal a heavy blow to future investment.",
-     "x": "Watch for Barrick's decision on when, or whether, to resume work and for Pakistan's security response in Balochistan.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine"
-      },
-      {
-       "n": "Reuters (via Investing.com)",
-       "u": "https://au.investing.com/news/stock-market-news/bodies-of-foreigners-killed-in-barrick-mine-attack-in-pakistan-flown-to-karachi-4817130"
-      }
-     ],
-     "art": {
-      "id": "cezanne-bibemus",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/La_Montagne_Sainte-Victoire_vue_de_la_carri%C3%A8re_Bib%C3%A9mus%2C_par_Paul_C%C3%A9zanne.jpg/1280px-La_Montagne_Sainte-Victoire_vue_de_la_carri%C3%A8re_Bib%C3%A9mus%2C_par_Paul_C%C3%A9zanne.jpg",
-      "title": "Mont Sainte-Victoire from the Bibémus Quarry",
-      "artist": "Paul Cézanne",
-      "year": "c. 1897",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine",
-     "m": 2
-    },
-    {
-     "k": "Politics · Congress",
-     "h": "Congress faces a Friday funding deadline as the Iran fight goes on",
-     "d": "Lawmakers return for a week that could bring a fourth shutdown of Trump's second term, with the war against Iran at the centre of the dispute.",
-     "b": [
-      "Congress begins a short, consequential week with federal funding due to run out at the end of Friday, December 11. If no bill passes by then, much of the government would shut down for the fourth time since President Donald Trump returned to office, according to Reuters and Yahoo News. The last full shutdown, in November of last year, lasted 43 days.",
-      "The main obstacle is the war with Iran. Some Senate Democrats, including Chris Van Hollen of Maryland, say they will not vote for any spending bill that pays for what he calls an illegal war, and Democrats have threatened to block any measure that includes war money. Republicans say their aim is a package that strengthens the military.",
-      "## Looking for a middle path",
-      "Several compromises are in circulation. Senators Tammy Duckworth, Tim Kaine and Jeff Merkley, all Democrats, have proposed barring the use of funds to attack Iran without approval from Congress while still allowing defensive operations, Yahoo News reported. Senator Jack Reed, the top Democrat on the Armed Services Committee, called the idea a very good foundation. Senator Chris Coons has floated a vote on ending offensive operations and limiting munitions money to defensive weapons, Reuters said.",
-      "Some Republicans have signalled flexibility. Senator Kevin Cramer said limits on the war might be acceptable if the alternative were a shutdown, according to Reuters. Senator John Kennedy, a Republican appropriator, dismissed the line between offensive and defensive operations as artificial but said he would help give Democrats political cover, Yahoo News reported. President Trump could veto a bill that restricts the war more than he will accept.",
-      "Senate Majority Leader John Thune has scheduled a procedural vote early this week on a House bill that would serve as the vehicle for a bipartisan deal, and said text needed to be ready by Monday, Reuters reported. Both parties sounded hopeful on Thursday, and a final package could also cover farm and defence policy. Coons told Reuters there was unanimity in the Democratic caucus against shutting the government down.",
-      "Leaders are also weighing a much larger package that would fold in a defence policy bill and an extension of surveillance powers, according to Yahoo News, citing Punchbowl News. Representative Rosa DeLauro, who is due to chair the House Appropriations Committee next year, said there was no way she would support such a combined bill.",
-      "In the House, Speaker Mike Johnson has said his chamber is waiting on the Senate. \"We're sort of at the mercy of the Senate right now,\" he said, according to Yahoo News. A funding bill needs 60 votes to clear the Senate, meaning at least seven Democrats must join a united Republican conference, Gray Television's Washington bureau noted.",
-      "The fight also previews next year's balance of power. Democrats regained control of Congress in November's midterm elections and will hold 56 Senate seats in January, Yahoo News reported, giving them more leverage over war spending once the new Congress is seated."
-     ],
-     "w": "The outcome decides whether federal services keep running through the holidays and whether Congress places its first real limits on the Iran war.",
-     "x": "A Senate procedural vote is expected early in the week; the funding deadline is midnight at the end of Friday, December 11.",
-     "src": [
-      {
-       "n": "Reuters (via The Jerusalem Post)",
-       "u": "https://www.jpost.com/american-politics/article-917226"
-      },
-      {
-       "n": "Yahoo News (via AOL)",
-       "u": "https://www.aol.com/articles/government-shutdown-deadline-looming-congress-222528000.html"
-      },
-      {
-       "n": "Gray DC (WTVA)",
-       "u": "https://www.wtva.com/2026/12/06/week-ahead-washington-december-6/"
-      }
-     ],
-     "art": {
-      "id": "bruegel-carnival",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Fight_Between_Carnival_and_Lent.jpg/1280px-The_Fight_Between_Carnival_and_Lent.jpg",
-      "title": "The Fight Between Carnival and Lent",
-      "artist": "Pieter Bruegel the Elder",
-      "year": "1559",
-      "pos": "50% 45%"
-     },
-     "u": "https://www.jpost.com/american-politics/article-917226",
-     "m": 2
-    },
-    {
-     "k": "Markets · Federal Reserve",
-     "h": "Fed set to raise rates on Wednesday despite a surprise drop in jobs",
-     "d": "The central bank appears ready to keep fighting war-driven inflation even after November payrolls fell, in a week that also brings fresh price data.",
-     "b": [
-      "The Federal Reserve is widely expected to raise interest rates by a quarter of a percentage point when it announces its decision on Wednesday, December 9, even though the U.S. economy unexpectedly lost jobs in November. Futures prices tracked by CME FedWatch put the chance of a quarter-point increase at about 95 percent late last week, Kiplinger reported.",
-      "The Labor Department said on Friday that employers cut 6,000 jobs in November. Economists polled by Reuters had expected a gain of 90,000. October's figure was revised down to 144,000 from 165,000. Forecasts had ranged from a gain of 50,000 to one of 210,000. Yet the unemployment rate fell to 4.0 percent from 4.1 percent, which Reuters attributed to a smaller labour force; a year earlier it stood at 4.5 percent. Health care and manufacturing added jobs, while transportation, warehousing and retail shed them, Kiplinger reported. The payroll firm ADP had shown private employers adding 76,000 positions.",
-      "## Why a weak report may not matter",
-      "Several details explain why the Fed may look past the payroll drop. Reuters noted that economists now estimate the economy needs between zero and 40,000 new jobs a month to keep pace with growth in the working-age population, far below the more than 150,000 needed in 2024. Job openings rose to nearly 7.74 million in October, a near two-and-a-half-year high, and first-time claims for unemployment benefits fell to their lowest level in more than 57 years.",
-      "Inflation remains the bigger worry. Investors cited by Kiplinger said prices are still the Fed's main concern, and Reuters has reported that the war with Iran is widely blamed for soaring fuel and other costs. Brent crude traded near 92 dollars a barrel and U.S. crude near 83 dollars early on Monday, according to Yahoo Finance. The Labor Department's consumer price index for November is due on Thursday and could shape expectations for the months ahead. Reuters said markets were already leaning toward another increase in January.",
-      "The decision will be the Fed's last of the year under its chair, Kevin Warsh. Analysts quoted by Kiplinger ruled out a larger half-point move.",
-      "## A busy week for investors",
-      "Stock futures were mixed early on Monday. Futures on the Nasdaq 100 slipped about half a percent while Dow futures edged up, Yahoo Finance reported, as investors reassessed shares tied to artificial intelligence. Bitcoin hovered near 48,000 dollars after an AI-related sell-off. U.S. exchanges began a new schedule of nearly round-the-clock trading on Sunday, giving investors 23 hours a day to react to news.",
-      "Corporate results add to the calendar. Toll Brothers reports on Monday, followed later in the week by Broadcom, Adobe, Costco, Lululemon and GameStop, according to Yahoo Finance."
-     ],
-     "w": "A rate increase would raise borrowing costs for households and businesses just as hiring stalls, testing whether the Fed can curb inflation without tipping the economy into recession.",
-     "x": "The Fed announces its decision on Wednesday afternoon, December 9; the November consumer price index follows on Thursday, December 10.",
-     "src": [
-      {
-       "n": "Reuters (via Yahoo Finance)",
-       "u": "https://finance.yahoo.com/economy/articles/us-economy-unexpectedly-loses-6-141909957.html"
-      },
-      {
-       "n": "Kiplinger",
-       "u": "https://www.kiplinger.com/investing/economy/jobs-report-november-2026-what-to-expect"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
-      }
-     ],
-     "art": {
-      "id": "reymerswaele-banker",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Marinus_van_Reymerswale_-_The_Banker_and_His_Wife_-_WGA19323.jpg",
-      "title": "The Banker and His Wife",
-      "artist": "Marinus van Reymerswaele",
-      "year": "c. 1540",
-      "pos": "50% 40%"
-     },
-     "u": "https://finance.yahoo.com/economy/articles/us-economy-unexpectedly-loses-6-141909957.html",
-     "m": 2
-    },
-    {
-     "k": "Health · Ebola",
-     "h": "Two workers carrying Ebola supplies killed in an attack in Congo",
-     "d": "Violence is now the biggest threat to containing the fastest-growing Ebola outbreak on record, which has killed more than 6,000 people since May.",
-     "b": [
-      "Two men transporting supplies for the Ebola response in the Democratic Republic of Congo were killed in an armed attack, the head of the World Health Organization, Tedros Adhanom Ghebreyesus, said on Sunday, December 6. Both worked for a company the WHO uses to move supplies, according to the Associated Press and Reuters. Neither agency reported where the attack took place or who carried it out.",
-      "In a statement, Tedros warned that the fighting was undermining efforts to stop the disease. \"Relentless fighting in eastern DRC is actively derailing the Ebola response,\" he said, according to the AP. He said front-line teams had been forced to restrict their movements and that containing the outbreak would become nearly impossible if the violence did not stop.",
-      "## A record outbreak with no vaccine",
-      "The outbreak was declared in mid-May and is Congo's 17th. It is caused by the Bundibugyo strain of the virus, a rare form for which there is no approved vaccine or treatment, the AP reported. Health Ministry figures published at the end of November showed 12,254 people infected and at least 6,025 dead, the AP said, making it the fastest-growing Ebola outbreak on record.",
-      "The disease has reached eight provinces, but more than 95 percent of new cases are in Ituri, Haut-Uele and North Kivu, the AP reported. All three lie in the east, where the army and a patchwork of rebel groups have fought for years. Ituri alone accounted for more than 8,100 confirmed cases in late November, according to the European Centre for Disease Prevention and Control, which said the true number of infections is probably higher than reported. By its count, 69 of the country's 178 health zones had recorded cases.",
-      "Health workers have faced repeated hostility. On November 29 an unidentified group attacked a health centre in Beni, in North Kivu, shortly after a visit by staff from an Ebola treatment centre, the AP reported; witnesses said young people chased the workers' vehicles and stoned the windows. Burial teams and outreach workers have also been attacked, and fighting in Ituri has kept response teams away from some communities. A WHO emergency committee has said insecurity makes every part of the response harder.",
-      "The AP said other obstacles include strikes by unpaid health workers, false claims that Ebola does not exist, and displaced families without reliable clean water. The medical charity Doctors Without Borders has said the response in North Kivu is too slow and that Haut-Uele remains overlooked.",
-      "The virus has also crossed borders. The European agency reported 20 cases in Uganda and nine in Kenya, including two deaths, and one case in Nigeria, a patient who was flown to Switzerland for treatment and later discharged. It judged the risk to travellers from Europe as low and the risk to the general European population as very low."
-     ],
-     "w": "With no vaccine for this strain, containment depends on tracing contacts and isolating patients, work that is impossible where responders cannot travel safely.",
-     "x": "Watch for updated Health Ministry case counts and whether the WHO and Congolese authorities can secure safe access to the hardest-hit areas of Ituri and North Kivu.",
-     "src": [
-      {
-       "n": "Associated Press (via STAT)",
-       "u": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/"
-      },
-      {
-       "n": "Reuters (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/articles/two-workers-transporting-ebola-supplies-104617045.html"
-      },
-      {
-       "n": "Associated Press (via WFSB)",
-       "u": "https://www.wfsb.com/2026/11/30/deaths-congos-ebola-outbreak-reach-6000-health-workers-endure-attacks/?outputType=amp"
-      },
-      {
-       "n": "European Centre for Disease Prevention and Control",
-       "u": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-26"
-      }
-     ],
-     "art": {
-      "id": "rembrandt-hundredguilder",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Rembrandt_van_Rijn_-_The_Hundred_Guilder_Print_-_1942.757_-_Cleveland_Museum_of_Art.tif/lossy-page1-1280px-Rembrandt_van_Rijn_-_The_Hundred_Guilder_Print_-_1942.757_-_Cleveland_Museum_of_Art.tif.jpg",
-      "title": "The Hundred Guilder Print",
-      "artist": "Rembrandt",
-      "year": "c. 1649",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/",
-     "m": 2
-    },
-    {
-     "k": "Space · Roman telescope",
-     "h": "NASA to unveil the first images from the Roman Space Telescope",
-     "d": "The new observatory, built to survey the sky far faster than Hubble, is about to show what it can do before science work begins in January.",
-     "b": [
-      "NASA plans to release the first images from the Nancy Grace Roman Space Telescope on Monday afternoon, December 7, at 3:30 p.m. Eastern time. The unveiling will be streamed live from the annual meeting of the American Geophysical Union in San Francisco, the agency said in a media advisory. NASA Administrator Jared Isaacman is scheduled to take part in a conversation about the mission shortly beforehand.",
-      "Roman launched on August 30 on a SpaceX Falcon Heavy rocket from NASA's Kennedy Space Center in Florida, according to NASA and Space.com. After a journey of about three months it reached its working orbit around the second Lagrange point, a gravitationally stable spot roughly 1.5 million kilometres from Earth. The observatory is about 12.7 metres long, Space.com said.",
-      "## Built for breadth",
-      "Roman's main mirror is 2.4 metres across, the same size as Hubble's, ScienceAlert reported. What sets it apart is the breadth of its view. Its Wide Field Instrument, a 300-megapixel infrared camera, captures a patch of sky about 100 times larger than Hubble can in a single shot, according to ScienceAlert, allowing it to survey the heavens up to 1,000 times faster. Over its planned five-year mission, Scientific American reported, Roman should study more than 50 times as much sky as Hubble has in three decades.",
-      "That reach is meant for some of the largest questions in astronomy. NASA says Roman will investigate dark energy, the unexplained force that is speeding up the expansion of the universe, and dark matter, the unseen material that makes up most of the mass in galaxies. It is also expected to find thousands of planets around other stars, Space.com said.",
-      "A second instrument, a coronagraph, will test technology to block the glare of a star so that faint planets beside it can be photographed directly. NASA describes it as a technology demonstration rather than a main science instrument.",
-      "The images to be shown on Monday follow months of checks. The wide-field camera was switched on on September 11, after ten days spent letting moisture escape, and was cooled to about minus 143 degrees Celsius before it recorded its first starlight, Scientific American reported. Earlier test images released by NASA were deliberately out of focus and showed all 18 of the camera's detectors working. Full science operations are scheduled to begin in January 2027.",
-      "The observatory was known for years by the acronym WFIRST before it was renamed for Nancy Grace Roman, NASA's first chief astronomer, Space.com noted. NASA said the images would also be posted on its website, and members of the Roman team would be available to answer reporters' questions on Tuesday, December 8. The agency is inviting the public to adopt a pixel from one of the early images."
-     ],
-     "w": "Roman is NASA's next flagship observatory, and its first images are the earliest public test of whether it can deliver the vast surveys astronomers have planned around it.",
-     "x": "The images are due at 3:30 p.m. Eastern on December 7; Roman experts are available for interviews on December 8, and routine science observations begin in January 2027.",
-     "src": [
-      {
-       "n": "NASA",
-       "u": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/"
-      },
-      {
-       "n": "Space.com",
-       "u": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live"
-      },
-      {
-       "n": "ScienceAlert",
-       "u": "https://www.sciencealert.com/nasa-is-about-to-reveal-the-first-ever-images-from-its-powerful-new-space-telescope-watch-live"
-      },
-      {
-       "n": "Scientific American",
-       "u": "https://www.scientificamerican.com/article/nasas-nancy-grace-roman-telescope-glimpses-its-first-cosmic-light/"
-      }
-     ],
-     "art": {
-      "id": "galileo-nuncius",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Houghton_IC6.G1333.610sa_-_Sidereus_nuncius.jpg/1280px-Houghton_IC6.G1333.610sa_-_Sidereus_nuncius.jpg",
-      "title": "Sidereus Nuncius",
-      "artist": "Galileo Galilei",
-      "year": "1610",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
-     "m": 2
-    },
-    {
-     "k": "Culture · Kennedy Center",
-     "h": "Kennedy Center Honors move to an arena as the hall closes for repairs",
-     "d": "The 49th Honors leave their usual home for the first time, days after a judge cleared the way for a two-year shutdown of the main building.",
-     "b": [
-      "The Kennedy Center Honors, Washington's annual salute to performing artists, will be held on Monday evening, December 7, at Capital One Arena rather than at the John F. Kennedy Center for the Performing Arts, the Associated Press reported. The arena sits about three kilometres east of the center, whose main building is closing for renovation. It is the first time the gala has been staged there.",
-      "This year's five honorees are the singer and songwriter Paul Anka, the record producer David Foster, the actor Andy Garcia, the playwright David Mamet and the country singer Barbara Mandrell. Anka wrote or co-wrote \"My Way,\" made famous by Frank Sinatra, and the theme for Johnny Carson's \"Tonight Show.\" Foster has worked with artists from Chicago to Barbra Streisand. Garcia is known for \"The Untouchables\" and \"The Godfather Part III.\" Mamet wrote \"Glengarry Glen Ross\" and \"American Buffalo,\" and Mandrell, a member of the Country Music Hall of Fame, is known for hits including \"Sleeping Single in a Double Bed.\"",
-      "## A court clears the way",
-      "The move follows a long legal fight over the building. On Friday, December 4, U.S. District Judge Christopher Cooper in Washington partly lifted an injunction he had issued in May that had blocked the closure, according to the AP and FOX 5 DC. The suit was brought by Representative Joyce Beatty, a Democrat from Ohio who sits on the center's board by virtue of her office.",
-      "In May, Cooper had called the board's original decision ill-informed and seemingly preordained. In his new ruling he said the board had since voted on a substantially new plan and that closing for about two years was \"the best of the unpleasant options,\" the AP reported. The order still bars adding President Donald Trump's name to the building, requires notice of other construction and does not authorise demolition.",
-      "According to FOX 5 DC, the closure will shut the Opera House, the Concert Hall, the Eisenhower Theater and the center's smaller stages. An annex, the Reach, is to remain open for limited programming, BroadwayWorld reported.",
-      "The center has been reshaped during Trump's second term. He replaced its leadership and filled the board of trustees, which then elected him chairman, the AP said. He has also redesigned the Honors medallion, replacing the familiar rainbow ribbon with a gold disc made by Tiffany and Co. The honorees were chosen by Trump and the board on the advice of an advisory committee, BroadwayWorld reported.",
-      "The AP noted that the Honors were once largely apolitical, but that several of this year's honorees have been friendly toward Trump. The president was scheduled to present the medallions at the White House on Monday afternoon before the arena performance. CBS is set to broadcast the ceremony on December 27, the AP said."
-     ],
-     "w": "The Honors are the most visible event of a national cultural institution whose future, building and politics have become the subject of court battles.",
-     "x": "CBS airs the ceremony on December 27; the board's renovation plans and the remaining limits in Judge Cooper's order will shape what happens to the building next.",
-     "src": [
-      {
-       "n": "Associated Press (via The Boston Globe)",
-       "u": "https://www.bostonglobe.com/2026/12/07/nation/kennedy-center-honors/"
-      },
-      {
-       "n": "Associated Press (via PBS NewsHour)",
-       "u": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board"
-      },
-      {
-       "n": "FOX 5 DC (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/politics/articles/federal-judge-rules-kennedy-center-174917397.html"
-      },
-      {
-       "n": "BroadwayWorld",
-       "u": "https://www.broadwayworld.com/article/Paul-Anka-David-Foster-Andy-Garcia-David-Mamet-Barbara-Mandrell-Named-Kennedy-Center-Honorees-20261102"
-      }
-     ],
-     "art": {
-      "id": "degas-dancers",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Dancers-%281900%29-Degas.jpg/1280px-Dancers-%281900%29-Degas.jpg",
-      "title": "Dancers",
-      "artist": "Edgar Degas",
-      "year": "1900",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.bostonglobe.com/2026/12/07/nation/kennedy-center-honors/",
-     "m": 2
-    }
-   ],
-   "id": "20261207-am",
-   "label": "Monday, December 7, 2026",
-   "published": "2026-12-07T11:41:38+00:00"
   }
  ]
 }
