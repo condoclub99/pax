@@ -1,6 +1,380 @@
 {
- "updated": "2026-12-10T21:44:02+00:00",
+ "updated": "2026-12-11T12:48:26+00:00",
  "editions": [
+  {
+   "edition": "Morning",
+   "date": "2026-12-11",
+   "plate": {
+    "id": "nga-92234",
+    "src": "https://api.nga.gov/iiif/4b7a7e71-191c-41f7-8da9-d8a00eded3bc/full/!1280,1280/0/default.jpg",
+    "title": "The Approaching Storm",
+    "artist": "Constant Troyon",
+    "year": "1849",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "World · Iran",
+     "h": "Iran widens its Hormuz ban as the House votes to curb the war",
+     "d": "Tehran will shut ships that call at Israeli ports out of the strait for two years, while Congress and oil traders weigh signs of de-escalation.",
+     "b": [
+      "Iran said on Friday, December 11, that any ship calling at an Israeli port from January 1, 2027, will be refused passage through the Strait of Hormuz for up to 24 months. The announcement came from the Persian Gulf Strait Authority, a body Tehran set up in May to control traffic through the waterway, and was posted on its account on X, according to Al Jazeera, the shipping publication Splash247 and Iran’s Tasnim news agency.",
+      "The authority also restated its existing outright ban on vessels tied to Israel by origin, destination, ownership or charter. The new rule reaches further: a ship with no lasting Israeli connection could be locked out of the Gulf for two years because of a single port call. Iran gave no details on how it would enforce the measure.",
+      "Splash247 said the step could create fresh problems for container lines, tramp shipowners, charterers and buyers of secondhand ships, because a vessel’s trading history might decide its access to the Gulf for years. Ali Vaez of the International Crisis Group told Al Jazeera that the length of the ban was itself the point: “The 24-month horizon is the message.”",
+      "## A war in its tenth month",
+      "The United States and Israel launched attacks on Iran on February 28. Iran closed the strait in March, and in April Washington imposed a naval blockade on Iranian ports, Al Jazeera explained. Since then Iran has let through mainly ships from countries it considers friendly. A U.S. effort to escort ships and clear mines ended with a June understanding between the two sides that collapsed within weeks.",
+      "Iran’s navy said early on Friday that three tankers had switched off their tracking systems and entered a prohibited zone east of the strait at about 11 p.m. on Thursday. One struck a mine and caught fire, and the other two turned back, according to Al Jazeera and Anadolu Agency, both citing Iran’s Fars news agency. Iran did not name the ship or report casualties, and no maritime authority had confirmed the account. Iran has made several similar claims in recent weeks, some of which U.S. Central Command has called false.",
+      "Traffic through the strait remains thin. Crossings rose to 118 in the week to December 6, according to MarineTraffic data cited by Al Jazeera, still about a fifth below the comparable week before.",
+      "## Pressure in Washington",
+      "In Washington, the House of Representatives voted 213 to 208 on Thursday for a resolution directing President Donald Trump to remove U.S. forces from hostilities with Iran unless Congress declares war or authorises military force. Four Republicans, Thomas Massie, Warren Davidson, Brian Fitzpatrick and Nancy Mace, joined all Democrats, CBS News and Stars and Stripes reported. It is the fourth such measure the House has passed. The Senate rejected the last one in November, and it is unclear whether it will take this one up before the year ends.",
+      "The White House said before the vote that the resolution would strip the president of essential constitutional authority and put U.S. forces at risk, The Hill reported. The Pentagon counts 25 U.S. service members killed and more than 850 injured in operations connected to the war, according to Stars and Stripes. Democrats take control of both chambers of Congress in January.",
+      "Oil prices fell as the House vote and Gadi Eisenkot’s replacement of Benjamin Netanyahu as Israel’s prime minister trimmed the war premium built into crude since March, Reuters reported. Brent was near $89 a barrel in early Asian trade, and by later in the session the Associated Press had it 3.6% lower at $86.95. Analysts cautioned that neither development guarantees an end to the war or a return to normal flows through Hormuz."
+     ],
+     "w": "The strait is the Gulf’s only outlet to the open sea, and a ban keyed to a ship’s past port calls could split commercial shipping between vessels that trade with Israel and vessels that trade with the Gulf for years to come.",
+     "x": "Watch whether the Senate acts on the House resolution before Democrats take control in January, and how shipowners and insurers respond as the January 1 start of Iran’s new rule approaches.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+      },
+      {
+       "n": "Splash247",
+       "u": "https://splash247.com/iran-threatens-two-year-hormuz-ban-for-ships-calling-at-israel/"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+      },
+      {
+       "n": "Stars and Stripes",
+       "u": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+      },
+      {
+       "n": "Reuters (via Yahoo Finance)",
+       "u": "https://ca.finance.yahoo.com/news/oil-falls-us-house-vote-021031317.html"
+      }
+     ],
+     "art": {
+      "id": "nga-224453",
+      "src": "https://api.nga.gov/iiif/205b0055-67ee-4045-83db-bf0522a01cea/full/!1280,1280/0/default.jpg",
+      "title": "Harbor with a Large Tower (Le Port de mer à la grosse tour)",
+      "artist": "Claude Lorrain",
+      "year": "c. 1641",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+     "m": 3
+    },
+    {
+     "k": "War · Russia",
+     "h": "Zelensky says Russia plans a 40,000-strong army in Kaliningrad",
+     "d": "Ukrainian intelligence says Moscow will multiply its forces in the Baltic exclave between Poland and Lithuania, raising the stakes on NATO’s eastern flank as peace talks stall.",
+     "b": [
+      "Russia is preparing to form a new army of more than 40,000 troops in Kaliningrad, its exclave on the Baltic Sea between Poland and Lithuania, President Volodymyr Zelensky said on Thursday, December 10, citing Ukrainian military intelligence. About 3,000 Russian service members are stationed there now, he said, according to the Associated Press and Ukraine’s state news agency Ukrinform.",
+      "Zelensky said the information came in a report from Oleh Ivashchenko, whom he identified as Ukraine’s chief of defence intelligence. The plan calls for a combined arms army and a substantial increase in infantry, aircraft and attack and reconnaissance drones, Ukrinform reported. Zelensky compared the situation with Crimea before Russia’s full-scale invasion, and noted that units from Kaliningrad had earlier been sent to fight in Ukraine.",
+      "The AP said the claims could not be independently verified. They match, however, a pledge President Vladimir Putin made hours earlier at his nationally televised year-end news conference in Moscow, where he promised to strengthen forces in the region and said Russian troops were making progress after almost five years of war.",
+      "## A tense corner of Europe",
+      "Kaliningrad has no land connection to the rest of Russia, and it has become a focus of the confrontation between Moscow and NATO. Russia warned the alliance in September that it would use nuclear weapons to defend the territory, the AP reported. Last week Moscow accused French President Emmanuel Macron and British Prime Minister Andy Burnham of plotting to seize it, an accusation Western officials rejected.",
+      "Maria Zakharova, the Russian foreign ministry’s spokeswoman, said on Wednesday that Russia has no intention of attacking NATO countries, while accusing the alliance of preparing for a direct military confrontation. She said Moscow was ready to set out its position in a legally binding document, Al Jazeera reported.",
+      "## Talks without a breakthrough",
+      "The build-up comes as Ukraine, the United States and European governments try to settle a common line for negotiations with Moscow. Rustem Umerov, Kyiv’s chief negotiator, said on Wednesday that Ukrainian, U.S., European and NATO officials had agreed positions for the next rounds of talks during a weekly video meeting. They also discussed security guarantees and a plan for post-war reconstruction, according to Al Jazeera. Jared Kushner, a U.S. envoy, wrote that significant challenges remained but that the teams were working closely.",
+      "Strains within the Western camp were visible. Secretary of State Marco Rubio called Zelensky’s remark that Washington does not want Ukraine to win “an ungrateful statement,” and said everyone should assume the war is not close to ending. Zelensky, for his part, blamed continued appeasement of Russia by some powers and a weakening of American pressure for encouraging Moscow, and called for tougher U.S. sanctions, the AP reported. The Élysée postponed a visit Zelensky had planned to Paris on Friday.",
+      "On the battlefield, Russia’s top commander said on Wednesday that his forces were closing in on the city of Zaporizhzhia, a claim Ukraine denied. The AP said U.S.-mediated talks between Moscow and Kyiv have produced no breakthrough on the central issues."
+     ],
+     "w": "A force of that size beside Poland and Lithuania would change the military picture on NATO’s eastern edge and suggests Moscow is planning for a long standoff with Europe, whatever happens in Ukraine.",
+     "x": "A meeting in Paris on anti-ballistic missile defence is set for December 16. Watch for NATO’s response to the Kaliningrad claims and for the next round of U.S.-led talks.",
+     "src": [
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania"
+      },
+      {
+       "n": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4193889-zelensky-says-russia-planning-to-deploy-over-40000-troops-in-kaliningrad-region.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+      }
+     ],
+     "art": {
+      "id": "nga-82649",
+      "src": "https://api.nga.gov/iiif/f93ecc14-9d5e-40db-937a-cd477eb0ca2c/full/!1280,1280/0/default.jpg",
+      "title": "Italian Coast Scene with Ruined Tower",
+      "artist": "Thomas Cole",
+      "year": "1838",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · China",
+     "h": "Trump says the U.S. will extend its trade truce with China",
+     "d": "The pledge, days before a planned meeting with Xi Jinping in Miami, keeps a tariff ceasefire between the world’s two largest economies alive past its January 10 expiry.",
+     "b": [
+      "President Donald Trump said on Thursday, December 10, that the United States will extend its trade truce with China beyond January 10, when it is due to run out, according to Bloomberg, the South China Morning Post and Agence France-Presse. “We’ll extend it, yeah, we’ll do better,” he told reporters at the White House.",
+      "Trump did not say how long the extension would last or what terms it would carry. He said China would buy many more American soybeans and other farm goods, and that Beijing had already raised its purchases substantially.",
+      "The announcement comes ahead of a meeting between Trump and Xi Jinping at the Group of 20 summit in Miami, which AFP said runs on December 14 and 15. It would be the two leaders’ fourth meeting this year, Bloomberg and AFP reported. Beijing has not officially confirmed that Xi will attend, though a spokesperson for the Chinese embassy in Washington said the two heads of state intend to attend each other’s meetings.",
+      "## What the truce covers",
+      "Trump and Xi agreed the truce in Busan, South Korea, in October 2025. Under it, Washington paused very high tariffs on Chinese goods, which at one point had climbed above 100%, and Beijing agreed to buy more U.S. farm products and to suspend restrictions on exports of rare earths, AFP reported. In September the two sides extended it by two months, which set the January deadline. U.S. officials said the short window let them check China’s compliance.",
+      "China pledged to buy $17 billion of soybeans, Bloomberg reported, but American farmers have complained about slow progress. Soybean futures rose as much as 1.1% after Trump spoke, before giving back some of the gain. U.S. Trade Representative Jamieson Greer said last month that a longer extension would depend largely on whether the United States receives rare earths in the volume and at the pace it needs.",
+      "The two governments have also published a plan to cut tariffs on $30 billion of goods from each country, covering items such as Chinese toys, kitchenware and household goods and American farm products, coal and medical equipment. Washington has taken a first procedural step, but formal cuts are not expected before January, according to Bloomberg.",
+      "## Frictions remain",
+      "Relations remain prickly. Last month Washington announced new duties over what it says is excess Chinese manufacturing capacity, which would eventually lift the tariff rate to 20%, the ceiling agreed in Busan. U.S. officials have warned the rate could double to 40% if talks collapse, Bloomberg reported. Congress is also expected to pass curbs on sales of advanced AI chips and chipmaking equipment to China, and Beijing warned on Thursday that it would take countermeasures if they go ahead.",
+      "Analysts were cautious. Wendy Cutler of the Asia Society Policy Institute, a former U.S. trade official, said Trump’s comments left open questions about China’s commitments on rare earths and farm purchases, AFP reported. Ryan Hass of the Brookings Institution said both leaders see value in maintaining a fragile calm."
+     ],
+     "w": "Keeping the truce alive prevents a return to triple-digit tariffs between the two largest economies and protects the flow of rare earths that manufacturers depend on, while leaving disputes over chips unresolved.",
+     "x": "Watch the Trump–Xi meeting at the G20 in Miami on December 14–15 for the length and terms of the extension, and for Beijing’s response to Congress’s new chip export curbs.",
+     "src": [
+      {
+       "n": "South China Morning Post",
+       "u": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+      },
+      {
+       "n": "Bloomberg (via Farm Progress)",
+       "u": "https://www.farmprogress.com/farm-policy/trump-says-u-s-will-extend-its-trade-truce-with-china"
+      },
+      {
+       "n": "AFP (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/economy/policy/articles/trump-says-extend-china-trade-153025983.html"
+      },
+      {
+       "n": "Business Recorder (AFP)",
+       "u": "https://www.brecorder.com/news/40453013/trump-says-expects-to-extend-china-trade-truce"
+      }
+     ],
+     "art": {
+      "id": "nga-100922",
+      "src": "https://api.nga.gov/iiif/d7c0003d-0fb4-4412-a35c-9338fbe8c3b1/full/!1280,1280/0/default.jpg",
+      "title": "A Pier Overlooking Dordrecht",
+      "artist": "Aelbert Cuyp",
+      "year": "early 1640s",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
+     "m": 2
+    },
+    {
+     "k": "Politics · Shutdown",
+     "h": "Senate lines up behind House stopgap as shutdown threat fades",
+     "d": "Leaders of both parties and President Trump back a short-term bill funding most of the government into March, though the Senate still needs a final vote before Friday’s deadline.",
+     "b": [
+      "The U.S. Senate is expected to vote on Friday, December 11, on a House-passed bill that would keep most of the federal government funded until March 19, after leaders of both parties and President Donald Trump signalled their support, easing fears of a shutdown just before the holidays. Senate Majority Leader John Thune said on Thursday, “we’re going to keep the government open,” ABC News reported.",
+      "The House approved the measure 344 to 74 on Wednesday, a lopsided bipartisan vote. It keeps many programmes funded at current levels and includes full-year spending bills for the Department of Veterans Affairs, military construction and the legislative branch that run through September, Government Executive reported.",
+      "Trump told reporters on Thursday that he expected a shutdown to be avoided, adding that nobody wanted one. He described the House bill as a simple extension that might have to be used, according to ABC.",
+      "## A bigger package falls away",
+      "Thune had hoped to pass a much larger package that combined government funding with the annual defense policy bill, a five-year farm bill, a renewal of surveillance powers and extra military funding. It failed a procedural vote on Wednesday night, blocked by Democrats and some Republicans, ABC and Government Executive reported.",
+      "Thune said those measures, along with a forest management bill and extensions of health programmes, would now have to be handled separately, if they move at all. He said extra military funding before Christmas looked doubtful. Government Executive said lawmakers may also need more time to settle differences between the House and Senate versions of the annual defense bill, and Johnson said he was not certain the Senate’s larger package could be finished in time.",
+      "House Speaker Mike Johnson said the clean stopgap removed the threat of a shutdown and gave Congress more time to work on the other bills. Rosa DeLauro of Connecticut, the senior Democrat on the House Appropriations Committee, who will chair it in January, said the bill would avert a disastrous shutdown, Government Executive reported.",
+      "## A tight clock",
+      "Funding runs out at the end of Friday. Under Senate rules, the chamber can hold a final vote quickly only with the consent of every senator, ABC explained. If anyone objects, the vote could slip to Saturday, causing a brief lapse in funding until the Senate finishes and the president signs the bill.",
+      "Other fights are pending. Senators Tammy Duckworth of Illinois and Tim Kaine of Virginia are leading an amendment to cut off funding for offensive operations against Iran, and Thune has said he would be open to considering an amendment on the Iran war, Government Executive reported. Any change to the bill would send it back to the House.",
+      "Democrats take the Senate majority on January 3, and Thune wants to confirm outstanding Trump nominees before then, ABC reported. The March deadline will therefore fall to a Congress in which Democrats hold both chambers."
+     ],
+     "w": "Passing the stopgap would spare federal workers furloughs and delayed pay over the holidays, but it hands the larger spending, defense and Iran war disputes to a Democratic-led Congress in the new year.",
+     "x": "Watch for the Senate’s final vote on Friday, whether any senator forces a delay into the weekend, and whether amendments on Iran war funding are allowed.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147"
+      },
+      {
+       "n": "Government Executive",
+       "u": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
+      }
+     ],
+     "art": {
+      "id": "nga-12137",
+      "src": "https://api.nga.gov/iiif/4fa70f8d-9d2b-47ca-8a84-e49c942e900d/full/!1280,1280/0/default.jpg",
+      "title": "Wealth and Benefits of the Spanish Monarchy under Charles III",
+      "artist": "Giovanni Battista Tiepolo",
+      "year": "1762",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+     "m": 2
+    },
+    {
+     "k": "Markets · Asia",
+     "h": "Asian stocks plunge as Wall Street’s rout hits chipmakers",
+     "d": "South Korea and Taiwan fell more than 5% on Friday after rate fears and doubts about AI spending sent the Dow down nearly 1,600 points.",
+     "b": [
+      "Stock markets across Asia fell sharply on Friday, December 11, extending a sell-off that began on Wall Street, where worries about rising interest rates met growing doubts about the money being spent on artificial intelligence. South Korea’s Kospi dropped 5.4% to 5,064.32 and Taiwan’s Taiex lost 5.3%, according to the Associated Press. Japan’s Nikkei 225 fell 3.8% to 57,564.61.",
+      "Australia’s S&P/ASX 200 slid 2.4%, Hong Kong’s Hang Seng fell 1% and the Shanghai Composite lost 0.7%, the AP reported. MSCI’s broad index of Asia-Pacific shares fell about 3% and was heading for its worst day in three weeks, CoinDesk reported. U.S. stock futures pointed lower again.",
+      "## A bruising day in New York",
+      "On Thursday the Dow Jones Industrial Average fell 1,586 points, or 3.1%, the S&P 500 lost 2.9% and the Nasdaq composite dropped 3%. Nearly 95% of the stocks in the S&P 500 declined, leaving the index 9.9% below its all-time high, the AP said. Nvidia fell 5.5%, and the network equipment maker Ciena lost 11.6% after reporting weaker profit.",
+      "Inflation was part of the backdrop. Consumer prices in November were 3.7% higher than a year earlier, in line with forecasts. Prices dipped 0.1% from October, mostly because gasoline fell, while core prices, which exclude food and energy, rose 0.2% on the month and 2.9% on the year, CoinDesk reported.",
+      "The figures followed the Federal Reserve’s decision on Wednesday to raise its benchmark rate to a range of 4% to 4.25%, with officials signalling two more increases next year. Higher rates raise borrowing costs for companies and make shares look less attractive next to bonds. Fed Chair Kevin Warsh said after the meeting that he was not especially focused on stock prices, and President Trump attacked the Fed’s policy on social media, blaming it for the market’s fall, CoinDesk reported.",
+      "## Doubts over AI spending",
+      "Technology shares took the heaviest losses. Analysts at Mizuho Bank said that “doubts over AI infrastructure funding” had set off another broad sell-off, the AP reported. In a sign of those strains, the company Nscale has paused construction of a data center in West Virginia while it seeks financing.",
+      "Nvidia has also been under pressure over concerns that some of its advanced chips reached China. Its chief executive, Jensen Huang, spent three hours on Thursday in a classified interview with the House Intelligence Committee, his third appearance on Capitol Hill, according to the AP.",
+      "Oil extended its slide on hopes that the Iran war may be easing. Brent crude fell 3.6% to $86.95 a barrel and U.S. crude dropped 3.9% to $78.74 early on Friday, the AP said. The dollar edged down to 161.38 Japanese yen, and the euro rose to $1.0789. Government bonds rallied as investors sought safety, CoinDesk reported."
+     ],
+     "w": "The sell-off shows how closely global markets now hang on two bets, that inflation will cool and that the AI build-out will pay for itself, and how quickly both can unwind together in the chip-heavy markets of Asia.",
+     "x": "Watch whether the selling eases when U.S. markets open on Friday, and for further signals from Fed officials on how far rates will rise in 2027.",
+     "src": [
+      {
+       "n": "Associated Press (via KPRC)",
+       "u": "https://www.click2houston.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+      }
+     ],
+     "art": {
+      "id": "nga-156162",
+      "src": "https://api.nga.gov/iiif/0357ba75-8f56-4a40-bbcb-021594840b18/full/!1280,1280/0/default.jpg",
+      "title": "The Fall of Phaeton",
+      "artist": "Hendrick Goltzius",
+      "year": "c. 1600",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.click2houston.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+     "m": 2
+    },
+    {
+     "k": "Health · Ebola",
+     "h": "WHO asks the UN for a six-month truce in Congo to stop Ebola",
+     "d": "With nearly 13,000 confirmed cases and more than 6,400 deaths, the outbreak keeps spreading where fighting stops health workers from reaching the sick.",
+     "b": [
+      "The head of the World Health Organization has asked the UN Security Council to demand a ceasefire of at least six months in the Democratic Republic of Congo, saying violence is now the main obstacle to ending the country’s Ebola outbreak. Tedros Adhanom Ghebreyesus made the appeal at a council meeting on Wednesday, December 9, according to ABC News and Radio France Internationale.",
+      "As of December 8, Congo’s national public health institute had recorded at least 12,956 confirmed cases and 6,445 deaths since the outbreak began, a fatality rate of about one in two, ABC reported. At least 1,073 patients were in isolation or in hospital, and newly confirmed cases on December 8 were 17.2% higher than the day before.",
+      "Tedros told the council that health workers have stopped transmission in four provinces where there is no fighting, but that it continues in the four provinces affected by conflict, RFI reported. The problem, he said, is not mainly a shortage of money or vaccines, though both are needed, but a “lack of security.”",
+      "## Attacks on the response",
+      "Since the outbreak was declared a public health emergency of international concern in May, the WHO has recorded 119 attacks on health care, including the killing of health workers, the looting of facilities and patients being forced to flee. Two drivers employed by a company that carries Ebola supplies for the WHO were killed in an armed attack, Tedros said.",
+      "Ituri province is the epicentre. Armed groups have been fighting for two weeks along the highway that links its main city, Bunia, to other towns, said Catherine Smallwood of the WHO. In North Kivu, violence displaced nearly 34,000 people in November, among them five Ebola patients and more than 1,000 of their contacts, ABC reported. Eastern Congo has been torn for years by fighting between government forces and armed groups, including the M23 rebels.",
+      "Tedros asked for a resolution modelled on the council’s 2020 call for humanitarian pauses of at least 90 days during the COVID-19 pandemic. The mandate of the UN peacekeeping mission in Congo, known as MONUSCO, expires on December 20, and a renewal could include a demand for a truce if the council’s 15 members agree, RFI reported. James Swan, the UN special envoy for Congo, also urged a halt to hostilities.",
+      "## Strains over pay",
+      "The response faces money problems as well. The United States has suspended risk payments for Congolese health workers employed by the government, with future payments tied to the government’s performance and transparency, RFI reported, citing Reuters. Delays in such payments have led to strikes before, and burial teams in Bunia briefly stopped work on Monday while waiting for overdue pay. The United States says it has given $887 million in health and humanitarian aid since May.",
+      "There are signs of what is possible where teams can work: 19 health zones have now gone at least 42 days without a new confirmed case, according to Congo’s health ministry."
+     ],
+     "w": "With roughly half of confirmed patients dying, the outbreak is now worst where armies and militias operate, making security as decisive as vaccines in whether it can be contained.",
+     "x": "Watch the Security Council’s talks on renewing MONUSCO before its December 20 expiry, and whether any resolution includes the truce the WHO has requested.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Health/calls-council-demand-6-month-truce-drc-ebola/story?id=138813616"
+      },
+      {
+       "n": "RFI (via allAfrica)",
+       "u": "https://allafrica.com/stories/202612110032.html"
+      }
+     ],
+     "art": {
+      "id": "nga-41649",
+      "src": "https://api.nga.gov/iiif/38ce8cb8-3214-44b3-ae67-966cba664008/full/!1280,1280/0/default.jpg",
+      "title": "The Attentive Nurse",
+      "artist": "Jean Siméon Chardin",
+      "year": "1747",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Health/calls-council-demand-6-month-truce-drc-ebola/story?id=138813616",
+     "m": 2
+    },
+    {
+     "k": "Climate · Global temperature",
+     "h": "Met Office says 2027 will very likely be the hottest year on record",
+     "d": "A record El Niño on top of long-term warming is expected to push the world about 1.7°C above pre-industrial levels, after November broke 2°C for the first time.",
+     "b": [
+      "Britain’s Met Office forecast on Thursday, December 10, that 2027 will very likely be the warmest year since records began in 1850, with the global average temperature about 1.70°C above the 1850–1900 average. Its forecast range runs from 1.58°C to 1.82°C. The current record, set in 2024, is 1.55°C.",
+      "The forecast landed on the same day that the European Union’s Copernicus Climate Change Service said November had been the first month on record in which the global average temperature was more than 2°C above pre-industrial levels, according to Al Jazeera. November was the warmest month on record by a large margin, and every day from November 19 to 30 was at least 2°C above pre-industrial levels.",
+      "Preliminary Copernicus data analysed by AFP earlier in December put November at 2.05°C above the 1850–1900 average, far above the previous monthly record of 1.78°C set in December 2023, Dawn reported. November 28 was the warmest day on record relative to pre-industrial times, at 2.3°C.",
+      "## El Niño on a rising baseline",
+      "Adam Scaife, who leads the Met Office team behind the forecast, said the current El Niño, the periodic warming of the tropical Pacific, is the strongest in the observational record. As a rule of thumb, he said, each degree of El Niño adds up to 0.1°C to the following year’s global average temperature. Even without it, the Met Office said, 2027 would still rank among the warmest years on record, because greenhouse gases are the main driver of the rise.",
+      "Nick Dunstone, who led the forecast, said 2026 is likely to finish at around 1.5°C. Copernicus put the chance that 2026 will match or beat 2024 at more than 70%, Al Jazeera reported. Stephen Belcher, the Met Office’s chief scientist, said the world will reach 1.5°C of long-term warming by the end of this decade.",
+      "## What follows",
+      "The 1.5°C figure is the more ambitious goal of the 2015 Paris Agreement, which is judged over decades rather than single months or years. Carlo Buontempo, director of Copernicus, called November a stark preview of where the climate is heading, but said the 1.5°C goal did not necessarily look out of reach, according to Al Jazeera.",
+      "The effects of El Niño are already being felt. The World Food Programme has warned that El Niño-driven floods, droughts and crop losses could leave 49 million more people hungry by the end of 2027, Al Jazeera reported. Bolivia was 2.8°C warmer than average in November, and Japan said on Tuesday that 2026 had been its wettest year on record.",
+      "Diplomacy has not kept pace. UN climate talks in November ended without a political agreement, and a UN Environment Programme report in September said action to cut emissions had not been fast enough to keep warming from crossing 1.5°C, Dawn reported."
+     ],
+     "w": "Two years in a row near or above 1.5°C would show how little room remains under the Paris goal, and the El Niño’s toll on harvests is expected to reach well into 2027.",
+     "x": "Copernicus’s full-year report early in 2027 will confirm where 2026 ranks; watch how long the El Niño persists and whether monthly records keep falling.",
+     "src": [
+      {
+       "n": "Met Office",
+       "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+      },
+      {
+       "n": "Dawn (AFP)",
+       "u": "https://www.dawn.com/news/2048696"
+      }
+     ],
+     "art": {
+      "id": "nga-127430",
+      "src": "https://api.nga.gov/iiif/0fdee3ba-2166-45ba-972a-ccbd936c4acd/full/!1280,1280/0/default.jpg",
+      "title": "Sunset from the Forest of Fontainebleau",
+      "artist": "Théodore Rousseau",
+      "year": "1848",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin falls toward $46,700 as the tech rout and rate fears spread",
+     "d": "The largest cryptocurrency is close to a record tenth straight weekly loss as AI doubts, a Fed rate rise and a stronger dollar drain appetite for risk.",
+     "b": [
+      "Bitcoin fell to just under $46,700 early on Friday, December 11, down more than 4% over 24 hours, as the sell-off in technology shares spread from Wall Street to Asia, CoinDesk reported. The Associated Press put the decline at 3.5%, with bitcoin below $47,000. Ether, the second-largest cryptocurrency, traded around $1,447, down about 1% to 2%.",
+      "Bitcoin had briefly climbed above $51,000 on Wednesday before the Federal Reserve announced its decision. Over the past day it ranged from about $48,850 to near $46,400, according to CoinDesk. Other large tokens fell further: Solana lost almost 5% to near $58, and XRP slipped about 3% to 78 cents. Zcash was the weakest of the major tokens, down about 7% to around $738, and Hyperliquid’s HYPE token fell nearly 6%.",
+      "## Rates, the dollar and AI",
+      "The forces behind the drop were the same ones hitting stocks. The Fed raised its benchmark rate to a range of 4% to 4.25% on Wednesday and signalled more increases in 2027, and on Thursday the dollar index rose to its highest level since March 2025, CoinDesk reported. A stronger dollar and higher interest rates tend to weigh on speculative assets that pay no yield, such as bitcoin.",
+      "President Donald Trump attacked the Fed’s policy on social media on Thursday, blaming it for the stock market’s slide, while Fed Chair Kevin Warsh said the central bank was not especially focused on share prices. The clash adds to uncertainty over where U.S. rates are heading, which has been one of the main influences on crypto prices this year. Nasdaq 100 futures were down 0.8% early on Friday, pointing to another difficult session for the technology shares that crypto has been tracking.",
+      "Crypto has moved closely with AI-linked technology shares in recent weeks, and Friday’s steep fall in Taiwanese, South Korean and Japanese chip stocks dragged it lower. CoinDesk pointed to doubts about the AI boom and the Fed’s outlook, while the AP linked the decline partly to worries about cybersecurity risks arising from the use of AI.",
+      "## A long bear market",
+      "Bitcoin has now fallen for nine straight weeks, matching a record set in May 2022, and a weekly close on Sunday below $46,492 would make it ten, CoinDesk reported, citing CoinGlass data. It has lost about 46% over those nine weeks. Around $47,500 on Thursday, it was roughly 62% below its October 2025 peak of $126,000, according to Glassnode data cited by CoinDesk.",
+      "Investor flows have been mixed. U.S. spot bitcoin exchange-traded funds took in about $803 million over three days through Wednesday, after net outflows of about $6.2 billion in November, according to SoSoValue data cited by CoinDesk. Sentiment remains near rock bottom: a widely followed fear-and-greed index for crypto stood at 5 out of 100 on Thursday."
+     ],
+     "w": "Bitcoin’s fall alongside chip stocks undercuts the case that it behaves like a haven in turbulent markets, and shows how much crypto now rides on the same interest-rate and AI bets as the stock market.",
+     "x": "Watch Sunday’s weekly close against the $46,492 level that would set a record losing streak, and whether U.S. spot bitcoin funds return to outflows.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+      },
+      {
+       "n": "Associated Press (via KPRC)",
+       "u": "https://www.click2houston.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+      }
+     ],
+     "art": {
+      "id": "mondrian-iii",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Composition_No._III.jpg/1280px-Composition_No._III.jpg",
+      "title": "Composition No. III",
+      "artist": "Piet Mondrian",
+      "year": "1921",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+     "m": 2
+    }
+   ],
+   "id": "20261211-am",
+   "label": "Friday, December 11, 2026",
+   "published": "2026-12-11T12:48:26+00:00"
+  },
   {
    "edition": "Evening",
    "date": "2026-12-10",
@@ -2337,394 +2711,6 @@
    "id": "20261208-pm",
    "label": "Tuesday, December 8, 2026",
    "published": "2026-12-08T17:37:59+00:00"
-  },
-  {
-   "edition": "Morning",
-   "date": "2026-12-08",
-   "plate": {
-    "id": "brueghel-birdtrap",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg",
-    "title": "Winter Landscape with a Bird Trap",
-    "artist": "Pieter Brueghel the Younger",
-    "year": "1630s",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "War · Strait of Hormuz",
-     "h": "Qatar accuses Iran of hitting one of its gas tankers near Hormuz",
-     "d": "An attack on a Qatari liquefied natural gas carrier draws one of the war's main mediators closer to the fighting and adds to the danger in a vital shipping lane.",
-     "b": [
-      "Qatar on Tuesday condemned what it described as an Iranian attack on the Umm Salal, a liquefied natural gas tanker owned by Qatar Gas Transport Company, the shipping firm known as Nakilat. The company said on Monday evening that the vessel had been struck by an unidentified object while sailing through the Gulf, Reuters reported. Nakilat said no crew members were hurt, though the ship was damaged, according to Al Jazeera.",
-      "Qatar's Foreign Ministry called the attack a serious escalation and a flagrant violation of international law and the United Nations Charter, according to Reuters. It called on Iran to stop hostile acts against its neighbours immediately and said Qatar reserved the right to take all necessary measures in response. Al Jazeera reported that the ministry also accused Iran of threatening maritime security, the freedom of international trade and the stability of global energy supplies. Agence France-Presse noted that Doha did not say exactly when or where the tanker was hit. Iran had not publicly answered the accusation in the reports Pax reviewed.",
-      "## A crowded and dangerous waterway",
-      "The incident followed a series of explosions at sea. Iran's army and its Revolutionary Guards said on Monday that four oil tankers had struck mines and caught fire in the Strait of Hormuz, AFP and Al Jazeera reported. On Tuesday, Iran's navy said another tanker had caught fire after hitting a mine in a restricted area east of the strait. The navy said the waterway would not reopen until Iran's demands were met, including the lifting of the American naval blockade of Iranian ports and relief from sanctions.",
-      "The International Maritime Organization has recorded at least 150 incidents involving commercial ships in the region since March, according to Al Jazeera. In normal times about a fifth of the world's oil passes through the strait, AFP noted, which is why every new attack is felt in energy markets far from the Gulf.",
-      "Fighting also continued elsewhere on the Arabian Peninsula. Al Jazeera's live coverage on Tuesday reported coalition air strikes on ports in Yemen, where the Saudi-backed government is fighting the Houthi movement. On Sunday a Houthi drone hit the Faisaliah Tower in Riyadh; Saudi civil defence said the damage was limited and no one was injured.",
-      "## A mediator under pressure",
-      "The attack is awkward for diplomacy because Qatar has been one of the few channels between Washington and Tehran. Days earlier, Qatar's prime minister and foreign minister, Sheikh Mohammed bin Abdulrahman Al Thani, met Iran's foreign minister, Abbas Araghchi, on the sidelines of the Doha Forum to discuss how to keep the conflict from widening, Al Jazeera reported. Qatar has been working with Pakistan and other partners toward a negotiated end to the war.",
-      "In Washington, President Donald Trump sounded unmoved. He said Iran has “no oil” and that the United States no longer needs to deal with Tehran, according to Al Jazeera. Iran, for its part, said it wants an agreement that brings real peace, while warning that it is prepared to fight back hard if attacked."
-     ],
-     "w": "Qatar's gas cargoes help supply energy markets far beyond the Gulf, and Qatar is one of the few go-betweens with Tehran; an attack on its shipping raises the cost of the war and strains the diplomacy that might end it.",
-     "x": "Watch whether Qatar takes any step beyond its statement, whether Iran responds to the accusation, and whether more tankers are hit in and around the strait this week.",
-     "src": [
-      {
-       "n": "Reuters (via Arab News)",
-       "u": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-lng-tanker-as-dangerous-escalation-3015623"
-      },
-      {
-       "n": "Al Jazeera (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/world/articles/qatar-strongly-condemns-iran-attacks-121623156.html"
-      },
-      {
-       "n": "AFP (via Daily Sabah)",
-       "u": "https://www.dailysabah.com/world/mid-east/qatar-slams-iran-attack-on-lng-tanker-as-dangerous-escalation"
-      },
-      {
-       "n": "Al Jazeera live, December 8",
-       "u": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-      },
-      {
-       "n": "Al Jazeera live, December 6",
-       "u": "https://www.aljazeera.com/amp/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-      }
-     ],
-     "art": {
-      "id": "dore-albatross",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg/1280px-Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
-      "title": "The Albatross, from The Rime of the Ancient Mariner",
-      "artist": "Gustave Doré",
-      "year": "1876",
-      "pos": "50% 45%"
-     },
-     "good": false,
-     "u": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-lng-tanker-as-dangerous-escalation-3015623",
-     "m": 2
-    },
-    {
-     "k": "War · Ukraine",
-     "h": "Russia hits 11 Ukrainian regions as Zelensky seeks U.S. pressure",
-     "d": "Overnight drone attacks struck power and water sites while Kyiv weighed a White House threat to end all support if Congress lets the government shut down.",
-     "b": [
-      "Russia attacked energy and civilian sites in 11 Ukrainian regions overnight into Tuesday, Ukraine's government said, hours after President Volodymyr Zelensky urged the United States to lean harder on Moscow.",
-      "Ukraine's air force said Russia launched 129 drones from 6 p.m. on Monday, including Shahed-type attack drones, Gerbera drones and decoys, the Ukrainian news site LB.ua reported. By 8 a.m., 96 had been shot down or disabled, while drones had hit 15 locations and debris had fallen at eight more. The attack was still under way at that hour.",
-      "Prime Minister Serhii Koretskyi said Russia struck power generation facilities in the Kherson and Zaporizhzhia regions, electrical substations in the Chernihiv, Sumy, Kharkiv and Dnipropetrovsk regions, and a water supply facility in the Kharkiv region, according to LB.ua and UA.NEWS. A drone hit a five-storey apartment building in Poltava, injuring eight people, among them a child. One person was killed in Kherson and three energy workers were injured in the Dnipropetrovsk region. Some customers lost electricity in seven regions, and a clinic in Zaporizhzhia and a college building in Mykolaiv were damaged.",
-      "## Kyiv looks to Washington and Europe",
-      "Speaking at the Crimea Platform summit in London on Monday, Zelensky said the United States could stop the war if it put pressure on “the aggressor,” and argued that Russia was weaker on the battlefield than it had been in years, Agence France-Presse reported. He confirmed that he had not been invited to next week's Group of 20 summit in the United States, which a Russian delegation is due to attend.",
-      "His appeal came as President Donald Trump warned on social media that if Democrats force a government shutdown this week, American troops would be moved out of Europe, including Ukraine and NATO countries, and there would be no further foreign aid, including to Ukraine. A senior Pentagon official told USA Today that the administration was completely serious, and that a cutoff would cover intelligence sharing, munitions and logistical support. Trump has already stopped authorising new military aid, AFP noted; the United States now sells weapons that European governments buy and pass on to Kyiv.",
-      "European governments are trying to fill the gap. Norway has set aside more than 8.5 billion dollars for Ukraine next year, and the Netherlands will add 380 million dollars to PURL, the programme through which allies buy American weapons for Ukraine, AFP reported. Britain pledged more Storm Shadow cruise missiles on Monday.",
-      "Zelensky has also pressed for faster deliveries of air defences. In an address last week he said the Pentagon had not yet approved anti-ballistic interceptors for Ukraine, according to USA Today. Asked by a British newspaper whether Trump was his friend, he said he was not sure."
-     ],
-     "w": "Russia is again targeting Ukraine's power grid as winter sets in, just as Kyiv faces the possible loss of American intelligence and logistical support over a budget fight in Washington.",
-     "x": "Congress must pass funding by the end of Friday, December 11; the G20 summit in the United States follows next week, with Russia attending and Ukraine not invited.",
-     "src": [
-      {
-       "n": "AFP (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/politics/articles/ukraines-zelensky-urges-us-pressure-030112093.html"
-      },
-      {
-       "n": "LB.ua",
-       "u": "https://en.lb.ua/news/2026/12/08/53404_russia_attacks_ukraine_overnight.html"
-      },
-      {
-       "n": "LB.ua",
-       "u": "https://en.lb.ua/news/2026/12/08/53428_russian_attacks_recorded_11.html"
-      },
-      {
-       "n": "UA.NEWS",
-       "u": "https://ua.news/en/war-vs-rf/rosiia-atakuvala-tsivilnu-infrastrukturu-v-11-oblastiakh-ukrayini"
-      },
-      {
-       "n": "USA Today (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/politics/articles/trump-threatens-troop-withdrawals-ending-193735037.html"
-      }
-     ],
-     "art": {
-      "id": "brueghel-winterriver",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pieter_Brueghel_%28II%29_-_Winter_landscape_with_a_river.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_landscape_with_a_river.jpg",
-      "title": "Winter Landscape with a River",
-      "artist": "Pieter Brueghel the Younger",
-      "year": "c. 1600",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.yahoo.com/news/politics/articles/ukraines-zelensky-urges-us-pressure-030112093.html",
-     "m": 2
-    },
-    {
-     "k": "World · Israel",
-     "h": "Eisenkot readies a Knesset vote on a minority government",
-     "d": "Israel's opposition leader is days from replacing Benjamin Netanyahu, but his coalition would hold well under half the seats and depend on parties outside it.",
-     "b": [
-      "Gadi Eisenkot, the former army chief who leads Israel's opposition, is preparing to put his new government to a confidence vote in the Knesset this week, a step that would end Benjamin Netanyahu's long tenure as prime minister. Bloomberg reported that the vote could come on Wednesday, Thursday or Sunday, and the Jerusalem Post reported on Tuesday that Eisenkot plans to swear in his government on Thursday. The legal deadline is days away; Al Jazeera put it at Sunday, December 13, while the Jerusalem Post said December 14.",
-      "Eisenkot told President Isaac Herzog on Sunday, hours before his mandate ran out, that he had formed what he calls an emergency government. It rests on four parties: his own Yashar, Yair Lapid's Yesh Atid, Avigdor Liberman's Yisrael Beiteinu and Yair Golan's Democrats. Bloomberg counts 47 of the Knesset's 120 seats behind it, which it called the smallest minority government in Israel's history; Al Jazeera put the figure at 46.",
-      "## Depending on others",
-      "Bloomberg described the support of two Arab parties, Ra'am and the Joint List, as critical, even though neither will sit in the cabinet. Both oppose Netanyahu and have said they are willing to work with Eisenkot, according to Bloomberg and Al Jazeera. The ultra-Orthodox United Torah Judaism, with seven seats, is still debating whether to join. The main obstacle is Eisenkot's support for ending military-service exemptions for religious students.",
-      "According to Bloomberg, Lapid is expected to become foreign minister, Liberman defence minister and Golan national security minister in place of Itamar Ben-Gvir, while Liran Avisar Ben-Horin could become Israel's first female finance minister. The Jerusalem Post reported that Eisenkot intends to replace the heads of the Mossad and the Shin Bet. One Yashar lawmaker, Chili Tropper, was reported to be weighing resignation from the Knesset rather than supporting a government that relies on Arab or ultra-Orthodox parties.",
-      "## Netanyahu fights on",
-      "Netanyahu, 77, remains caretaker prime minister until a new government wins approval. His Likud party said Eisenkot never wanted unity and accused him of leaning on what it called terror-supporting partners. Thousands of Netanyahu's supporters rallied outside the Knesset after he called an emergency protest, Al Jazeera reported. Finance Minister Bezalel Smotrich said Eisenkot was choosing a government that “relies on Israel's enemies.”",
-      "A new government would change course on several fronts. Eisenkot has pledged to curb settler violence in the occupied West Bank and to keep President Donald Trump's Gaza peace plan moving, and he rejects Netanyahu's view that renewed war with Iran is imminent and necessary, Bloomberg reported. Trump, who endorsed Netanyahu before the October 27 election, spoke with Eisenkot last week and described the call as very respectful.",
-      "If the Knesset rejects the government, the Jerusalem Post noted, Herzog could give Netanyahu another chance to form one, and failing that Israel would head to yet another election."
-     ],
-     "w": "A change of government would close the Netanyahu era and could shift Israel's approach to Iran, Gaza and the West Bank in the middle of a regional war.",
-     "x": "The Knesset confidence vote is expected between Wednesday, December 9, and the weekend; watch whether United Torah Judaism joins and whether any of Eisenkot's allies break ranks.",
-     "src": [
-      {
-       "n": "Bloomberg (via News Tribune)",
-       "u": "https://www.newstribune.com/news/2026/dec/08/eisenkot-sets-up-vote-on-fragile-coalition-to/"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
-      },
-      {
-       "n": "The Jerusalem Post",
-       "u": "https://www.jpost.com/israel-election-2026/2026-12-08/live-updates-917460"
-      }
-     ],
-     "art": {
-      "id": "david-tuileries",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
-      "title": "The Emperor Napoleon in His Study",
-      "artist": "Jacques-Louis David",
-      "year": "1812",
-      "pos": "50% 25%"
-     },
-     "good": false,
-     "u": "https://www.newstribune.com/news/2026/dec/08/eisenkot-sets-up-vote-on-fragile-coalition-to/",
-     "m": 2
-    },
-    {
-     "k": "Politics · Shutdown",
-     "h": "Iran war limits stall talks to avert a U.S. shutdown",
-     "d": "Senate Democrats want new offensive operations against Iran barred in return for their votes, and the president is threatening to pull troops from abroad if funding lapses.",
-     "b": [
-      "Congress has until 11:59 p.m. on Friday, December 11, to pass a funding bill or see the federal government shut down, and the talks have snagged on an unusual demand: limits on the war with Iran.",
-      "The Senate's first vote on a funding bill, planned for Monday evening, was postponed by unanimous consent at the request of Senator Jon Husted, an Ohio Republican, until Majority Leader John Thune and Minority Leader Chuck Schumer agree on a new time, Alhurra reported. Thune had said last week that negotiators needed bill text over the weekend to make the deadline. No agreement was announced.",
-      "## What Democrats want",
-      "Democratic senators Tammy Duckworth of Illinois, Tim Kaine of Virginia and Jeff Merkley of Oregon are pressing for language that would bar the Pentagon from military operations against Iran without approval from Congress, including the naval blockade of Iranian ports. Kaine's office said exceptions would cover defending against attacks, intelligence work, support to allies that does not involve combat, and evacuating Americans. The restriction would be paired with part of the money the administration has requested to replenish depleted stocks of munitions. Kaine told the Associated Press, “To use the power of the purse to stop a war is unusual.”",
-      "Duckworth has said she will oppose even a three-month extension of funding unless her amendment is included or at least gets a vote. Republicans need Democratic votes to pass spending bills in the Senate. Some appear open to limits on offensive action; Senator Josh Hawley of Missouri said he does not support offensive operations in Iran, the Kyiv Post reported, citing the AP. Many Republicans, though, are reluctant to give up the blockade, and House Majority Leader Steve Scalise opposes any new restrictions on the president's military authority. Secretary of State Marco Rubio has warned that limits could encourage Iran to attack.",
-      "## Trump's warning",
-      "President Donald Trump raised the stakes on Monday. In a social media post, he said that if Democrats force a shutdown, American troops would be moved out of Asia, Europe, including Ukraine and NATO countries, and Africa, and that there would be no further foreign aid, including to Ukraine. A senior Pentagon official told USA Today that the administration was completely serious and would pull nearly all American troops out of NATO countries. Al Jazeera noted that it is unclear whether the president can withhold aid that Congress has approved. White House representatives are taking part directly in the negotiations, the Kyiv Post reported.",
-      "Shutdowns have become a regular feature of Washington. The government closed for a record 43 days last year, and a partial shutdown of the Department of Homeland Security earlier this year lasted 76 days, according to Alhurra. The pressure on the White House is likely to grow: Democrats take control of the House in January, and Representative Gregory Meeks, expected to lead its Foreign Affairs Committee, said on ABC that the war would be an early priority."
-     ],
-     "w": "The standoff tests whether Congress will use its control of spending to rein in a war it never authorised, with federal operations and American commitments abroad riding on the outcome.",
-     "x": "Watch for a rescheduled Senate vote this week; current funding runs out at 11:59 p.m. on Friday, December 11.",
-     "src": [
-      {
-       "n": "Alhurra",
-       "u": "https://alhurra.com/en/59958"
-      },
-      {
-       "n": "Kyiv Post (citing AP)",
-       "u": "https://www.kyivpost.com/post/92193"
-      },
-      {
-       "n": "USA Today (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/politics/articles/trump-threatens-troop-withdrawals-ending-193735037.html"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
-      }
-     ],
-     "art": {
-      "id": "holbein-more",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg/1280px-Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg",
-      "title": "Sir Thomas More",
-      "artist": "Hans Holbein the Younger",
-      "year": "1527",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://alhurra.com/en/59958",
-     "m": 2
-    },
-    {
-     "k": "Markets · Federal Reserve",
-     "h": "Fed opens its final meeting of 2026 with a hike all but certain",
-     "d": "Investors have fully priced a quarter-point increase on Wednesday, so attention has shifted to how far the central bank intends to go in 2027.",
-     "b": [
-      "The Federal Reserve begins a two-day policy meeting on Tuesday, and markets treat an interest-rate increase as a foregone conclusion. Futures traders put the odds of a quarter-point rise, which would lift the Fed's target range to between 4 and 4.25 percent, at about 95 percent, according to CME FedWatch data cited by CoinDesk. The decision is due on Wednesday afternoon, December 9.",
-      "Stock futures rose early on Tuesday after two days of losses. On Friday the Nasdaq Composite had fallen 2.4 percent, CoinDesk reported, as an AI-related sell-off met the disappointing November jobs report. Futures on the Dow Jones Industrial Average gained 0.2 percent, on the S&P 500 0.5 percent and on the Nasdaq 100 0.9 percent, Yahoo Finance reported, as chipmakers recovered from a sell-off driven by worries about artificial intelligence. Yahoo Finance said traders regard an increase of at least a quarter point as locked in because inflation remains stubborn and the labour market steady. The yield on the 10-year Treasury note hovered around 5 percent, and U.S. crude traded near 82 dollars a barrel, according to Yahoo Finance market data.",
-      "## Looking past Wednesday",
-      "With the December move expected, analysts say the real signal will come from the Fed's new economic projections and from Chair Kevin Warsh's news conference. Futures now price two more quarter-point increases in 2027, down from three before Friday's jobs report, CoinDesk reported. That report showed employers cut 6,000 jobs in November, even as the unemployment rate fell to 4.0 percent.",
-      "Forecasters disagree on what follows. Enrique Díaz-Alvarez, chief economist at the payments company Ebury, told CoinDesk, “We still see December as the last hike of the cycle.” The bank ING, by contrast, expects at least one more increase next year.",
-      "Higher American rates have lifted the dollar. The dollar index has reached its highest level since early 2025 and has gained more than 3 percent this quarter, CoinDesk reported. A stronger dollar makes imports cheaper for Americans but raises the cost of dollar debts for borrowers abroad.",
-      "## A busy week for investors",
-      "The Labor Department publishes the consumer price index for November on Thursday, December 10, which will show whether price pressures are easing. Tuesday's own calendar is light, with a survey of small-business sentiment, trade figures and productivity data, Yahoo Finance said. Several companies report results on Tuesday, among them the chip-design software maker Synopsys, AutoZone, Casey's General Stores, SailPoint, GameStop and Lululemon, according to Yahoo Finance.",
-      "Tesla remains in focus after its merger talks with SpaceX collapsed. Its shares fell more than 10 percent to 367.84 dollars in Monday morning trading, the Associated Press reported, after the two companies said in a securities filing that their special committees could not agree on terms, including valuation, and had ended discussions."
-     ],
-     "w": "Another increase would raise borrowing costs for households and companies, and the Fed's projections for 2027 will signal how long that squeeze is meant to last.",
-     "x": "The Fed's decision, projections and Warsh's news conference arrive on Wednesday afternoon, December 9; November consumer prices follow on Thursday, December 10.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-      },
-      {
-       "n": "AP (via PBS NewsHour)",
-       "u": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
-      }
-     ],
-     "art": {
-      "id": "klee-dice",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg/1280px-Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg",
-      "title": "Still Life with Dice",
-      "artist": "Paul Klee",
-      "year": "1923",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
-     "m": 2
-    },
-    {
-     "k": "Health · Blood disorders",
-     "h": "Trial results point to gains against sickle cell and myeloma",
-     "d": "Studies released ahead of the year's biggest blood-disease meeting show a daily pill easing sickle cell crises and immune therapies holding cancers back for longer.",
-     "b": [
-      "Researchers have released results from a series of large trials that will be presented at the American Society of Hematology's annual meeting, held from December 12 to 15 in New Orleans, and several show real progress against difficult blood diseases. The findings were published as abstracts and summarised on December 7 by the specialist outlets Targeted Oncology and CURE. They have not yet been presented in full, and details may change.",
-      "## A pill for sickle cell disease",
-      "One of the meeting's late-breaking studies, a phase 3 trial called HIBISCUS, tested etavopivat, a once-daily pill, in 385 people with sickle cell disease, an inherited disorder in which misshapen red blood cells clog blood vessels and cause sudden, severe pain. Patients taking the drug had 27 percent fewer of these pain crises a year than those on a placebo, Targeted Oncology reported. Nearly half, 48.7 percent, had a meaningful rise in hemoglobin by week 24, compared with 7.2 percent on placebo, and the median time before a first crisis was 38.4 weeks against 20.9. The drug did not significantly improve fatigue.",
-      "Another late-breaking trial, called APOLLO, found that a drug called bitopertin allowed people with protoporphyria, a rare inherited condition that makes sunlight painful, to spend about 12 more hours a month outdoors in the sun without pain.",
-      "## Progress in multiple myeloma",
-      "Several studies concern multiple myeloma, a cancer of the plasma cells in bone marrow. In the MagnetisMM-32 trial of 523 patients whose disease had come back, the immune therapy elranatamab cut the risk of the cancer progressing or the patient dying by 59 percent compared with standard treatments. After a year, 74.1 percent of patients on elranatamab were alive without their disease advancing, against 48.3 percent. Side effects included a common, mostly mild immune reaction and more frequent serious infections, according to Targeted Oncology.",
-      "CURE highlighted the AQUILA trial, led by Dr. S. Vincent Rajkumar of the Mayo Clinic, which tested early treatment with the antibody daratumumab in 390 people with high-risk smoldering myeloma, a precancerous stage that often turns into active cancer. After about seven years, 87.8 percent of treated patients were alive, compared with 78.7 percent of those who were only monitored, which CURE described as a 48 percent lower risk of death. The median time before the disease advanced was 82.5 months, against 34.9.",
-      "In children and young adults with severe aplastic anemia, a rare failure of the bone marrow, an early transplant from an unrelated donor left 87.4 percent free of treatment failure after a year, compared with 39.1 percent of those given drugs that suppress the immune system, Targeted Oncology reported. Survival was the same in both groups, and the trial was small, with 53 patients, because it closed early when enrolment was slow."
-     ],
-     "w": "If the results hold up, people with sickle cell disease could gain a simple daily pill against painful crises, and doctors could begin treating myeloma earlier and keep it in check for longer.",
-     "x": "Full results will be presented in New Orleans from December 12 to 15; CURE reported that an FDA decision on the myeloma cell therapy anito-cel is expected by December 23.",
-     "src": [
-      {
-       "n": "Targeted Oncology",
-       "u": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
-      },
-      {
-       "n": "CURE",
-       "u": "https://www.curetoday.com/view/8-multiple-myeloma-studies-patients-should-know-at-ash-2026"
-      }
-     ],
-     "art": {
-      "id": "leonardo-heartstudies",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Leonardo_da_Vinci_-_RCIN_919104%2C_Recto_Studies_of_the_heart%2C_lungs%2C_liver%2C_spleen%2C_etc.jpg",
-      "title": "Studies of the Heart",
-      "artist": "Leonardo da Vinci",
-      "year": "c. 1511",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
-     "m": 2
-    },
-    {
-     "k": "Science · Asteroid Bennu",
-     "h": "Bennu samples reveal life-linked phosphorus bonds formed without life",
-     "d": "Researchers found simple phosphoesters in rock returned by NASA's OSIRIS-REx mission, the first evidence that such bonds can form through ordinary geology.",
-     "b": [
-      "Scientists studying dust and pebbles from the asteroid Bennu have found simple phosphorus compounds that appear to have formed without any help from living things, according to a study published in Nature on December 2. The researchers say no such naturally made compounds had been detected before, on Earth or in material from space.",
-      "The team, led by the biogeochemist Yuta Hirakawa of the Japan Agency for Marine-Earth Science and Technology, found methyl and ethyl phosphoesters, small molecules in which phosphorus is linked to carbon through an oxygen atom. They were present in tiny amounts, roughly 30 to 200 picomoles per gram of rock, according to the paper's abstract. The compounds were more plentiful in a mottled-looking sample than in a mixed batch of Bennu material.",
-      "## Why phosphorus matters",
-      "The same kind of carbon-oxygen-phosphorus link holds together the backbones of DNA and RNA and appears in cell membranes and in ATP, the molecule cells use to carry energy, The Debrief reported. That makes it central to a long-standing puzzle about the origin of life, sometimes called the phosphate problem: phosphorus in rocks is mostly locked in minerals that dissolve poorly in water, so it is hard to explain how it found its way into early chemistry.",
-      "The researchers propose an answer drawn from Bennu's past. Water once circulated through the asteroid's parent body, leaching phosphorus from the rock into salty fluids. As that water evaporated, the fluids became concentrated and the phosphoesters formed; drying out also protected the fragile bonds from being broken down by water. The compounds were most abundant in material containing minerals linked to evaporated ancient brine. In laboratory tests, the team produced methyl phosphates from inorganic phosphate and methanol by drying them, and adding urea, a compound already found in Bennu samples, sharply increased the yield, according to The Debrief.",
-      "## The sample and its limits",
-      "NASA's OSIRIS-REx spacecraft delivered about 4.3 ounces of Bennu rock and dust to Earth on September 24, 2023. Earlier studies of the material found amino acids, the chemical bases used in genetic code, and sugars including ribose. For this study, the team analysed two samples of about 20 milligrams each. Extensive control experiments suggested the compounds were unlikely to be contamination from Earth or a product of the laboratory work, The Debrief reported. The team also found phosphoesters, at much lower levels, in the Murchison meteorite.",
-      "The discovery does not mean that life ever existed on Bennu, or that asteroids seeded life on Earth. It shows that one of life's essential chemical links can arise through ordinary geological processes, given water, phosphorus and time to dry out. The authors suggest looking for similar chemistry on the asteroid Ryugu, on Mars, on the dwarf planet Ceres, in comets and on Saturn's moon Enceladus."
-     ],
-     "w": "The result offers a plausible natural route for phosphorus to enter the chemistry that came before life, one of the hardest steps to explain in the story of how life began.",
-     "x": "Researchers hope to test the idea on samples from the asteroid Ryugu and, in time, on material from Mars, Ceres and the icy moons of the outer solar system.",
-     "src": [
-      {
-       "n": "Nature (press release, Nature Asia)",
-       "u": "https://www.natureasia.com/en/info/press-releases/detail/9493"
-      },
-      {
-       "n": "The Debrief",
-       "u": "https://thedebrief.org/space/nasas-asteroid-bennu-samples-reveal-a-missing-piece-in-the-mystery-of-how-life-began"
-      },
-      {
-       "n": "Astrobiology.com",
-       "u": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/"
-      }
-     ],
-     "art": {
-      "id": "trouvelot-comet",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Trouvelot_-_The_great_comet_of_1881_-_edit_1.jpg/1280px-Trouvelot_-_The_great_comet_of_1881_-_edit_1.jpg",
-      "title": "The Great Comet of 1881",
-      "artist": "Étienne Léopold Trouvelot",
-      "year": "1881",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.natureasia.com/en/info/press-releases/detail/9493",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Bitcoin steadies near $48,000 as fund buyers return before the Fed",
-     "d": "Investors put money back into bitcoin funds after a brutal week, while U.S. security agencies and the Ethereum Foundation responded to fears about broken cryptography.",
-     "b": [
-      "Bitcoin traded around 47,900 dollars early on Tuesday, up about 1 percent since midnight UTC, CoinDesk reported, as the market steadied after a weekend sell-off that took the largest cryptocurrency to roughly 40,800 dollars, its lowest level since January 2024. Ether hovered near 1,450 dollars, slightly lower over the past 24 hours, according to CoinDesk's market data. The Block's prices on Monday evening showed bitcoin near 47,800 dollars and ether near 1,470.",
-      "Money flowed back into American spot bitcoin exchange-traded funds. They took in a net 214 million dollars on Monday, their first net inflow since the previous Wednesday, according to Farside Investors data cited by CoinDesk. Fidelity's fund drew 340.4 million dollars while BlackRock's lost 119.6 million, and the funds remain about 1.2 billion dollars in the red for December. Options traders were still paying more for protection against further falls than for bets on a rebound, CoinDesk said.",
-      "## The cryptography scare",
-      "Much of the recent turmoil stems from reports that advanced artificial intelligence models had uncovered weaknesses in widely used cryptography. On Saturday, OpenAI and Anthropic said their researchers had found such weaknesses while testing unreleased models but that they posed no immediate threat, The Block reported. The National Security Agency, the Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency have since said in a joint statement that the advances do not present an immediate and widespread threat, according to CoinDesk. Yehuda Lindell, head of cryptography at Coinbase, told CoinDesk, “This is not a panic moment, but neither is it a time for complacency.”",
-      "For some Ethereum users the danger became concrete. On Sunday the Ethereum Foundation warned that BN254, a mathematical curve used to check zero-knowledge proofs in privacy tools, should now be treated as insecure even against ordinary computers, The Block and Decrypt reported. It urged users of the privacy service Tornado Cash, whose code cannot be changed, to withdraw their funds calmly over the coming weeks and to beware of fake recovery services. Tornado Cash's four ether pools held about 306,483 ether, worth roughly 444 million dollars, The Block reported. The foundation said Ethereum's main network and ordinary wallets are not at risk.",
-      "## Forced sellers",
-      "The crash has squeezed companies that borrowed against their bitcoin. CoinDesk counted more than 1,100 bitcoin sold or handed to lenders over the past week by four firms, including the British-listed Smarter Web Company, which sold 805 bitcoin on Monday to repay its credit line with Coinbase in full.",
-      "Traders are also watching the Federal Reserve, which is expected to raise interest rates on Wednesday. Bitcoin has fallen about 43 percent since September, CoinDesk noted, a sharp break from the fourth-quarter gains it has typically posted since 2010."
-     ],
-     "w": "The episode shows that security research and government guidance can now move crypto markets as sharply as monetary policy, with privacy tools on Ethereum the most exposed.",
-     "x": "The Fed decides on Wednesday, December 9; watch fund flows and whether other projects that rely on BN254 announce upgrades.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
-      },
-      {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
-      },
-      {
-       "n": "Decrypt",
-       "u": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
-      }
-     ],
-     "art": {
-      "id": "kandinsky-raster",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Kandinsky_-_Albertina_23493%2C_Raster%2C_1923.jpg",
-      "title": "Grid",
-      "artist": "Wassily Kandinsky",
-      "year": "1923",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
-     "m": 2
-    }
-   ],
-   "id": "20261208-am",
-   "label": "Tuesday, December 8, 2026",
-   "published": "2026-12-08T12:49:03+00:00"
   }
  ]
 }
