@@ -1,6 +1,234 @@
 {
- "updated": "2026-12-11T12:48:26+00:00",
+ "updated": "2026-12-11T17:39:46+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-11",
+   "plate": {
+    "id": "avercamp-skaters",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Hendrick_Averkamp_A_Winter_Scene_with_Skaters_near_a_Castle.jpg/1280px-Hendrick_Averkamp_A_Winter_Scene_with_Skaters_near_a_Castle.jpg",
+    "title": "A Winter Scene with Skaters near a Castle",
+    "artist": "Hendrick Avercamp",
+    "year": "1608",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "Trump says Putin agreed to two holiday truces and a prisoner swap",
+     "d": "If both sides hold to it, the plan would pause the fighting over New Year and Orthodox Christmas and free 3,404 prisoners, but neither Moscow nor Kyiv has confirmed it.",
+     "b": [
+      "President Donald Trump said on Friday, December 11, that Russian President Vladimir Putin had agreed to two pauses in the war in Ukraine over the holidays: one from December 31 through January 2, and a second from January 6 through January 8. Trump made the announcement on his Truth Social platform after a phone call with Putin that he described as very productive, according to the Associated Press and The National News Desk.",
+      "The second window covers January 7, when Orthodox Christians in both countries celebrate Christmas. The National News Desk reported that each pause would begin one minute after midnight, without saying in which time zone. Trump also said a third truce, over December 24 to 26, was being considered by both sides.",
+      "Trump said a prisoner exchange of 3,404 people, half held by each side, had been finalised. The AP said the swap was agreed during U.S.-mediated negotiations in Abu Dhabi. The National News Desk reported that Russia and Ukraine had agreed there in principle last month to a large exchange, that no timeline has been given, and that U.S. envoy Jared Kushner has said it could reunite thousands of families. Trump wrote that he hoped to “bring home all prisoners and, most importantly, end this ridiculous, bloodstained War.”",
+      "## Waiting for Moscow and Kyiv",
+      "Neither the Kremlin nor the Ukrainian government had confirmed the dates or the exchange in the reports Pax reviewed. The National News Desk noted that the post said nothing about how the pauses would be monitored or enforced, and that the two countries remain divided over territory and the other terms of a settlement.",
+      "Short, local pauses have happened before. In late October a ceasefire in the Russian-occupied town of Oleshky, in the Kherson region, brokered by first lady Melania Trump, held from October 27 to November 1 and let about 800 residents leave while aid was delivered. The AP called it the most significant truce since Russia’s full-scale invasion in February 2022. Trump met Putin last month in Shenzhen, China.",
+      "The announcement came on a day of heavy Russian attacks on Ukraine, including a strike on a city bus in Zaporizhzhia that killed 20 people. Separately, the Kremlin has said Foreign Minister Sergey Lavrov will lead Russia’s delegation to the Group of 20 summit in Florida next week, the AP reported."
+     ],
+     "w": "Two holiday pauses and an exchange of more than 3,000 prisoners would be the broadest easing of the fighting in months, but for now the terms rest on one leader’s account.",
+     "x": "Watch for statements from the Kremlin and from President Zelensky, a date for the exchange, and whether the December 24–26 pause is added. The first window would open on December 31.",
+     "src": [
+      {
+       "n": "Associated Press (via KSAT)",
+       "u": "https://www.ksat.com/news/politics/2026/12/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/"
+      },
+      {
+       "n": "The National News Desk (via KMPH)",
+       "u": "https://kmph.com/news/nation-world/trump-vladimir-putin-ukraine-russia-holiday-ceasefire-prisoner-exchange-abu-dhabi-orthodox-christmas-new-years-ceasefire-russia-ukraine-war"
+      }
+     ],
+     "art": {
+      "id": "nga-59908",
+      "src": "https://api.nga.gov/iiif/d74e4c52-044a-48e7-a549-1f2d95d311b4/full/!1280,1280/0/default.jpg",
+      "title": "Peaceable Kingdom",
+      "artist": "Edward Hicks",
+      "year": "c. 1834",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ksat.com/news/politics/2026/12/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russian strike kills 20 on a bus; car bomb kills a Ukrainian general",
+     "d": "The attacks in Zaporizhzhia and central Kyiv came on the day Washington announced holiday truces, as UN monitors record a steep rise in civilian deaths.",
+     "b": [
+      "A Russian attack on a city bus in Zaporizhzhia, in southeastern Ukraine, killed 20 people on Friday, December 11, and wounded 11 others, including a child, according to Mykhailo Semikin, who heads the regional administration. His figures were reported by the Associated Press, Interfax-Ukraine and the Irish Examiner. The Kyiv Post later reported that Semikin had raised the number of wounded to 16.",
+      "Accounts of the weapon differ. The Kyiv Post said Ukraine’s National Police confirmed that a Russian drone hit the bus, while the AP described a missile strike. Both reported further Russian strikes close to the scene while emergency crews were helping the wounded. Earlier the same day, a strike on a passenger minibus in the city killed five people, the Kyiv Post said. President Volodymyr Zelensky called the bus attack an “absolutely insane, savage Russian strike.”",
+      "## A senior officer killed in Kyiv",
+      "In central Kyiv, a car bomb killed four people, among them Brigadier General Serhii Sirchenko, according to the AP and the Irish Examiner, both citing law enforcement sources. The AP described him as deputy commander of Operational Command North and a former commander of the 11th Army Corps; he had been named a Hero of Ukraine. The AP identified the other dead as Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Romaniuk and Serhii Ohii, who served in the National Guard until June 2025.",
+      "The AP said prosecutors had classified the blast as an act of terrorism and opened an investigation, while the Irish Examiner attributed that finding to the SBU security service. The SBU linked the bombing to Russian efforts to destabilise Ukraine and said it had foiled 152 acts of sabotage and terrorism this year. Kyiv’s mayor, Vitali Klitschko, said the explosion was not connected to Russian air strikes on the city. Russian officials made no immediate comment.",
+      "The violence followed a night of missile fire. Russia struck the Kyiv region with 16 ballistic missiles, and a further attack there on Friday morning killed two people and wounded seven, the AP reported. Zelensky said two missiles hit a bridge over the Dnipro River in Kyiv on Thursday. The U.S. Embassy in Kyiv issued a security alert and told staff to work from home.",
+      "The UN human rights mission in Ukraine says at least 2,087 civilians were killed and 12,390 wounded between June 1 and November 30, a 76% increase on the same period a year earlier."
+     ],
+     "w": "The strikes show the war growing more lethal for civilians even as Washington pushes for pauses, and a bombing that killed a general in the capital adds to fears of sabotage far from the front.",
+     "x": "Watch the investigation into the Kyiv bombing and whether attacks ease before the first announced truce on December 31. Zelensky is expected in Paris on December 16 for a meeting on ballistic missile defence, according to diplomats cited by Reuters.",
+     "src": [
+      {
+       "n": "Associated Press (via AOL)",
+       "u": "https://www.aol.com/articles/deadly-russian-strike-hits-ukraines-112007000.html"
+      },
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/92721"
+      },
+      {
+       "n": "Interfax-Ukraine",
+       "u": "https://en.interfax.com.ua/news/general/1251048.html"
+      },
+      {
+       "n": "Irish Examiner",
+       "u": "https://www.irishexaminer.com/world/arid-41949301.html"
+      },
+      {
+       "n": "Associated Press (via KSAT)",
+       "u": "https://www.ksat.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/"
+      }
+     ],
+     "art": {
+      "id": "nga-41665",
+      "src": "https://api.nga.gov/iiif/411fcbf3-4bef-4e34-aa9f-af5817f56d99/full/!1280,1280/0/default.jpg",
+      "title": "The Ponte Salario",
+      "artist": "Hubert Robert",
+      "year": "c. 1775",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aol.com/articles/deadly-russian-strike-hits-ukraines-112007000.html",
+     "m": 2
+    },
+    {
+     "k": "Markets · Oil",
+     "h": "Oil drops to its lowest since August on hopes of Iran de-escalation",
+     "d": "Crude fell about 6% as political shifts in Washington and Israel raised hopes of a pause in the Iran war, easing pressure on fuel prices and inflation.",
+     "b": [
+      "Oil prices fell sharply on Friday, December 11, to their lowest levels since August, as traders bet that political changes in the United States and Israel could cool the war with Iran. Brent crude, the global benchmark, dropped as much as 6.1% to below $85 a barrel, according to Quartz and the BBC. By mid-morning in New York, Yahoo Finance reported Brent down more than 6% near $82, and U.S. West Texas Intermediate down nearly 7% at about $76, its lowest since early August.",
+      "Two developments drove the move. On Thursday the U.S. House passed a resolution that would withdraw American forces from the conflict unless Congress authorises their involvement. It now goes to the Senate, which rejected a similar measure in November, Yahoo Finance reported; CNBC, cited by Quartz, noted that the House measure is not binding. In Israel, Gadi Eisenkot, a former army chief, has replaced Benjamin Netanyahu as prime minister. Analysts told the BBC that his more restrained style could mean Israel steps back from new strikes on Iran. Chris Beauchamp of the trading firm IG said the alliance between Trump and Netanyahu that began the war had been “neutered by elections in both countries.”",
+      "Supply news added to the pressure. Shipping data showed a modest rise in tanker traffic through the Strait of Hormuz, according to Yahoo Finance. The International Energy Agency’s monthly report, cited by Quartz, expects the market to be in surplus in the last quarter of 2026 and through 2027, even after it cut its 2027 supply forecast by 1.3 million barrels a day to 106.9 million, citing security threats.",
+      "## Relief at the pump",
+      "Oil is still above the roughly $72 a barrel it fetched before the war, the BBC noted. Cheaper crude is already reaching drivers: the AAA national average for gasoline was $3.45 a gallon, about 49 cents lower than a month earlier, Yahoo Finance reported. Dennis Kissler of BOK Financial said weaker demand was likely becoming a factor as well.",
+      "Wall Street steadied after Thursday’s heavy losses, with the S&P 500, the Dow and the Nasdaq modestly higher in mid-morning trading, according to Yahoo Finance market data. In London, BP and Shell each fell about 4%, pulling the FTSE 100 down 1%, the BBC said. Brent and WTI are heading for their fifth weekly loss in six, Quartz reported, citing CNBC."
+     ],
+     "w": "Cheaper oil eases inflation at a time when the Federal Reserve and the Bank of England are raising interest rates, and the drop shows traders now see a real chance of de-escalation with Iran.",
+     "x": "Watch whether the Senate takes up the war powers resolution, how Iran responds to Israel’s new government, and whether tanker traffic through Hormuz keeps recovering.",
+     "src": [
+      {
+       "n": "BBC News (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+      },
+      {
+       "n": "Quartz",
+       "u": "https://qz.com/oil-prices-fall-iran-de-escalation-brent-surplus-121126"
+      }
+     ],
+     "art": {
+      "id": "nga-55467",
+      "src": "https://api.nga.gov/iiif/89778ae4-d3f0-4f57-b972-1446a41eaea7/full/!1280,1280/0/default.jpg",
+      "title": "Setting Sun over Antwerp Harbor (Soleil couchant - port d'Anvers)",
+      "artist": "Johan Barthold Jongkind",
+      "year": "1868",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html",
+     "m": 2
+    },
+    {
+     "k": "Technology · Cybersecurity",
+     "h": "Suspected AI-driven attacks knock state unemployment sites offline",
+     "d": "At least 17 states were targeted and several benefit portals stayed down for days, testing how well public systems can withstand attacks officials believe used AI.",
+     "b": [
+      "Unemployment benefit systems in at least 17 U.S. states have been targeted by cyberattacks since Friday, December 4, and officials suspect the attackers used artificial intelligence, according to the Associated Press, CBS News and the government technology outlet StateScoop. The count came from a state government official who spoke to the AP on condition of anonymity because they were not authorised to discuss it.",
+      "At least seven states took their portals offline. By Wednesday evening the AP counted sites down in nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin, though it was not clear that every outage was linked to the attacks. StateScoop confirmed that seven of the nine were still offline on Thursday.",
+      "The official described spikes in claims filed in the names of dead people and an unusual number of changes to claimants’ email addresses and bank details. Jordan Burris, head of public sector at the company Socure, told StateScoop the attacks were “industrialized fraud in action.”",
+      "## What states and investigators say",
+      "Only Maryland and New Jersey have said plainly that they suffered a cybersecurity incident. New Jersey took several systems offline on December 2 after unusual activity on its sign-in servers and said the personal information of 112 people was compromised, though no bank account data. Maryland Governor Wes Moore said several states, including his, were managing outages. Missouri’s chief information officer, John Laurent, said the state appeared to face the same attacks but had not been breached. Other states described their outages as technical problems or maintenance.",
+      "The Labor Department said there is an open criminal investigation and referred questions to its inspector general, Anthony D’Esposito, whose office said it was working with federal and state partners. CBS reported that it remained unclear who was behind the attacks or whether they were coordinated. Accounts differ on how firm the AI link is: an AP-based report on Philadelphia’s 6abc said federal investigators believe AI drove the attacks, while CBS called them suspected.",
+      "Wisconsin and New Jersey said claims and weekly certifications were still being processed. CBS noted that the FBI warned the previous weekend that hackers are using AI to target government agencies and companies, and the Center for Internet Security told StateScoop it expects such attacks to become more frequent."
+     ],
+     "w": "Unemployment systems are a lifeline for people who lose work; if the AI link is confirmed, this would be one of the clearest cases of such tools being turned against public services at scale.",
+     "x": "Watch for the remaining portals to come back online, any attribution from federal investigators, and warnings to claimants about phishing and fraud.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+      },
+      {
+       "n": "StateScoop",
+       "u": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+      },
+      {
+       "n": "Nextgov/FCW",
+       "u": "https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417703/"
+      },
+      {
+       "n": "6abc / Associated Press",
+       "u": "https://6abc.com/post/nj-pa-among-least-17-states-impacted-unemployment-systems-ai-attack-ap/20140254/"
+      }
+     ],
+     "art": {
+      "id": "ramelli-machine",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Le_diverse_et_artificiose_machine_del_capitano_Agostino_Ramelli_-_DPLA_-_f72dca1da89b6190a6eb63e11b9ab8ae_%28page_607%29.jpg/1280px-Le_diverse_et_artificiose_machine_del_capitano_Agostino_Ramelli_-_DPLA_-_f72dca1da89b6190a6eb63e11b9ab8ae_%28page_607%29.jpg",
+      "title": "A Machine, from Le diverse et artificiose machine",
+      "artist": "Agostino Ramelli",
+      "year": "1588",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin steadies near $47,000 but sits out the rebound in stocks",
+     "d": "The largest cryptocurrency is close to a record tenth straight weekly loss as Fed tightening and a firm dollar keep pressure on assets that pay no interest.",
+     "b": [
+      "Bitcoin traded near $46,800 around midday in New York on Friday, December 11, down about 1.5% on the day, according to CoinDesk’s market data. Ether, the second-largest cryptocurrency, was near $1,441, down about 1.9%. Fortune put bitcoin at about $46,685 at 8 a.m. Eastern time, 3.2% below its level a day earlier, with ether at about $1,450.",
+      "Little changed after the morning’s slide. Bitcoin sat near $46,600 early in the day, CoinDesk’s Daybook reported, and was climbing back toward $47,000 by late morning. But it lagged the rebound in technology stocks: the Nasdaq 100 rose more than 1.2% after Thursday’s rout, CoinDesk said, while shares of Strategy, the company best known for holding bitcoin, fell 4% to $61.20.",
+      "## Rates and the dollar",
+      "The main pressure is monetary. The Federal Reserve raised rates this week and remains committed to further tightening, CoinDesk reported, and Chicago Fed President Austin Goolsbee said progress on inflation had stalled. CoinDesk’s Daybook noted that Fed Chair Kevin Warsh has rejected giving forward guidance on rates, and that the dollar index and the 10-year Treasury yield were among the few major assets trading above their 200-day averages. Higher yields and a strong dollar tend to pull money away from assets such as bitcoin that pay no interest.",
+      "Bitcoin was about 33% below its 200-day moving average early on Friday. A weekly close below $46,492 on Sunday would mark ten straight losing weeks, a record, according to the Daybook. CoinDesk’s live coverage also pointed to worries about the long-term security of bitcoin’s cryptography as a drag on sentiment.",
+      "There were signs of caution among large institutions. Goldman Sachs withdrew the registration for a planned Bitcoin Premium Income ETF before it launched, the Daybook reported. The sharp fall in oil, with U.S. crude down more than 5% over 24 hours, did little to lift crypto, CoinDesk said."
+     ],
+     "w": "Bitcoin is trading like a rate-sensitive technology asset rather than a hedge, so the Fed’s path now matters more to its price than crypto-specific news.",
+     "x": "Watch Sunday’s weekly close against the $46,492 mark, and comments from Fed officials on how far rate rises will go.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
+      },
+      {
+       "n": "CoinDesk Daybook",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-11-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-1236",
+      "src": "https://api.nga.gov/iiif/c948cf32-e6c7-41a0-a053-0ad0562960c4/full/!1280,1280/0/default.jpg",
+      "title": "Woman Holding a Balance",
+      "artist": "Johannes Vermeer",
+      "year": "c. 1664",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+     "m": 1
+    }
+   ],
+   "id": "20261211-pm",
+   "label": "Friday, December 11, 2026",
+   "published": "2026-12-11T17:39:46+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-11",
@@ -2490,227 +2718,6 @@
    "id": "20261208-ev",
    "label": "Tuesday, December 8, 2026",
    "published": "2026-12-08T21:43:30+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-08",
-   "plate": {
-    "id": "cezanne-victoire",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Montagne_Sainte-Victoire%2C_par_Paul_C%C3%A9zanne_108.jpg/1280px-Montagne_Sainte-Victoire%2C_par_Paul_C%C3%A9zanne_108.jpg",
-    "title": "Mont Sainte-Victoire",
-    "artist": "Paul Cézanne",
-    "year": "1904",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "War · Pakistan",
-     "h": "Pakistan strikes Afghanistan over the attack on the Reko Diq mine",
-     "d": "Islamabad says it killed dozens of militants who planned the assault on a giant copper and gold project, while Kabul says the bombs hit its own border post.",
-     "b": [
-      "Pakistan said on Tuesday that it had carried out an overnight air strike on a compound in Nimroz, a province in southwestern Afghanistan, which it accuses of being the place where last weekend's deadly attack on the Reko Diq mining project was planned. Information Minister Attaullah Tarar said more than three dozen militants were killed, according to Arab News Pakistan, which described his statement as Pakistan's first public confirmation of the operation.",
-      "Afghan officials gave a very different account. The police spokesman in Nimroz said a Pakistani strike hit a security post, killing three officers and wounding four, the Associated Press reported from Kabul. Arab News said the two versions could not be reconciled, and neither side's figures could be checked independently. Residents of Zaranj, the provincial capital, which borders both Pakistan and Iran, told AFP that a powerful blast shook buildings early on Tuesday.",
-      "Tarar named one of the dead as Sudais Baloch, whom he described as the main link between India's foreign intelligence agency and Afghanistan's Taliban rulers, and said the militants had been preparing another attack inside Pakistan. Arab News noted that he offered no evidence for either claim.",
-      "## An attack on a flagship project",
-      "The strike follows an assault on the night of December 4 on Reko Diq, in the Chagai district of Balochistan, one of the world's largest undeveloped copper and gold deposits, run by Canada's Barrick Mining. Attackers took hostages before security forces killed them all, Pakistani officials said. The reported toll differs: AP counted eight dead, five Pakistanis, two South Africans and an Australian, while Arab News reported eight civilians and a Pakistani soldier killed. The separatist Baloch Liberation Front claimed responsibility, and Barrick suspended all operations at the site.",
-      "Pakistan has accused India of orchestrating the attack and Afghanistan of harbouring those behind it; both governments deny it. On Monday, Deputy Interior Minister Talal Chaudhry told parliament the attack had been planned in Afghanistan, remarks that AP said pointed to possible retaliation. The UN Security Council condemned the attack the same day, and Prime Minister Shehbaz Sharif spoke with Australia's prime minister, Anthony Albanese, on Tuesday, promising to protect foreign nationals and investment.",
-      "The two neighbours have fought repeated bouts of cross-border fighting. Islamabad charges that Kabul lets armed groups, including the Pakistani Taliban and Baloch separatists, operate from Afghan soil, an accusation the Taliban government rejects."
-     ],
-     "w": "A strike inside Afghanistan turns a militant attack into a direct confrontation between two neighbours, while one of the world's largest copper and gold projects stands idle.",
-     "x": "Watch for any Taliban response along the border and for whether Barrick sets a timetable to resume work at Reko Diq.",
-     "src": [
-      {
-       "n": "Associated Press (via KSAT)",
-       "u": "https://www.ksat.com/news/2026/12/08/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-afghan-official-says/"
-      },
-      {
-       "n": "Arab News Pakistan",
-       "u": "https://www.arabnews.pk/pakistan/pakistan-says-it-struck-site-in-afghanistan-linked-to-deadly-reko-diq-attack-3009332"
-      }
-     ],
-     "art": {
-      "id": "bruegel-alpine",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Alpine_Landscape_with_a_Deep_Valley_from_The_Large_Landscapes_MET_DP826015.jpg/1280px-Alpine_Landscape_with_a_Deep_Valley_from_The_Large_Landscapes_MET_DP826015.jpg",
-      "title": "Alpine Landscape with a Deep Valley",
-      "artist": "Pieter Bruegel the Elder",
-      "year": "c. 1555",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.ksat.com/news/2026/12/08/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-afghan-official-says/",
-     "m": 2
-    },
-    {
-     "k": "Diplomacy · Ukraine",
-     "h": "Finland readies new arms aid as allies fund shelters in Ukraine",
-     "d": "On a visit to Finland, Volodymyr Zelensky secured a large Finnish military package and more than 100 million euros to protect civilians from Russian air raids.",
-     "b": [
-      "Countries and international lenders meeting in Finland on Tuesday pledged about 115 million euros, roughly 125 million dollars, to build shelters for Ukrainian civilians, according to the Kyiv Independent and the Kyiv Post. \"Today, we have raised 115 million euros,\" President Volodymyr Zelensky said, as quoted by the Kyiv Independent. The Helsinki Times and Ukrinform put the total more cautiously at over 100 million euros.",
-      "The summit, co-hosted by Zelensky and Finnish Prime Minister Petteri Orpo, was called to raise money for the Civil Protection Shelter Coalition, a group formed in 2025 to help Ukraine build and repair places where people can take cover during Russian attacks. Ukrinform listed contributors including Austria, the Czech Republic, Denmark, France, Iceland, Latvia, Lithuania, Norway, Slovakia, the European Commission, the European Investment Bank and the UN Development Programme. Finland itself put in 10 million euros and Lithuania 2 million, the Kyiv Independent reported.",
-      "Zelensky said Ukrainian communities need at least 1,200 mobile shelters this winter alone, and that the new money would provide at least 100 of them, according to Ukrinform. Ukraine's longer-term goal is more than 10,000 new shelters over roughly the next decade.",
-      "## Arms from Helsinki",
-      "Orpo also said Finland was preparing its 36th military aid package for Ukraine, worth about 340 million euros and including air defence, the Kyiv Post and the Kyiv Independent reported. He said formal approval was expected later in the week and gave no details of the weapons involved. The Helsinki Times put the package at about 341 million euros.",
-      "Orpo stressed that Finland, which has a long border with Russia, is not a party to the war and wants to keep the fighting from spilling over, the Kyiv Independent reported. Zelensky also addressed the Finnish parliament, where, according to the Helsinki Times, he compared the two nations' struggles for independence, offered to share Ukraine's experience with drones and received a standing ovation.",
-      "The visit came a day after Zelensky was in London, where Britain promised a new package of Storm Shadow missiles, and as President Donald Trump threatens to cut off money for Ukraine if Congress lets the federal government shut down. The Helsinki Times said Zelensky urged Washington to keep up pressure on Moscow and stay united with Europe."
-     ],
-     "w": "As Russian strikes on power and water systems mount through the winter, shelters decide whether schools, clinics and daily life can carry on in Ukrainian towns, and Europe is paying for more of them as Washington threatens to step back.",
-     "x": "Finland's government is expected to approve the military package formally later this week, and Congress faces a funding deadline on Friday, December 11, that the White House has tied to aid for Ukraine.",
-     "src": [
-      {
-       "n": "Kyiv Independent",
-       "u": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/"
-      },
-      {
-       "n": "Kyiv Post",
-       "u": "https://www.kyivpost.com/post/92398"
-      },
-      {
-       "n": "Helsinki Times",
-       "u": "https://www.helsinkitimes.com/finland/finland-news/politics/29587-zelensky-visits-finland-as-allies-pledge-over-100-million-for-ukraine-s-civil-protection.html"
-      },
-      {
-       "n": "Ukrinform",
-       "u": "https://ukrinform.net/rubric-society/4192943-zelensky-at-helsinki-summit-communities-need-1200-mobile-shelters-this-winter.html"
-      }
-     ],
-     "art": {
-      "id": "hasui-yanagibashi",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg/1280px-In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg",
-      "title": "Snow at Yanagibashi",
-      "artist": "Kawase Hasui",
-      "year": "1927",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/",
-     "m": 2
-    },
-    {
-     "k": "Economy · Shipping",
-     "h": "U.S. lifts sanctions on eight Iran-linked tankers bound for scrap",
-     "d": "The delisting looks like housekeeping for worn-out ships, but it comes as Washington weighs wider relief for shadow-fleet tankers to bring down record freight costs.",
-     "b": [
-      "The U.S. Treasury on Monday removed eight tankers with ties to Iran or groups aligned with it from its sanctions list, Reuters reported, a step that appears to free the ageing vessels to be sold for scrap. Treasury did not immediately explain the decision, but shipping data cited by Reuters and Al Jazeera indicate that none of the eight is still operating.",
-      "The ships were built between 1992 and 2004. Two of them are recorded as already broken up, according to LSEG data cited by Reuters: the Khuran, linked to the state-owned Islamic Republic of Iran Shipping Lines, and the Uranus, a very large crude carrier tied to the network of Ali Shamkhani, the senior Iranian official killed in February in a joint U.S.-Israeli operation. A third, the Diana, has been sold to ship recyclers in India. The others are the Divine Power, Global Star, Kurdos, Al Diab II and Felicita.",
-      "Reuters noted that Treasury has been clearing its lists of vessels it no longer believes are in service, and that so far ship recyclers have been the only buyers of delisted tankers.",
-      "## A bigger question about the shadow fleet",
-      "The delisting matters mainly for what may follow. A U.S. official told Reuters in October that the administration was considering lifting sanctions on some shadow-fleet tankers carrying oil from Russia, Iran and Venezuela, to help bring down record-high global freight rates.",
-      "Specialists interviewed by Al Jazeera doubted that would achieve much. Daniel Spiro, an economist at Uppsala University, said most sanctioned tankers are still hauling oil, only on different routes, so delisting them would mostly reshuffle supply rather than add to it. Dimitris Ampatzidis of the analytics firm Kpler said many of the ships would probably fail safety inspections at Western ports and be detained until repaired. Yuliia Pavytska of the KSE Institute said she strongly doubted the step would meaningfully lower energy prices.",
-      "Al Jazeera added that the European Union and Britain run their own sanctions regimes, and that shipping's larger problem is security in the Strait of Hormuz, where Iran has been attacking tankers and shipowners face sea mines, drones, missiles and higher war-risk insurance. Qatar on Tuesday accused Iran of striking one of its gas carriers there."
-     ],
-     "w": "A wider easing of shadow-fleet sanctions would show Washington weighing cheaper shipping against economic pressure on Iran, Russia and Venezuela.",
-     "x": "Watch for whether Treasury begins delisting tankers that are still working, not just scrapped ones, and how the EU and Britain respond.",
-     "src": [
-      {
-       "n": "Reuters (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/articles/us-removes-8-iran-linked-231958950.html"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet"
-      }
-     ],
-     "art": {
-      "id": "piranesi-ripa",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Porto_di_Ripa_Grande_te_Rome_Veduta_del_Porto_di_Ripa_Grande_%28titel_op_object%29_Gezichten_op_Rome_%28serietitel%29_Vedute_di_Roma_disegnate_ed_incise_da_Giambattista_Piranesi_architetto_Ve%28nez%29iano_%28serietitel%29%2C_RP-P-1941-606.jpg/1280px-thumbnail.jpg",
-      "title": "The Port of Ripa Grande, Rome",
-      "artist": "Giovanni Battista Piranesi",
-      "year": "c. 1750",
-      "pos": "50% 50%"
-     },
-     "good": false,
-     "u": "https://www.yahoo.com/news/articles/us-removes-8-iran-linked-231958950.html",
-     "m": 2
-    },
-    {
-     "k": "Health · Cancer",
-     "h": "FDA approves the first drug made for a rare brain lymphoma",
-     "d": "Velexbru, a once-daily pill, gives people whose primary CNS lymphoma returns after chemotherapy a treatment designed specifically for their disease.",
-     "b": [
-      "The U.S. Food and Drug Administration has approved tirabrutinib, sold as Velexbru, for adults with primary central nervous system lymphoma who have already received at least one treatment, including a high-dose methotrexate regimen, according to the American Journal of Managed Care and Oncology News Central. The approval, granted on December 3, makes it the first therapy cleared specifically for the disease.",
-      "Primary CNS lymphoma is a rare and aggressive form of non-Hodgkin lymphoma that arises in the brain and central nervous system. About 1,500 people in the United States are diagnosed with it each year, according to FDA figures cited by both outlets. Until now, doctors treating patients whose cancer came back had no drug approved for that purpose.",
-      "Velexbru is taken by mouth once a day, at a dose of 480 milligrams on an empty stomach, and continued until the cancer progresses or side effects become intolerable, Oncology News Central reported.",
-      "## What the trial showed",
-      "The decision rests on PROSPECT, a single-arm phase 2 study of 47 adults who had received a median of one earlier line of treatment. In an independent review, 68 percent of patients responded to the drug, and those responses lasted a median of 9.3 months, both outlets reported.",
-      "Because the FDA granted accelerated approval, continued approval may depend on a confirmatory study. A randomised phase 3 trial called IGNITE is testing tirabrutinib together with rituximab and temozolomide. The most common side effects included rash, falls, fatigue, headache, nausea, constipation, diarrhoea and dizziness. The label also warns of infections, serious skin reactions, low blood counts, bleeding and liver damage.",
-      "The drug is made by Deciphera Pharmaceuticals, which Ono Pharmaceutical acquired in 2024, and has been approved for the same disease in Japan since 2020, as well as in South Korea and Taiwan, AJMC reported. Angelo de Claro, who directs the FDA's Oncology Center of Excellence, described patients with the disease as \"historically underserved by drug development.\""
-     ],
-     "w": "People whose brain lymphoma returns after chemotherapy have had few options and none built for their disease; a daily pill that helped about two in three trial patients gives them a new one.",
-     "x": "Results from the phase 3 IGNITE trial will decide whether the accelerated approval becomes a full one.",
-     "src": [
-      {
-       "n": "American Journal of Managed Care",
-       "u": "https://www.ajmc.com/view/fda-approves-tirabrutinib-as-first-primary-cns-lymphoma-therapy"
-      },
-      {
-       "n": "Oncology News Central",
-       "u": "https://www.oncologynewscentral.com/drugs/info/fda-approves-first-therapy-for-primary-cns-lymphoma"
-      }
-     ],
-     "art": {
-      "id": "leonardo-proportions",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Leonardo_da_vinci%2C_Study_on_the_proportions_of_head_and_eyes.jpg",
-      "title": "Study on the Proportions of Head and Eyes",
-      "artist": "Leonardo da Vinci",
-      "year": "c. 1488",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.ajmc.com/view/fda-approves-tirabrutinib-as-first-primary-cns-lymphoma-therapy",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "EU moves to ban KuCoin in its next round of Russia sanctions",
-     "d": "Brussels accuses the crypto exchange of undermining measures against Moscow, as bitcoin and ether slip back ahead of an expected Federal Reserve rate increase.",
-     "b": [
-      "The European Commission has proposed barring the cryptocurrency exchange KuCoin as part of its 22nd package of sanctions against Russia, according to a proposal document seen by Reuters. The Commission said KuCoin and 16 other banks, payment companies and crypto firms had been significantly frustrating the bloc's sanctions on Moscow, Reuters reported. The trade site crypto.news described the measure as a transaction ban.",
-      "The other targets are based in places including Russia, Britain, Canada, Serbia, Turkmenistan, Vietnam, Costa Rica and Central Asia, and include the Canadian crypto payment firms Cryptomus and Heleket and the Kazakh payments company Nomapay. The package would also add more than 60 Russian lenders and financial institutions. It still has to be negotiated by EU envoys and approved unanimously by all 27 member states.",
-      "The proposal surfaced a day after Austria's financial regulator, the FMA, issued an emergency order on Monday banning KuCoin's European subsidiary with immediate effect, saying the step was needed to enforce EU sanctions. KuCoin, which says it serves 45 million customers, rejected the order and said it was taking legal action; it did not respond to Reuters' request for comment on the EU plan. The exchange said in October that it would stop serving Russia and Belarus. Its operator, Peken Global, pleaded guilty to U.S. charges in January 2025 in a case that cost it nearly 300 million dollars.",
-      "## Prices drift lower",
-      "Bitcoin slipped back toward 46,800 dollars by late morning in New York, about 1 percent lower over 24 hours, while ether fell about 2 percent to around 1,420 dollars, according to CoinDesk market data. Bitcoin had climbed to roughly 47,900 dollars earlier in the day before turning lower again, CoinDesk and Yahoo Finance reported.",
-      "Traders are waiting on the Federal Reserve, which is widely expected to raise interest rates by a quarter point on Wednesday. Fear still runs high in the options market, where near-dated bitcoin volatility was above 80 percent, and a widely watched sentiment index stood at 4 out of 100, deep in extreme fear, CoinDesk reported. Selling by companies that hold bitcoin has added pressure: CoinDesk said four listed firms had sold or handed over more than 1,100 coins to repay debt, and Yahoo Finance reported that Strategy, the largest corporate holder, is more than 20 billion dollars below what it paid for its bitcoin."
-     ],
-     "w": "The KuCoin proposal shows Europe treating crypto exchanges as a front line in enforcing sanctions on Russia, and could shut one of the larger trading platforms out of the bloc entirely.",
-     "x": "EU envoys continue negotiating the 22nd package; the Fed announces its decision on Wednesday afternoon, December 9, and November consumer-price data follow on Thursday.",
-     "src": [
-      {
-       "n": "Reuters (via Yahoo Finance)",
-       "u": "https://uk.finance.yahoo.com/news/commission-proposes-transaction-ban-kucoin-092057281.html"
-      },
-      {
-       "n": "crypto.news",
-       "u": "https://crypto.news/eu-proposes-kucoin-ban-russia-sanctions-package"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-      }
-     ],
-     "art": {
-      "id": "gris-cards",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/1916_Gris_Spielkarten_und_Siphon_anagoria.JPG/1280px-1916_Gris_Spielkarten_und_Siphon_anagoria.JPG",
-      "title": "Playing Cards and Siphon",
-      "artist": "Juan Gris",
-      "year": "1916",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://uk.finance.yahoo.com/news/commission-proposes-transaction-ban-kucoin-092057281.html",
-     "m": 2
-    }
-   ],
-   "id": "20261208-pm",
-   "label": "Tuesday, December 8, 2026",
-   "published": "2026-12-08T17:37:59+00:00"
   }
  ]
 }

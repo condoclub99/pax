@@ -1,6 +1,234 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-11",
+   "plate": {
+    "id": "avercamp-skaters",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Hendrick_Averkamp_A_Winter_Scene_with_Skaters_near_a_Castle.jpg/1280px-Hendrick_Averkamp_A_Winter_Scene_with_Skaters_near_a_Castle.jpg",
+    "title": "A Winter Scene with Skaters near a Castle",
+    "artist": "Hendrick Avercamp",
+    "year": "1608",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "Trump says Putin agreed to two holiday truces and a prisoner swap",
+     "d": "If both sides hold to it, the plan would pause the fighting over New Year and Orthodox Christmas and free 3,404 prisoners, but neither Moscow nor Kyiv has confirmed it.",
+     "b": [
+      "President Donald Trump said on Friday, December 11, that Russian President Vladimir Putin had agreed to two pauses in the war in Ukraine over the holidays: one from December 31 through January 2, and a second from January 6 through January 8. Trump made the announcement on his Truth Social platform after a phone call with Putin that he described as very productive, according to the Associated Press and The National News Desk.",
+      "The second window covers January 7, when Orthodox Christians in both countries celebrate Christmas. The National News Desk reported that each pause would begin one minute after midnight, without saying in which time zone. Trump also said a third truce, over December 24 to 26, was being considered by both sides.",
+      "Trump said a prisoner exchange of 3,404 people, half held by each side, had been finalised. The AP said the swap was agreed during U.S.-mediated negotiations in Abu Dhabi. The National News Desk reported that Russia and Ukraine had agreed there in principle last month to a large exchange, that no timeline has been given, and that U.S. envoy Jared Kushner has said it could reunite thousands of families. Trump wrote that he hoped to “bring home all prisoners and, most importantly, end this ridiculous, bloodstained War.”",
+      "## Waiting for Moscow and Kyiv",
+      "Neither the Kremlin nor the Ukrainian government had confirmed the dates or the exchange in the reports Pax reviewed. The National News Desk noted that the post said nothing about how the pauses would be monitored or enforced, and that the two countries remain divided over territory and the other terms of a settlement.",
+      "Short, local pauses have happened before. In late October a ceasefire in the Russian-occupied town of Oleshky, in the Kherson region, brokered by first lady Melania Trump, held from October 27 to November 1 and let about 800 residents leave while aid was delivered. The AP called it the most significant truce since Russia’s full-scale invasion in February 2022. Trump met Putin last month in Shenzhen, China.",
+      "The announcement came on a day of heavy Russian attacks on Ukraine, including a strike on a city bus in Zaporizhzhia that killed 20 people. Separately, the Kremlin has said Foreign Minister Sergey Lavrov will lead Russia’s delegation to the Group of 20 summit in Florida next week, the AP reported."
+     ],
+     "w": "Two holiday pauses and an exchange of more than 3,000 prisoners would be the broadest easing of the fighting in months, but for now the terms rest on one leader’s account.",
+     "x": "Watch for statements from the Kremlin and from President Zelensky, a date for the exchange, and whether the December 24–26 pause is added. The first window would open on December 31.",
+     "src": [
+      {
+       "n": "Associated Press (via KSAT)",
+       "u": "https://www.ksat.com/news/politics/2026/12/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/"
+      },
+      {
+       "n": "The National News Desk (via KMPH)",
+       "u": "https://kmph.com/news/nation-world/trump-vladimir-putin-ukraine-russia-holiday-ceasefire-prisoner-exchange-abu-dhabi-orthodox-christmas-new-years-ceasefire-russia-ukraine-war"
+      }
+     ],
+     "art": {
+      "id": "nga-59908",
+      "src": "https://api.nga.gov/iiif/d74e4c52-044a-48e7-a549-1f2d95d311b4/full/!1280,1280/0/default.jpg",
+      "title": "Peaceable Kingdom",
+      "artist": "Edward Hicks",
+      "year": "c. 1834",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ksat.com/news/politics/2026/12/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russian strike kills 20 on a bus; car bomb kills a Ukrainian general",
+     "d": "The attacks in Zaporizhzhia and central Kyiv came on the day Washington announced holiday truces, as UN monitors record a steep rise in civilian deaths.",
+     "b": [
+      "A Russian attack on a city bus in Zaporizhzhia, in southeastern Ukraine, killed 20 people on Friday, December 11, and wounded 11 others, including a child, according to Mykhailo Semikin, who heads the regional administration. His figures were reported by the Associated Press, Interfax-Ukraine and the Irish Examiner. The Kyiv Post later reported that Semikin had raised the number of wounded to 16.",
+      "Accounts of the weapon differ. The Kyiv Post said Ukraine’s National Police confirmed that a Russian drone hit the bus, while the AP described a missile strike. Both reported further Russian strikes close to the scene while emergency crews were helping the wounded. Earlier the same day, a strike on a passenger minibus in the city killed five people, the Kyiv Post said. President Volodymyr Zelensky called the bus attack an “absolutely insane, savage Russian strike.”",
+      "## A senior officer killed in Kyiv",
+      "In central Kyiv, a car bomb killed four people, among them Brigadier General Serhii Sirchenko, according to the AP and the Irish Examiner, both citing law enforcement sources. The AP described him as deputy commander of Operational Command North and a former commander of the 11th Army Corps; he had been named a Hero of Ukraine. The AP identified the other dead as Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Romaniuk and Serhii Ohii, who served in the National Guard until June 2025.",
+      "The AP said prosecutors had classified the blast as an act of terrorism and opened an investigation, while the Irish Examiner attributed that finding to the SBU security service. The SBU linked the bombing to Russian efforts to destabilise Ukraine and said it had foiled 152 acts of sabotage and terrorism this year. Kyiv’s mayor, Vitali Klitschko, said the explosion was not connected to Russian air strikes on the city. Russian officials made no immediate comment.",
+      "The violence followed a night of missile fire. Russia struck the Kyiv region with 16 ballistic missiles, and a further attack there on Friday morning killed two people and wounded seven, the AP reported. Zelensky said two missiles hit a bridge over the Dnipro River in Kyiv on Thursday. The U.S. Embassy in Kyiv issued a security alert and told staff to work from home.",
+      "The UN human rights mission in Ukraine says at least 2,087 civilians were killed and 12,390 wounded between June 1 and November 30, a 76% increase on the same period a year earlier."
+     ],
+     "w": "The strikes show the war growing more lethal for civilians even as Washington pushes for pauses, and a bombing that killed a general in the capital adds to fears of sabotage far from the front.",
+     "x": "Watch the investigation into the Kyiv bombing and whether attacks ease before the first announced truce on December 31. Zelensky is expected in Paris on December 16 for a meeting on ballistic missile defence, according to diplomats cited by Reuters.",
+     "src": [
+      {
+       "n": "Associated Press (via AOL)",
+       "u": "https://www.aol.com/articles/deadly-russian-strike-hits-ukraines-112007000.html"
+      },
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/92721"
+      },
+      {
+       "n": "Interfax-Ukraine",
+       "u": "https://en.interfax.com.ua/news/general/1251048.html"
+      },
+      {
+       "n": "Irish Examiner",
+       "u": "https://www.irishexaminer.com/world/arid-41949301.html"
+      },
+      {
+       "n": "Associated Press (via KSAT)",
+       "u": "https://www.ksat.com/news/world/2026/12/11/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/"
+      }
+     ],
+     "art": {
+      "id": "nga-41665",
+      "src": "https://api.nga.gov/iiif/411fcbf3-4bef-4e34-aa9f-af5817f56d99/full/!1280,1280/0/default.jpg",
+      "title": "The Ponte Salario",
+      "artist": "Hubert Robert",
+      "year": "c. 1775",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aol.com/articles/deadly-russian-strike-hits-ukraines-112007000.html",
+     "m": 2
+    },
+    {
+     "k": "Markets · Oil",
+     "h": "Oil drops to its lowest since August on hopes of Iran de-escalation",
+     "d": "Crude fell about 6% as political shifts in Washington and Israel raised hopes of a pause in the Iran war, easing pressure on fuel prices and inflation.",
+     "b": [
+      "Oil prices fell sharply on Friday, December 11, to their lowest levels since August, as traders bet that political changes in the United States and Israel could cool the war with Iran. Brent crude, the global benchmark, dropped as much as 6.1% to below $85 a barrel, according to Quartz and the BBC. By mid-morning in New York, Yahoo Finance reported Brent down more than 6% near $82, and U.S. West Texas Intermediate down nearly 7% at about $76, its lowest since early August.",
+      "Two developments drove the move. On Thursday the U.S. House passed a resolution that would withdraw American forces from the conflict unless Congress authorises their involvement. It now goes to the Senate, which rejected a similar measure in November, Yahoo Finance reported; CNBC, cited by Quartz, noted that the House measure is not binding. In Israel, Gadi Eisenkot, a former army chief, has replaced Benjamin Netanyahu as prime minister. Analysts told the BBC that his more restrained style could mean Israel steps back from new strikes on Iran. Chris Beauchamp of the trading firm IG said the alliance between Trump and Netanyahu that began the war had been “neutered by elections in both countries.”",
+      "Supply news added to the pressure. Shipping data showed a modest rise in tanker traffic through the Strait of Hormuz, according to Yahoo Finance. The International Energy Agency’s monthly report, cited by Quartz, expects the market to be in surplus in the last quarter of 2026 and through 2027, even after it cut its 2027 supply forecast by 1.3 million barrels a day to 106.9 million, citing security threats.",
+      "## Relief at the pump",
+      "Oil is still above the roughly $72 a barrel it fetched before the war, the BBC noted. Cheaper crude is already reaching drivers: the AAA national average for gasoline was $3.45 a gallon, about 49 cents lower than a month earlier, Yahoo Finance reported. Dennis Kissler of BOK Financial said weaker demand was likely becoming a factor as well.",
+      "Wall Street steadied after Thursday’s heavy losses, with the S&P 500, the Dow and the Nasdaq modestly higher in mid-morning trading, according to Yahoo Finance market data. In London, BP and Shell each fell about 4%, pulling the FTSE 100 down 1%, the BBC said. Brent and WTI are heading for their fifth weekly loss in six, Quartz reported, citing CNBC."
+     ],
+     "w": "Cheaper oil eases inflation at a time when the Federal Reserve and the Bank of England are raising interest rates, and the drop shows traders now see a real chance of de-escalation with Iran.",
+     "x": "Watch whether the Senate takes up the war powers resolution, how Iran responds to Israel’s new government, and whether tanker traffic through Hormuz keeps recovering.",
+     "src": [
+      {
+       "n": "BBC News (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+      },
+      {
+       "n": "Quartz",
+       "u": "https://qz.com/oil-prices-fall-iran-de-escalation-brent-surplus-121126"
+      }
+     ],
+     "art": {
+      "id": "nga-55467",
+      "src": "https://api.nga.gov/iiif/89778ae4-d3f0-4f57-b972-1446a41eaea7/full/!1280,1280/0/default.jpg",
+      "title": "Setting Sun over Antwerp Harbor (Soleil couchant - port d'Anvers)",
+      "artist": "Johan Barthold Jongkind",
+      "year": "1868",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html",
+     "m": 2
+    },
+    {
+     "k": "Technology · Cybersecurity",
+     "h": "Suspected AI-driven attacks knock state unemployment sites offline",
+     "d": "At least 17 states were targeted and several benefit portals stayed down for days, testing how well public systems can withstand attacks officials believe used AI.",
+     "b": [
+      "Unemployment benefit systems in at least 17 U.S. states have been targeted by cyberattacks since Friday, December 4, and officials suspect the attackers used artificial intelligence, according to the Associated Press, CBS News and the government technology outlet StateScoop. The count came from a state government official who spoke to the AP on condition of anonymity because they were not authorised to discuss it.",
+      "At least seven states took their portals offline. By Wednesday evening the AP counted sites down in nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin, though it was not clear that every outage was linked to the attacks. StateScoop confirmed that seven of the nine were still offline on Thursday.",
+      "The official described spikes in claims filed in the names of dead people and an unusual number of changes to claimants’ email addresses and bank details. Jordan Burris, head of public sector at the company Socure, told StateScoop the attacks were “industrialized fraud in action.”",
+      "## What states and investigators say",
+      "Only Maryland and New Jersey have said plainly that they suffered a cybersecurity incident. New Jersey took several systems offline on December 2 after unusual activity on its sign-in servers and said the personal information of 112 people was compromised, though no bank account data. Maryland Governor Wes Moore said several states, including his, were managing outages. Missouri’s chief information officer, John Laurent, said the state appeared to face the same attacks but had not been breached. Other states described their outages as technical problems or maintenance.",
+      "The Labor Department said there is an open criminal investigation and referred questions to its inspector general, Anthony D’Esposito, whose office said it was working with federal and state partners. CBS reported that it remained unclear who was behind the attacks or whether they were coordinated. Accounts differ on how firm the AI link is: an AP-based report on Philadelphia’s 6abc said federal investigators believe AI drove the attacks, while CBS called them suspected.",
+      "Wisconsin and New Jersey said claims and weekly certifications were still being processed. CBS noted that the FBI warned the previous weekend that hackers are using AI to target government agencies and companies, and the Center for Internet Security told StateScoop it expects such attacks to become more frequent."
+     ],
+     "w": "Unemployment systems are a lifeline for people who lose work; if the AI link is confirmed, this would be one of the clearest cases of such tools being turned against public services at scale.",
+     "x": "Watch for the remaining portals to come back online, any attribution from federal investigators, and warnings to claimants about phishing and fraud.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+      },
+      {
+       "n": "StateScoop",
+       "u": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+      },
+      {
+       "n": "Nextgov/FCW",
+       "u": "https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417703/"
+      },
+      {
+       "n": "6abc / Associated Press",
+       "u": "https://6abc.com/post/nj-pa-among-least-17-states-impacted-unemployment-systems-ai-attack-ap/20140254/"
+      }
+     ],
+     "art": {
+      "id": "ramelli-machine",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Le_diverse_et_artificiose_machine_del_capitano_Agostino_Ramelli_-_DPLA_-_f72dca1da89b6190a6eb63e11b9ab8ae_%28page_607%29.jpg/1280px-Le_diverse_et_artificiose_machine_del_capitano_Agostino_Ramelli_-_DPLA_-_f72dca1da89b6190a6eb63e11b9ab8ae_%28page_607%29.jpg",
+      "title": "A Machine, from Le diverse et artificiose machine",
+      "artist": "Agostino Ramelli",
+      "year": "1588",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin steadies near $47,000 but sits out the rebound in stocks",
+     "d": "The largest cryptocurrency is close to a record tenth straight weekly loss as Fed tightening and a firm dollar keep pressure on assets that pay no interest.",
+     "b": [
+      "Bitcoin traded near $46,800 around midday in New York on Friday, December 11, down about 1.5% on the day, according to CoinDesk’s market data. Ether, the second-largest cryptocurrency, was near $1,441, down about 1.9%. Fortune put bitcoin at about $46,685 at 8 a.m. Eastern time, 3.2% below its level a day earlier, with ether at about $1,450.",
+      "Little changed after the morning’s slide. Bitcoin sat near $46,600 early in the day, CoinDesk’s Daybook reported, and was climbing back toward $47,000 by late morning. But it lagged the rebound in technology stocks: the Nasdaq 100 rose more than 1.2% after Thursday’s rout, CoinDesk said, while shares of Strategy, the company best known for holding bitcoin, fell 4% to $61.20.",
+      "## Rates and the dollar",
+      "The main pressure is monetary. The Federal Reserve raised rates this week and remains committed to further tightening, CoinDesk reported, and Chicago Fed President Austin Goolsbee said progress on inflation had stalled. CoinDesk’s Daybook noted that Fed Chair Kevin Warsh has rejected giving forward guidance on rates, and that the dollar index and the 10-year Treasury yield were among the few major assets trading above their 200-day averages. Higher yields and a strong dollar tend to pull money away from assets such as bitcoin that pay no interest.",
+      "Bitcoin was about 33% below its 200-day moving average early on Friday. A weekly close below $46,492 on Sunday would mark ten straight losing weeks, a record, according to the Daybook. CoinDesk’s live coverage also pointed to worries about the long-term security of bitcoin’s cryptography as a drag on sentiment.",
+      "There were signs of caution among large institutions. Goldman Sachs withdrew the registration for a planned Bitcoin Premium Income ETF before it launched, the Daybook reported. The sharp fall in oil, with U.S. crude down more than 5% over 24 hours, did little to lift crypto, CoinDesk said."
+     ],
+     "w": "Bitcoin is trading like a rate-sensitive technology asset rather than a hedge, so the Fed’s path now matters more to its price than crypto-specific news.",
+     "x": "Watch Sunday’s weekly close against the $46,492 mark, and comments from Fed officials on how far rate rises will go.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
+      },
+      {
+       "n": "CoinDesk Daybook",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-11-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-1236",
+      "src": "https://api.nga.gov/iiif/c948cf32-e6c7-41a0-a053-0ad0562960c4/full/!1280,1280/0/default.jpg",
+      "title": "Woman Holding a Balance",
+      "artist": "Johannes Vermeer",
+      "year": "c. 1664",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+     "m": 1
+    }
+   ],
+   "id": "20261211-pm",
+   "label": "Friday, December 11, 2026",
+   "published": "2026-12-11T17:39:46+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-11",
    "plate": {
