@@ -1,6 +1,389 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-13",
+   "plate": {
+    "id": "nga-35106",
+    "src": "https://api.nga.gov/iiif/417f8da2-9e72-4d71-8dea-0a06e566ffe7/full/!1280,1280/0/default.jpg",
+    "title": "Harbor Scene with Rising Sun (Le soleil levant)",
+    "artist": "Claude Lorrain",
+    "year": "1634",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · G20",
+     "h": "Trump hosts the G20 at his Doral resort with a China truce at stake",
+     "d": "Leaders of the world's largest economies meet in Florida on Monday and Tuesday, with a U.S.-China tariff truce due to lapse on January 10.",
+     "b": [
+      "Leaders of the Group of 20 major economies begin arriving in Florida this weekend for a two-day summit that President Donald Trump is hosting at Trump National Doral, his golf resort outside Miami. The meetings run on Monday, December 14, and Tuesday, December 15, according to Reuters and Deutsche Welle. Trump plans a dinner for the visiting leaders at his Mar-a-Lago estate in Palm Beach on Monday night and a news conference on Tuesday as the summit closes, The Associated Press reported.",
+      "The guest list is a map of the year's tensions. China's President Xi Jinping is attending, and Trump will host him for a smaller dinner on Tuesday, their fourth meeting in person this year after a lunch in Shenzhen in November. Russian President Vladimir Putin was invited but will not come; Trump said on Saturday that Putin would join by video, and Deutsche Welle reported that Foreign Minister Sergey Lavrov will represent Russia in person. Ukraine's President Volodymyr Zelensky was not invited, and neither was South Africa.",
+      "## A truce with an expiry date",
+      "The most closely watched item is trade with China. The tariff truce between Washington and Beijing runs out on January 10, and Trump has said he and Xi both want to extend it. Reuters reported that without an extension, U.S. duties on many Chinese goods would rise to 40 percent, and that trade experts expect any extension to be short, perhaps about two months. Relations have been strained by new U.S. limits on chip exports, a scandal at Nvidia and a $14 billion arms package for Taiwan.",
+      "The White House has worked to lower expectations. Senior officials told reporters that a comprehensive trade deal with Beijing was not feasible and that the aim was a stable relationship, the AP reported. White House spokesperson Anna Kelly was blunter: \"Just like at Shenzhen, we are not expecting any announcements from this event.\"",
+      "Other business may move faster. Trump is expected to sign a trade agreement with Vietnam on Monday, and officials see a good chance of a deal with India, according to Reuters. The AP said Trump also plans to meet Turkey's President Recep Tayyip Erdogan and to sign a commitment with the leaders of Armenia, Azerbaijan, Kazakhstan and Uzbekistan. Australia's Prime Minister Anthony Albanese wants the group to discuss cyberattacks driven by artificial intelligence.",
+      "## Ukraine and a weakened host",
+      "The war in Ukraine will hang over the table. On Thursday, Trump announced that Putin had agreed to holiday ceasefires from December 31 to January 2 and from January 6 to 8, and Zelensky said Kyiv supported the plan. A Kremlin aide said an exchange of 3,404 prisoners, 1,702 from each side, should take place tentatively on December 15 and 16, Al Jazeera reported. Asked on Saturday whether Putin would keep escalating the war, Trump told reporters, \"He'll stop,\" according to Euronews.",
+      "Reuters described Trump as a weakened host. His party suffered heavy losses in the November midterm elections, Democrats take control of Congress on January 3, and the war with Iran has pushed up inflation. One diplomat told the agency that most leaders simply hoped to avoid any eruptions."
+     ],
+     "w": "A short extension of the U.S.-China truce would spare global supply chains a fresh tariff shock in January, while the summit offers rare face-to-face contact between Washington, Beijing and Moscow's envoy during two wars.",
+     "x": "Watch the Trump-Xi dinner on Tuesday, December 15, and Trump's closing news conference, along with the planned Ukraine-Russia prisoner exchange on December 15 and 16.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/weakened-trump-goes-g20-florida-110833163.html"
+      },
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/explainer-expect-weeks-g20-summit-110223121.html"
+      },
+      {
+       "n": "AP (via ABC News)",
+       "u": "https://abcnews.com/Business/wireStory/g20-trump-expected-dine-xi-meet-erdogan-sign-138873628"
+      },
+      {
+       "n": "Deutsche Welle (via Yahoo News)",
+       "u": "https://uk.news.yahoo.com/g20-summit-us-downplays-expectations-020100698.html"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war"
+      }
+     ],
+     "art": {
+      "id": "nga-1138",
+      "src": "https://api.nga.gov/iiif/3a640014-a2f0-4cd4-b440-979f62316da2/full/!1280,1280/0/default.jpg",
+      "title": "The Feast of the Gods",
+      "artist": "Giovanni Bellini",
+      "year": "1514/1529",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/politics/articles/weakened-trump-goes-g20-florida-110833163.html",
+     "m": 2
+    },
+    {
+     "k": "World · Serbia",
+     "h": "Blasts at a Serbian explosives plant kill 11 and injure over 1,700",
+     "d": "A chain of explosions levelled a state-owned defence factory near Belgrade before dawn on Saturday, forcing a whole town to evacuate as prosecutors weigh sabotage.",
+     "b": [
+      "A series of explosions destroyed a state-owned explosives factory in the Serbian town of Baric, southwest of Belgrade, in the early hours of Saturday, December 12, killing at least 11 people and injuring more than 1,700, Serbian officials said. Among the dead was a firefighter who had responded to the first blast, according to Al Jazeera.",
+      "The first explosion struck the Prva Iskra plant on the bank of the Sava River at about 3:30 a.m. local time, with outlets giving times between 3 and 3:40. Serbia's seismological service recorded a tremor of magnitude 2.8 and more than ten detonations within 15 minutes, and the shock waves were registered up to 200 kilometres away, the Associated Press reported. The factory was reported levelled, and Belgrade's city manager said homes in the area were ablaze.",
+      "## A town emptied",
+      "Authorities declared a state of emergency in the surrounding municipality of Obrenovac and ordered the evacuation of Baric, a town of about 6,000 people, for fear of further explosions. Residents of neighbouring villages were moved into schools, and people were told not to drink tap water. Luka Causic, who heads the Interior Ministry's emergency sector, told a parliamentary commission that almost every house in the area had been damaged.",
+      "The caretaker prime minister, Djuro Macut, said 1,772 people were being treated. Forty-one children were in Belgrade hospitals, one of them in intensive care, and 14 Chinese nationals were also hospitalised, according to the AP and Al Jazeera. Macut declared three days of national mourning from Sunday to Tuesday. Romania offered a military aircraft to fly the injured, and Bulgaria offered hospital beds.",
+      "## Questions about the cause",
+      "The cause is not yet known. Causic said the first explosion occurred in a facility used to dry explosives, while the plant's general manager, Stanoje Biocanin, told the broadcaster RTS that it began where large quantities of explosives were stored and set off a chain reaction. The prosecutor's office for organised crime is investigating with the police and the army, and Defence Minister Bratislav Gasic said no possibility had been ruled out, including sabotage. Aleksandar Vucic, the former president, called the explosions very suspicious, the AP reported. \"The citizens deserve the truth,\" said Aleksandar Cupic, the acting president.",
+      "Founded in 1938, Prva Iskra makes explosives and defence materials for military and civilian use and supplies other manufacturers. It was heavily damaged in NATO's 1999 bombing, and a 2006 explosion there killed three workers. Serbia exports arms widely, and Serbian-made ammunition has reached Ukraine through third countries, drawing criticism from Moscow, the AP and Al Jazeera noted. Al Jazeera stressed that officials have presented no evidence the plant was deliberately targeted and no link to any foreign government.",
+      "The disaster comes at a fragile political moment: Serbia has been run by a caretaker government since elections in October. European Commission President Ursula von der Leyen said she was deeply affected, Russia's Foreign Ministry offered solidarity, and U.S. Deputy Secretary of State Christopher Landau sent condolences."
+     ],
+     "w": "The disaster struck what analysts call a strategic arms plant in a country balanced between the European Union and Russia, and any finding of sabotage would carry wide political consequences.",
+     "x": "National mourning runs through Tuesday, December 15. Watch for the organised-crime prosecutor's first findings and for when Baric residents are allowed to return.",
+     "src": [
+      {
+       "n": "AP (via PBS NewsHour)",
+       "u": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+      }
+     ],
+     "art": {
+      "id": "nga-130895",
+      "src": "https://api.nga.gov/iiif/edc2237a-36a1-471e-aac0-73465c96cfbe/full/!1280,1280/0/default.jpg",
+      "title": "Ancient Ruins near Messina, Sicily",
+      "artist": "Jean-Charles-Joseph Rémond",
+      "year": "1842",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+     "m": 2
+    },
+    {
+     "k": "War · Iran",
+     "h": "Iran shuts the country again as blockade and cold drain its gas",
+     "d": "A second nationwide shutdown in four days shows how the U.S. naval blockade, war damage and a flu outbreak are squeezing ordinary Iranians this winter.",
+     "b": [
+      "Iran closed government offices, schools and many businesses nationwide on Saturday, December 12, for the second time in four days, to save heating gas and slow a spreading influenza outbreak, according to TIME and Al Jazeera. The first shutdown was on Wednesday. Government spokesperson Fatemeh Mohajerani said the aim was to stop the cycle of the flu outbreak and asked Iranians to cut energy use by a fifth.",
+      "The cold has exposed how thin Iran's supplies have become. Households and businesses burned 601 million cubic metres of gas on Thursday, about 84 percent of daily output, leaving little for power stations, Al Jazeera reported. Tehran and other cities have faced rolling blackouts of about two hours. According to TIME, a senior lawmaker on parliament's energy committee said the country expects a daily gas shortfall of about 130 million cubic metres this winter, and the acting oil minister, Hamid Bovard, said the gap had widened because of the war.",
+      "## Running low on reserves",
+      "On Saturday the Fars news agency, which is close to the Revolutionary Guards, warned that the fuel stored at power plants before winter, more than three billion litres, had fallen sharply and that outages would grow more frequent, Iran International reported. Universities have moved classes online, and schools in Tehran and most provinces will stay remote until December 21.",
+      "The strain shows up in homes. The Health Ministry said 98 people have died and more than 1,500 have been poisoned by carbon monoxide from faulty heaters since late September, according to Iran International. Al Jazeera described queues for kerosene in Bojnourd and other cities, where some heaters cost about $41 against a monthly minimum wage of about $55. The health ministry has also reported damage to 73 hospitals, and at least 11 people have died of flu since late October, TIME reported.",
+      "## A war of nerves over the lights",
+      "The United States maintains an economic and naval blockade on Iran. Secretary of State Marco Rubio said at a year-end news conference that Washington would hold to the strategy for the foreseeable future, and Treasury Secretary Scott Bessent said the pressure had brought Iran to the brink, TIME reported. Bessent mocked the outages on Fox News, saying \"Have a wonderful winter.\" President Masoud Pezeshkian replied on social media, and Iran's Foreign Ministry said such gloating would not change Tehran's course, Al Jazeera reported.",
+      "At sea, the Revolutionary Guards navy said on Sunday that three oil tankers had struck mines and caught fire in the Strait of Hormuz since Saturday night, according to Iran International. The ships were not named, and no independent authority had confirmed the claim. The Guards have made several near-identical claims since late November, which could not be verified.",
+      "Negar Mortazavi of the Center for International Policy said in TIME's report that the longer the blockade and war last, the greater the risk of economic exhaustion and a humanitarian crisis."
+     ],
+     "w": "Washington is betting that economic pain will force Tehran to yield, but the cost is falling first on civilians, and an energy collapse could make the war harder, not easier, to end.",
+     "x": "Schools stay remote until December 21; watch whether Iran orders more nationwide holidays or cuts gas to industry, and whether shipping authorities confirm the latest mine claims.",
+     "src": [
+      {
+       "n": "TIME",
+       "u": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts"
+      },
+      {
+       "n": "Iran International",
+       "u": "https://www.iranintl.com/en/202612128047"
+      },
+      {
+       "n": "Iran International (live)",
+       "u": "https://www.iranintl.com/en/liveblog/202612126297"
+      }
+     ],
+     "art": {
+      "id": "nga-34028",
+      "src": "https://api.nga.gov/iiif/e37da6a4-2bb2-41f7-9168-7ce202efd637/full/!1280,1280/0/default.jpg",
+      "title": "Te Po (The Long Night)",
+      "artist": "Paul Gauguin",
+      "year": "1894/1895",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak/",
+     "m": 2
+    },
+    {
+     "k": "Politics · Congress",
+     "h": "Trump signs stopgap as Republicans win Louisiana's last House seats",
+     "d": "A shutdown was averted until March, and two runoffs closed out the midterms, leaving Democrats to take control of Congress on January 3.",
+     "b": [
+      "President Donald Trump said on Saturday, December 12, that he had signed a stopgap spending bill that keeps the federal government open, ending weeks of uncertainty over a shutdown. \"There'll be no shutdown,\" Trump told reporters, according to ABC News.",
+      "The Senate passed the measure 82 to 14 on Friday evening, shortly before funding was due to run out at midnight, after the House approved it 344 to 74 on Wednesday, ABC News and Government Executive reported. The bill keeps most federal programmes running at current levels until March 19. It also includes full-year budgets through September for veterans' affairs, military construction and the legislative branch.",
+      "## What was left out",
+      "The final bill is much narrower than Senate Majority Leader John Thune wanted. His larger package, which would have carried the annual defence policy bill, a five-year farm bill and a renewal of foreign intelligence surveillance powers, failed a procedural vote on Wednesday. \"I'm disappointed that we're not doing more today,\" Thune said, according to Government Executive. Those measures must now be handled separately, if at all, before the year ends. The House and Senate versions of the defence bill both give troops a 5 percent pay rise, but only the House version would block the Pentagon from carrying out Trump's March 2025 executive order ending collective bargaining rights there, Government Executive reported. Thune also wants to confirm more of Trump's nominees before Democrats take over, ABC said.",
+      "The vote was briefly held up by Senator Rick Scott of Florida, who wanted a vote on making daylight saving time permanent. He lifted his hold after speaking with Trump and Thune, ABC reported. An amendment from Democratic Senators Tammy Duckworth and Tim Kaine to cut off money for offensive operations in the war with Iran was not included.",
+      "## The final midterm races",
+      "On the same Saturday, Louisiana voters settled the last two of the 435 House races from the November elections. Republicans won both runoffs, the AP reported. In the 5th District, state Representative Gabe Firment defeated Democrat Pat Moore, also a state lawmaker, to succeed Julia Letlow, who won a U.S. Senate seat. In the 6th District, state Senator Blake Miguez beat Democrat Chauna Banks, a former Baton Rouge council member.",
+      "The 6th District had been one of Louisiana's two majority-Black seats until Republicans redrew the map after the Supreme Court struck it down this spring, Roll Call and the AP reported. Its Democratic congressman, Cleo Fields, did not run again, so the result is a net Republican gain. Trump had endorsed both winners and would have carried each district by more than 30 points in 2024, according to Roll Call.",
+      "The wins do little to change the larger picture. The AP's count gives Democrats at least 260 House seats to 175 for Republicans when the new Congress meets on January 3, a broad majority that will shape the final two years of Trump's term."
+     ],
+     "w": "Federal workers and services are funded into spring, but the next budget fight will play out under a Congress run by Democrats, giving them far more leverage over spending and the Iran war.",
+     "x": "Watch whether Congress passes the defence policy bill and farm bill before its holiday recess, and the March 19 funding deadline the new Congress will inherit.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+      },
+      {
+       "n": "Government Executive",
+       "u": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+      },
+      {
+       "n": "AP (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/louisiana-decide-final-2-midterm-224933928.html"
+      },
+      {
+       "n": "Roll Call",
+       "u": "https://rollcall.com/2026/12/08/louisiana-runoff-elections-republican-firment-miguez"
+      }
+     ],
+     "art": {
+      "id": "nga-166462",
+      "src": "https://api.nga.gov/iiif/ac33ab88-45f9-4fe8-9ab5-1f0cfb1fea93/full/!1280,1280/0/default.jpg",
+      "title": "Election Scene, Catonsville, Baltimore County",
+      "artist": "Alfred Jacob Miller",
+      "year": "c. 1860",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+     "m": 2
+    },
+    {
+     "k": "Markets · Central banks",
+     "h": "Europe, Britain and Japan line up rate rises after the Fed's hike",
+     "d": "Three major central banks are expected to raise borrowing costs this week as energy prices from the Iran war keep inflation well above target.",
+     "b": [
+      "Investors head into the new week expecting three of the world's largest central banks to follow the U.S. Federal Reserve and raise interest rates. The European Central Bank and the Bank of England announce decisions on Thursday, December 17, and the Bank of Japan on Friday, December 18, according to market calendars from CMC Markets and FXStreet.",
+      "The Fed set the tone on Wednesday, December 9, when it raised its benchmark rate by a quarter point in a unanimous vote under Chair Kevin Warsh. Its officials' projections now point to two more increases in 2027, up from none in September, and futures markets put the chance of another rise in January at about 80 percent, FXStreet reported. A report the next day showed core consumer prices rising faster than expected.",
+      "## Energy shock, again",
+      "The driver across the rich world is the same: higher energy prices since the U.S.-Israeli war on Iran began, and the risk that they feed into wages. Eurozone inflation eased to 3.7 percent in November from 4 percent but remains far above the ECB's 2 percent goal, AFP reported. Economists expect the ECB to lift its key deposit rate by a quarter point to 2.75 percent, its third increase this year and the highest level since February 2025. \"We expect a 25 basis point hike,\" Felix Schmidt of Berenberg told AFP. The bank will also publish new forecasts.",
+      "The Bank of England raised its rate to 4 percent in November, its first increase in more than three years, and markets largely expect a second quarter-point move, FXStreet said. British inflation figures for November arrive on Wednesday, one day before the decision. Consumer prices rose 3.6 percent in October, and the Bank of England itself projects inflation near 5 percent by mid-2027, FXStreet reported. In Japan, traders put the odds of an increase at about 80 percent; one board member had already voted for a rise to 1.5 percent in October. National consumer price data for November will be published only hours before the bank announces its decision.",
+      "## A crowded calendar",
+      "The week is busy beyond the central banks. U.S. producer prices are due on Tuesday and retail sales on Wednesday, alongside November data on Chinese industry and spending. Investors will also watch results from Oracle on Monday and Micron on Thursday, two closely watched technology companies after a volatile stretch for chip and AI stocks. The G20 summit in Florida on Monday and Tuesday adds another source of trade headlines.",
+      "Currency markets are already reacting to the Fed's turn. The U.S. dollar index has been testing its highest level in 21 months, and the dollar reached a four-month high against the yen after the Fed's decision, FXStreet noted."
+     ],
+     "w": "Higher borrowing costs in Europe, Britain and Japan at the same time would squeeze households and governments already strained by energy prices, and could slow growth into 2027.",
+     "x": "U.S. retail sales and British inflation on Wednesday, December 16; the ECB and Bank of England on Thursday; the Bank of Japan on Friday.",
+     "src": [
+      {
+       "n": "AFP (via Gulf News)",
+       "u": "https://gulfnews.com/business/banking/ecb-set-to-close-tumultuous-year-with-third-rate-hike-1.500781829"
+      },
+      {
+       "n": "FXStreet",
+       "u": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+      },
+      {
+       "n": "CMC Markets",
+       "u": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+      }
+     ],
+     "art": {
+      "id": "nga-154215",
+      "src": "https://api.nga.gov/iiif/de1707f6-1d8a-4fbd-b364-061f79fd1b04/full/!1280,1280/0/default.jpg",
+      "title": "Amsterdam Harbor Scene",
+      "artist": "Reinier Nooms, called Zeeman",
+      "year": "c. 1654/1655",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://gulfnews.com/business/banking/ecb-set-to-close-tumultuous-year-with-third-rate-hike-1.500781829",
+     "m": 2
+    },
+    {
+     "k": "Health · Breast cancer",
+     "h": "New drug doubles time without progression in a hard breast cancer",
+     "d": "A large trial found that an antibody-drug conjugate gave patients with advanced triple-negative breast cancer twice as long before their disease worsened as chemotherapy.",
+     "b": [
+      "An experimental targeted drug roughly doubled the time patients with advanced triple-negative breast cancer lived before their disease worsened, compared with standard chemotherapy, in a phase 3 trial presented at the San Antonio Breast Cancer Symposium, which ended on Friday, December 11. The results were also published in The New England Journal of Medicine, Healio reported.",
+      "Triple-negative breast cancer lacks the three receptors that many breast cancer drugs target, so it tends to grow quickly and has fewer treatment options.",
+      "## The results",
+      "The trial, called OptiTROP-Breast03, enrolled 537 patients in China whose cancer had returned or spread and who had not yet been treated for advanced disease. Nearly all had tumours with low levels of PD-L1, a marker that makes some patients eligible for immunotherapy. They were randomly assigned to sacituzumab tirumotecan, an antibody-drug conjugate that carries a chemotherapy payload directly to cancer cells, or to a chemotherapy chosen by their doctor.",
+      "Patients on the new drug went a median of 12.1 months before their cancer progressed, against 6 months on chemotherapy, a 59 percent reduction in the risk of progression or death, according to Healio and OncoDaily. After a year, 51.3 percent of those on the drug were free of progression, compared with 24.1 percent on chemotherapy. Tumours shrank in 68.9 percent of patients on the drug and 51.9 percent on chemotherapy, and responses lasted longer, a median of 10.5 months against 6.5. At a median follow-up of 13.2 months, 46.1 percent of patients were still taking the new drug, compared with 20.7 percent still on chemotherapy, Healio reported.",
+      "The study's lead presenter, Lei Fan of Fudan University Shanghai Cancer Center, said the findings \"support sacituzumab tirumotecan as a new potential treatment option.\" Ann Partridge of the Dana-Farber Cancer Institute, who was not involved, called it a very active drug, Healio reported.",
+      "## The caveats",
+      "It is too early to know whether patients live longer. OncoDaily reported that an interim look at overall survival had not met its preset threshold, and Healio said the survival data were immature. Side effects were described as manageable, but mouth sores affected about 72 percent of patients on the drug and eye-surface problems about 32 percent, according to OncoDaily. Because the trial was run only in China, global phase 3 studies are under way before regulators elsewhere are likely to act.",
+      "The meeting also brought other notable results. A smaller U.S. trial presented by Priyanka Sharma of the University of Kansas suggested some early-stage triple-negative patients with high levels of immune cells in their tumours might safely skip anthracycline chemotherapy, though the ASCO Post noted the findings do not yet justify changing standard care. OncoDaily also highlighted the lidERA trial of giredestrant, a pill for hormone-receptor-positive early breast cancer, which the Food and Drug Administration approved for use after surgery on November 23."
+     ],
+     "w": "Triple-negative disease is the breast cancer with the fewest good options, and a first-line treatment that doubles the time before it worsens would be a meaningful advance for many thousands of patients.",
+     "x": "Watch for overall survival data and results from the global phase 3 TroFuse trials, which will shape any approvals outside China.",
+     "src": [
+      {
+       "n": "Healio",
+       "u": "https://www.healio.com/news/hematology-oncology/20261210/optitropbreast03-sacituzumab-tirumotecan-raises-bar-in-triplenegative-breast-cancer"
+      },
+      {
+       "n": "OncoDaily",
+       "u": "https://oncodaily.com/breast-oncology/sabcs-2026-cover"
+      },
+      {
+       "n": "The ASCO Post",
+       "u": "https://ascopost.com/articles/2026/12-december/sabcs-2026-can-anthracycline-based-chemoimmunotherapy-be-omitted-for-some-patients-with-triple-negative-breast-cancer/"
+      }
+     ],
+     "art": {
+      "id": "steen-physician",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Jan_Steen_-_Physician_and_a_Woman_Patient.JPG",
+      "title": "The Physician and a Woman Patient",
+      "artist": "Jan Steen",
+      "year": "1660",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.healio.com/news/hematology-oncology/20261210/optitropbreast03-sacituzumab-tirumotecan-raises-bar-in-triplenegative-breast-cancer",
+     "m": 2
+    },
+    {
+     "k": "Space · Meteors",
+     "h": "The Geminid meteor shower peaks overnight Sunday under dark skies",
+     "d": "Clear, dark skies on the night of December 13 could offer dozens of slow, bright meteors an hour, with little interference from a thin crescent Moon.",
+     "b": [
+      "The Geminid meteor shower, one of the most reliable of the year, reaches its peak on the night of Sunday, December 13, into the morning of Monday, December 14. NASA says observers under clear, dark skies can expect about 50 meteors an hour at the peak, and that truly dark sites can deliver close to one a minute.",
+      "Conditions this year are favourable. The Moon is a thin waxing crescent, about a fifth lit, and sets around 9 p.m. on Sunday, leaving the rest of the night dark, according to NASA and Universe Today. The best viewing comes around 3 a.m. local time, when the shower's radiant, the point in the sky from which the meteors seem to come, stands highest.",
+      "## When and where to look",
+      "The radiant lies near the bright star Castor in the constellation Gemini, which gives the shower its name. NASA stresses that the constellation is only a direction: meteors can appear anywhere in the sky, and looking about 45 degrees away from the radiant often shows longer trails, Universe Today advises. Activity can begin before local midnight, as the radiant climbs into the sky.",
+      "Universe Today puts the ideal peak rate at about 150 meteors an hour, between 3:00 and 14:00 Universal Time on December 14, a window that favours Europe and then North America. That figure, known as the zenithal hourly rate, assumes perfect conditions, and most observers will see far fewer. Geminids hit the atmosphere at about 35 kilometres a second, among the slowest of the major showers, so they often look bright and unhurried.",
+      "NASA's advice is simple: get away from city lights, give your eyes about 30 minutes to adjust, put the phone away, and skip telescopes and binoculars, which narrow the view. Warm clothes and patience matter more than equipment. The shower is active from about December 4 to December 17, NASA says, but rates fall off sharply on the nights either side of the peak. Photographers are preparing too; one astrophotographer told Universe Today he planned to be out with several cameras.",
+      "## A shower from a rock",
+      "The Geminids are unusual because their source is an asteroid rather than a comet. The debris comes from 3200 Phaethon, a dense body of rock and metal more than three miles wide that swings closer to the Sun than Mercury does, NASA says. Astronomers are still working out how a rocky asteroid sheds so much material; ideas include gradual shedding of material, or a collision or breakup a couple of thousand years ago.",
+      "Phaethon was linked to the shower in 1983, Universe Today notes, and its next close approach to Earth comes on December 14, 2093. Japan's space agency has a mission to the asteroid, DESTINY+, planned for 2028. For anyone who misses this weekend's show, the smaller Ursid shower peaks on December 22, though with only around ten meteors an hour."
+     ],
+     "w": "Few natural events are as free and widely visible, and the Geminids remain a scientific puzzle that a future spacecraft hopes to solve.",
+     "x": "Peak viewing is overnight from Sunday, December 13, to Monday, December 14; rates drop sharply after that, and the shower ends around December 17.",
+     "src": [
+      {
+       "n": "NASA",
+       "u": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
+      },
+      {
+       "n": "Universe Today",
+       "u": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors"
+      }
+     ],
+     "art": {
+      "id": "durer-celestial",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Celestial_Map-_Northern_Hemisphere_MET_DP102235.jpg/1280px-The_Celestial_Map-_Northern_Hemisphere_MET_DP102235.jpg",
+      "title": "The Celestial Map, Northern Hemisphere",
+      "artist": "Albrecht Dürer",
+      "year": "1515",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin climbs back above $48,000 as ETF buyers return",
+     "d": "Bitcoin and ether rose into the weekend after U.S. bitcoin funds ended six weeks of withdrawals, though a debate over AI and its encryption still hangs over the market.",
+     "b": [
+      "Bitcoin traded near $48,500 early on Sunday, December 13, up about 2 percent over 24 hours, according to CoinGecko data cited by CoinCentral and exchange data cited by crypto.news. On Saturday afternoon it was near $47,800, up about 13.6 percent over seven days, The Block reported. Ether was near $1,460 on Saturday, up nearly 1 percent on the day, and was near $1,490 early on Sunday, according to crypto.news.",
+      "The rebound follows a punishing stretch. The previous weekend bitcoin fell to about $41,300, and it has not posted a weekly gain in nine weeks. CoinCentral said a weekly close on Sunday above about $46,500 would end that losing streak.",
+      "## Funds turn positive",
+      "The clearest support came from exchange-traded funds. U.S. spot bitcoin ETFs took in a net $570.9 million in the week to Friday, ending a six-week run of outflows that had drained about $7.8 billion, according to SoSoValue data reported by The Block. Fidelity's fund led with $606.1 million. The mood soured late in the week: the funds lost $197.2 million on Friday, and December remains about $804 million in the red after a record outflow in November, CoinCentral reported. Ether funds lost $21.8 million, their eleventh straight week of withdrawals.",
+      "Interest rates remain a weight. The Federal Reserve raised its benchmark rate on Wednesday and signalled more increases in 2027, and fund withdrawals followed the decision, The Block said. Higher rates make assets that pay no yield, such as bitcoin, less attractive to hold. Other forces pulled in both directions. Large holders sold about 40,000 bitcoin, worth roughly $2 billion, over seven days, according to the analyst Ali Martinez, while smaller holders added coins, crypto.news reported, citing Glassnode data. Traders betting on further falls were also squeezed, with about $28.7 million of short positions liquidated in 24 hours.",
+      "## A cryptography question",
+      "Hanging over the market is a debate about security. Anthropic and OpenAI said the previous weekend that their researchers had found weaknesses in some internet cryptography while testing unreleased AI models, The Block reported, and The New York Times reported the flaw involved elliptic curves, the kind of mathematics bitcoin uses for its signatures. Neither company has said whether bitcoin is affected. Tim Ruffing, a maintainer of bitcoin's signature software, urged developers not to wait for proof: \"If we wait for a proof, then they decide when Bitcoin migrates.\"",
+      "Ethereum developers, meanwhile, are preparing to test their next major upgrade, called Glamsterdam, on the Hoodi test network on Monday, December 15, at 19:12 UTC, according to Decrypt and The Block. The test was delayed from October after the security firm ChainSecurity warned that changes to transaction fees could weaken safeguards in some existing smart contracts. No date has been set for the main network."
+     ],
+     "w": "Fund flows show whether large investors are returning after a steep sell-off, while the encryption debate raises a long-term question about how bitcoin secures its users' coins.",
+     "x": "Watch Sunday's weekly close, ETF flows from Monday, and the Glamsterdam test on Hoodi on December 15.",
+     "src": [
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+      },
+      {
+       "n": "The Block",
+       "u": "https://theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+      },
+      {
+       "n": "CoinCentral",
+       "u": "https://coincentral.com/bitcoin-btc-price-climbs-toward-49000-as-buyers-fight-to-end-nine-week-slide/"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling/"
+      },
+      {
+       "n": "Decrypt",
+       "u": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade"
+      }
+     ],
+     "art": {
+      "id": "popova-painterly",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Lyubov_Popova_-_Painterly_Architectonics_-_1982.10_-_Dallas_Museum_of_Art.jpg/1280px-Lyubov_Popova_-_Painterly_Architectonics_-_1982.10_-_Dallas_Museum_of_Art.jpg",
+      "title": "Painterly Architectonics",
+      "artist": "Lyubov Popova",
+      "year": "1918",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+     "m": 2
+    }
+   ],
+   "id": "20261213-am",
+   "label": "Sunday, December 13, 2026",
+   "published": "2026-12-13T12:47:45+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-11",
    "plate": {
