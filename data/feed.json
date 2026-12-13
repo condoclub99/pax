@@ -1,6 +1,323 @@
 {
- "updated": "2026-12-13T17:40:12+00:00",
+ "updated": "2026-12-13T21:46:05+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2026-12-13",
+   "plate": {
+    "id": "nga-47190",
+    "src": "https://api.nga.gov/iiif/ef362d40-9b11-4c5c-98c0-ef06f4746574/full/!1280,1280/0/default.jpg",
+    "title": "Eight Bells",
+    "artist": "Winslow Homer",
+    "year": "1887",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "U.S. calls Iran's claim of tankers hitting Hormuz mines false",
+     "d": "Washington and Tehran gave flatly opposite accounts of the world's most important oil chokepoint on the eve of a week that could decide where oil prices go next.",
+     "b": [
+      "The U.S. military on Sunday rejected Iran's claim that a string of oil tankers had struck naval mines in the Strait of Hormuz, leaving the two sides with directly contradictory accounts of the same stretch of water.",
+      "Iran's Revolutionary Guards navy said in two statements on Sunday that five tankers had hit mines and caught fire. Its first statement, reported by The Defense Post and others, named three ships: one in the eastern part of the strait and two north of Ghanem Island, off Oman's Musandam Peninsula. A later statement added two more, one north of Qeshm Island, according to Reuters as cited by MLQ. The Guards said the ships had used unauthorised routes, some of them under U.S. air escort, and warned of a decisive response to vessels that ignore Iran's traffic control. No ship names, flags or casualties were given.",
+      "U.S. Central Command answered on X. Its post, quoted by Middle East Eye, summarised the Iranian claim and then declared: \"This is FALSE.\" It said no ship had ever hit a sea mine while using the internationally recognised traffic lanes, and that U.S. forces had cleared the main transit routes of mines earlier this year and they remained clear. Central Command's commander, Admiral Brad Cooper, had said on Thursday, December 10, that the strait was free of mines, according to CNBC as cited by MLQ and The Defense Post.",
+      "## What can be checked",
+      "None of the reports Pax read included independent confirmation from shipping authorities, and Middle East Eye's coverage cited no maritime agency backing either side. The Guards also said they shot down a U.S. MQ-9 drone over Bushehr province on Saturday night, which Reuters could not verify. The Defense Post said Iran has also announced that ships calling at Israeli ports will be barred from the strait for 24 months from January 1.",
+      "The dispute matters because the waterway has been a target for months. The International Maritime Organization has counted at least 66 vessels hit since October, mostly oil tankers, with at least two seafarers killed and 26 injured, according to CNBC as cited by MLQ.",
+      "Oil traders will deliver their own verdict when futures reopen on Sunday evening. On Friday, Brent crude fell about 6% to $84.77 a barrel and U.S. crude fell 5.8% to $77.20 on hopes of de-escalation. The International Energy Agency said on December 11 that world oil supply fell by 2.3 million barrels a day in November."
+     ],
+     "w": "Hormuz is a vital route for Gulf oil exports, so even an unverified mine claim can move prices for consumers and economies far from the region.",
+     "x": "Watch oil prices as trading resumes on Sunday evening, any confirmation from shipping monitors, and whether the dispute surfaces at the G20 in Miami on Monday.",
+     "src": [
+      {
+       "n": "Middle East Eye",
+       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/"
+      },
+      {
+       "n": "MLQ (citing Reuters and CNBC)",
+       "u": "https://mlq.ai/news/centcom-calls-irans-claim-that-five-tankers-hit-hormuz-mines-false/"
+      }
+     ],
+     "art": {
+      "id": "nga-10644",
+      "src": "https://api.nga.gov/iiif/028b247e-e634-42d5-9afc-4075f5a541c1/full/!1280,1280/0/default.jpg",
+      "title": "The Leader Sea Piece",
+      "artist": "Joseph Mallord William Turner",
+      "year": "published 1809",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · G20",
+     "h": "Xi lands in Miami as the White House plays down G20 expectations",
+     "d": "China's leader arrived for a summit and a private dinner with Trump that could decide whether a fragile trade truce survives past January.",
+     "b": [
+      "Chinese President Xi Jinping arrived in Florida on Sunday for the Group of 20 summit, Chinese state broadcaster CCTV said, according to Agence France-Presse. He is travelling with Foreign Minister Wang Yi and Vice-Premier He Lifeng and will stay in the United States until Wednesday, December 16, the South China Morning Post reported.",
+      "The welcome was quieter than at their last meeting. There was no personal greeting from President Donald Trump on the tarmac, unlike in September, the Post said. The Standard, a Hong Kong paper, reported that about 200 supporters holding red banners lined streets near the airport.",
+      "The summit runs on Monday and Tuesday at Trump National Doral, the president's golf resort near Miami. Trump will host the leaders at a dinner at Mar-a-Lago in Palm Beach, about 110 kilometres away, on Monday night, and then hold a separate, smaller dinner with Xi after the summit closes on Tuesday, according to The Standard. It will be their fourth face-to-face meeting this year.",
+      "## A truce with a deadline",
+      "The White House has tried to lower hopes. Deputy press secretary Anna Kelly said Washington was \"not expecting any announcements from this event,\" The Standard reported. The two countries' pause on new tariffs and export restrictions expires on January 10, according to Latin Times, which drew on Reuters and the South China Morning Post. Trump said on Thursday that the truce would be extended, but Beijing has not confirmed it, and a Chinese foreign ministry spokeswoman said only that both sides must follow through on what their presidents agreed.",
+      "If the pause lapses, China's extra 24% tariff on American goods would return, along with its October 2025 controls on rare-earth exports and U.S. export rules aimed at Chinese companies' affiliates, Latin Times reported.",
+      "Others are also arriving. Mexico's President Claudia Sheinbaum flew in on a commercial flight, while Saudi Crown Prince Mohammed bin Salman cancelled his trip, The Standard said. Russia's Vladimir Putin will take part by video, and Ukraine was not invited. Analysts at the Chicago Council on Global Affairs expect the meeting to end with a statement from the chair rather than a joint declaration by all leaders."
+     ],
+     "w": "The United States and China are the world's two largest economies, and their truce covers tariffs and rare-earth export controls that matter to manufacturers worldwide.",
+     "x": "The summit opens on Monday, December 14; watch the Trump-Xi dinner after it closes on Tuesday and whether Beijing confirms a truce extension in writing.",
+     "src": [
+      {
+       "n": "South China Morning Post",
+       "u": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+      },
+      {
+       "n": "The Standard",
+       "u": "https://www.thestandard.com.hk/world/article/351297/Xi-arrives-in-Miami-for-G20-summit-ahead-of-Trump-dinner-with-Putin-on-Zoom"
+      },
+      {
+       "n": "Arab News (AFP)",
+       "u": "https://www.arabnews.pk/world/xi-arrives-in-miami-for-g20-meeting-chinese-state-media-3009885"
+      },
+      {
+       "n": "Latin Times",
+       "u": "https://www.latintimes.com/trump-xi-miami-summit-tariff-truce-602672"
+      },
+      {
+       "n": "Chicago Council on Global Affairs",
+       "u": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+      }
+     ],
+     "art": {
+      "id": "ambassadors",
+      "src": "art/ambassadors.jpg",
+      "title": "The Ambassadors",
+      "artist": "Hans Holbein the Younger",
+      "year": "1533",
+      "pos": "50% 28%"
+     },
+     "good": false,
+     "u": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+     "m": 2
+    },
+    {
+     "k": "Politics · France",
+     "h": "France's Greens back Mélenchon for president as Tondelier steps aside",
+     "d": "The deal unites two big forces on the French left behind a polarising candidate months before an election in which the far right leads the polls.",
+     "b": [
+      "Members of France's Green party have voted to back the hard-left leader Jean-Luc Mélenchon in next spring's presidential election, and their own leader, Marine Tondelier, has withdrawn from the race. About 67% of the votes cast by party members approved a coalition deal with Mélenchon's party, France Unbowed, Euronews and the Associated Press reported on Sunday. Neither gave the turnout.",
+      "Tondelier, 40, launched her campaign last year and kept it going while pregnant, but her poll numbers stayed flat, the AP said. Euronews put her support at 1% to 2%. She said she was leaving the race but not the debate.",
+      "Under the agreement, Green ministers would serve in a government led by France Unbowed if Mélenchon wins, and the Greens could field candidates in 95 constituencies in the parliamentary elections that follow, according to Euronews. The two parties pledged exclusive support for each other. The AP said they also agreed to keep backing Ukraine with money and weapons as long as Russia's war continues, a point on which they had long disagreed, along with NATO and European integration.",
+      "## A divided left",
+      "Mélenchon welcomed the result on X. \"A path to possible victory has opened up,\" he wrote, according to Euronews. His party's national coordinator, Manuel Bompard, called it historic.",
+      "Not everyone agreed. Yannick Jadot, a prominent Green and a sharp critic of Mélenchon, has left the party over the deal, the AP reported. Euronews said about 30 members of a group that campaigns against antisemitism disrupted the Greens' news conference. Mélenchon, 75, has faced renewed criticism over antisemitic and conspiratorial material reposted on his Facebook accounts, which he denies, and over accusations that he is too soft on Russia.",
+      "The move is a setback for the centre-left candidate Raphaël Glucksmann, who has been trying to unite the left behind a more moderate programme, Euronews said. Polls have for months shown the far-right leader Marine Le Pen in first place, with Mélenchon narrowly second, according to both outlets. President Emmanuel Macron cannot run for a third consecutive term. The AP said the runoff is due on May 2."
+     ],
+     "w": "France is one of Europe's leading powers, so who reaches the runoff will shape the continent's stance on Ukraine, NATO and the European Union itself.",
+     "x": "Watch whether the Socialists and Glucksmann respond with a rival alliance, and the first polls testing a united Mélenchon candidacy against Le Pen.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race"
+      },
+      {
+       "n": "Associated Press (via ClickOnDetroit)",
+       "u": "https://www.clickondetroit.com/news/world/2026/12/13/frances-greens-back-melenchon-in-coalition-deal-for-next-presidential-election/"
+      }
+     ],
+     "art": {
+      "id": "hogarth-polling",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_Polling%2C_Plate_III-_Four_Prints_of_an_Election_MET_DP827059.jpg/1280px-The_Polling%2C_Plate_III-_Four_Prints_of_an_Election_MET_DP827059.jpg",
+      "title": "The Polling, from An Election",
+      "artist": "William Hogarth",
+      "year": "1758",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race",
+     "m": 2
+    },
+    {
+     "k": "Politics · Belgium",
+     "h": "Belgium's government falls as De Wever quits over budget deadlock",
+     "d": "One of the eurozone's most indebted countries is left with a caretaker government and no agreed plan to fix its finances.",
+     "b": [
+      "Belgium's government has collapsed after King Philippe accepted the resignation of Prime Minister Bart De Wever on Saturday, December 12, following months of failed talks over the country's budget. De Wever handed in the resignation at an audience at the royal palace in Brussels, according to Agence France-Presse and Al Jazeera.",
+      "It was his second attempt. De Wever first offered to resign on November 2, but the king refused and urged the coalition to keep looking for a deal, Al Jazeera reported. De Wever then set a December 31 deadline. A final round of talks late on Friday produced no breakthrough, AFP said.",
+      "## The money gap",
+      "The five-party coalition had to agree on how to find about 10 billion euros in savings by 2029. Belgium's budget deficit exceeds 5% of economic output, and the European Commission expects its public debt to reach about 110% of output this year, placing it among the European Union's most indebted members alongside France and Italy, Euronews reported.",
+      "The options on the table included spending cuts, notably in healthcare, and a rise in value-added tax. Vooruit, the only left-wing party in the coalition, and the trade unions wanted higher taxes on the wealthy instead, and the plans have already drawn protests and national strikes, Al Jazeera said. In a video posted online, De Wever said: \"My disappointment is profound,\" according to AFP.",
+      "## What happens next",
+      "The palace said the king had asked the government to stay on in a caretaker role and handle day-to-day business. Parliament now has to choose between forming a new majority, with or without De Wever, and dissolving itself for early elections, AFP reported, citing the political scientist Dave Sinardet of the Free University of Brussels. Al Jazeera said it was not clear whether any timetable had been set. Paul Magnette, who leads the opposition Socialist Party, said it was time to change course.",
+      "De Wever, a Flemish nationalist and former mayor of Antwerp, became prime minister in February 2025 after seven months of coalition talks."
+     ],
+     "w": "Belgium is home to the EU's main institutions and NATO's headquarters, and a long caretaker period would leave a deficit above 5% of output with no agreed plan to cut it.",
+     "x": "Watch whether the king opens consultations on a new coalition or parliament moves toward early elections, and how bond markets react when trading resumes on Monday.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+      },
+      {
+       "n": "The Korea Herald (AFP)",
+       "u": "https://www.koreaherald.com/article/10967805"
+      },
+      {
+       "n": "Euronews (via Yahoo News)",
+       "u": "https://sg.news.yahoo.com/belgian-government-collapses-king-accepts-145600775.html"
+      }
+     ],
+     "art": {
+      "id": "reymerswaele-tax",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Reymerswaele_Two_tax_collectors_01.jpg/1280px-Reymerswaele_Two_tax_collectors_01.jpg",
+      "title": "Two Tax Collectors",
+      "artist": "Marinus van Reymerswaele",
+      "year": "1540s",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+     "m": 1
+    },
+    {
+     "k": "Health · Leukemia",
+     "h": "Gentler leukemia regimen outlasts intensive chemo for older patients",
+     "d": "A lower-intensity drug combination more than doubled median survival for older adults with acute myeloid leukemia in a matched comparison, though a randomised trial is still needed.",
+     "b": [
+      "A gentler drug combination for older adults with acute myeloid leukemia was linked to far longer survival than standard intensive chemotherapy in a study presented on Saturday, December 12, at the American Society of Hematology's annual meeting in New Orleans, according to the meeting abstract and MD Anderson Cancer Center.",
+      "Acute myeloid leukemia is a fast-growing cancer of the blood and bone marrow that is most common in older adults, many of whom struggle to tolerate the punishing chemotherapy that has long been the standard.",
+      "Researchers at MD Anderson compared 177 newly diagnosed patients aged 60 and over, treated in a phase 2 trial with cladribine, low-dose cytarabine and the pill venetoclax, alternating with azacitidine and venetoclax, against 177 matched patients who received the standard intensive regimen known as 7+3. The groups were matched by age and by genetic risk.",
+      "## The results",
+      "After the first cycle of treatment, 79% of patients on the lower-intensity combination were in remission, against 59% on intensive chemotherapy, the abstract said. Overall remission rates ended up similar, at 84% and 82%. The difference came afterwards: median survival was 52 months against 20, two-year survival was 62% against 46%, and the share of patients relapsing within two years was 18% against 50%. Deaths in the first eight weeks were 3% against 7%. The benefit was clear in patients with high-risk disease but not in those with TP53 mutations.",
+      "Alex Bataller, who presented the work, said the approach \"has the potential to meaningfully change the standard of care,\" according to MD Anderson.",
+      "## The caveats",
+      "The study looked back at patients who had already been treated rather than assigning them at random, and follow-up was shorter for the new regimen, at 31 months against 73. The authors wrote that prospective studies are needed to confirm the benefit. Targeted Oncology's report of the presentation gave slightly different figures, including 155 patients per group and a survival difference that did not reach statistical significance, so the final published numbers are worth watching."
+     ],
+     "w": "If confirmed, the results would give older patients a treatment that is easier to tolerate and may also keep the disease away for longer.",
+     "x": "The ASH meeting runs through Tuesday, December 15; watch for a randomised trial of the regimen and for full publication of the data.",
+     "src": [
+      {
+       "n": "American Society of Hematology (abstract)",
+       "u": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685026"
+      },
+      {
+       "n": "MD Anderson Cancer Center",
+       "u": "https://www.mdanderson.org/newsroom/ash-2026-ut-md-anderson-researchers-present-advances-in-hematologic-cancers.h00-159860868.html"
+      },
+      {
+       "n": "Targeted Oncology",
+       "u": "https://www.targetedonc.com/view/ash-2026-frontline-aml-venetoclax-gilteritinib-sonrotoclax"
+      }
+     ],
+     "art": {
+      "id": "vesalius",
+      "src": "art/vesalius.jpg",
+      "title": "De humani corporis fabrica",
+      "artist": "Andreas Vesalius",
+      "year": "1543",
+      "pos": "50% 62%"
+     },
+     "good": true,
+     "u": "https://onlineprogram.hematology.org/paper-details.aspx?pid=685026",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin eyes first weekly gain since October as ETF buying returns",
+     "d": "A return of money into U.S. bitcoin funds has steadied the market, but quantum-security worries and central-bank rate rises still hang over it.",
+     "b": [
+      "Bitcoin drifted lower through Sunday but stayed on course for its first weekly gain since early October. It traded around $47,600 at about midday Eastern time, down from roughly $48,400 earlier in the morning, FinanceFeeds reported, putting Sunday's range at about $47,400 to $48,700. Just before 1 p.m. Eastern, market data from The Daily Coins showed bitcoin near $47,860, roughly flat over 24 hours, and ether near $1,476, up about 1%. CoinDesk's market data put ether near $1,477.",
+      "Bitcoin needs to finish the week above about $46,500 to end a nine-week losing streak, according to CoinDesk figures cited by The Crypto Basic.",
+      "## Funds turn positive",
+      "The main support has come from U.S. spot bitcoin exchange-traded funds. They took in about $571 million in the week to Friday, December 11, ending six straight weeks of withdrawals that had totalled about $7.8 billion, according to SoSoValue data reviewed by The Block and cited by FinanceFeeds. Fidelity's fund drew about $606 million. The buying faded late in the week, with outflows of about $41 million on Thursday and $197 million on Friday, and the funds remain about $805 million in the red for December, SoSoValue data show.",
+      "Large holders have been selling into the rebound. TokenPost, citing on-chain analysts, said big wallets sold or moved about 40,000 bitcoin, worth nearly $2 billion, over seven days, while a widely watched sentiment gauge sat at 7 out of 100, deep in \"extreme fear\".",
+      "## A security question",
+      "A quieter worry is about the future security of old coins. CoinDesk reported that about $31 million in bitcoin moved on Saturday from addresses tied to 29 Casascius physical coins, minted years ago, as developers debate how to protect long-dormant wallets from future quantum computers. The moves followed warnings from U.S. agencies about AI-assisted advances that could affect cryptography. Ethereum's co-founder Vitalik Buterin said on X that he was not selling. The queue of ether waiting to leave staking eased slightly, to about 1.44 million from 1.48 million on Saturday, according to Ethwatch data cited by The Crypto Basic.",
+      "The week ahead is busy. U.S. producer prices are due on Tuesday, December 15, the European Central Bank decides on Thursday and the Bank of Japan on Friday, after the Federal Reserve raised rates on December 9."
+     ],
+     "w": "Fund flows and interest rates now drive bitcoin more than retail enthusiasm, and the quantum debate goes to the heart of whether the network's security holds for decades.",
+     "x": "Watch Sunday's weekly close, ETF flows when trading resumes on Monday, and central-bank decisions on December 17 and 18.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate"
+      },
+      {
+       "n": "FinanceFeeds",
+       "u": "https://financefeeds.com/bitcoin-price-week-ahead-btc-near-47600-before-ecb-boj/"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://www.tokenpost.com/news/investing/74102"
+      },
+      {
+       "n": "TFTC (SoSoValue data)",
+       "u": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+      },
+      {
+       "n": "The Crypto Basic",
+       "u": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/"
+      }
+     ],
+     "art": {
+      "id": "moneylender",
+      "src": "art/moneylender.jpg",
+      "title": "The Moneylender and His Wife",
+      "artist": "Quentin Matsys",
+      "year": "1514",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Truth",
+    "h": "Two accounts of the same water",
+    "d": "When rival powers describe one event in opposite terms, the old discipline of weighing witnesses matters more than ever.",
+    "b": [
+     "On Sunday, two statements described the same narrow stretch of sea. Iran's Revolutionary Guards said five tankers had struck mines in the Strait of Hormuz and caught fire. Hours later, the U.S. military answered in capital letters that the claim was false, and that the shipping lanes were clear. Neither side offered the names of ships, and no independent body had yet confirmed either version. For most of us, thousands of kilometres away, the water itself was invisible. All we had were the words.",
+     "This is an old predicament, not a new one. Wars have always been fought twice: once with weapons and once with accounts of what the weapons did. What has changed is the speed. A claim and its denial now reach a phone in the same hour, and both arrive in the same confident type.",
+     "## The historian's method",
+     "Thucydides faced the problem directly when he wrote his History of the Peloponnesian War. Near the start of that book, he explains that he did not simply trust the first person he met, nor even his own impressions. He found that people who had seen the same events gave different reports, depending on which side they favoured or how well they remembered, and he tried to test each account against the others. He warned that this made his history less pleasing to hear, because it left out the romance that storytellers add. He wanted it to be useful instead.",
+     "Francis Bacon, opening his essay Of Truth in 1625, began with a famous scene: \"What is truth? said jesting Pilate, and would not stay for an answer.\" Bacon's point was not that truth is unknowable, but that people often do not want to wait for it. A lie, he suggested, can be more agreeable than the truth, because it flatters what we already hope or fear. Montaigne, in his essay Of Liars, made a related observation: the truth has one face, but its opposite has endless shapes and no fixed ground.",
+     "What these writers share is patience. They do not ask us to believe nothing. They ask us to hold a claim at arm's length until it can be checked against something outside the speaker's interest: a second witness, a document, a fact that would be costly to invent. That habit is easy to describe and hard to keep, because the first version of a story usually arrives with the most force, and the correction, if it comes, arrives quietly and later. The discipline lies in giving the second account the same hearing as the first.",
+     "## A reading at noon",
+     "The plate for this edition is Winslow Homer's Eight Bells, from 1887. Two sailors stand on a wet deck after a storm and take the sun's angle at midday with their instruments, the way mariners fixed a ship's position before satellites. The sea around them is still heavy, and the sky is only beginning to break. They do not argue about where the storm has carried them, and they do not guess. Nothing about their work is dramatic. They are simply finding out where they are, by measuring against something that does not care what they hope.",
+     "The Reflection's own image, Juan Gris's Fruit Dish and Newspaper, from 1918, makes the same point in another way. Gris breaks a table, a bowl and a folded paper into flat, interlocking planes, as though seen from several sides at once. The newspaper sits among the objects as one more shape, partial and cut off. It is a fair picture of how news reaches us: in fragments, from angles, never whole.",
+     "## Back to the strait",
+     "By Monday, oil traders, insurers and shipping companies will have formed their own judgement of what happened in Hormuz, and they will put money behind it. Leaders gathering in Miami will each bring their own version of the year's conflicts. The rest of us can do something smaller and steadier. We can notice who is speaking and what they gain. We can wait for a second source. We can let a claim remain unproven for a day without deciding it is false or true.",
+     "That waiting is not weakness. It is what the sailors on Homer's deck are doing: refusing to guess their position when a measurement is possible."
+    ],
+    "q": "When two confident voices describe the same event in opposite ways, what would it take to change your mind?",
+    "art": {
+     "id": "gris-fruitdish",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Juan_Gris_-_Fruit-Dish_and_Newspaper_%281918%29.jpg",
+     "title": "Fruit Dish and Newspaper",
+     "artist": "Juan Gris",
+     "year": "1918",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Middle East Eye",
+      "u": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
+     },
+     {
+      "n": "The Defense Post",
+      "u": "https://thedefensepost.com/2026/12/13/irans-guards-say-us-escorted-tankers-struck-sea-mines-in-hormuz/"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261213-ev",
+   "label": "Sunday, December 13, 2026",
+   "published": "2026-12-13T21:46:05+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2026-12-13",
@@ -2472,306 +2789,6 @@
    "id": "20261210-am",
    "label": "Thursday, December 10, 2026",
    "published": "2026-12-10T12:46:22+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-09",
-   "plate": {
-    "id": "hasui-inokashira",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Remaining_Snow_at_Inokashira.jpg/1280px-Remaining_Snow_at_Inokashira.jpg",
-    "title": "Remaining Snow at Inokashira",
-    "artist": "Kawase Hasui",
-    "year": "1920",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Markets · Federal Reserve",
-     "h": "Fed lifts rates to 4–4.25% and signals more increases next year",
-     "d": "The central bank raised borrowing costs for the second time this year despite the president’s demands for cuts, and its officials expect to keep going in 2027.",
-     "b": [
-      "The Federal Reserve raised its benchmark interest rate by a quarter of a percentage point on Wednesday, December 9, to a range of 4% to 4.25%, Fox Business and Yahoo Finance reported. The vote was 12 to 0. It was the Fed’s second increase of 2026, after a September move that was its first rate rise since July 2023.",
-      "The decision itself surprised no one. CME’s FedWatch tool put the odds of a quarter-point increase near 95% in the hours before the announcement, according to The Block. The more important signal was the outlook. The median projection of Fed policymakers shows the rate rising to 4.6% by the end of 2027, Chair Kevin Warsh said, which implies about two more quarter-point increases. The Block reported that all but one participant expected further hikes next year.",
-      "## Inflation before growth",
-      "The Fed’s statement described an economy expanding at a strong pace, with job gains keeping up with the growth of the workforce and unemployment little changed, while inflation stayed elevated. It named geopolitical developments as one source of uncertainty. Officials raised their forecast for core inflation in 2027 to 2.7% and expect growth of about 2.5% next year, according to Yahoo Finance.",
-      "At his news conference, Warsh called inflation “among the most regressive and unfair burdens for our fellow Americans,” and said the increase would help bring prices back toward the Fed’s 2% goal. Seeking Alpha reported that he expects changes in the new year to the dot plot, the chart that maps officials’ individual rate forecasts.",
-      "The move puts the Fed at odds with President Donald Trump, who has demanded far lower rates. Yahoo Finance, citing The New York Times, reported that a Trump aide, Natalie Harp, emailed Fed officials before the meeting calling current rates unfair. Yahoo’s live coverage reported that Warsh said he had not received the email.",
-      "Markets wobbled and then steadied. The S&P 500 was down about 0.7% in mid-afternoon trading, according to Yahoo Finance, but stocks ended the day roughly flat, CoinDesk reported. The yield on the 10-year Treasury note slipped to about 4.93%, and the dollar rose about 0.4% to near a two-year high, according to CoinDesk."
-     ],
-     "w": "Higher U.S. rates raise the cost of mortgages, car loans and business credit and pull money toward the dollar worldwide, and the new projections suggest no relief soon.",
-     "x": "Watch the next U.S. inflation reports and whether Warsh’s promised changes to the dot plot arrive at the Fed’s first meeting of 2027.",
-     "src": [
-      {
-       "n": "Fox Business",
-       "u": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
-      },
-      {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
-      },
-      {
-       "n": "Seeking Alpha",
-       "u": "https://seekingalpha.com/news/4680910-the-fed-expects-to-change-the-dot-plot-in-the-new-year-warsh-press-conference"
-      }
-     ],
-     "art": {
-      "id": "caravaggio-matthew",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Calling_of_Saint_Matthew_by_Carvaggio.jpg",
-      "title": "The Calling of Saint Matthew",
-      "artist": "Caravaggio",
-      "year": "1599–1600",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
-     "m": 2
-    },
-    {
-     "k": "Economy · Iran",
-     "h": "Iran shuts down for a day to save gas as the U.S. blockade bites",
-     "d": "A nationwide holiday to conserve fuel shows how war damage and an American naval blockade are straining a country that sits on vast reserves of natural gas.",
-     "b": [
-      "Iran closed government offices and public facilities across the country on Wednesday, December 9, after the government declared a one-day public holiday to conserve fuel, AFP reported. Schools and universities moved classes online and sports facilities shut, according to RTÉ, which carried the AFP and Reuters report. Morning traffic in Tehran was lighter than usual.",
-      "Government spokeswoman Fatemeh Mohajerani announced the holiday on Tuesday on state television. Ynet reported that she said it was also meant to slow a surge in influenza that has already closed dozens of schools. Accounts of how far the closure reached differ. Ynet said many businesses stayed shut, while AFP journalists in Tehran saw some cafes, shops and grocery stores open, ABC News of Australia reported.",
-      "## A gas giant running short",
-      "Iran holds the world’s second-largest natural gas reserves, Ynet noted, yet it has long struggled with winter shortages, and similar holidays were declared in earlier winters. Officials have warned of a daily gas shortfall of 250 million to 300 million cubic metres, rising to 430 million on the coldest days, according to AFP. They say U.S.-Israeli strikes on gas facilities during the war, which began in February, have deepened the gap.",
-      "Economic pressure is mounting at the same time. The United States enforces a naval blockade of Iranian ports that, Ynet reported, has halted oil exports and badly cut government revenue. The rial fell to a record low of about 3 million to the dollar last week, and inflation reached 88% in October, Ynet said. Treasury Secretary Scott Bessent, announcing sanctions on Tuesday against a shipping network accused of moving Iranian oil past the blockade, said Washington expects Iran’s economy to shrink by 25% between March 2026 and March 2027, Al Jazeera reported. He warned that the next 100 days of the campaign would be harsher: “The next 100 will be a reckoning.”",
-      "Foreign Minister Abbas Araghchi called the sanctions harmful and described them as the price of Iran’s sovereignty, ABC reported. Tehran has offered to reopen the Strait of Hormuz within two days if Washington unfreezes Iranian assets, lifts oil sanctions, ends the blockade and halts the war on all fronts."
-     ],
-     "w": "An energy crunch in one of the world’s largest gas producers measures how far the war and blockade have worn down Iran’s economy, which bears on both its staying power and its willingness to bargain.",
-     "x": "Watch whether more closures follow as temperatures fall, and whether Tehran’s conditional offer on the Strait of Hormuz draws any response from Washington.",
-     "src": [
-      {
-       "n": "RTÉ (AFP/Reuters)",
-       "u": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/"
-      },
-      {
-       "n": "ABC News (Australia)",
-       "u": "https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876"
-      },
-      {
-       "n": "Ynet News",
-       "u": "https://www.ynetnews.com/article/h1t893lxqe"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
-      }
-     ],
-     "art": {
-      "id": "malevich-blacksquare",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png",
-      "title": "Black Square",
-      "artist": "Kazimir Malevich",
-      "year": "1915",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/",
-     "m": 2
-    },
-    {
-     "k": "War · Ukraine",
-     "h": "Russia says its troops near Zaporizhzhia city; Ukraine denies it",
-     "d": "Moscow’s top general told Putin that Orikhiv had fallen, but Ukrainian officials and independent mappers say the front line is still far from the regional capital.",
-     "b": [
-      "Russia’s top military commander, Gen. Valery Gerasimov, told President Vladimir Putin in a televised meeting on Wednesday, December 9, that Russian forces had captured the front-line town of Orikhiv and were less than 2 kilometres from the outskirts of Zaporizhzhia, a city of about 700,000 people, the Associated Press reported. Gerasimov said the plan was for troops to reach the city’s suburbs this month, and claimed that Russia now controls more than 85% of the Zaporizhzhia region.",
-      "Putin welcomed the report and said the rest of the region should be taken, according to AP and the Kyiv Post. He said only 8% of the Donetsk region remained under Ukrainian control and called seizing all of it one of Russia’s highest priorities. He also ordered continued strikes on Ukraine’s defence industry and supply routes, the Kyiv Post reported.",
-      "## A disputed map",
-      "Ukraine rejected the claims. “Orikhiv is not captured. Our defenders are holding their lines,” said Mikhail Semikin, acting head of the Zaporizhzhia regional military administration, according to the Kyiv Independent. Ukraine’s General Staff answered with sarcasm, thanking Gerasimov for misleading Putin and saying his reported gains were inflated many times over.",
-      "Independent mapping supports Kyiv’s account. DeepState, a Ukrainian open-source monitoring project, shows Orikhiv in Ukrainian hands and Russian forces at least 30 kilometres from Zaporizhzhia city, the Kyiv Post reported, and the Institute for the Study of War found no confirmed Russian advances near Orikhiv in its December 8 assessment. AP said it could not verify the Russian claims. The Kyiv Independent noted that Russian soldiers have at times slipped into Orikhiv before being cleared out, and the Kyiv Post recalled earlier disputed Gerasimov claims about the city of Kupiansk.",
-      "Fighting continued elsewhere. Russia’s defence ministry said it hit military-related targets in the Kyiv and Zaporizhzhia regions overnight, including the Zaporizhstal steel works, AP reported. The mayor of Brovary, near Kyiv, said several industrial sites were damaged but no one was hurt. Diplomacy remains stalled. U.S. envoys Jared Kushner and Steve Witkoff still hope for a large prisoner exchange by Christmas, as Pax reported on Tuesday, but Russian Deputy Foreign Minister Sergei Ryabkov told the TASS news agency there was no understanding on when talks would resume, according to AP."
-     ],
-     "w": "Zaporizhzhia is a regional capital and industrial centre, so a real threat to it would change the shape of the war; an inflated claim shows how Moscow wants the battlefield to look before any talks.",
-     "x": "Watch independent maps for movement around Orikhiv, this week’s meeting of U.S., European, Ukrainian and NATO military officials in Brussels, and whether the prisoner exchange happens before Christmas.",
-     "src": [
-      {
-       "n": "Associated Press via ABC News",
-       "u": "https://abcnews.com/Business/wireStory/russian-military-claims-troops-closing-major-ukrainian-city-138783378"
-      },
-      {
-       "n": "Kyiv Post",
-       "u": "https://www.kyivpost.com/post/92492"
-      },
-      {
-       "n": "The Kyiv Independent",
-       "u": "https://www.yahoo.com/news/world/articles/russian-military-claims-capture-orikhiv-174548823.html"
-      }
-     ],
-     "art": {
-      "id": "menzel-rolling",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG/1280px-Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG",
-      "title": "The Iron Rolling Mill",
-      "artist": "Adolph Menzel",
-      "year": "1872–75",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://abcnews.com/Business/wireStory/russian-military-claims-troops-closing-major-ukrainian-city-138783378",
-     "m": 2
-    },
-    {
-     "k": "Politics · Shutdown",
-     "h": "House passes a stopgap to March 19 as the Senate holds out for more",
-     "d": "With funding due to lapse after Friday, the House sent the Senate a bare-bones bill, while Senate Republicans keep pressing for a larger package snagged on the Iran war.",
-     "b": [
-      "The House of Representatives passed a short-term spending bill on Wednesday, December 9, by 344 votes to 74, CBS News and NPR reported. The measure would keep most federal agencies funded at current levels through March 19, 2027, avoiding a partial shutdown when current funding runs out at midnight on Friday, December 11.",
-      "The bill also carries full-year funding for veterans’ programmes, military construction and the legislative branch, CBS said. It drew support from both parties: Rosa DeLauro, the senior Democrat on the House Appropriations Committee, backed it, NPR reported. House Democratic leader Hakeem Jeffries pointed out that it leaves out the billions in extra defence money Republicans had wanted, according to CBS.",
-      "## The Senate’s wider plan",
-      "The Senate is chasing a bigger deal. Majority Leader John Thune wants to combine government funding with the annual defence policy bill, a farm bill, a set of health measures and an extension of a warrantless surveillance programme, CBS reported. A Senate proposal also includes 12.5 billion dollars for air traffic control, according to The National News Desk. “The conversations continue, and hopefully will be fruitful,” Thune said, according to CBS, declining to say when the Senate might switch to the House bill.",
-      "The main obstacle is the war with Iran. Democrats are pushing an amendment that would bar Pentagon funding for the conflict except for defensive purposes, CBS reported, and negotiators were still talking about it on Wednesday. Speaker Mike Johnson called the House bill the responsible option and said the House would consider a Senate package if one emerged. Tom Cole, the Republican chairman of the House Appropriations Committee, urged senators simply to take up the House bill.",
-      "The stakes reach beyond Washington. On Monday, President Donald Trump warned on social media that a shutdown would force him to pull troops from Asia and Europe and stop foreign aid, including to Ukraine, NPR reported. Time is short in other ways too: Democrats take control of the House on January 3, The National News Desk noted."
-     ],
-     "w": "A lapse would interrupt pay for many federal workers and, by the president’s own warning, could disrupt U.S. support for Ukraine at a critical point in the war.",
-     "x": "Both chambers must pass the same bill before midnight on Friday, December 11; watch whether Senate Republicans fall back on the House bill or seek a short patch.",
-     "src": [
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
-      },
-      {
-       "n": "NPR (via News Beep)",
-       "u": "https://www.newsbeep.com/841282/"
-      },
-      {
-       "n": "The National News Desk",
-       "u": "https://abcnews4.com/news/nation-world/house-passes-stopgap-bill-as-congress-races-to-avoid-shutdown-lawmakers-republicans-democrats-senate-speaker-mike-johnson"
-      }
-     ],
-     "art": {
-      "id": "piranesi-wheel",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Print%2C_Carceri_Series%2C_Plate_IX%2C_1745_%28CH_18425249%29.jpg/1280px-Print%2C_Carceri_Series%2C_Plate_IX%2C_1745_%28CH_18425249%29.jpg",
-      "title": "The Giant Wheel, from the Imaginary Prisons",
-      "artist": "Giovanni Battista Piranesi",
-      "year": "1745",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
-     "m": 1
-    },
-    {
-     "k": "Health · Breast cancer",
-     "h": "Targeted drug doubles disease control in hard-to-treat breast cancer",
-     "d": "In a large trial, an antibody-drug conjugate held advanced triple-negative breast cancer in check about twice as long as chemotherapy, a rare gain for patients with few options.",
-     "b": [
-      "An experimental targeted drug roughly doubled the time that patients with advanced triple-negative breast cancer lived without their disease worsening, compared with standard chemotherapy, in a phase 3 trial presented at the San Antonio Breast Cancer Symposium, according to OncLive and CancerNetwork. The results were published on Wednesday, December 9, in the New England Journal of Medicine.",
-      "Triple-negative breast cancer lacks the hormone receptors and the HER2 protein that many breast-cancer drugs target, which leaves fewer treatment choices. “Triple-negative breast cancer follows an aggressive course,” said Lei Fan of Fudan University Shanghai Cancer Center, who presented the study.",
-      "The trial, called OptiTROP-Breast03, enrolled 537 patients in China whose cancer had spread or could not be removed surgically, and who had not yet been treated for advanced disease. Their tumours either had low levels of the PD-L1 protein, making immunotherapy unlikely to help, or they had already received an immune checkpoint drug for earlier-stage cancer. They were assigned to sacituzumab tirumotecan every two weeks or to chemotherapy chosen by their doctors, most often nab-paclitaxel.",
-      "The drug is an antibody-drug conjugate, which uses an antibody to carry a toxic payload to cancer cells bearing a protein called TROP2. Median progression-free survival was 12.1 months with the drug against 6.0 months with chemotherapy, a 59% lower risk of progression or death. After a year, 51.3% of patients on the drug had not progressed, compared with 24.1% on chemotherapy. Tumours shrank in 68.9% of patients on the drug and 51.9% on chemotherapy.",
-      "## What is still unknown",
-      "It is too early to say whether the drug helps people live longer. Fewer patients had died in the drug group, 15.0% against 21.1%, but the difference did not meet the strict statistical bar set for this early look, OncLive reported. Serious side effects were about as common in both groups, at 52.1% and 53.3%. Mouth sores and eye-surface problems were more frequent with the drug, and more patients needed dose reductions, but few stopped treatment because of side effects.",
-      "The drug, also known by Merck’s code MK-2870, is being tested worldwide in a separate phase 3 trial, TroFuse-011, alone and with the immunotherapy pembrolizumab, according to OncLive."
-     ],
-     "w": "Patients whose triple-negative cancer is unlikely to respond to immunotherapy have had few strong first-line options; doubling the time before the disease advances could change standard care if survival gains follow.",
-     "x": "Watch for mature survival data from OptiTROP-Breast03 and results from the global TroFuse-011 trial, which will show whether the benefit holds outside China.",
-     "src": [
-      {
-       "n": "OncLive",
-       "u": "https://www.onclive.com/view/sacituzumab-tirumotecan-improves-pfs-in-first-line-advanced-tnbc"
-      },
-      {
-       "n": "CancerNetwork",
-       "u": "https://www.cancernetwork.com/view/sac-tmt-improves-pfs-over-chemotherapy-in-first-line-triple-negative-breast-cancer"
-      }
-     ],
-     "art": {
-      "id": "leonardo-womanhead",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Leonardo_da_Vinci_-_study_of_a_woman%27s_head.jpg",
-      "title": "Study of a Woman’s Head",
-      "artist": "Leonardo da Vinci",
-      "year": "c. 1490",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.onclive.com/view/sacituzumab-tirumotecan-improves-pfs-in-first-line-advanced-tnbc",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Bitcoin dips on the Fed hike, then holds near $50,000",
-     "d": "Crypto prices slipped as the Fed raised rates and signalled more to come, but most of the rebound from last week’s two-year low survived the decision.",
-     "b": [
-      "Bitcoin fell after the Federal Reserve raised interest rates on Wednesday, December 9, then recovered to just above 50,000 dollars by the close of U.S. stock trading, according to CoinDesk. Pax’s afternoon edition reported that it had topped 50,000 dollars before the decision.",
-      "The swing was sharp but brief. Bitcoin peaked near 50,990 dollars just before the 2 p.m. announcement, Bitcoin.com News reported, and fell about 3% to roughly 49,400 dollars in the hour after it, according to The Block. Ether matched that drop, falling to about 1,470 dollars. Price tables on CoinDesk later in the afternoon showed bitcoin near 50,130 dollars, up about 5.7% over 24 hours, and ether near 1,505 dollars, up about 5%.",
-      "## Rates, the dollar and liquidations",
-      "Higher rates tend to weigh on bitcoin because they raise returns on safe assets such as Treasury bills and strengthen the dollar, which rose about 0.4% after the decision to near a two-year high, CoinDesk reported. Fed officials’ forecasts of more increases in 2027 added to that pressure. Matt Mena, a crypto research strategist at 21shares, told The Block that further tightening was largely priced in and that softer economic data could lead markets to expect fewer hikes. He identified 48,000 dollars as a key support level.",
-      "Forced selling amplified the moves. Liquidations across crypto markets topped 471 million dollars over 24 hours, about 318 million of it from bets on falling prices, according to CoinGlass data cited by Bitcoin.com News.",
-      "Politics hangs over the market. President Donald Trump had pressed hard for lower rates. “We don’t need a little rate cut, we need a giant one,” he wrote on Sunday, The Block reported. Worries about quantum computing also linger after recent research on how future machines might break the cryptography that secures bitcoin, though the Bitcoin Security Consortium said no such computer is known to exist and most experts do not expect one before the 2030s, Bitcoin.com News reported."
-     ],
-     "w": "Crypto is trading as a rate-sensitive risk asset, so a Fed committed to further increases limits rallies, while the clash between the White House and the central bank adds volatility.",
-     "x": "Options markets priced a range of roughly 44,000 to 50,500 dollars through Friday’s expiry, according to Bitfinex analysts cited by The Block; watch U.S. inflation data and ETF flows next.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-      },
-      {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
-      },
-      {
-       "n": "Bitcoin.com News",
-       "u": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
-      }
-     ],
-     "art": {
-      "id": "leger-contrast",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg/1280px-Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg",
-      "title": "Contrast of Forms",
-      "artist": "Fernand Léger",
-      "year": "1913",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
-     "m": 1
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Prudence",
-    "h": "The thankless work of preparing for winter",
-    "d": "A central bank that disappointed a president and a gas-rich nation that ran short of gas point to an old, unloved virtue: providing for the lean season before it comes.",
-    "b": [
-     "On Wednesday afternoon the Federal Reserve raised interest rates for the second time this year, by a unanimous vote, and its officials signalled that more increases are likely in 2027. Few people cheered. Borrowers will pay more, markets wobbled, and the president had demanded the opposite. Kevin Warsh, the Fed’s chair, made his case in the language of protection: inflation, he argued, weighs most heavily on those with the least, and the bank’s task is to stop it from settling in.",
-     "Half a world away, Iran spent the same day with its government offices dark. The authorities had declared a national holiday to save fuel in a country that sits on some of the largest gas reserves on earth. Officials warned that demand would outrun supply by hundreds of millions of cubic metres a day as winter deepened, a gap that long-standing shortages and then a war had widened. The two stories have little else in common, but both turn on the same question: what a society sets aside in good times, and what happens when the bill arrives.",
-     "## The granaries of Egypt",
-     "The oldest version of the lesson is in the Book of Genesis. Pharaoh dreams of seven fat cows devoured by seven lean ones, and Joseph, summoned from prison to interpret, reads the dream as a forecast: seven years of plenty, then seven of famine. His counsel is not prayer but administration. Take up a fifth of the harvest in the good years, he advises, and store it against the bad. Egypt does so, and when the famine comes, people from other lands travel there to buy grain. Joseph’s real gift is less prophecy than the nerve to set aside part of abundance while it still feels endless.",
-     "Prudence has always had an image problem. Medieval writers called it the charioteer of the virtues, because it steers courage, justice and temperance toward their proper ends. Aristotle, in the Nicomachean Ethics, described practical wisdom as the capacity to deliberate well about what is good for a human life. Yet it rarely looks heroic. It appears as a refusal, a delay, a reserve left untouched. Aesop’s ant, hauling grain through the summer while the grasshopper sings, is not a figure anyone envies until the first frost.",
-     "Homer gave the virtue its most vivid scene. In the twelfth book of the Odyssey, Odysseus knows his ship must pass the Sirens, whose song draws sailors onto the rocks. He has his crew stop their ears with wax and bind him to the mast, with orders to tie him tighter if he pleads to be freed. He does plead, and they obey the earlier man rather than the later one. Economists have long borrowed the story to explain why central banks are kept at arm’s length from elected leaders: a commitment made in calm weather is meant to hold when the music starts.",
-     "## A tree in winter",
-     "Tonight’s artwork is Piet Mondrian’s Gray Tree, painted in 1911, as the Dutch artist was moving from landscape toward the pure abstraction that would make his name. Its subject is a single tree without leaves. Mondrian flattens it into a web of curving branches that spread almost horizontally across the canvas, thinning at the edges into short, rhythmic strokes, while the trunk sits low and nearly disappears into the lattice. The palette is held to grays and blacks. It is already a picture of winter’s economy, with nothing on the canvas that the structure does not need.",
-     "A bare tree is easy to read as a symbol of loss, but it is closer to an emblem of prudence. A deciduous tree sheds its leaves before the cold because it cannot afford to keep them, drawing what it can back into its wood and roots and living through the dark months on reserves laid down in summer. Mondrian’s branches look less like something that has died than like a frame stripped to essentials. The tree made its choices months ago. Winter is only the test.",
-     "None of this settles whether the Fed has judged this moment well; serious economists disagree, and its own officials will revisit the question at every meeting. Nor can a parable capture the full causes of Iran’s shortages, which include war damage and a blockade as well as problems that predate them. What the day’s news offers is narrower and older: a reminder that the most consequential choices are often made long before the cold arrives, by people who will rarely be thanked for them."
-    ],
-    "q": "What are you setting aside in this season for a lean one you cannot yet see?",
-    "art": {
-     "id": "mondrian-graytree",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gray_Tree_1911.jpg/1280px-Gray_Tree_1911.jpg",
-     "title": "Gray Tree",
-     "artist": "Piet Mondrian",
-     "year": "1911",
-     "pos": "50% 40%"
-    },
-    "src": [
-     {
-      "n": "Fox Business",
-      "u": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
-     },
-     {
-      "n": "RTÉ (AFP/Reuters)",
-      "u": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261209-ev",
-   "label": "Wednesday, December 9, 2026",
-   "published": "2026-12-09T21:39:12+00:00"
   }
  ]
 }
