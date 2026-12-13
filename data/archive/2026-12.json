@@ -1,6 +1,234 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-13",
+   "plate": {
+    "id": "munch-moonlight",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Edvard_Munch_Moonlight_Thielska_297M83.tif/lossy-page1-1280px-Edvard_Munch_Moonlight_Thielska_297M83.tif.jpg",
+    "title": "Moonlight",
+    "artist": "Edvard Munch",
+    "year": "1902",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Zelensky warns allies as Putin prepares to join the G20 by video",
+     "d": "On the eve of the Miami summit, Ukraine's president urged partners not to welcome Moscow back while Russian strikes darken Ukrainian cities in winter.",
+     "b": [
+      "Volodymyr Zelensky used a Telegram post on Sunday to warn Ukraine's partners against embracing Russia on the world stage while it tries to plunge his country into a winter blackout. He asked them to keep Russia's conduct in mind when deciding whether to supply Ukraine with defences against ballistic missiles, Reuters and the Associated Press reported.",
+      "Zelensky said overnight Russian attacks had damaged critical infrastructure in six regions: Zaporizhzhia, Chernihiv, Mykolaiv, Dnipropetrovsk, Chernivtsi and Ternopil. Over the past week, he said, Russia launched about 1,740 attack drones, nearly 1,500 aerial bombs and more than 80 missiles. According to Reuters, the whole city of Zhytomyr lost power on Sunday, and eight other regions had local outages.",
+      "Russia's Defence Ministry said its forces struck energy and transport sites used by Ukraine's military, along with airfields and drone facilities. It also said three cargo ships near Odesa, which it claimed were carrying military supplies, had been hit. Reuters said it could not verify those claims.",
+      "## A summit without Kyiv",
+      "The appeal came a day before leaders of the Group of 20 gather in Miami, at a summit hosted by President Donald Trump. Kremlin spokesman Dmitry Peskov said on Sunday that Vladimir Putin would take part remotely, while Foreign Minister Sergei Lavrov leads Russia's delegation in person. Reuters reported that Zelensky was not invited and has worried that the war will be pushed off the agenda.",
+      "Speaking to reporters after landing in Florida on Saturday evening, Trump said he had told Zelensky to reach an agreement with Moscow. \"You've got to make a deal,\" he said, describing Russia as a far larger country. Reuters, citing the Financial Times, said the leaders' recent phone call had been tense.",
+      "Trump said on Friday that Putin had agreed to two short holiday ceasefires, from December 31 to January 2 and from January 6 to January 8, and that the two sides had settled a prisoner exchange of 1,702 people each. Zelensky has confirmed the exchange and said Ukraine would back the temporary truces."
+     ],
+     "w": "Russia's partial return to summit diplomacy, while its strikes on Ukraine's grid intensify, tests whether Western partners will keep pressure on Moscow as Washington pushes Kyiv toward a deal.",
+     "x": "The G20 opens in Miami on Monday; the prisoner exchange is due on December 15 and 16, with the first holiday truce set for December 31.",
+     "src": [
+      {
+       "n": "Reuters (via ThePrint)",
+       "u": "https://theprint.in/world/ukraines-zelenskiy-urges-allies-not-to-ignore-intensifying-russian-attacks/3125474/"
+      },
+      {
+       "n": "Associated Press (via News4JAX)",
+       "u": "https://www.news4jax.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+      },
+      {
+       "n": "Global News",
+       "u": "https://globalnews.ca/news/12190754/ukraine-zelenskyy-warning-putin-trump-urges-deal"
+      }
+     ],
+     "art": {
+      "id": "friedrich-seaofice",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Caspar_David_Friedrich_-_Das_Eismeer.jpg/1280px-Caspar_David_Friedrich_-_Das_Eismeer.jpg",
+      "title": "The Sea of Ice",
+      "artist": "Caspar David Friedrich",
+      "year": "1823–24",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://theprint.in/world/ukraines-zelenskiy-urges-allies-not-to-ignore-intensifying-russian-attacks/3125474/",
+     "m": 1
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran claims tanker mine strikes as Houthis aim drones at Saudi Arabia",
+     "d": "Unverified Iranian claims of tankers hit in Hormuz and a Houthi drone downed near Riyadh show the Iran war spreading across the Gulf's sea lanes.",
+     "b": [
+      "Iran's Revolutionary Guards said on Sunday that tankers had struck naval mines in the Strait of Hormuz since Saturday night. The Guards' navy put the number at three, according to the Fars news agency as reported by Gulf News and Iran International, saying one ship was hit in the eastern part of the strait and two north of Ghanem Island, and that the vessels caught fire. Al Jazeera's live coverage gave the figure as five. The Guards said the ships had used unauthorised routes. None of the reports Pax read included independent confirmation from shipping authorities or the U.S. military.",
+      "The Guards also said they shot down a U.S. MQ-9 drone over Bushehr, which they described as the 59th advanced American drone downed since the war began in February. That claim was also unconfirmed.",
+      "Inside Iran, the strain of the U.S. naval blockade kept showing. A senior lawmaker, Alaeddin Boroujerdi, called the blockade unacceptable, and the science minister said university classes could stay online until the end of the semester because of energy shortages and war damage, Iran International reported. Separately, Iran's strait authority repeated that ships linked to Israeli ports would face a two-year ban on passage from the start of next year, according to Gulf News.",
+      "## Yemen's war reaches Riyadh",
+      "Saudi Arabia's coalition spokesman, Turki al-Maliki, said air defences intercepted and destroyed a Houthi drone heading toward the Riyadh area, Al Jazeera and Gulf News reported. The Houthis said they had attacked Riyadh, Jeddah port, a pumping station on the East-West oil pipeline and a gas facility; those claims have not been verified.",
+      "Houthi-run outlets said a Saudi-led strike on a house in Saada killed seven people, and that another strike on a cement plant in Bajil killed two. The accounts differ on how many children died, four or six. Fighting for the city of Taiz entered a fourth day, and the head of the Gulf Cooperation Council called the Houthi siege there a humanitarian crime. Earlier, local authorities in Aden said a Houthi drone attack on the coastguard headquarters there killed four people."
+     ],
+     "w": "Attacks on tankers, pipelines and ports put more of the Gulf's oil and gas routes at risk, keeping energy prices and inflation under pressure worldwide.",
+     "x": "Watch for independent confirmation of the tanker incidents, any U.S. response, and whether Houthi strikes on Saudi energy sites are verified.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies"
+      },
+      {
+       "n": "Al Jazeera live",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
+      },
+      {
+       "n": "Iran International",
+       "u": "https://www.iranintl.com/en/liveblog/202612126297"
+      }
+     ],
+     "art": {
+      "id": "hiroshige-shower",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C5%8Chashi_Atake_no_y%C5%ABdachi-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%A4%A7%E3%81%AF%E3%81%97%E3%81%82%E3%81%9F%E3%81%91%E3%81%AE%E5%A4%95%E7%AB%8B-Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake_%28%C5%8Chashi_Atake_no_y%C5%ABdachi%29%2C_from_the_series_One_Hundred_Famous_Views_of_Edo_%28Meisho_Edo_hyakkei%29_MET_DP123602.jpg/1280px-thumbnail.jpg",
+      "title": "Sudden Shower over Shin-Ōhashi Bridge",
+      "artist": "Utagawa Hiroshige",
+      "year": "1857",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies",
+     "m": 2
+    },
+    {
+     "k": "World · Serbia",
+     "h": "Serbian factory blast toll rises to 13 as security council meets",
+     "d": "Rescuers found two more bodies in homes near the Barič explosives plant, as Serbia's leaders weighed sabotage, accident or human error.",
+     "b": [
+      "The death toll from Saturday's explosions at the Prva Iskra explosives factory in Barič, about 30 kilometres southwest of Belgrade, rose to 13 on Sunday, the Associated Press and Euronews reported. Dragan Miković, who heads Serbia's fire and rescue service, said firefighters found the two latest victims on Sunday morning in houses close to the plant. A firefighter and a policewoman are among the dead, according to Euronews, and officials fear the toll could rise further.",
+      "Health Minister Zlatibor Lončar put the number of injured at 1,727, according to IntelliNews; Euronews, citing the government, said about 1,800 people sought treatment and around 240 remained in hospital, 43 of them children.",
+      "Acting President Aleksandar Čupić convened the National Security Council on Sunday with senior military and security officials. No outcome had been reported by Sunday evening in Europe. Čupić said the leadership had agreed that information must be released in a consistent way.",
+      "## Sabotage not ruled out",
+      "The organised-crime prosecutor's office is leading the investigation with the police, military and security services. Defence Minister Bratislav Gašić said every explanation, including sabotage, would be examined, and the head of military security said investigators were looking at sabotage, accident and human error. Euronews noted that no evidence of deliberate interference has been made public.",
+      "The town's more than 6,000 residents remain under an evacuation order. Outgoing Prime Minister Đuro Macut said about 340 people were sheltering in three schools in nearby Obrenovac, and Belgrade's fairground has opened halls as reception centres. Some families went back on Sunday despite warnings about unexploded material, finding windows blown out and roofs collapsed. National mourning runs from December 13 to 15.",
+      "The plant, founded in 1938, makes TNT and other high explosives. It suffered a deadly blast in 2006, AP reported, and the disaster comes while Serbia is led by a caretaker government."
+     ],
+     "w": "Whether the blast was an accident or an attack matters well beyond Barič: it will shape how Serbia secures its state-owned defence plants during a fragile political transition.",
+     "x": "Watch for the National Security Council's findings, the prosecutor's first conclusions, and when inspectors let Barič residents return home.",
+     "src": [
+      {
+       "n": "Associated Press (via KSAT)",
+       "u": "https://www.ksat.com/news/world/2026/12/13/serbian-rescue-teams-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas"
+      },
+      {
+       "n": "IntelliNews (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/death-toll-rises-13-disaster-163614865.html"
+      }
+     ],
+     "art": {
+      "id": "nga-52436",
+      "src": "https://api.nga.gov/iiif/83a6c761-e35c-4be5-b90a-0c9aefd7672f/full/!1280,1280/0/default.jpg",
+      "title": "The Statue before the Ruins",
+      "artist": "Hubert Robert",
+      "year": "1733",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.ksat.com/news/world/2026/12/13/serbian-rescue-teams-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/",
+     "m": 1
+    },
+    {
+     "k": "Health · Lymphoma",
+     "h": "Chemo-free pill regimen keeps a rare lymphoma at bay for longer",
+     "d": "A large trial in older patients found that zanubrutinib with rituximab beat standard chemotherapy at holding off mantle cell lymphoma, with fewer early severe side effects.",
+     "b": [
+      "A pill-based treatment without chemotherapy controlled mantle cell lymphoma for markedly longer than the usual chemotherapy combination in a phase 3 trial selected for the plenary session of the American Society of Hematology meeting in New Orleans. The results, from a study called MANGROVE, were also published in the New England Journal of Medicine on December 12.",
+      "Mantle cell lymphoma is a rare, often aggressive blood cancer, with about 4,000 new cases a year in the United States, according to MD Anderson Cancer Center. It mostly affects older adults, many of whom cannot tolerate intensive chemotherapy or stem cell transplants.",
+      "The trial enrolled 510 previously untreated patients aged 70 or older, or 60 to 69 and unsuited to transplant, at sites around the world. Their median age was 74. Half received zanubrutinib, a daily oral drug sold as Brukinsa by BeOne Medicines, with the antibody rituximab; the other half got six cycles of bendamustine and rituximab, a common standard.",
+      "## Fewer relapses, fewer early harms",
+      "After a median of about 44 months, the zanubrutinib group's risk of the cancer progressing or death was 43% lower. An estimated 62% of those patients were free of progression at four years, against 46% on chemotherapy, according to BeOne and Onco'Zine. Overall survival also leaned toward the new regimen, at about 75% versus 68% at four years, but that difference was not yet statistically conclusive.",
+      "During the first six cycles, serious side effects of grade 3 or higher hit about 40% of zanubrutinib patients compared with 58% on chemotherapy. Over the whole study, though, serious adverse events were more frequent with zanubrutinib, which patients keep taking until the disease returns.",
+      "\"These results have the potential to redefine first-line treatment for mantle cell lymphoma,\" said Michael Wang of MD Anderson, who led the presentation. BeOne said regulators in the United States, Europe and China are reviewing the combination, with the FDA granting priority review."
+     ],
+     "w": "Older patients make up most mantle cell lymphoma cases, and a gentler first treatment that works better could change care for a group often poorly served by chemotherapy.",
+     "x": "Watch for FDA, European and Chinese decisions on the combination and for more mature survival data; the ASH meeting runs through Tuesday, December 15.",
+     "src": [
+      {
+       "n": "MD Anderson Cancer Center",
+       "u": "https://www.mdanderson.org/newsroom/ash-2026--chemotherapy-free-treatment-shows-durable-disease-cont.h00-159860868.html"
+      },
+      {
+       "n": "BeOne Medicines (Business Wire)",
+       "u": "https://www.thecanadianpressnews.ca/businesswire_press_releases/beone-brukinsa-phase-3-mangrove-data-at-ash-show-unprecedented-progression-free-survival-in-treatment/article_1014bf5c-61ee-555f-aa60-9927273e9e1b.html"
+      },
+      {
+       "n": "Onco'Zine",
+       "u": "https://www.oncozine.com/ash-2026-four-phase-3-trials-explore-new-treatment-strategies-in-lymphoma-and-chronic-lymphocytic-leukemia/"
+      }
+     ],
+     "art": {
+      "id": "nga-10717",
+      "src": "https://api.nga.gov/iiif/8df790e2-9791-4da9-8e67-a861d497028a/full/!1280,1280/0/default.jpg",
+      "title": "Dr. Gachet (Man with a Pipe)",
+      "artist": "Vincent van Gogh",
+      "year": "1890",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.mdanderson.org/newsroom/ash-2026--chemotherapy-free-treatment-shows-durable-disease-cont.h00-159860868.html",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Ethereum",
+     "h": "Ether stakers queue to leave as bitcoin slips back under $48,000",
+     "d": "Nearly 1.5 million ether is waiting to exit staking, a reversal from October, as developers hold to a January date for Ethereum's next upgrade.",
+     "b": [
+      "Bitcoin slipped back below $48,000 on Sunday, trading around $47,600 to $47,900, roughly flat to half a percent lower over 24 hours, according to TokenPost and Binance market data. Ether held near $1,480 to $1,490, up less than 1%, CoinDesk and Binance data showed. Trading volume fell sharply and a widely watched sentiment gauge stayed at \"extreme fear\", TokenPost reported.",
+      "The more telling shift is on the Ethereum network itself. About 1.47 million ether, worth roughly $2.2 billion, was queued on Sunday to leave staking, the system in which holders lock up coins to secure the network in exchange for rewards, CoinDesk reported, citing Ethwatch data. The wait to exit had stretched to just over 25 days. In early October, a queue of similar size was waiting to get in. Only about 405,000 ether is waiting to enter, and the network processes roughly 57,600 ether a day through each queue.",
+      "CoinDesk linked the reversal to ether's steep fall this month, but noted that the queue does not show whether departing holders intend to sell or simply move to another staking service.",
+      "## Upgrade stays on schedule",
+      "Ethereum developers also turned down a request from Lido, the largest staking protocol, to delay the network's next major upgrade, called Glamsterdam, by a week. Lido had said it needed more time to pass contract changes through a governance vote. The upgrade reaches the Hoodi test network on Tuesday, December 15, with a January 26 target for the main network if testing goes well.",
+      "Wider forces still weigh on both coins. Binance News pointed to the Federal Reserve's rate rise on December 9 and its signal of more increases in 2027, along with continued debate over research suggesting future quantum computers could threaten bitcoin's encryption. Options traders have turned defensive ahead of a roughly $12 billion expiry on December 25, according to Bitcoin.com News."
+     ],
+     "w": "A long exit queue means less ether locked away securing the network and potentially more supply on the market, at a time when sentiment is already fragile.",
+     "x": "Watch U.S. producer prices on Tuesday, December 15, the Glamsterdam test on Hoodi the same day, and ETF flows when trading resumes Monday.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://tokenpost.com/news/investing/74178"
+      },
+      {
+       "n": "Binance News (via TradingView)",
+       "u": "https://www.tradingview.com/news/binance_news:f02beecab094b:0-bitcoin-retests-50-000-as-weekly-etf-flows-turn-positive-for-first-time-in-six-weeks/"
+      },
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/market-updates/bitcoin-faces-a-12b-christmas-options-expiry-as-traders-turn-defensive"
+      }
+     ],
+     "art": {
+      "id": "lissitzky-constructor",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/El_Lissitzky_The_Constructor.jpg/1280px-El_Lissitzky_The_Constructor.jpg",
+      "title": "The Constructor",
+      "artist": "El Lissitzky",
+      "year": "1924",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+     "m": 1
+    }
+   ],
+   "id": "20261213-pm",
+   "label": "Sunday, December 13, 2026",
+   "published": "2026-12-13T17:40:12+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-13",
    "plate": {

@@ -1,6 +1,234 @@
 {
- "updated": "2026-12-13T12:47:45+00:00",
+ "updated": "2026-12-13T17:40:12+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-13",
+   "plate": {
+    "id": "munch-moonlight",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Edvard_Munch_Moonlight_Thielska_297M83.tif/lossy-page1-1280px-Edvard_Munch_Moonlight_Thielska_297M83.tif.jpg",
+    "title": "Moonlight",
+    "artist": "Edvard Munch",
+    "year": "1902",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Zelensky warns allies as Putin prepares to join the G20 by video",
+     "d": "On the eve of the Miami summit, Ukraine's president urged partners not to welcome Moscow back while Russian strikes darken Ukrainian cities in winter.",
+     "b": [
+      "Volodymyr Zelensky used a Telegram post on Sunday to warn Ukraine's partners against embracing Russia on the world stage while it tries to plunge his country into a winter blackout. He asked them to keep Russia's conduct in mind when deciding whether to supply Ukraine with defences against ballistic missiles, Reuters and the Associated Press reported.",
+      "Zelensky said overnight Russian attacks had damaged critical infrastructure in six regions: Zaporizhzhia, Chernihiv, Mykolaiv, Dnipropetrovsk, Chernivtsi and Ternopil. Over the past week, he said, Russia launched about 1,740 attack drones, nearly 1,500 aerial bombs and more than 80 missiles. According to Reuters, the whole city of Zhytomyr lost power on Sunday, and eight other regions had local outages.",
+      "Russia's Defence Ministry said its forces struck energy and transport sites used by Ukraine's military, along with airfields and drone facilities. It also said three cargo ships near Odesa, which it claimed were carrying military supplies, had been hit. Reuters said it could not verify those claims.",
+      "## A summit without Kyiv",
+      "The appeal came a day before leaders of the Group of 20 gather in Miami, at a summit hosted by President Donald Trump. Kremlin spokesman Dmitry Peskov said on Sunday that Vladimir Putin would take part remotely, while Foreign Minister Sergei Lavrov leads Russia's delegation in person. Reuters reported that Zelensky was not invited and has worried that the war will be pushed off the agenda.",
+      "Speaking to reporters after landing in Florida on Saturday evening, Trump said he had told Zelensky to reach an agreement with Moscow. \"You've got to make a deal,\" he said, describing Russia as a far larger country. Reuters, citing the Financial Times, said the leaders' recent phone call had been tense.",
+      "Trump said on Friday that Putin had agreed to two short holiday ceasefires, from December 31 to January 2 and from January 6 to January 8, and that the two sides had settled a prisoner exchange of 1,702 people each. Zelensky has confirmed the exchange and said Ukraine would back the temporary truces."
+     ],
+     "w": "Russia's partial return to summit diplomacy, while its strikes on Ukraine's grid intensify, tests whether Western partners will keep pressure on Moscow as Washington pushes Kyiv toward a deal.",
+     "x": "The G20 opens in Miami on Monday; the prisoner exchange is due on December 15 and 16, with the first holiday truce set for December 31.",
+     "src": [
+      {
+       "n": "Reuters (via ThePrint)",
+       "u": "https://theprint.in/world/ukraines-zelenskiy-urges-allies-not-to-ignore-intensifying-russian-attacks/3125474/"
+      },
+      {
+       "n": "Associated Press (via News4JAX)",
+       "u": "https://www.news4jax.com/news/world/2026/12/13/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/"
+      },
+      {
+       "n": "Global News",
+       "u": "https://globalnews.ca/news/12190754/ukraine-zelenskyy-warning-putin-trump-urges-deal"
+      }
+     ],
+     "art": {
+      "id": "friedrich-seaofice",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Caspar_David_Friedrich_-_Das_Eismeer.jpg/1280px-Caspar_David_Friedrich_-_Das_Eismeer.jpg",
+      "title": "The Sea of Ice",
+      "artist": "Caspar David Friedrich",
+      "year": "1823–24",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://theprint.in/world/ukraines-zelenskiy-urges-allies-not-to-ignore-intensifying-russian-attacks/3125474/",
+     "m": 1
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran claims tanker mine strikes as Houthis aim drones at Saudi Arabia",
+     "d": "Unverified Iranian claims of tankers hit in Hormuz and a Houthi drone downed near Riyadh show the Iran war spreading across the Gulf's sea lanes.",
+     "b": [
+      "Iran's Revolutionary Guards said on Sunday that tankers had struck naval mines in the Strait of Hormuz since Saturday night. The Guards' navy put the number at three, according to the Fars news agency as reported by Gulf News and Iran International, saying one ship was hit in the eastern part of the strait and two north of Ghanem Island, and that the vessels caught fire. Al Jazeera's live coverage gave the figure as five. The Guards said the ships had used unauthorised routes. None of the reports Pax read included independent confirmation from shipping authorities or the U.S. military.",
+      "The Guards also said they shot down a U.S. MQ-9 drone over Bushehr, which they described as the 59th advanced American drone downed since the war began in February. That claim was also unconfirmed.",
+      "Inside Iran, the strain of the U.S. naval blockade kept showing. A senior lawmaker, Alaeddin Boroujerdi, called the blockade unacceptable, and the science minister said university classes could stay online until the end of the semester because of energy shortages and war damage, Iran International reported. Separately, Iran's strait authority repeated that ships linked to Israeli ports would face a two-year ban on passage from the start of next year, according to Gulf News.",
+      "## Yemen's war reaches Riyadh",
+      "Saudi Arabia's coalition spokesman, Turki al-Maliki, said air defences intercepted and destroyed a Houthi drone heading toward the Riyadh area, Al Jazeera and Gulf News reported. The Houthis said they had attacked Riyadh, Jeddah port, a pumping station on the East-West oil pipeline and a gas facility; those claims have not been verified.",
+      "Houthi-run outlets said a Saudi-led strike on a house in Saada killed seven people, and that another strike on a cement plant in Bajil killed two. The accounts differ on how many children died, four or six. Fighting for the city of Taiz entered a fourth day, and the head of the Gulf Cooperation Council called the Houthi siege there a humanitarian crime. Earlier, local authorities in Aden said a Houthi drone attack on the coastguard headquarters there killed four people."
+     ],
+     "w": "Attacks on tankers, pipelines and ports put more of the Gulf's oil and gas routes at risk, keeping energy prices and inflation under pressure worldwide.",
+     "x": "Watch for independent confirmation of the tanker incidents, any U.S. response, and whether Houthi strikes on Saudi energy sites are verified.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies"
+      },
+      {
+       "n": "Al Jazeera live",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
+      },
+      {
+       "n": "Iran International",
+       "u": "https://www.iranintl.com/en/liveblog/202612126297"
+      }
+     ],
+     "art": {
+      "id": "hiroshige-shower",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C5%8Chashi_Atake_no_y%C5%ABdachi-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%A4%A7%E3%81%AF%E3%81%97%E3%81%82%E3%81%9F%E3%81%91%E3%81%AE%E5%A4%95%E7%AB%8B-Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake_%28%C5%8Chashi_Atake_no_y%C5%ABdachi%29%2C_from_the_series_One_Hundred_Famous_Views_of_Edo_%28Meisho_Edo_hyakkei%29_MET_DP123602.jpg/1280px-thumbnail.jpg",
+      "title": "Sudden Shower over Shin-Ōhashi Bridge",
+      "artist": "Utagawa Hiroshige",
+      "year": "1857",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies",
+     "m": 2
+    },
+    {
+     "k": "World · Serbia",
+     "h": "Serbian factory blast toll rises to 13 as security council meets",
+     "d": "Rescuers found two more bodies in homes near the Barič explosives plant, as Serbia's leaders weighed sabotage, accident or human error.",
+     "b": [
+      "The death toll from Saturday's explosions at the Prva Iskra explosives factory in Barič, about 30 kilometres southwest of Belgrade, rose to 13 on Sunday, the Associated Press and Euronews reported. Dragan Miković, who heads Serbia's fire and rescue service, said firefighters found the two latest victims on Sunday morning in houses close to the plant. A firefighter and a policewoman are among the dead, according to Euronews, and officials fear the toll could rise further.",
+      "Health Minister Zlatibor Lončar put the number of injured at 1,727, according to IntelliNews; Euronews, citing the government, said about 1,800 people sought treatment and around 240 remained in hospital, 43 of them children.",
+      "Acting President Aleksandar Čupić convened the National Security Council on Sunday with senior military and security officials. No outcome had been reported by Sunday evening in Europe. Čupić said the leadership had agreed that information must be released in a consistent way.",
+      "## Sabotage not ruled out",
+      "The organised-crime prosecutor's office is leading the investigation with the police, military and security services. Defence Minister Bratislav Gašić said every explanation, including sabotage, would be examined, and the head of military security said investigators were looking at sabotage, accident and human error. Euronews noted that no evidence of deliberate interference has been made public.",
+      "The town's more than 6,000 residents remain under an evacuation order. Outgoing Prime Minister Đuro Macut said about 340 people were sheltering in three schools in nearby Obrenovac, and Belgrade's fairground has opened halls as reception centres. Some families went back on Sunday despite warnings about unexploded material, finding windows blown out and roofs collapsed. National mourning runs from December 13 to 15.",
+      "The plant, founded in 1938, makes TNT and other high explosives. It suffered a deadly blast in 2006, AP reported, and the disaster comes while Serbia is led by a caretaker government."
+     ],
+     "w": "Whether the blast was an accident or an attack matters well beyond Barič: it will shape how Serbia secures its state-owned defence plants during a fragile political transition.",
+     "x": "Watch for the National Security Council's findings, the prosecutor's first conclusions, and when inspectors let Barič residents return home.",
+     "src": [
+      {
+       "n": "Associated Press (via KSAT)",
+       "u": "https://www.ksat.com/news/world/2026/12/13/serbian-rescue-teams-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas"
+      },
+      {
+       "n": "IntelliNews (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/death-toll-rises-13-disaster-163614865.html"
+      }
+     ],
+     "art": {
+      "id": "nga-52436",
+      "src": "https://api.nga.gov/iiif/83a6c761-e35c-4be5-b90a-0c9aefd7672f/full/!1280,1280/0/default.jpg",
+      "title": "The Statue before the Ruins",
+      "artist": "Hubert Robert",
+      "year": "1733",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.ksat.com/news/world/2026/12/13/serbian-rescue-teams-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/",
+     "m": 1
+    },
+    {
+     "k": "Health · Lymphoma",
+     "h": "Chemo-free pill regimen keeps a rare lymphoma at bay for longer",
+     "d": "A large trial in older patients found that zanubrutinib with rituximab beat standard chemotherapy at holding off mantle cell lymphoma, with fewer early severe side effects.",
+     "b": [
+      "A pill-based treatment without chemotherapy controlled mantle cell lymphoma for markedly longer than the usual chemotherapy combination in a phase 3 trial selected for the plenary session of the American Society of Hematology meeting in New Orleans. The results, from a study called MANGROVE, were also published in the New England Journal of Medicine on December 12.",
+      "Mantle cell lymphoma is a rare, often aggressive blood cancer, with about 4,000 new cases a year in the United States, according to MD Anderson Cancer Center. It mostly affects older adults, many of whom cannot tolerate intensive chemotherapy or stem cell transplants.",
+      "The trial enrolled 510 previously untreated patients aged 70 or older, or 60 to 69 and unsuited to transplant, at sites around the world. Their median age was 74. Half received zanubrutinib, a daily oral drug sold as Brukinsa by BeOne Medicines, with the antibody rituximab; the other half got six cycles of bendamustine and rituximab, a common standard.",
+      "## Fewer relapses, fewer early harms",
+      "After a median of about 44 months, the zanubrutinib group's risk of the cancer progressing or death was 43% lower. An estimated 62% of those patients were free of progression at four years, against 46% on chemotherapy, according to BeOne and Onco'Zine. Overall survival also leaned toward the new regimen, at about 75% versus 68% at four years, but that difference was not yet statistically conclusive.",
+      "During the first six cycles, serious side effects of grade 3 or higher hit about 40% of zanubrutinib patients compared with 58% on chemotherapy. Over the whole study, though, serious adverse events were more frequent with zanubrutinib, which patients keep taking until the disease returns.",
+      "\"These results have the potential to redefine first-line treatment for mantle cell lymphoma,\" said Michael Wang of MD Anderson, who led the presentation. BeOne said regulators in the United States, Europe and China are reviewing the combination, with the FDA granting priority review."
+     ],
+     "w": "Older patients make up most mantle cell lymphoma cases, and a gentler first treatment that works better could change care for a group often poorly served by chemotherapy.",
+     "x": "Watch for FDA, European and Chinese decisions on the combination and for more mature survival data; the ASH meeting runs through Tuesday, December 15.",
+     "src": [
+      {
+       "n": "MD Anderson Cancer Center",
+       "u": "https://www.mdanderson.org/newsroom/ash-2026--chemotherapy-free-treatment-shows-durable-disease-cont.h00-159860868.html"
+      },
+      {
+       "n": "BeOne Medicines (Business Wire)",
+       "u": "https://www.thecanadianpressnews.ca/businesswire_press_releases/beone-brukinsa-phase-3-mangrove-data-at-ash-show-unprecedented-progression-free-survival-in-treatment/article_1014bf5c-61ee-555f-aa60-9927273e9e1b.html"
+      },
+      {
+       "n": "Onco'Zine",
+       "u": "https://www.oncozine.com/ash-2026-four-phase-3-trials-explore-new-treatment-strategies-in-lymphoma-and-chronic-lymphocytic-leukemia/"
+      }
+     ],
+     "art": {
+      "id": "nga-10717",
+      "src": "https://api.nga.gov/iiif/8df790e2-9791-4da9-8e67-a861d497028a/full/!1280,1280/0/default.jpg",
+      "title": "Dr. Gachet (Man with a Pipe)",
+      "artist": "Vincent van Gogh",
+      "year": "1890",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.mdanderson.org/newsroom/ash-2026--chemotherapy-free-treatment-shows-durable-disease-cont.h00-159860868.html",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Ethereum",
+     "h": "Ether stakers queue to leave as bitcoin slips back under $48,000",
+     "d": "Nearly 1.5 million ether is waiting to exit staking, a reversal from October, as developers hold to a January date for Ethereum's next upgrade.",
+     "b": [
+      "Bitcoin slipped back below $48,000 on Sunday, trading around $47,600 to $47,900, roughly flat to half a percent lower over 24 hours, according to TokenPost and Binance market data. Ether held near $1,480 to $1,490, up less than 1%, CoinDesk and Binance data showed. Trading volume fell sharply and a widely watched sentiment gauge stayed at \"extreme fear\", TokenPost reported.",
+      "The more telling shift is on the Ethereum network itself. About 1.47 million ether, worth roughly $2.2 billion, was queued on Sunday to leave staking, the system in which holders lock up coins to secure the network in exchange for rewards, CoinDesk reported, citing Ethwatch data. The wait to exit had stretched to just over 25 days. In early October, a queue of similar size was waiting to get in. Only about 405,000 ether is waiting to enter, and the network processes roughly 57,600 ether a day through each queue.",
+      "CoinDesk linked the reversal to ether's steep fall this month, but noted that the queue does not show whether departing holders intend to sell or simply move to another staking service.",
+      "## Upgrade stays on schedule",
+      "Ethereum developers also turned down a request from Lido, the largest staking protocol, to delay the network's next major upgrade, called Glamsterdam, by a week. Lido had said it needed more time to pass contract changes through a governance vote. The upgrade reaches the Hoodi test network on Tuesday, December 15, with a January 26 target for the main network if testing goes well.",
+      "Wider forces still weigh on both coins. Binance News pointed to the Federal Reserve's rate rise on December 9 and its signal of more increases in 2027, along with continued debate over research suggesting future quantum computers could threaten bitcoin's encryption. Options traders have turned defensive ahead of a roughly $12 billion expiry on December 25, according to Bitcoin.com News."
+     ],
+     "w": "A long exit queue means less ether locked away securing the network and potentially more supply on the market, at a time when sentiment is already fragile.",
+     "x": "Watch U.S. producer prices on Tuesday, December 15, the Glamsterdam test on Hoodi the same day, and ETF flows when trading resumes Monday.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://tokenpost.com/news/investing/74178"
+      },
+      {
+       "n": "Binance News (via TradingView)",
+       "u": "https://www.tradingview.com/news/binance_news:f02beecab094b:0-bitcoin-retests-50-000-as-weekly-etf-flows-turn-positive-for-first-time-in-six-weeks/"
+      },
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/market-updates/bitcoin-faces-a-12b-christmas-options-expiry-as-traders-turn-defensive"
+      }
+     ],
+     "art": {
+      "id": "lissitzky-constructor",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/El_Lissitzky_The_Constructor.jpg/1280px-El_Lissitzky_The_Constructor.jpg",
+      "title": "The Constructor",
+      "artist": "El Lissitzky",
+      "year": "1924",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+     "m": 1
+    }
+   ],
+   "id": "20261213-pm",
+   "label": "Sunday, December 13, 2026",
+   "published": "2026-12-13T17:40:12+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-13",
@@ -2544,218 +2772,6 @@
    "id": "20261209-ev",
    "label": "Wednesday, December 9, 2026",
    "published": "2026-12-09T21:39:12+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-09",
-   "plate": {
-    "id": "kandinsky-line",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Kandinsky_-_Durchgehender_Strich%2C_1923.jpg",
-    "title": "Through-Going Line",
-    "artist": "Wassily Kandinsky",
-    "year": "1923",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · Israel",
-     "h": "Ultra-Orthodox deal lifts Eisenkot before Thursday’s Knesset vote",
-     "d": "A pact with United Torah Judaism brings Gadi Eisenkot within reach of replacing Benjamin Netanyahu, but its draft terms could unsettle his own camp.",
-     "b": [
-      "Gadi Eisenkot’s bid to end Benjamin Netanyahu’s long hold on power gained ground on Wednesday, December 9, when the ultra-Orthodox party United Torah Judaism agreed to join his coalition, NBC News reported. Pax reported on Tuesday that the vote was expected this week; it now has a firm time. Knesset Speaker Matan Kahana set the confidence vote and swearing-in for Thursday, December 10, at 2 p.m. local time, according to Al Jazeera and The Media Line.",
-      "Eisenkot, a former army chief of staff, had assembled a four-party bloc of his own Yashar, Yair Lapid’s Yesh Atid, Avigdor Liberman’s Yisrael Beiteinu and Yair Golan’s Democrats, which Al Jazeera counts at 47 of the Knesset’s 120 seats. United Torah Judaism adds seven, taking him to about 54, NBC said. That is still short of the 61 needed for a majority, but Israeli rules let him govern if more lawmakers vote for him than against. The Arab-led Joint List, with 11 seats, will back the government from outside without joining it, its lawmaker Ahmad Tibi confirmed to The Media Line.",
-      "## The price of the deal",
-      "The agreement’s terms are drawing scrutiny. Gilad Malach of the Israel Democracy Institute told NBC that it would grant ultra-Orthodox men an exemption from military service and leave their state-funded school system largely autonomous. Eisenkot campaigned on ending the de facto exemption, and fewer than 10% of ultra-Orthodox men enlist, according to NBC. Any exemption would need the approval of Israel’s Supreme Court, which struck down one sought by Netanyahu in 2024. “In the long run, it’s very problematic,” Malach said.",
-      "The deal has angered some of Eisenkot’s own Yashar lawmakers, who ran on enforcing the draft, NBC reported. One, Chili Tropper, resigned his seat on Tuesday; under Israeli law it passes to another Yashar member. The Media Line, citing Channel 12, said Eisenkot was due to meet reservists’ groups who fear the agreement falls short of their demands.",
-      "Netanyahu, who has led Israel for 19 of the past 30 years, urged supporters to rally outside the Knesset and has called the new coalition a government of destruction, Al Jazeera reported. Defence Minister Israel Katz accused Eisenkot of rushing to take office to block another U.S.-Israeli attack on Iran, a charge Eisenkot’s camp denied."
-     ],
-     "w": "A change of prime minister would reset Israel’s leadership in the middle of the regional war with Iran, while the draft deal tests whether Eisenkot can hold together a coalition built from rivals.",
-     "x": "The Knesset votes at 2 p.m. Israel time on Thursday, December 10; if it passes, Eisenkot takes the oath immediately and Netanyahu becomes opposition leader. Watch for any Yashar defections and a court challenge to the draft terms.",
-     "src": [
-      {
-       "n": "NBC News",
-       "u": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
-      },
-      {
-       "n": "The Media Line",
-       "u": "https://themedialine.org/news/knesset-sets-thursday-confidence-vote-and-swearing-in-ceremony-for-eisenkot-government/"
-      }
-     ],
-     "art": {
-      "id": "raphael-castiglione",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg/1280px-Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg",
-      "title": "Portrait of Baldassare Castiglione",
-      "artist": "Raphael",
-      "year": "1514–15",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.nbcnews.com/world/israel/israels-knesset-confidence-vote-eisenkot-government-netanyahu-rcna613646",
-     "m": 2
-    },
-    {
-     "k": "War · Pakistan",
-     "h": "Afghanistan claims strikes in Balochistan; Pakistan denies any harm",
-     "d": "Kabul says it hit Pakistani military targets in retaliation for airstrikes, a further turn in a border conflict that has already killed hundreds of civilians.",
-     "b": [
-      "Afghanistan’s Taliban government said its forces struck Pakistani intelligence and military installations in Balochistan province late on Tuesday, December 8, in retaliation for Pakistani airstrikes the night before. The Afghan defence ministry said preliminary reports showed 24 Pakistani personnel killed or wounded, according to AFP and the Press Trust of India.",
-      "Pakistan rejected the account. The Balochistan provincial government said a drone had been brought down by electronic countermeasures and caused no injuries or damage, AFP reported. An account on X linked to the provincial government called the Afghan claim baseless, and the deputy commissioner of Nushki district, Jarullah Kakar, said the disabled drone fell inside the residential compound of a local council chairman, according to PTI. Fox News, citing Reuters, also reported that Pakistan denied any casualties.",
-      "## How the latest round began",
-      "The exchange follows an attack on the Reko Diq copper and gold project in Balochistan’s Chagai district, run by the Canadian miner Barrick. AFP put the death toll at eight civilians, including three foreigners, while PTI reported nine dead; Fox News said the foreigners included two South Africans and an Australian. PTI said the militants took about two dozen workers hostage before a rescue operation that lasted about a day, and that the Balochistan Liberation Front claimed responsibility. Pax reported Pakistan’s first response on Tuesday.",
-      "Accounts of that response still differ. Prime Minister Shehbaz Sharif said 37 militants linked to the mine attack, including several high-value targets, were killed in an overnight airstrike, PTI reported, without naming Afghanistan. AFP said a Pakistani strike on southwestern Afghanistan killed at least three people. Pakistan accuses Kabul of sheltering militants, which the Taliban deny.",
-      "The two neighbours have fought repeatedly since October 2025. AFP reported that Islamabad described the situation as open war in February and has since carried out deadly airstrikes on Afghan cities, including Kabul. United Nations figures cited by AFP show more than 500 civilians killed and over 1,200 wounded in the clashes between October 1, 2025, and September 30, 2026. China has hosted talks between the two governments, but the attacks have continued."
-     ],
-     "w": "Fighting between nuclear-armed Pakistan and Taliban-ruled Afghanistan threatens a major foreign mining investment in Pakistan and adds another active front to an already strained region.",
-     "x": "Watch whether Pakistan answers the Afghan claim with further airstrikes, and whether China or other mediators can revive talks before the violence spreads along the border.",
-     "src": [
-      {
-       "n": "AFP via Yahoo News",
-       "u": "https://sg.news.yahoo.com/pakistan-province-says-no-injuries-085106060.html"
-      },
-      {
-       "n": "The Tribune (PTI)",
-       "u": "https://www.tribuneindia.com/news/world/pakistani-authorities-reject-afghanistans-claim-of-airstrikes-in-balochistan/"
-      },
-      {
-       "n": "Fox News",
-       "u": "https://www.foxnews.com/world/afghanistan-strikes-hit-pakistani-spy-agency-facility-deadly-mine-attack"
-      }
-     ],
-     "art": {
-      "id": "hiroshige-kisoji",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg/1280px-Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg",
-      "title": "Mountains and Rivers on the Kiso Road",
-      "artist": "Utagawa Hiroshige",
-      "year": "1857",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://sg.news.yahoo.com/pakistan-province-says-no-injuries-085106060.html",
-     "m": 1
-    },
-    {
-     "k": "Politics · Germany",
-     "h": "AfD wins its first German state premiership in Saxony-Anhalt",
-     "d": "Ulrich Siegmund becomes the first AfD politician to lead a German state, putting the far-right party in charge of a state’s schools and police.",
-     "b": [
-      "The far-right Alternative for Germany took charge of a German state government for the first time on Tuesday, December 8, when the parliament of Saxony-Anhalt elected Ulrich Siegmund as premier, according to CBS News and deutschland.de, a German government information portal.",
-      "Siegmund fell one vote short of the required majority in the first round, CBS reported. In the second he won 44 votes in the 83-seat assembly, two more than he needed. The AfD holds 39 seats, so at least five votes came from outside the party if all its own members backed him. Neither source said which lawmakers supplied them. The other parties in the chamber are the Christian Democrats with 15 seats, the Left, the Social Democrats and the Greens with eight each, and the Sahra Wagenknecht Alliance with five. Before the vote, all of them had ruled out a coalition with the AfD, deutschland.de reported, though the AfD and the Wagenknecht Alliance had discussed working together on individual projects.",
-      "## A landslide, then a premiership",
-      "The result follows a state election on September 6 in which the AfD won 43.8% of the vote, up from 20.8% in 2021, while the Christian Democrats fell to 17.2% from 37.1%. CBS said it was the party’s best showing in its 13-year history. Siegmund, 36, first entered the state parliament in 2016 and has co-led the AfD group there since 2022. He was briefly a Christian Democrat before joining the AfD, and he replaces the Christian Democrat Sven Schulze.",
-      "Saxony-Anhalt’s domestic intelligence office has classed the state AfD as a confirmed right-wing extremist group since October 2023, a label the party rejects and is fighting in court, deutschland.de said. Nationally, a court in Cologne ruled in February 2026 that the federal intelligence service may not, for now, classify the whole party that way.",
-      "The state has about 2.1 million people. German states run education, culture and policing, while foreign and defence policy stay in Berlin. CBS noted that the AfD will now be able to shape schools, law enforcement and the state’s handling of immigration rules. The party averages about 28% in national polls, according to deutschland.de."
-     ],
-     "w": "Germany’s mainstream parties have long refused to share power with the AfD; a sitting AfD premier tests that firewall and gives the party a record in government to campaign on nationally.",
-     "x": "Watch how Siegmund builds a cabinet and passes laws without a coalition partner, which parties cooperate with him on individual bills, and the AfD’s court fight over its extremist classification.",
-     "src": [
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
-      },
-      {
-       "n": "deutschland.de",
-       "u": "https://www.deutschland.de/en/topic/politics/saxony-anhalt-state-premier-siegmund-afd-election"
-      }
-     ],
-     "art": {
-      "id": "klee-wallpainting",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Popular_Wall-Painting%2C_1922_-_Paul_Klee%2C_MET_DT7801.jpg/1280px-Popular_Wall-Painting%2C_1922_-_Paul_Klee%2C_MET_DT7801.jpg",
-      "title": "Popular Wall-Painting",
-      "artist": "Paul Klee",
-      "year": "1922",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
-     "m": 2
-    },
-    {
-     "k": "Science · Physics",
-     "h": "AI-built proof makes partial headway on a Millennium Prize problem",
-     "d": "Physicists say an AI system has mathematically constructed Yang–Mills theory at short distances, partial progress on one of the hardest problems in physics.",
-     "b": [
-      "An artificial-intelligence model built by OpenAI has produced a rigorous mathematical construction of quantum Yang–Mills theory, the framework behind the strong nuclear force, at least at short distances, Quanta Magazine reported on Wednesday, December 9. Quanta described the work as a partial solution to one of the seven Millennium Prize Problems that the Clay Mathematics Institute set in 2000, each carrying a reward of one million dollars. Only one of the seven had been solved before 2026, by Grigori Perelman in 2003.",
-      "OpenAI handed the result to outside experts. On October 16 it asked the physicist David Gross to take custody of the proof and decide how to release it, according to a statement by the committee he formed with Michael Douglas, Arthur Jaffe, Igor Klebanov and Nikita Nekrasov. The committee wrote that it owed nothing to the company and would release the work only once convinced it was correct. Its first test was whether the proof’s definitions matched standard physics and whether a computer-checkable version, written in the Lean language, faithfully matched the written argument.",
-      "## What was shown, and what was not",
-      "The committee posted the Lean code, more than a million lines long, on November 10 and released an English version of the proof on November 25, Quanta reported. Its summary confirmed that, as the grid used to approximate space shrinks away, the theory’s statistical measurements settle on unique values. Over long distances, though, the proof shows only that those measurements stay within a range. John Imbrie, a mathematician who once worked with Tadeusz Balaban, called that step a bit of a cop-out, and Antti Kupiainen of the University of Helsinki described the method as soft, according to Quanta.",
-      "The more famous half of the Clay problem, proving that the theory has a mass gap, is untouched. The committee’s statement calls confinement and the mass gap very important open challenges. The proof builds on Kenneth Wilson’s lattice approach of 1974 and on Balaban’s renormalisation work at Harvard in the 1980s, which stalled before reaching a full construction, according to the committee and Quanta.",
-      "Mathematicians are now using AI to translate the enormous Lean proof into readable English so that people can check it independently. Researchers were broadly impressed but cautious. “These results are really only scratching the surface,” Roland Bauerschmidt of the University of Bonn told Quanta."
-     ],
-     "w": "A machine-generated proof on a problem this deep, checked by leading physicists, suggests AI can now contribute real advances in mathematics, and it pushes the field to find better ways to verify such work.",
-     "x": "Watch for independent checks of the Lean code, peer-reviewed versions of the proof, and whether the long-distance and mass-gap questions yield next.",
-     "src": [
-      {
-       "n": "Quanta Magazine",
-       "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
-      },
-      {
-       "n": "KITP, statement by the shepherding committee",
-       "u": "https://www.kitp.ucsb.edu/sites/default/files/YM_working_group.pdf"
-      }
-     ],
-     "art": {
-      "id": "wright-orrery",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wright_of_Derby%2C_The_Orrery.jpg/1280px-Wright_of_Derby%2C_The_Orrery.jpg",
-      "title": "A Philosopher Lecturing on the Orrery",
-      "artist": "Joseph Wright of Derby",
-      "year": "c. 1766",
-      "pos": "50% 45%"
-     },
-     "good": true,
-     "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Bitcoin tops $50,000 as short sellers retreat before the Fed",
-     "d": "The largest cryptocurrency has rebounded about a fifth from its weekend low, helped by ETF inflows and forced buying from traders betting on further falls.",
-     "b": [
-      "Bitcoin climbed back above 50,000 dollars on Wednesday, December 9, extending the rebound Pax reported in its morning edition, when it traded near 48,300 dollars. Yahoo Finance said it rose as much as 9.6% over 24 hours to about 50,690 dollars, and CoinDesk recorded 50,767 dollars at 9:44 a.m. Eastern time. CoinCodex put it near 50,600 dollars, up about 8% on the day. Ether rose about 7% to around 1,515 dollars, according to Yahoo Finance; CoinCodex showed about 1,525 dollars.",
-      "The gains recover much of a steep slide. Bitcoin fell to about 40,800 dollars over the weekend, according to Yahoo Finance and CoinCodex, its lowest level in more than two years. CoinDesk said the price had risen about 25% from the lows of Friday evening.",
-      "## Why it rose",
-      "Part of the move was mechanical. About 320 million dollars of bets on falling prices were forcibly closed over 24 hours, according to CoinGlass data cited by Yahoo Finance, which pushes short sellers to buy. Money is also returning to U.S. spot bitcoin exchange-traded funds: they took in about 632 million dollars on Monday and Tuesday, roughly half the 1.25 billion dollars withdrawn on December 3 and 4, according to SoSoValue figures reported by Yahoo Finance. CoinDesk noted that the inflows followed more than 7 billion dollars of withdrawals over six weeks. Yahoo Finance linked the weekend sell-off to fears that advances in AI and quantum computing could one day break the encryption that secures cryptocurrencies.",
-      "Politics hangs over the rally. Investors expect the Federal Reserve to raise its benchmark rate by a quarter point to between 4% and 4.25% at 2 p.m. Eastern time, with Chair Kevin Warsh’s news conference to follow. Higher rates usually weigh on bitcoin by making safe assets more attractive. Both CoinDesk and Yahoo Finance reported, citing CNBC, that a White House aide had emailed Fed governors days before the meeting urging them to lower rates. Several economists told CoinDesk that a hike would be an error. “The FOMC is about to make a big mistake,” said Ole Hansen of Saxo Bank."
-     ],
-     "w": "Bitcoin’s swings now track U.S. monetary policy and ETF flows closely, so the Fed’s decision and its signals about 2027 will shape whether this rebound lasts.",
-     "x": "The Fed announces its decision at 2 p.m. ET on Wednesday, December 9, with new rate projections for 2027; watch whether ETF inflows continue into Thursday.",
-     "src": [
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
-      },
-      {
-       "n": "CoinCodex",
-       "u": "https://coincodex.com/article/96707/bitcoin-price-rebounds-above-50k-ahead-of-fed-decision/"
-      }
-     ],
-     "art": {
-      "id": "klee-rotation",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Rotation%2C_1923_-_Paul_Klee.jpg",
-      "title": "Rotation",
-      "artist": "Paul Klee",
-      "year": "1923",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html",
-     "m": 2
-    }
-   ],
-   "id": "20261209-pm",
-   "label": "Wednesday, December 9, 2026",
-   "published": "2026-12-09T17:37:17+00:00"
   }
  ]
 }
