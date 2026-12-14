@@ -1,6 +1,312 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-14",
+   "plate": {
+    "id": "aivazovsky-ninthwave",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Aivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg/1280px-Aivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg",
+    "title": "The Ninth Wave",
+    "artist": "Ivan Aivazovsky",
+    "year": "1850",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · G20",
+     "h": "Putin tells the G20 his war is no invasion as Europe pushes back",
+     "d": "Russia's leader praised U.S. peace efforts by video while questioning Kyiv's legitimacy, and European leaders answered him directly.",
+     "b": [
+      "Vladimir Putin told leaders of the Group of 20 on Monday that Russia's war in Ukraine should not be called an invasion. Speaking by video link to the summit at President Donald Trump's Doral resort near Miami, he presented the war as a defence of the right of people in eastern Ukraine to self-determination, according to the BBC and the Kyiv Post.",
+      "Putin thanked Trump for helping to bring peace closer and said he had heard that Ukraine was ready to negotiate a peace treaty, which he welcomed, ABC News reported. He then attached a condition: Ukraine's authorities, he said, must first \"confirm their legitimacy,\" a long-standing Kremlin line against President Volodymyr Zelensky. He also attacked Western sanctions, the BBC said. The Kyiv Post, citing the Russian agency TASS, reported that he spoke from the Valdai area of Russia's Novgorod region.",
+      "## Europe answers",
+      "Britain's prime minister, Andy Burnham, who spoke just before Putin, told the room that only one person could end the killing and bring about a permanent ceasefire, and that it was Putin, the BBC reported. Ursula von der Leyen, president of the European Commission, said one member of the G20 stood in the way of peace and asked Putin why he would not end the war that very day, according to the Italian agency LaPresse and the Kyiv Post.",
+      "Canada's Mark Carney directed Putin to Article 2 of the UN Charter, which protects the territorial integrity of states, and Italy's Giorgia Meloni said the best thing Moscow could do for global growth and peace was to stop the war, the Kyiv Post reported. Germany's chancellor, Friedrich Merz, noted that Putin had been invited to attend in person, chose to join remotely and disconnected once he had spoken.",
+      "Trump, opening the session, said there was tremendous hatred between the two warring leaders but that both wanted a deal, the BBC reported. He also told the summit he had just spoken with Putin and that the two sides had agreed to a complete ceasefire on December 24, 25 and 26, ABC News said. Russia confirmed it would observe a Christmas ceasefire, the BBC said. The December dates had not been part of the truces Trump announced on Friday for New Year and Orthodox Christmas, according to ABC.",
+      "Zelensky was not invited to the summit and had not commented on Monday's announcement, ABC reported, though he said over the weekend that Ukraine would support the holiday pauses. Russia's foreign minister, Sergei Lavrov, represented Moscow in person."
+     ],
+     "w": "The exchange showed how far apart Moscow and Europe remain on the basic facts of the war, even as Washington brokers short pauses in the fighting.",
+     "x": "Whether the first truce begins as announced on December 24, progress on the large prisoner exchange both sides are preparing, and Trump's dinner with Xi Jinping as the summit closes on Tuesday, December 15.",
+     "src": [
+      {
+       "n": "BBC News (via Yahoo)",
+       "u": "https://www.yahoo.com/news/world/articles/putin-tells-g20-ukraine-war-181747422.html"
+      },
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/92959"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+      },
+      {
+       "n": "LaPresse",
+       "u": "https://uk.lapresse.it/world-en/2026/12/14/ukraine-von-der-leyen-to-putin-you-can-stop-the-war-why-not-today"
+      }
+     ],
+     "art": {
+      "id": "nga-32586",
+      "src": "https://api.nga.gov/iiif/8a881b40-973c-4b5a-b2aa-a608edab082a/full/!1280,1280/0/default.jpg",
+      "title": "Procession in the Courtyard of the Ducal Palace, Venice",
+      "artist": "Antonio Joli",
+      "year": "1742 or after",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/world/articles/putin-tells-g20-ukraine-war-181747422.html",
+     "m": 2
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran's Guards target a Kuwait air base as another tanker is hit",
+     "d": "New attacks around the Gulf lifted oil off its four-month low on Monday, a sign markets still price real risk to supplies through Hormuz.",
+     "b": [
+      "Iran's Revolutionary Guards said they struck a communications centre at Ali Al Salem air base in Kuwait, which they claimed was used to guide U.S. drones, according to Iran's state news agency IRNA as cited by Reuters. Kuwait's army said its air defences were countering hostile drone threats, The National reported. Neither report mentioned casualties.",
+      "Separately, the maritime risk group Vanguard said an unidentified projectile struck a tanker in the Strait of Hormuz on Monday, setting the ship on fire and causing its cargo to leak, Reuters reported. The vessel was not named in the reports Pax reviewed.",
+      "The incident followed claims by Iran's Revolutionary Guards navy that five tankers caught fire after hitting naval mines on Sunday, including two north of Ghanem Island off the Musandam peninsula. U.S. Central Command called those claims false, and they could not be independently verified, according to The National.",
+      "## Pressure on Saudi Arabia",
+      "In Yemen, the Houthi movement's military spokesman said on Saturday that the group had carried out five operations against Saudi targets, including the port of Jeddah and a pumping station on the East-West pipeline, the route Saudi Arabia uses to move crude to the Red Sea without passing through Hormuz. Saudi Arabia did not immediately comment, Reuters said. President Trump said he was not happy about the Houthi attacks, according to The National.",
+      "Oil recovered part of Friday's sharp fall. Brent crude was up 0.8% at $85.48 a barrel in mid-afternoon London trading, and U.S. crude rose 1.1% to $78.03, Reuters reported. Both had dropped to their lowest since August on Friday and lost more than 7% over the week. \"The conflict in the Middle East is still ongoing,\" said Tamas Varga of the brokerage PVM.",
+      "Economists at Commonwealth Bank of Australia expect only limited escalation, but see Brent possibly climbing to $100 to $115 a barrel before falling sharply once a deal is reached, which they expect within three to six months, The National reported, citing Bloomberg."
+     ],
+     "w": "Each attack near Hormuz raises the cost and risk of shipping through one of the world's most important oil routes, keeping a premium in prices just as central banks fight inflation.",
+     "x": "Whether Saudi Arabia confirms damage from the Houthi strikes, any U.S. response to the claimed attack on the Kuwait base, and the identity and condition of the tanker hit on Monday.",
+     "src": [
+      {
+       "n": "Reuters (via GV Wire)",
+       "u": "https://gvwire.com/2026/12/14/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east/"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
+      },
+      {
+       "n": "Reuters (via Arab News)",
+       "u": "https://www.arabnews.com/energy/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks-3016393"
+      }
+     ],
+     "art": {
+      "id": "turner-snowstorm",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg/1280px-Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
+      "title": "Snow Storm: Steam-Boat off a Harbour’s Mouth",
+      "artist": "J. M. W. Turner",
+      "year": "1842",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://gvwire.com/2026/12/14/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east/",
+     "m": 1
+    },
+    {
+     "k": "World · Israel",
+     "h": "Israel's new cabinet orders a state inquiry into October 7 failures",
+     "d": "Gadi Eisenkot's government unanimously approved the independent commission that his predecessor, Benjamin Netanyahu, refused to create for more than three years.",
+     "b": [
+      "Israel's cabinet voted unanimously on Monday to set up a state commission of inquiry into the failures that allowed Hamas's attack of October 7, 2023, according to the Times of Israel and the Jewish Telegraphic Agency. It was one of the first major decisions of Prime Minister Gadi Eisenkot, who replaced Benjamin Netanyahu last week.",
+      "About 1,200 people, most of them civilians, were killed in the attack and some 250 were taken hostage into Gaza, JTA noted. Bereaved families and relatives of hostages had demanded a state inquiry for most of the war that followed.",
+      "## What it will examine",
+      "Under the government's decision, the commission will study the policies and conduct of political leaders, the military and security services and government ministries from the end of the 2014 Gaza war until January 26, 2026, when the body of the last hostage was returned, the Times of Israel reported. It will also look at how the state performed during the attack and the war, including evacuations, war aims and efforts to free hostages, and will give its view of the 2005 withdrawal from Gaza and Hamas's takeover in 2007.",
+      "A state commission is Israel's most powerful form of inquiry. It can compel witnesses, make recommendations about individuals and act independently of the government that created it. Its five members are chosen by the president of the Supreme Court, Isaac Amit, who is reported to favour the former chief justice Esther Hayut as chair, according to the Times of Israel. Interim findings are due within a year and final conclusions within two.",
+      "The period covered includes Eisenkot's own term as military chief of staff, from 2015 to 2019. Eisenkot, whose son Gal was killed in the Gaza war, said Israelis had lived with unanswered questions for too long, JTA reported.",
+      "Netanyahu had argued that a commission chosen through the Supreme Court would be biased against him and pushed instead for a panel shaped by politicians. Two outgoing ministers, Itamar Ben-Gvir and Bezalel Smotrich, called the new body political, and Smotrich said their camp would abolish it by law when it returned to power, JTA reported. Foreign Minister Yair Lapid said the step came too late but was finally happening."
+     ],
+     "w": "The inquiry may assign personal responsibility for the deadliest day in Israel's history, and its findings are likely to shape the country's politics for years.",
+     "x": "Whether Esther Hayut accepts the chair and how quickly the five members are named. Eisenkot could also meet President Trump in Florida in the coming days, JTA reported.",
+     "src": [
+      {
+       "n": "Times of Israel",
+       "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+      },
+      {
+       "n": "Jewish Telegraphic Agency",
+       "u": "https://www.jta.org/2026/12/14/israel/eisenkot-government-unanimously-approves-oct-7-state-commission-of-inquiry"
+      }
+     ],
+     "art": {
+      "id": "nga-6423",
+      "src": "https://api.nga.gov/iiif/aabb0717-4bc5-4440-a813-50fe046629f1/full/!1280,1280/0/default.jpg",
+      "title": "Scene in a Palace of Justice",
+      "artist": "Honoré Daumier",
+      "year": "1808",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Stocks lose an early rally; Oracle beats forecasts after the bell",
+     "d": "The S&P 500 fell 1.2% as rate worries hit banks, before Oracle's stronger-than-expected quarter lifted its shares in late trading.",
+     "b": [
+      "U.S. stocks gave up an early gain and closed lower on Monday. The S&P 500 fell 81.59 points, or 1.2%, to 6,984.58 after being up nearly 1% in the morning, according to the Associated Press. The Dow Jones Industrial Average lost 494.33 points, or 1%, to 48,499.55, and the Nasdaq composite fell 279.21 points, or 1.2%, to 23,308.75. The Russell 2000 index of smaller companies dropped 1%.",
+      "Banks were among the heaviest weights, the AP said, on worries that higher interest rates will slow the economy. The Federal Reserve raised rates by a quarter point last week, and its projections point to at least two more increases in 2027, Yahoo Finance reported. Several AI-related stocks rose but gave back most of their morning gains.",
+      "Investors are also uneasy about how the AI build-out is being financed. Rising borrowing costs have weighed on the sector, according to Yahoo Finance, and Nvidia has faced scrutiny in Congress over hardware sent to China.",
+      "## Oracle's quarter",
+      "After the close, Oracle reported revenue of $22.09 billion for its fiscal second quarter, above the roughly $21.3 billion analysts had expected, Yahoo Finance reported. Adjusted earnings came to $2.04 a share, against forecasts of $1.89. The shares rose about 4% in after-hours trading, having closed up 1.5% at $98.61.",
+      "The result was watched well beyond Oracle. The company has spent and borrowed heavily to build data centres for AI customers, S&P Global cut its credit rating to BBB-, the lowest investment grade, earlier this year, and its shares had lost nearly half their value in 2026 before Monday. Several brokerages cut their price targets ahead of the report, according to Yahoo Finance.",
+      "Elsewhere, oil rose about 1% after fresh attacks around the Gulf, and the yield on the 10-year Treasury note eased to about 4.86%."
+     ],
+     "w": "Higher rates are testing both bank shares and the debt-funded AI spending that has powered the market, and Oracle's numbers are an early read on whether that spending is paying off.",
+     "x": "U.S. producer prices on Tuesday, December 15, retail sales later in the week, Micron's results on Thursday, December 17, and a large quarterly options expiry on Friday.",
+     "src": [
+      {
+       "n": "Associated Press (via KRMG)",
+       "u": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
+      },
+      {
+       "n": "Yahoo Finance (live)",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+      }
+     ],
+     "art": {
+      "id": "nga-41657",
+      "src": "https://api.nga.gov/iiif/e7c96521-c176-435a-a019-3b9f012742ce/full/!1280,1280/0/default.jpg",
+      "title": "Landscape with Merchants",
+      "artist": "Claude Lorrain",
+      "year": "c. 1629",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/",
+     "m": 1
+    },
+    {
+     "k": "Health · Myeloma",
+     "h": "Single antibody beats a three-drug regimen in relapsed myeloma",
+     "d": "In a phase 3 trial, elranatamab alone kept more patients free of progression than a standard combination, a simpler option for a cancer that tends to return.",
+     "b": [
+      "A single drug outperformed a standard three-drug combination for people whose multiple myeloma had come back after treatment, according to results presented at the American Society of Hematology's annual meeting in New Orleans. The phase 3 trial, MagnetisMM-5, tested elranatamab, made by Pfizer.",
+      "Multiple myeloma is a cancer of plasma cells in the bone marrow. Most patients respond to their first treatments but relapse, and each later therapy tends to work for a shorter time. Elranatamab is a bispecific antibody, built to bind both the myeloma cells and the patient's own T cells so that the immune system attacks the cancer.",
+      "The study enrolled 727 patients in 26 countries who had already received a median of two lines of treatment, ASH said. Its main analysis covered 497 of them, given either elranatamab alone or daratumumab, pomalidomide and dexamethasone, a common combination at this stage.",
+      "## The results",
+      "After a median follow-up of 31.6 months, elranatamab lowered the risk of the disease progressing or the patient dying by about 44%, a hazard ratio of 0.56, Targeted Oncology reported. Median progression-free survival had not yet been reached with elranatamab, compared with 27.1 months with the combination. At three years, 63.5% of patients on elranatamab were alive without progression, against 41.1%.",
+      "Responses were deeper, too. Complete remission rates were 63.7% versus 32.9%, and 47.3% of elranatamab patients had no detectable disease on sensitive testing, compared with 15.9%. Serious or life-threatening side effects were common in both groups, at 81.6% with elranatamab and 88.7% with the combination, and most patients in each arm had an infection. It is too early to judge overall survival.",
+      "A third arm that paired elranatamab with daratumumab was stopped in 2023 after an excess of early deaths, mostly from infections, ASH noted. The lead author, Salomon Manier of Lille University Hospital, said the findings support elranatamab alone as a safe, effective and ready-made treatment option. The drug already has accelerated U.S. approval for patients who have tried many earlier therapies."
+     ],
+     "w": "A single drug that beats a three-drug standard could simplify care for patients whose myeloma has returned, and the deep responses point to longer remissions.",
+     "x": "Overall survival data with longer follow-up, and whether Pfizer seeks approval to use elranatamab earlier in treatment. The ASH meeting runs through Tuesday, December 15.",
+     "src": [
+      {
+       "n": "American Society of Hematology (EurekAlert!)",
+       "u": "https://www.eurekalert.org/news-releases/1155709"
+      },
+      {
+       "n": "Targeted Oncology",
+       "u": "https://www.targetedonc.com/view/ash-2026-myeloma-iberdomide-pfs-bispecifics-trispecifics"
+      }
+     ],
+     "art": {
+      "id": "michelangelo-leg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Anatomical_Studies_of_a_Leg_%28recto%29%3B_Study_of_a_Leg_%28verso%29_MET_DP810668.jpg/1280px-Anatomical_Studies_of_a_Leg_%28recto%29%3B_Study_of_a_Leg_%28verso%29_MET_DP810668.jpg",
+      "title": "Anatomical Studies of a Leg",
+      "artist": "Michelangelo",
+      "year": "c. 1515",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.eurekalert.org/news-releases/1155709",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "U.S. opens stablecoin licensing as bitcoin slips toward $46,600",
+     "d": "Bank regulators began taking applications under the GENIUS Act five weeks before its deadline, while bitcoin and ether extended Monday's losses.",
+     "b": [
+      "The Office of the Comptroller of the Currency began accepting applications on Monday from companies that want to issue payment stablecoins in the United States, the first licensing window under the GENIUS Act, according to Crypto Briefing and crypto.news. Comptroller Jonathan Gould said the agency was \"open for business\" for such issuers.",
+      "Stablecoins are crypto tokens pegged to a currency, usually the dollar, and are widely used to move money between trading platforms. The GENIUS Act, passed by Congress in July 2025, set up the first federal framework for them. From January 18, 2027, issuers will generally need approval to offer payment stablecoins in the U.S., and issuing without it can bring criminal penalties, crypto.news reported, citing an OCC bulletin.",
+      "## Waivers and deadlines",
+      "Companies already issuing stablecoins can seek temporary relief of up to 12 months if their applications are substantially complete by January 18, and the OCC said it generally expects to grant it. The agency must decide complete applications within 120 days or they are treated as approved, Crypto Briefing reported. The Federal Deposit Insurance Corporation approved matching rules for state-chartered banks on December 10.",
+      "Prices kept sliding. Bitcoin traded near $46,600 on Monday afternoon, almost $1,000 below its weekly close, TokenPost reported. Price data shown by Crypto Briefing and crypto.news put it around $46,750, down roughly 2.5% over 24 hours, with ether near $1,446, down about 2%. Both were slightly below their levels in Pax's afternoon edition.",
+      "Interest rates remain the main weight. Bitcoin was already down more than 2% by late morning, Yahoo Finance reported, as St. Louis Fed president Alberto Musalem said rates were still too low, adding to expectations of further increases.",
+      "Fund flows were firmer. Crypto investment products worldwide took in $1.13 billion last week, reversing $1.73 billion of outflows the week before, with $1.04 billion going to bitcoin products, TokenPost reported. A widely followed sentiment index stood at 6 out of 100, a reading of extreme fear."
+     ],
+     "w": "Licensing turns the stablecoin law into a working regime, putting dollar-linked tokens under bank-style federal oversight as their use spreads.",
+     "x": "Which issuers apply before January 18, 2027, U.S. producer prices on Tuesday, December 15, and retail sales later in the week.",
+     "src": [
+      {
+       "n": "Crypto Briefing",
+       "u": "https://cryptobriefing.com/occ-urges-stablecoin-issuers-genius-act-licenses/"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/occ-opens-genius-act-stablecoin-licensing/"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://www.tokenpost.com/news/investing/74774"
+      },
+      {
+       "n": "Yahoo Finance (live)",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+      }
+     ],
+     "art": {
+      "id": "mondrian-xvi",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Piet_Mondriaan_-_Composition_No._XVI%2C_Compositie_1_%28Arbres%29%2C_1912_-_1913_-_Fondation_Beyeler.jpg",
+      "title": "Composition No. XVI",
+      "artist": "Piet Mondrian",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://cryptobriefing.com/occ-urges-stablecoin-issuers-genius-act-licenses/",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Truth",
+    "h": "The courage to call a thing by its name",
+    "d": "On one day, one leader denied what his war is and another government chose to examine its own failures; the oldest thinkers knew why naming matters.",
+    "b": [
+     "On Monday, speaking by video to the leaders of the Group of 20 gathered near Miami, Vladimir Putin told them that the war his army has waged in Ukraine since 2022 is not an invasion. On the same day in Israel, Israel's new cabinet voted unanimously to create a state commission to examine how the country's own leaders, generals and agencies failed before the attack of October 7, 2023.",
+     "The two situations differ in almost every respect, and it would be glib to set them side by side as mirror images. What links them is narrower and older: the question of whether a state will let words describe what happened, even when the description costs it something.",
+     "## Names and things",
+     "Confucius, asked in the Analects what he would do first if entrusted with government, answered that he would correct the names of things. When names are wrong, he reasoned, speech no longer matches reality, and when speech fails, nothing that depends on it can succeed: not ritual, not law, not punishment. It sounds like a scholar's fussiness. It is really a theory of how public life breaks down.",
+     "Thucydides saw the breakdown happen. Describing the civil war in Corcyra in his History of the Peloponnesian War, he wrote that as violence spread, words lost their usual meanings and were bent to serve whoever used them. Reckless aggression was praised as loyal courage; caution was sneered at as cowardice. He did not treat this as a side effect of the fighting. He treated it as part of its machinery.",
+     "Montaigne, in his essay Of Liars, put the same danger in a single image. If falsehood had only one face, as truth does, we could live with it, because we would simply believe the opposite of what the liar said. But the reverse of truth has countless shapes and no boundary. An accurate name is valuable precisely because it closes off a whole field of evasions at once.",
+     "Naming the truth about one's own side is harder still. The Israeli commission's mandate reaches back to 2014 and includes the years when Gadi Eisenkot himself commanded the army. It can summon witnesses and make recommendations about individuals. Eisenkot, whose son was killed in the Gaza war, said his country had lived too long with unanswered questions. Not everyone agrees with the step; two outgoing ministers called the body political and promised to abolish it. An inquiry is no guarantee of truth. It can be delayed, captured or ignored. But it binds those who create it to a process they cannot fully control, and that is the point.",
+     "## Light through many panes",
+     "The image beside this essay is Robert Delaunay's Windows, painted in 1912. In this series Delaunay let the view through a window dissolve into interlocking planes, each pane catching and bending the light in its own way. There is no single vantage point and no one authoritative line; the eye has to assemble the scene from overlapping fragments until it holds together. Seen here in black and white, the colours become pure gradations of light and shadow, edge meeting edge. The poet Guillaume Apollinaire wrote a poem named for the series.",
+     "It is a fair picture of how a public truth gets made. Rarely from one throne or one podium, but from many accounts set side by side, tested against each other, until a shape emerges that no single party could have dictated. That is what a commission of inquiry tries to do, slowly and imperfectly, and what a summit speech cannot do alone.",
+     "In December 1862, with the Union's survival in doubt, Abraham Lincoln closed his annual message to Congress with a warning: \"Fellow-citizens, we cannot escape history.\" He meant that the record would judge them by what they actually did, whatever they said about it at the time.",
+     "In Doral, Ursula von der Leyen answered Putin by asking why he would not end the war that day, and the summit's host spoke of a holiday truce between leaders who, in his words, hate each other. Words do not stop shells. Yet any truce, short or lasting, eventually has to rest on some shared account of what is being ended. Getting the names right is not the whole of peace, but it may be where peace begins."
+    ],
+    "q": "When the plain truth about something would cost you, what helps you name it anyway?",
+    "art": {
+     "id": "delaunay-windows",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg/1280px-Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg",
+     "title": "Windows",
+     "artist": "Robert Delaunay",
+     "year": "1912",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "BBC News (via Yahoo)",
+      "u": "https://www.yahoo.com/news/world/articles/putin-tells-g20-ukraine-war-181747422.html"
+     },
+     {
+      "n": "Times of Israel",
+      "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
+     },
+     {
+      "n": "Jewish Telegraphic Agency",
+      "u": "https://www.jta.org/2026/12/14/israel/eisenkot-government-unanimously-approves-oct-7-state-commission-of-inquiry"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261214-ev",
+   "label": "Monday, December 14, 2026",
+   "published": "2026-12-14T21:41:21+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-14",
    "plate": {
