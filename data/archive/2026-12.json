@@ -1,6 +1,249 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-14",
+   "plate": {
+    "id": "bruegel-hunters",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+    "title": "Hunters in the Snow",
+    "artist": "Pieter Bruegel the Elder",
+    "year": "1565",
+    "pos": "50% 45%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Russia orders three holiday truces in Ukraine, Christmas included",
+     "d": "Moscow has now accepted a December 24–26 pause alongside the New Year and Orthodox Christmas truces, which could add up to the longest lull since 2022.",
+     "b": [
+      "Russia's Defense Ministry said on Monday that President Vladimir Putin had ordered his forces to observe three holiday ceasefires in Ukraine, including a pause over Western Christmas that Moscow had not previously accepted. According to the ministry's statement, as reported by Meduza and LB.ua, the truces run from one minute past midnight on December 24 until December 26, from December 31 until January 2, and from January 6 until January 8, the period of Orthodox Christmas.",
+      "The December dates had been the sticking point. When President Donald Trump announced the holiday truces on Thursday, December 11, after a 45-minute call with Putin, only the New Year and Orthodox Christmas pauses were settled. Trump said the December 24–26 window was still being considered, and the Kremlin's account of the call left it out, Al Jazeera and The Defense Post reported. On Monday, Trump's special envoy Jared Kushner wrote on X that Russia had agreed to the extra Christmas pause, according to Interfax-Ukraine.",
+      "Kushner said that full compliance would make this the most extensive holiday pause since Russia's full-scale invasion began in 2022, while warning that there were \"no guarantees of success.\"",
+      "## What the truces cover",
+      "Accounts of the scope differ. Meduza, summarising the ministry, said Russian forces would halt artillery, missile, air and drone strikes across Ukraine during each window. LB.ua described the order as a ceasefire along the front line and said Moscow claimed it would also cover air attacks. The ministry said Russia would respond if Ukraine broke the truce.",
+      "Ukraine's president, Volodymyr Zelensky, backed the proposal on December 11 and had pressed for the December dates to be included, according to Meduza and Interfax-Ukraine. Ukraine's General Staff said on Monday that its forces were ready to answer any Russian action, LB.ua reported.",
+      "Earlier truces have held poorly. During a 32-hour Orthodox Easter ceasefire in April, each side accused the other of thousands of violations; the Kyiv Independent, citing Ukraine's General Staff, put the Russian total at 10,721, while Al Jazeera reported lower counts from both militaries.",
+      "Alongside the truces, the two countries are preparing the largest prisoner exchange of the war, 1,702 people from each side, agreed at U.S.-mediated talks in Abu Dhabi in November. A Kremlin aide said it would take place, tentatively, on December 15 and 16, Al Jazeera reported."
+     ],
+     "w": "Three pauses spanning the holidays would be the longest break in fighting since 2022 and a test of whether U.S. mediation can produce anything more durable.",
+     "x": "The prisoner exchange expected on Tuesday and Wednesday, December 15–16, and whether the first truce begins as ordered just after midnight Moscow time on December 24.",
+     "src": [
+      {
+       "n": "Meduza",
+       "u": "https://meduza.io/en/news/2026/12/14/russia-s-defense-ministry-announces-three-ceasefires-for-christmas-new-year-and-orthodox-christmas-holidays"
+      },
+      {
+       "n": "LB.ua",
+       "u": "https://en.lb.ua/news/2026/12/14/54460_russia_says_ready_frontline.html"
+      },
+      {
+       "n": "Interfax-Ukraine",
+       "u": "https://en.interfax.com.ua/news/general/1252071.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+      }
+     ],
+     "art": {
+      "id": "nga-195361",
+      "src": "https://api.nga.gov/iiif/945d69c3-149b-47e0-9b41-b4857c1aa5f2/full/!1280,1280/0/default.jpg",
+      "title": "The Flag of Truce",
+      "artist": "Alphonse de Neuville",
+      "year": "1884",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://meduza.io/en/news/2026/12/14/russia-s-defense-ministry-announces-three-ceasefires-for-christmas-new-year-and-orthodox-christmas-holidays",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · G20",
+     "h": "Trump opens the G20 on trade as Xi argues against protectionism",
+     "d": "The first day of the Florida summit put trade deals and the U.S.-China relationship at the centre, with Europe's leaders ready to confront Putin's video appearance.",
+     "b": [
+      "President Donald Trump opened the Group of 20 summit on Monday morning at his Doral golf resort near Miami, telling leaders the talks would cover trade, war and peace, and adding, \"mostly peace, I hope,\" Reuters reported. He described the moment as one of great opportunity and change and spoke warmly of his personal ties with the leaders in the room.",
+      "China's president, Xi Jinping, used his opening remarks to argue that protectionism is not the right answer to trade imbalances and that China and the United States should cooperate to keep supply chains stable, according to Reuters. The comments carry weight because the temporary U.S.-China tariff truce expires on January 10, Particle and the Latin Times reported. Trump has said he will extend it, but Beijing has not confirmed that.",
+      "## Deals on the table",
+      "The White House has lined up trade agreements around the summit. Trump was set to sign a deal with Vietnam's leader, To Lam, on Monday, and a U.S. official said there was a good chance of announcing that negotiations with India were substantially complete, Reuters reported. Trump was also due to meet the leaders of Armenia, Azerbaijan, Kazakhstan and Uzbekistan together to back a new trade and transport corridor that carries his name.",
+      "Russia's President Vladimir Putin was scheduled to address the summit by video from about 10 a.m. Miami time, with Foreign Minister Sergei Lavrov leading Russia's delegation in person. The Kremlin said the speech would focus on the economy rather than Ukraine, according to Reuters and HNGN. Britain's prime minister, Andy Burnham, said he would stay in the room and denounce Russia's invasion, and Germany's chancellor, Friedrich Merz, signalled the same intention, the Latin Times reported.",
+      "Not everyone came. Saudi Crown Prince Mohammed bin Salman cancelled at the last minute as Houthi attacks on the kingdom continued, HNGN and the Latin Times reported. Ukraine was not invited and South Africa was excluded.",
+      "Trump was to host all the leaders for dinner at Mar-a-Lago in Palm Beach on Monday evening. He meets Xi for dinner on Tuesday, December 15, when the summit closes, though a White House spokeswoman said no announcements were expected from that meeting, according to HNGN."
+     ],
+     "w": "With a U.S.-China tariff truce weeks from expiring and Europe at odds with Washington over Russia, the summit is a gauge of whether the big economies can still coordinate.",
+     "x": "Tuesday's Trump-Xi dinner and any word on extending the tariff truce, whether India's trade deal is announced, and whether the summit ends with a joint statement or only a chair's summary.",
+     "src": [
+      {
+       "n": "Reuters via ThePrint",
+       "u": "https://theprint.in/world/trump-opens-g20-florida-summit-with-trade-push-tensions-over-ukraine/3126615/"
+      },
+      {
+       "n": "HNGN",
+       "u": "https://www.hngn.com/articles/274125/20261214/trump-opens-g20-doral-putin-joins-video.htm"
+      },
+      {
+       "n": "Latin Times",
+       "u": "https://www.latintimes.com/g20-summit-opens-trumps-doral-resort-putin-remote-xi-tariff-talks-lula-milei-bring-rift-602680"
+      },
+      {
+       "n": "Particle",
+       "u": "https://particle.news/story/g20-opens-at-trumps-doral-with-economyfirst-agenda-and-putin-on-video"
+      }
+     ],
+     "art": {
+      "id": "nga-106369",
+      "src": "https://api.nga.gov/iiif/94b97569-198c-42b0-b3db-b40f98a6da9a/full/!1280,1280/0/default.jpg",
+      "title": "Hercules Relieving Atlas of the Globe",
+      "artist": "Lucas Cranach the Elder",
+      "year": "c. 1530",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://theprint.in/world/trump-opens-g20-florida-summit-with-trade-push-tensions-over-ukraine/3126615/",
+     "m": 2
+    },
+    {
+     "k": "World · China",
+     "h": "Earthquake in China's Gansu province kills at least 62 in winter cold",
+     "d": "A shallow quake struck before dawn in northwest China, bringing down homes in snow and freezing weather as rescuers searched for people still trapped.",
+     "b": [
+      "An earthquake struck Huining County in China's northwestern Gansu province at 5:13 a.m. local time on Monday, killing at least 62 people, according to the state news agency Xinhua. Sixty of the dead were in Gansu and two in Xiji County in the neighbouring Ningxia region, Xinhua said, citing figures from about 5:20 p.m.",
+      "Chinese authorities measured the quake at magnitude 5.8 at a depth of 10 kilometres. The U.S. Geological Survey put it at 5.4 and located it about 45 miles east-northeast of the city of Dingxi, according to an Associated Press report carried by Weather.com.",
+      "Xinhua said 124 people had been injured in Gansu, 12 of them seriously. An earlier AP tally, based on figures from earlier in the day, put the number of injured at 121, including five in Ningxia. The AP also reported that more than 40 people were believed to be trapped under collapsed buildings.",
+      "## Rescue in the snow",
+      "Television footage from the state broadcaster CCTV showed clusters of single-storey homes with collapsed roofs and walls, the ground around them covered in snow. Officials sent winter tents, stoves and heavy coats and set up temporary shelter for residents, according to Xinhua. Local authorities restricted access to the area and banned filming, livestreaming and unauthorised drone flights, the AP reported.",
+      "Gansu mobilised more than 1,000 rescuers and over 2,900 items of relief supplies, and national authorities raised their earthquake response to Level II, the second highest of four tiers, Xinhua said. An earlier dispatch described a team of more than 900 rescuers with 202 vehicles and 26 search dogs, according to the AP.",
+      "President Xi Jinping, who is in Miami for the Group of 20 summit, ordered a thorough search-and-rescue effort and said those affected must be kept warm in the cold, CCTV reported.",
+      "The region has been hit before. In December 2023, an earthquake on the border of Gansu and Qinghai provinces killed at least 111 people, Reuters reported at the time."
+     ],
+     "w": "Moderate quakes can be deadly in rural China, where many homes are not built to resist shaking, and winter cold makes the hours after a collapse more dangerous.",
+     "x": "Updates to the death toll as rescuers reach trapped residents, aftershocks in the area, and how quickly shelter reaches families in freezing conditions.",
+     "src": [
+      {
+       "n": "Xinhua",
+       "u": "https://english.news.cn/20261214/de4912a55af64d4f95aeef61be1bbcd8/c.html"
+      },
+      {
+       "n": "Weather.com (AP)",
+       "u": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
+      },
+      {
+       "n": "Reuters via Inquirer (2023)",
+       "u": "https://newsinfo.inquirer.net/1877139/death-toll-rises-to-111-after-earthquake-in-chinas-gansu-state-media"
+      }
+     ],
+     "art": {
+      "id": "vangogh-sorrow",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vincent_van_Gogh_-_Sorrow.jpg/1280px-Vincent_van_Gogh_-_Sorrow.jpg",
+      "title": "Sorrow",
+      "artist": "Vincent van Gogh",
+      "year": "1882",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://english.news.cn/20261214/de4912a55af64d4f95aeef61be1bbcd8/c.html",
+     "m": 1
+    },
+    {
+     "k": "Politics · Federal Reserve",
+     "h": "White House panel weighs firing Fed's Cook, who refuses to attend",
+     "d": "An unprecedented hearing on removing a sitting Federal Reserve governor tests how far a president can go in reshaping the central bank.",
+     "b": [
+      "A White House committee was set to hold a private hearing on Monday morning on whether President Donald Trump has cause to remove Lisa Cook from the Federal Reserve's Board of Governors. Cook said she would not attend, calling the process an ambush in a letter on Friday, December 11, according to PBS NewsHour and Yahoo Finance.",
+      "Over the weekend, Cook's lawyers released a letter dated Friday from the three-member panel, which is led by Kevin Hassett, the director of the National Economic Council. \"We are told that there is no active DOJ criminal investigation into you,\" Hassett wrote. The Associated Press, in a report carried by PBS, said the wording suggests the Justice Department's inquiry has ended. Cook has not been charged.",
+      "Hassett's letter said Justice Department staff had been invited to help the committee but would not be there to prepare a prosecution. Civil attorneys from the department, rather than prosecutors, were to set out the evidence, Quartz reported, citing the Washington Post. The other panel members are Keith Sonderling, acting head of the Office of Government Ethics, and Andrea Lucas, who chairs the Equal Employment Opportunity Commission, according to Yahoo Finance.",
+      "## The case against Cook",
+      "Officials allege that Cook listed two properties as her primary residence on mortgage applications in 2021. Bill Pulte, then director of the Federal Housing Finance Agency, referred the matter for prosecution in August 2025. Cook denies wrongdoing, and her lawyer, Abbe Lowell, has called it an inadvertent error. In a letter on Sunday, Lowell argued that if there is no probable cause to charge her, there can be no legal cause to fire her, and called the hearing a pretext for a decision Trump has already made, PBS reported.",
+      "The Supreme Court ruled in June that Cook could stay in her post while the case is litigated, but left Trump room to try again if he gave her notice and a chance to respond. Quartz said the vote was 5 to 4.",
+      "The panel will send a transcript to Cook and then report to the president. If Trump fires her, her lawyers are expected to ask a court to block it, PBS said. Senator Elizabeth Warren, who becomes chair of the Senate Banking Committee in January after Democrats won the Senate, denounced the hearing."
+     ],
+     "w": "Removing a Fed governor over disputed allegations would weaken the central bank's independence from the White House, which markets rely on to keep inflation in check.",
+     "x": "The committee's report to Trump, any decision to fire Cook, and the legal challenge that would almost certainly follow.",
+     "src": [
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/economy/policy/article/white-house-says-justice-department-is-not-laying-the-foundation-for-prosecuting-lisa-cook-150848365.html"
+      },
+      {
+       "n": "Quartz",
+       "u": "https://qz.com/trump-panel-no-doj-criminal-case-lisa-cook-121426"
+      },
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/politics/federal-reserves-lisa-cook-says-white-house-hearing-is-an-ambush-that-she-wont-attend"
+      }
+     ],
+     "art": {
+      "id": "daumier-justice",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Les_Gens_de_Justice_-_40.jpg/1280px-Les_Gens_de_Justice_-_40.jpg",
+      "title": "Les Gens de Justice",
+      "artist": "Honoré Daumier",
+      "year": "1845–48",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slips below $47,000 as a strong dollar adds to rate worries",
+     "d": "A one-year high in the dollar and a week of central bank decisions have pulled crypto lower, while quantum-computing security fears weigh on sentiment.",
+     "b": [
+      "Bitcoin fell further below $47,000 on Monday, giving back more of the gain that had ended its nine-week losing streak. It traded at $46,758 on Coinbase at about 8 a.m. ET, down 2.3% over 24 hours, according to The Company Chronicle, and was near $46,789 by mid-morning, down about 2.4%, FinanceFeeds reported. Ether was at about $1,449, down roughly 2% on the day. Both were below the levels in Pax's morning edition.",
+      "The clearest pressure came from the dollar. The U.S. dollar index rose to 105.82, its highest level in a year, TheStreet reported in an article carried by Yahoo Finance. A stronger dollar tends to weigh on bitcoin, and markets are bracing for producer price data on Tuesday, December 15, after the Federal Reserve raised its target range to 4% to 4.25% on December 9. The European Central Bank and the Bank of Japan are both expected to raise rates later in the week, the Associated Press reported.",
+      "## Quantum worries and fund flows",
+      "A second worry is security. Between December 3 and 10, more than $30 billion in bitcoin moved out of addresses whose public keys are exposed, after the National Security Agency warned about the need for quantum-resistant cryptography, The Company Chronicle reported, citing Chainalysis. Such moves are not necessarily sales. TD Cowen cut its year-end 2027 bitcoin forecast to $104,038 from $159,159 and linked the sell-off to quantum fears, according to TheStreet.",
+      "U.S. spot bitcoin funds took in about $571 million in the week to December 11, ending six weeks of outflows, though Friday alone saw about $197 million leave, FinanceFeeds and TheStreet reported.",
+      "Strategy, the largest corporate holder, said in a filing on Monday that it bought 500 bitcoin for $23.8 million between December 7 and 13, at an average of $47,590 each, bringing its holdings to 853,500, The Company Chronicle reported. Analysts are also turning more cautious on crypto companies: Wells Fargo cut its price target for Coinbase shares to $106 from $174, TheStreet reported. A widely watched sentiment index stood at 6 or 7 out of 100, depending on the source, a reading of extreme fear."
+     ],
+     "w": "Crypto is trading as a casualty of tighter money and a strong dollar, and the quantum warning raises a longer-term question about the security of older bitcoin holdings.",
+     "x": "U.S. producer prices on Tuesday, December 15, retail sales on Wednesday, the ECB on Thursday and the Bank of Japan on Friday, December 18, plus daily ETF flows.",
+     "src": [
+      {
+       "n": "Yahoo Finance (TheStreet)",
+       "u": "https://finance.yahoo.com/markets/crypto/articles/bell-bitcoin-slips-dollar-flexes-155939780.html"
+      },
+      {
+       "n": "FinanceFeeds",
+       "u": "https://financefeeds.com/bitcoin-price-today-btc-falls-2-4-to-46789/"
+      },
+      {
+       "n": "The Company Chronicle",
+       "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
+      },
+      {
+       "n": "BNN Bloomberg (AP)",
+       "u": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street/"
+      }
+     ],
+     "art": {
+      "id": "reymerswaele-banker",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Marinus_van_Reymerswale_-_The_Banker_and_His_Wife_-_WGA19323.jpg",
+      "title": "The Banker and His Wife",
+      "artist": "Marinus van Reymerswaele",
+      "year": "c. 1540",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/crypto/articles/bell-bitcoin-slips-dollar-flexes-155939780.html",
+     "m": 2
+    }
+   ],
+   "id": "20261214-pm",
+   "label": "Monday, December 14, 2026",
+   "published": "2026-12-14T17:38:18+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-14",
    "plate": {
