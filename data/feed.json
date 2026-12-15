@@ -1,6 +1,328 @@
 {
- "updated": "2026-12-15T17:40:19+00:00",
+ "updated": "2026-12-15T21:40:28+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2026-12-15",
+   "plate": {
+    "id": "nga-158587",
+    "src": "https://api.nga.gov/iiif/6340c60b-570f-4872-b3be-16858dccafd0/full/!1280,1280/0/default.jpg",
+    "title": "Sunset at Scheveningen:  A Fleet of Fishing Vessels at Anchor",
+    "artist": "Hendrik Willem Mesdag",
+    "year": "1894",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · G20",
+     "h": "G20 ends with a Doral Declaration silent on climate and Ukraine",
+     "d": "The closing text backs energy, deregulation and open sea lanes, but Brazil's refusal kept it from standing as an official joint G20 declaration.",
+     "b": [
+      "The Group of 20 summit at President Trump's Doral resort near Miami ended on Tuesday, December 15, with a statement the White House calls the Doral Declaration. Trump announced it at the closing session at about 2:30 p.m. Eastern time, JBizNews reported, describing it as an affirmation of the private sector's role, of cutting excessive regulation and of pro-growth policy, according to The Hill.",
+      "Its standing is disputed. Daily Sabah, citing the German news agency dpa, reported that 19 G20 members, among them China, Russia, Turkey and the European Union, backed the text along with invited guest countries, but that Brazil refused to endorse it. That refusal, the paper said, kept the document from being adopted as an official joint G20 declaration. Other outlets, including India's Tribune, described it simply as adopted. According to the South China Morning Post, as cited by EconoTimes, every G20 leaders' summit since 2008 had closed with a joint declaration or communique.",
+      "## What it says and what it leaves out",
+      "The text affirms each member's sovereign right to choose its own mix of energy sources and gives conventional fuels a place alongside low-emission technology, Daily Sabah reported, quoting the document. It calls for free and safe passage through the Strait of Hormuz, the Bab el-Mandeb Strait and the Black Sea, three waterways disrupted by war, and urges governments to avoid unnecessary export restrictions. On artificial intelligence, JBizNews said, it leaves the rules to each country and encourages voluntary cooperation. It does not change any tariffs.",
+      "Two subjects are missing. According to Daily Sabah, the declaration does not mention climate change, a first in the group's history, and makes no explicit reference to the war in Ukraine, a first since Russia's full-scale invasion in February 2022.",
+      "Trump then handed the G20 presidency to Britain's prime minister, Andy Burnham. The Tribune, carrying a report from the ANI news agency, said Burnham set out a year focused on trustworthy AI, universal health care and what he called good growth, and said the next leaders' summit would be held in Manchester next November. He also rebuked the Russian delegation, calling its remarks at the closing session \"a wildly inaccurate and highly insulting piece of propaganda.\"",
+      "After the summit, Trump was scheduled to hold a news conference and then host China's president, Xi Jinping, at a private dinner, their fourth in-person meeting this year, CBS News reported. No outcome had been reported by early evening."
+     ],
+     "w": "The G20 accounts for most of the world's output and trade. A closing text without climate or Ukraine, and without Brazil's backing, shows how far the U.S. presidency has moved the group's agenda and how thin its consensus has become.",
+     "x": "Britain now leads the G20, with leaders due in Manchester next November. Watch for any word on trade from Trump and Xi after their dinner.",
+     "src": [
+      {
+       "n": "Daily Sabah",
+       "u": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news"
+      },
+      {
+       "n": "The Tribune (ANI)",
+       "u": "https://www.tribuneindia.com/news/usa-news/trump-passes-g20-presidency-to-uk-as-burnham-unveils-ai-health-good-growth-agenda-for-2027"
+      },
+      {
+       "n": "The Hill (via Yahoo)",
+       "u": "https://www.yahoo.com/news/politics/articles/live-updates-trump-takes-shots-172152209.html"
+      },
+      {
+       "n": "JBizNews",
+       "u": "https://jbiznews.com/g20-leaders-agree-doral-declaration-energy-shipping-ai-safety/"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
+      }
+     ],
+     "art": {
+      "id": "nga-32724",
+      "src": "https://api.nga.gov/iiif/a6afb513-d3ef-44b7-a1eb-6b5d04bd41d9/full/!1280,1280/0/default.jpg",
+      "title": "La Piera del Bando. V.",
+      "artist": "Canaletto",
+      "year": "c. 1735/1746",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Turkey",
+     "h": "Trump says Turkey will get F-35s after giving up Russian missiles",
+     "d": "The deal would end a seven-year rift that pushed a NATO ally out of America's most advanced fighter program over its purchase of Russia's S-400 system.",
+     "b": [
+      "President Trump said at the G20 summit near Miami that the United States will sell F-35 fighter jets to Turkey, reversing a ban his first administration imposed in 2019, CBS News reported. Speaking to President Recep Tayyip Erdogan on Tuesday, December 15, Trump said he had talked with Secretary of State Marco Rubio and told him, \"your F-35s are all set to go.\" He said Turkey's F-16s were cleared as well.",
+      "The condition was Turkey's Russian-made S-400 air defense system. On Monday, Trump said Turkey had to get rid of the S-400s and had agreed to do so, according to CBS. Meduza, citing Bloomberg, reported that he went further and said Turkey had in fact already done it. Turkey's Defense Ministry declined to comment, Meduza said, and no Turkish confirmation had been reported.",
+      "## A long dispute",
+      "Turkey bought the S-400s in 2019. Washington responded by removing it from the F-35 program, arguing that the Russian system posed a security risk and could not work with NATO equipment, and by sanctioning Turkey's defense procurement agency under a U.S. law aimed at purchases of Russian weapons, Türkiye Today reported. Congress later passed legislation barring F-35 transfers to Turkey, CBS said, though the ban can be waived if the S-400s are moved to another country.",
+      "Turkey had planned to buy 100 F-35s and paid about $1.4 billion, according to Meduza's account of Bloomberg's reporting. Six jets were built for it, but their delivery was blocked. If the transfer goes ahead, delivery could take more than a year because of upgrades and pilot training.",
+      "Where the Russian missiles will go is unclear. Trump said he knew but would not say, Türkiye Today reported. Bloomberg, cited by Meduza, and Middle East Eye, cited by Türkiye Today, reported that Turkey would pass them to Indonesia. Indonesia's Defense Ministry said it had neither a decision nor a plan to buy them, and Russia's ambassador in Jakarta said Turkey had no right to transfer the systems without Moscow's consent. Trump separately said Iraq was looking at the S-400."
+     ],
+     "w": "Returning Turkey to the F-35 program would close one of the deepest rifts inside NATO and strengthen U.S. ties on the alliance's southeastern flank, while testing how much say Russia keeps over weapons it has sold.",
+     "x": "Watch for confirmation from Ankara, for whether Congress accepts a waiver, and for where the S-400s finally go.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/"
+      },
+      {
+       "n": "Meduza",
+       "u": "https://meduza.io/en/news/2026/12/15/trump-says-turkey-agreed-to-give-up-russian-s-400s-in-exchange-for-delivery-of-american-f-35-fighter-jets"
+      },
+      {
+       "n": "Türkiye Today",
+       "u": "https://www.turkiyetoday.com/world/trump-says-turkiye-and-us-struck-f-35-deal-in-talks-with-erdogan-at-g20-3234541"
+      }
+     ],
+     "art": {
+      "id": "veranzio-homovolans",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fausto_Veranzio_homo_volans.jpg/1280px-Fausto_Veranzio_homo_volans.jpg",
+      "title": "Homo Volans, from Machinae Novae",
+      "artist": "Fausto Veranzio",
+      "year": "1616",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
+     "m": 1
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran orders its forces to challenge the U.S. naval blockade",
+     "d": "A senior security official says Iranian commanders may fire on American warships that come too close to Iranian vessels, raising the risk of direct clashes at sea.",
+     "b": [
+      "Iran has ordered its armed forces to begin lifting the American naval blockade of its ports by force, according to Mohsen Rezaei, secretary of the Supreme National Security Council. Speaking in a state television interview on Monday, December 14, he said the General Staff had issued the first such order and that further phases would follow, Al Arabiya, citing Reuters, and The New Arab reported.",
+      "Rezaei said Iranian forces would strike U.S. Navy ships that came within a certain distance of Iranian vessels, without saying what that distance was. \"We will strike their vessels without a doubt,\" he said, according to both outlets. Gulf News reported that no attack on American ships had been reported by Tuesday, and The Defense Post said the order could not be independently verified.",
+      "## A blockade in its second phase",
+      "The United States first blockaded Iran's ports from April 13 to June 18, according to a timeline Gulf News compiled from U.S. Central Command statements, and reimposed the blockade in July after an interim arrangement broke down. By December 3, CENTCOM said, U.S. forces had turned back 163 vessels in the current phase. Iran's visible crude exports have fallen to near zero in recent months, Al Arabiya and The New Arab reported.",
+      "Rezaei also said he had not answered a letter from Vice President JD Vance seeking to revive talks, The Defense Post reported, and that if Washington wanted to deal directly, Iran's conditions would have to be accepted clearly and in writing. Iran has not published the full list.",
+      "There was no immediate American response to Rezaei's remarks, Gulf News said. CENTCOM has said its aircraft patrol the Strait of Hormuz around the clock both to protect commercial shipping and to enforce the blockade. Iran's Revolutionary Guards have claimed in recent days that tankers struck mines in the strait, claims CENTCOM has disputed, according to The Defense Post.",
+      "The war's other front stayed active. Early on Tuesday, the Saudi-led coalition said its air defenses had intercepted a Houthi ballistic missile fired toward Riyadh, Gulf News reported, and Khaleej Times later reported that six Houthi drones were intercepted around the capital and in the west of the kingdom. No casualties were reported."
+     ],
+     "w": "Iran has now set out a trigger for direct naval clashes with the United States in waters that carry much of the world's oil and liquefied gas, at a time when attacks on shipping are already rising.",
+     "x": "Watch for any U.S. response and for incidents near Iranian vessels in the Gulf. Vance's letter and Iran's written conditions are the only visible channel for talks.",
+     "src": [
+      {
+       "n": "Al Arabiya",
+       "u": "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/iran-issues-orders-aimed-breaking-us-naval-blockade"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/iranian-forces-ordered-to-break-us-blockade-in-first-step-rezaei-1.500784120"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/"
+      },
+      {
+       "n": "Khaleej Times",
+       "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-15-2026"
+      }
+     ],
+     "art": {
+      "id": "vandevelde-fleet",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg/1280px-A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg",
+      "title": "A Large Dutch Ship with a Fleet at Sea",
+      "artist": "Willem van de Velde the Elder",
+      "year": "c. 1672",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Dow erases its 2026 gains as rate fears and AI doubts deepen",
+     "d": "A second straight day of heavy selling left the blue-chip index lower for the year and more than 10% below its August record.",
+     "b": [
+      "U.S. stocks fell sharply for a second day on Tuesday, December 15, and the Dow Jones Industrial Average gave up all of its gains for the year. The Dow lost 786.04 points, or 1.62%, to close at 47,713.51, the Associated Press reported. The S&P 500 fell 1.30% to 6,893.46, the Nasdaq composite dropped 0.87% to 23,106.43, and the Russell 2000 index of smaller companies slid 1.34%.",
+      "By the AP's figures, the Dow is now down 0.7% for 2026 and the Nasdaq down 0.6%, while the S&P 500 is clinging to a 0.7% gain. Yahoo Finance noted that the Dow is in correction territory, more than 10% below its record close of 54,349 on August 5.",
+      "## Rates and the AI trade",
+      "Large technology companies did much of the damage. The AP named Nvidia, Apple and Microsoft among the heaviest weights. Nvidia fell 3.56% to $119.22, its lowest close since May 2025, according to Yahoo Finance, which linked the slide in part to congressional concern over its chips reaching China. Oracle went the other way, jumping about 9.7% after quarterly results beat forecasts and cloud revenue rose 80%.",
+      "Interest rates hung over the session. Treasury yields slipped after the November producer-price report showed wholesale inflation cooling slightly while remaining high, the AP said. Yahoo Finance reported that the figures strengthened the case for the Federal Reserve to raise rates again in January, and that Goldman Sachs had raised its estimate of the chance of a U.S. recession within a year to 20% from 15%.",
+      "Elsewhere, U.S. crude oil fell about 2% to $75.93 a barrel, gold rose about 1%, and the VIX, a gauge of expected stock swings, climbed to 25.3, according to Yahoo Finance's market data."
+     ],
+     "w": "When selling spreads from AI stocks to the broad market while the Fed is still expected to raise rates, it threatens household savings and corporate investment heading into 2027.",
+     "x": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on Thursday about Nvidia chips reaching China; the Fed's next decision comes in January.",
+     "src": [
+      {
+       "n": "Associated Press (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
+      }
+     ],
+     "art": {
+      "id": "brueghel-birdtrap",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg",
+      "title": "Winter Landscape with a Bird Trap",
+      "artist": "Pieter Brueghel the Younger",
+      "year": "1630s",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+     "m": 1
+    },
+    {
+     "k": "Health · Sjögren's",
+     "h": "FDA approves first targeted drug for severe Sjögren's disease",
+     "d": "Novartis's ianalumab gives adults with the most serious form of the autoimmune disease an approved therapy aimed at its cause, though its trial gains were modest.",
+     "b": [
+      "The Food and Drug Administration has approved ianalumab, which Novartis will sell as Khondaya, for adults with severe Sjögren's disease, the company announced on Tuesday, December 15, according to AJMC and BioPharm International. Novartis calls it the first targeted treatment for the disease in the United States.",
+      "Sjögren's is the second most common rheumatic autoimmune disease. More than half a million Americans have been diagnosed, and up to a quarter are estimated to have severe disease, according to Novartis. In severe cases, overactive immune cells called B cells invade glands and tissues throughout the body, driving inflammation that causes dryness, fatigue, joint pain and sometimes serious complications in other organs, both outlets reported.",
+      "Ianalumab is an antibody that works in two ways: it removes B cells and blocks a receptor, known as BAFF-R, that the cells need to stay active and survive. It is injected under the skin.",
+      "## What the trials showed",
+      "The approval rests on two year-long trials, NEPTUNUS-1 with 275 patients and NEPTUNUS-2 with 504. In both, a monthly dose reduced disease activity, measured on a standard scale, more than a placebo did after 48 weeks: by 6.4 points against 5.1 in the first trial and 6.5 against 5.5 in the second, AJMC reported. A dose given every three months did not differ significantly from placebo. BioPharm International noted that the gaps were small and that patients' own reports of their symptoms did not differ significantly from placebo. The results were published in the New England Journal of Medicine.",
+      "Side effects were broadly similar to placebo. The most common were reactions at or after the injection and a drop in a type of white blood cell. The label warns about infections, the reactivation of hepatitis B and a possible higher risk of some cancers.",
+      "\"For the first time, certain people living with Sjögren's have an FDA-approved disease-modifying therapy,\" said Janet Church, chief executive of the Sjögren's Foundation, according to AJMC."
+     ],
+     "w": "Patients with severe Sjögren's have had no approved treatment aimed at the disease itself. A therapy that targets its immune machinery is a first, even if the measured benefit is modest.",
+     "x": "Watch for the price, insurance coverage, and how doctors weigh the drug's modest gains against its infection risks.",
+     "src": [
+      {
+       "n": "AJMC",
+       "u": "https://www.ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease"
+      },
+      {
+       "n": "BioPharm International",
+       "u": "https://www.biopharminternational.com/view/fda-approves-novartis-khondaya-as-first-targeted-therapy-for-severe-sj-gren-s-disease"
+      }
+     ],
+     "art": {
+      "id": "nga-57022",
+      "src": "https://api.nga.gov/iiif/ad49efa3-2daf-4b3e-a673-7ee17e29789c/full/!1280,1280/0/default.jpg",
+      "title": "The Young Doctor",
+      "artist": "Eastman Johnson",
+      "year": "probably c. 1848",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slips back toward $45,000 as rate-rise talk hits risk assets",
+     "d": "Bitcoin gave back part of its recovery as a senior Fed official signaled more rate increases, and a central bank's gold sale raised questions about reserve demand.",
+     "b": [
+      "Bitcoin fell back toward $45,000 on Tuesday afternoon, December 15, giving back part of its recovery from an overnight low near $43,670, according to CoinDesk. CoinDesk put it at $44,800 at 12:24 p.m. Eastern time, down 4% over 24 hours, and at about $45,500 an hour later. Around the stock market's close, Yahoo Finance's market data showed it near $45,234, down about 2.4% over 24 hours. Ether traded near $1,405 later in the day, down about 1.3%, according to CoinDesk's price data, with a 24-hour low of about $1,354, crypto.news reported.",
+      "The pressure came mostly from rates. John Williams, president of the New York Federal Reserve, said further rate increases will be needed next year and described the AI boom as a persistent source of inflation, CoinDesk reported. The dollar index held near its highest level since March 2025, and the Dow turned negative for the year. Liquidations of leveraged bets over the past day were estimated at between $646 million and $742 million, depending on the data provider, according to MLQ and CoinDesk.",
+      "## A central bank's verdict on gold",
+      "A separate decision in Australia drew attention from crypto investors. The Reserve Bank of Australia said it had sold about 36 tonnes of gold, close to half its holdings, beginning in late September, its first gold sale since 1997, according to European Business Magazine and Nacionale. The sales raised about 7.2 billion Australian dollars, kept as foreign-currency reserves.",
+      "Assistant Governor Christopher Kent said in a speech in Sydney that gold's rally had made the reserves more volatile and less liquid, and the bank now caps gold at 10% of its unhedged reserve portfolio. He said the sale was not a bet on the gold price. Asked about digital assets, Kent said the bank had not given them \"the time of day,\" CoinDesk reported.",
+      "CoinDesk argued that if gold struggles to pass a central bank's tests for liquidity and stability, bitcoin, with a market value of about $900 billion against gold's roughly $26 trillion and with far wider price swings, faces a much longer road to becoming a reserve asset."
+     ],
+     "w": "Bitcoin is trading as a high-risk asset tied to interest rates, and a major central bank's retreat from even part of its gold shows how far reserve managers remain from holding cryptocurrency.",
+     "x": "Watch the Fed's January meeting, the dollar, and daily flows into U.S. spot bitcoin and ether funds.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+      },
+      {
+       "n": "European Business Magazine",
+       "u": "https://europeanbusinessmagazine.com/australia-sold-nearly-half-its-gold"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/ethereum-price-prediction-high-leverage-1300-support/"
+      }
+     ],
+     "art": {
+      "id": "kandinsky-raster",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Kandinsky_-_Albertina_23493%2C_Raster%2C_1923.jpg",
+      "title": "Grid",
+      "artist": "Wassily Kandinsky",
+      "year": "1923",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Concord",
+    "h": "What an agreement leaves unsaid",
+    "d": "The G20 found words it could share by setting aside the hardest subjects; the old question is when silence serves peace and when it only postpones it.",
+    "b": [
+     "On Tuesday afternoon near Miami, the leaders of the Group of 20 closed their summit with a document the host called the Doral Declaration. It spoke of energy, regulation, small businesses and safe passage through three troubled waterways. According to reporting by Daily Sabah, it did not mention climate change, for the first time in the group's history, and made no explicit reference to the war in Ukraine. Brazil still declined to endorse it, which kept the text from standing as an official joint declaration of the whole group.",
+     "It is easy to read a document like this as a failure, and easy to read it as a success. Both readings miss something. Every agreement among rivals is made partly of what it says and partly of what it agrees not to say. The question is never whether to leave things out. It is what is left out, and at what cost.",
+     "## The arithmetic of give and take",
+     "Edmund Burke understood this as well as anyone. In his Speech on Conciliation with America, delivered to Parliament in March 1775 as the quarrel with the colonies hardened, he argued that all government, and indeed every human benefit and every prudent act, rests on compromise and exchange. We give up some claims, he said, so that we may enjoy others. Burke was not counseling weakness. He was warning that insisting on every point of principle can lose the very thing the principles were meant to protect. Parliament did not take his advice, and the colonies were lost.",
+     "The writer of Ecclesiastes, listing the seasons of human life, set speech and silence side by side as equals: \"a time to keep silence, and a time to speak.\" The line does not tell us which time is which. That judgment is left to us, and it is the hardest one in diplomacy.",
+     "Pascal, in his Pensées, was more unsettling. He observed that if everyone knew what others said about them in their absence, there would hardly be four friends left in the world. His point was not that friendship is false, but that social peace depends on a measure of tact, on things known and not pronounced. Nations are not so different. Leaders who sat at one table this week, some of them on opposite sides of active wars, could share a text only by leaving their deepest disagreements off the page.",
+     "## A table seen from every side",
+     "The image beside this essay is Juan Gris's Still Life with Checked Tablecloth, painted in 1915, while much of Europe was at war. Gris sets ordinary objects on a table and shows them from more than one angle at once. Edges are cut and refitted; a surface seen from above meets another seen from the side. Nothing is presented whole, and yet the picture holds together. Beneath it all runs the steady grid of the checked cloth, the one pattern every fragment shares. In black and white, the checks become a quiet structure of light and dark that keeps the competing views from flying apart.",
+     "That is a fair picture of what a summit text can be at its best: a common surface on which very different perspectives can rest without pretending to be one. The danger is that the shared grid becomes the whole picture, and the objects that would not fit are simply painted out.",
+     "Marcus Aurelius, writing his Meditations in army camps along the Danube, reminded himself each morning that he would meet people who were difficult, ungrateful and hostile, and that he was made to work with them anyway, as the hands work with the feet and the upper teeth with the lower. Cooperation, for him, did not require agreement about everything. It required refusing to treat the other as an enemy by nature.",
+     "Britain's prime minister, Andy Burnham, now inherits the G20 and its unfinished business, with a summit planned for Manchester next November. The subjects left off this year's page have not gone away. The war in Ukraine continues, and the climate does not read communiqués. Silence can make room for agreement. It cannot do the work that only speech, at the right time, can do."
+    ],
+    "q": "In your own disagreements, how do you tell a silence that keeps the peace from one that only delays a reckoning?",
+    "art": {
+     "id": "gris-tablecloth",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg/1280px-Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg",
+     "title": "Still Life with Checked Tablecloth",
+     "artist": "Juan Gris",
+     "year": "1915",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Daily Sabah",
+      "u": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news"
+     },
+     {
+      "n": "The Tribune (ANI)",
+      "u": "https://www.tribuneindia.com/news/usa-news/trump-passes-g20-presidency-to-uk-as-burnham-unveils-ai-health-good-growth-agenda-for-2027"
+     },
+     {
+      "n": "JBizNews",
+      "u": "https://jbiznews.com/g20-leaders-agree-doral-declaration-energy-shipping-ai-safety/"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261215-ev",
+   "label": "Tuesday, December 15, 2026",
+   "published": "2026-12-15T21:40:28+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2026-12-15",
@@ -2474,329 +2796,6 @@
    "id": "20261213-am",
    "label": "Sunday, December 13, 2026",
    "published": "2026-12-13T12:47:45+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-11",
-   "plate": {
-    "id": "nga-43418",
-    "src": "https://api.nga.gov/iiif/f7025a59-df26-47aa-8a26-8bfd64704e70/full/!1280,1280/0/default.jpg",
-    "title": "The Three Trees",
-    "artist": "Rembrandt van Rijn",
-    "year": "1643",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "World · Lebanon",
-     "h": "Lebanon’s prime minister refuses to yield as Hezbollah protests grow",
-     "d": "Crowds kept a cabinet meeting from taking place in Beirut, deepening a standoff over whether the Lebanese state can bring Hezbollah’s weapons under its control.",
-     "b": [
-      "Lebanon’s prime minister, Nawaf Salam, said his government will not reverse its decisions against Hezbollah, even as the group’s supporters kept up street protests that reached their tenth day on Thursday, December 10. Crowds surrounded the Grand Serail, the government headquarters in Beirut, burned tyres and blocked roads, stopping several ministers from reaching a cabinet meeting, which Salam then postponed, Al Jazeera reported.",
-      "In a televised address from the building that evening, Salam said: “We will not, under pressure or threat, retreat.” He said the number of soldiers and police wounded in the protests was more than ten times the number of protesters hurt, according to Arab News and Al Jazeera. Neither outlet gave a total. Salam listed road closures, attempts to block access to the airport, fireworks packed with nails, gunfire and petrol bombs as conduct that was not peaceful, and said anyone who attacked security forces would be prosecuted.",
-      "## How the standoff began",
-      "The dispute goes back to March 2, when the cabinet banned Hezbollah’s military and security activities after the group fired rockets into Israel following the U.S.-Israeli attack on Iran, Arab News reported. In October, a Hezbollah weapons shipment was seized on a road leading to Beirut, Euronews said. On December 1 the cabinet referred the case of 13 people suspected of smuggling explosives for Hezbollah to the Judicial Council, and President Joseph Aoun signed a decree backing the referral on December 9, according to Al Jazeera.",
-      "Hezbollah says it will not give up its weapons while Israel occupies parts of southern Lebanon and keeps up its attacks. Its leader, Naim Qassem, has described the fight as a matter of the group’s survival, while saying it does not want to clash with the army, Euronews reported. On Friday, Ali Damouche, a senior Hezbollah official, said the protests would go on until the group’s demands are met, and Al Jazeera reported that those demands have shifted toward replacing Salam’s government.",
-      "The group’s allies are not fully united. When Hezbollah’s ministers walked out over the referral, ministers from the Amal movement stayed in the room, though Amal’s leader, Parliament Speaker Nabih Berri, has reaffirmed the alliance and warned of risks to civil peace. The United States backs Salam, while Iran’s Mohsen Rezaei said efforts to disarm Hezbollah would fail. Israel’s military said it will hold drills on Sunday in northern Israel and in the area it occupies in southern Lebanon."
-     ],
-     "w": "The confrontation tests whether Lebanon’s government can claim a monopoly on arms from the country’s most powerful armed group, and both sides told Al Jazeera’s reporters they want to avoid violence even as positions harden.",
-     "x": "Watch whether the cabinet can meet in the coming days, whether Hezbollah escalates to the mass protests its officials have threatened, and Israel’s drills on Sunday, December 13.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
-      },
-      {
-       "n": "Arab News",
-       "u": "https://www.arabnews.com/middle-east/lebanons-salam-rejects-hezbollah-supporters-pressure-to-reverse-course-on-disarmament-3016027"
-      },
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
-      }
-     ],
-     "art": {
-      "id": "nga-47662",
-      "src": "https://api.nga.gov/iiif/75e1bc5b-43e5-44e3-8bed-4c652e5181af/full/!1280,1280/0/default.jpg",
-      "title": "The Roman Forum (Le Campo Vaccino)",
-      "artist": "Claude Lorrain",
-      "year": "1636",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden",
-     "m": 2
-    },
-    {
-     "k": "War · Iran",
-     "h": "Iran says it seized a U.S. underwater drone in the Strait of Hormuz",
-     "d": "Tehran’s claims of captured drones and tankers striking mines came as the U.S. said its blockade of Iranian ports was holding, keeping the waterway tense.",
-     "b": [
-      "Iran’s Revolutionary Guards said on Friday, December 11, that they had seized an American REMUS 600 unmanned underwater vehicle in the Strait of Hormuz, and Iranian state television aired footage of it, Anadolu Agency reported. Al Jazeera, citing Iranian media, said the Guards described it as the third U.S. underwater vehicle they had captured and said they had also taken acoustic navigation equipment. Anadolu dated the third capture to Thursday, so the timing is unclear. The REMUS 600 is a mid-sized drone used to map the seabed and locate mines, Gulf News has explained.",
-      "The announcement was framed as a reply to the U.S. military. A Guards spokesman, Hossein Mohabbi, posted an image on X in response to an update from Adm. Brad Cooper, the head of U.S. Central Command, who had said shipping traffic was moving normally. Mohabbi said the American footage was old. The sources Pax read reported no U.S. response to the drone claim, and it has not been independently confirmed.",
-      "## Claims of mine strikes",
-      "Iranian state television also reported on Friday that two oil tankers had struck naval mines, causing explosions and severe fires, one north of Oman’s Ghanam Island and the other in the eastern part of the strait, Reuters reported. Reuters said it could not verify the account. Earlier on Friday Iran had described a single tanker hitting a mine, as Pax reported in the Morning edition. Iran has not named the ships or reported casualties.",
-      "Central Command said on Friday that its forces continue to strictly enforce the blockade of Iranian ports it imposed in April, and that 170 commercial ships have been turned away, Gulf News reported. The UK Maritime Trade Operations centre counted 161 confirmed transits of the strait over the past week, roughly 80% below pre-war levels, and 115 incidents in the strait since the conflict began.",
-      "The new claims follow Iran’s announcement on Friday that, from January 1, ships that call at Israeli ports will be barred from the strait for up to two years. Al Jazeera reported that neither the United States nor Israel had responded to that measure."
-     ],
-     "w": "Each report of mines and seized equipment adds risk for shipping in the world’s most important oil chokepoint, even as oil prices fall on hopes of de-escalation.",
-     "x": "Watch for any U.S. confirmation or denial of the drone seizure, independent reports on the tankers, and how Iran enforces its Israeli-port ban from January 1.",
-     "src": [
-      {
-       "n": "Anadolu Agency",
-       "u": "https://www.aa.com.tr/en/world/iran-says-it-seized-us-underwater-drone-in-strait-of-hormuz/4156148"
-      },
-      {
-       "n": "Reuters (via Arab News)",
-       "u": "https://www.arabnews.pk/middle-east/iran-says-two-oil-tankers-hit-naval-mines-in-strait-of-hormuz-3009689"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.yahoo.com/news/world/articles/iran-24-month-hormuz-ban-110538644.html"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/mena/iran-claims-us-underwater-drone-seizure-how-rovs-spy-map-and-hunt-mines-1.500690559"
-      }
-     ],
-     "art": {
-      "id": "nga-210449",
-      "src": "https://api.nga.gov/iiif/1dcffa8c-e131-43ef-9375-f063fec57145/full/!1280,1280/0/default.jpg",
-      "title": "Two Dutch Frigates",
-      "artist": "Reinier Nooms, called Zeeman",
-      "year": "c. 1652 /1654",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.aa.com.tr/en/world/iran-says-it-seized-us-underwater-drone-in-strait-of-hormuz/4156148",
-     "m": 2
-    },
-    {
-     "k": "Politics · Shutdown",
-     "h": "Senate clears a key stopgap vote, but a brief lapse is possible",
-     "d": "An 85-14 vote all but assures the funding bill will pass, but one senator’s demand could push the final vote past Friday’s midnight deadline.",
-     "b": [
-      "The U.S. Senate voted 85 to 14 on Friday, December 11, to advance the House-passed bill that would keep most of the federal government funded until March 19, far more than the 60 votes needed, ABC News and CBS News reported. The bill mostly holds spending at current levels and carries full-year funding for Veterans Affairs, military construction and the legislative branch, according to CBS and Government Executive.",
-      "The procedural vote did not end the suspense. To hold the final vote before funding runs out at midnight, leaders need every senator to agree to skip the usual waiting time. Late on Friday afternoon the Senate had not yet scheduled that vote, the Virginia Mercury reported. If no agreement is reached, the final vote would probably come on Saturday, causing a short lapse in funding. ABC said such a lapse would have almost no practical effect.",
-      "## A demand about the clock",
-      "The main obstacle is Senator Rick Scott, a Florida Republican, who has said he will not support the bill unless the Senate votes on his measure to make daylight saving time permanent, according to the Virginia Mercury. President Donald Trump said on social media that he backed the daylight saving bill but appeared to urge Scott not to stand in the way of keeping the government open.",
-      "The bigger fight of the week was over Iran. Democrats had pushed to bar Pentagon funding for offensive operations in the war with Iran and blocked a larger Senate package, which also carried the annual defense policy bill, a farm bill and a renewal of surveillance powers, in a procedural vote on Wednesday. “It all came down to getting agreement on Iran,” said Senator John Hoeven, a North Dakota Republican, CBS reported. The Iran limits are not in the House bill.",
-      "Majority Leader John Thune told senators he was disappointed that Congress was not doing more and warned that the Senate was running out of time this year, according to Government Executive and NPR. The House passed the stopgap 344 to 74 on Wednesday."
-     ],
-     "w": "Even a brief lapse would be a reminder of how one senator can hold up must-pass bills, and the stopgap only moves the larger spending fight to March.",
-     "x": "Watch whether senators agree to a final vote on Friday night or it slips to Saturday, and whether the defense and farm bills move before Congress leaves for the year.",
-     "src": [
-      {
-       "n": "ABC News",
-       "u": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-      },
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
-      },
-      {
-       "n": "Government Executive",
-       "u": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
-      },
-      {
-       "n": "Virginia Mercury (States Newsroom)",
-       "u": "https://warrencountyva.com/2026/12/11/us-senate-inches-toward-passing-stopgap-bill-as-midnight-deadline-approaches/"
-      },
-      {
-       "n": "NPR (via KLCC)",
-       "u": "https://www.klcc.org/npr-news/2026-12-11/senate-inches-closer-on-vote-to-avoid-an-end-of-day-government-shutdown"
-      }
-     ],
-     "art": {
-      "id": "nga-354",
-      "src": "https://api.nga.gov/iiif/65c3d1bf-46c0-439d-a489-d36e0471328d/full/!1280,1280/0/default.jpg",
-      "title": "Cupid with the Wheel of Time",
-      "artist": "Titian",
-      "year": "c. 1515/1520",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
-     "m": 1
-    },
-    {
-     "k": "Markets · Stocks",
-     "h": "Stocks end a bruising week mixed as tech rebounds and oil sinks",
-     "d": "The Nasdaq rose 1% on Friday, but the major indexes still lost 2% to 3% for the week after a Fed rate rise and doubts about AI spending.",
-     "b": [
-      "U.S. stocks finished a volatile week with mixed results on Friday, December 11. The Nasdaq Composite rose 1.09% to 23,587.96 and the S&P 500 gained 0.28% to 7,066.17, while the Dow Jones Industrial Average slipped 0.31% to 48,993.88, according to Yahoo Finance market data. TipRanks reported the same percentage moves.",
-      "The rebound did not undo the damage. Both outlets put the weekly loss for the Dow and the S&P 500 at about 3%. Estimates for the Nasdaq differed, from nearly 2% in TipRanks’ tally to about 2.5% in Yahoo Finance’s afternoon figures. Yahoo said the declines were on course to be the steepest since a sell-off on November 20.",
-      "Two forces drove the week. On Wednesday the Federal Reserve raised its benchmark rate by a quarter point, to a range of 4% to 4.25%, its second increase this year, in a unanimous decision, Al Jazeera reported. Fed officials kept up the hawkish tone on Friday. “It may warrant more aggressiveness as we go forward,” Chicago Fed President Austan Goolsbee said, according to Yahoo Finance. Doubts about the artificial intelligence build-out deepened on Thursday after Nscale, a company that rents out AI computing capacity, paused a data center project for lack of funding, TipRanks reported.",
-      "## Airlines take off",
-      "Falling oil was the week’s relief. U.S. crude dropped nearly 6% on Friday to about $77 a barrel, its lowest since August, after the House voted to curb the Iran war and Israel changed prime ministers, Yahoo Finance said. Airline shares jumped: United Airlines rose about 11% and Delta about 8%, and American and Southwest gained roughly 7% to 10%, depending on the source and time of day.",
-      "Chip and technology shares steadied. Micron rose about 6% and Meta about 5%, TipRanks reported. Nvidia touched a 52-week low of $123.88 before ending the day about 2% higher, though Yahoo noted the stock has lost nearly half its value since its October 6 record. The 10-year Treasury yield eased to about 4.88%, and the VIX, a gauge of expected volatility, fell about 10%."
-     ],
-     "w": "Higher interest rates and doubts about AI spending have shaken the stocks that led the market, and cheaper oil is the main offsetting relief for the economy.",
-     "x": "Watch whether oil keeps falling and how Fed officials describe the pace of further rate increases planned for 2027.",
-     "src": [
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
-      },
-      {
-       "n": "TipRanks",
-       "u": "https://www.tipranks.com/news/wall-street-closes-out-losing-week-for-stocks"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
-      }
-     ],
-     "art": {
-      "id": "nga-57418",
-      "src": "https://api.nga.gov/iiif/a74f2aea-2c0f-4215-a8b1-894a8cb3997a/full/!1280,1280/0/default.jpg",
-      "title": "The Marketplace in Bergen op Zoom",
-      "artist": "Abel Grimmer",
-      "year": "probably 1590 and 1597",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-     "m": 2
-    },
-    {
-     "k": "Health · Diabetes",
-     "h": "FDA approves Lilly’s GLP-1 pill Foundayo for type 2 diabetes",
-     "d": "The once-daily tablet, already cleared for weight loss, gives people with type 2 diabetes a GLP-1 drug they can take without injections or food rules.",
-     "b": [
-      "The U.S. Food and Drug Administration on Friday, December 11, approved Eli Lilly’s Foundayo, also known as orforglipron, to help adults with type 2 diabetes lower their blood sugar, alongside diet and exercise, Reuters and the medical journal AJMC reported. The pill was approved for chronic weight management on April 1, according to Pharmacy Times.",
-      "Foundayo belongs to the GLP-1 class of drugs, which includes Ozempic and Wegovy, but it is a small molecule rather than a peptide, which lets it be taken as a pill once a day with or without food. Patients do not need to fast or wait after a dose, Pharmacy Times reported. The FDA reviewed the application under its Commissioner’s National Priority Voucher pilot, AJMC said.",
-      "## What the trials showed",
-      "The approval rests on five studies in Lilly’s ACHIEVE program, covering more than 6,000 adults, AJMC reported. In a 52-week head-to-head trial against oral semaglutide, the drug in Novo Nordisk’s Ozempic pill, the two Foundayo doses studied cut average blood sugar, measured by A1C, by about 1.7 and 1.9 percentage points, compared with about 1.2 and 1.5 points for semaglutide. People on the top dose of Foundayo lost 8.2% of their body weight, against 5.3% on the highest semaglutide dose. Another trial in 2,749 adults at higher cardiovascular risk found the pill no worse than insulin glargine on major heart events.",
-      "The drug has drawbacks. The most common side effects are nausea, diarrhea, vomiting, headache, fatigue, hair loss and dizziness, and the label carries a boxed warning about thyroid tumors, AJMC said. In the head-to-head trial, about 9% to 10% of Foundayo patients stopped treatment because of side effects, roughly twice the rate on semaglutide, Pharmacy Times reported. The label also carries a new warning about a rare optic nerve condition.",
-      "Lilly said two of the three largest pharmacy benefit managers will cover the drug for diabetes. Reuters noted that Novo’s Ozempic pill is already approved for type 2 diabetes and that Foundayo sales have fallen short of Wall Street’s expectations."
-     ],
-     "w": "A GLP-1 pill without food or timing rules could make one of the most effective classes of diabetes drugs easier for many patients to start and keep taking.",
-     "x": "Watch how fast insurers expand coverage and whether the diabetes approval lifts Foundayo’s sales against Novo Nordisk’s pills.",
-     "src": [
-      {
-       "n": "Reuters (via KFGO)",
-       "u": "https://kfgo.com/2026/12/11/us-fda-approves-lillys-foundayo-pill-for-adults-with-type-2-diabetes/"
-      },
-      {
-       "n": "AJMC",
-       "u": "https://www.ajmc.com/view/fda-expands-orforglipron-approval-to-adults-with-type-2-diabetes"
-      },
-      {
-       "n": "Pharmacy Times",
-       "u": "https://www.pharmacytimes.com/view/fda-approves-orforglipron-for-type-2-diabetes"
-      }
-     ],
-     "art": {
-      "id": "nga-93062",
-      "src": "https://api.nga.gov/iiif/b03511d8-03a1-4b14-92a3-e31537edcc32/full/!1280,1280/0/default.jpg",
-      "title": "Dr. Louis Martinet",
-      "artist": "Jean-Auguste-Dominique Ingres",
-      "year": "1826",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://kfgo.com/2026/12/11/us-fda-approves-lillys-foundayo-pill-for-adults-with-type-2-diabetes/",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "FDIC finalizes bank stablecoin rules as bitcoin hovers near $46,700",
-     "d": "The FDIC set the terms for banks to issue dollar-backed tokens, while U.S. agencies push ahead on crypto rules that Congress failed to pass.",
-     "b": [
-      "Bitcoin traded near $46,700 late on Friday afternoon, December 11, down about 1.3% over 24 hours, according to CoinDesk’s market data, little changed from the morning. Ether was near $1,444, down about 1.1%. Fortune had put bitcoin at about $46,685 at 8 a.m. Eastern time. The Block’s data showed slightly weaker readings, with bitcoin around $46,500 and ether near $1,440. Prices have been pressed down all week by the Fed’s rate rise and the sell-off in technology shares, and bitcoin is hovering near the level that would mark a record tenth straight weekly loss, as Pax reported earlier.",
-      "The more lasting news came from Washington. The board of the Federal Deposit Insurance Corporation on Thursday approved a final rule that lets banks it supervises issue payment stablecoins, digital tokens pegged to the dollar, through subsidiaries, The Block reported. It is the agency’s main step in carrying out the GENIUS Act, the federal stablecoin law.",
-      "## What the rule requires",
-      "Issuers must hold reserves equal to every token in circulation and generally redeem tokens within two business days, The Block said. They need at least $5 million in capital, can place no more than 40% of reserves with any single counterparty outside Treasury securities and cleared repurchase deals, and must alert the FDIC if redemption requests top 10% of tokens in a day. Bank deposits held as reserves will not be insured for token holders. The rule takes effect on January 18, 2027, and follows a similar rule finalized by the Office of the Comptroller of the Currency on October 21, Bitcoin Magazine reported.",
-      "Other agencies are moving too, because Congress did not pass broader crypto legislation. The CLARITY Act, a broader bill setting rules for crypto markets, fell short in a 49-50 procedural vote in September, well under the 60 votes needed, Bitcoin Magazine said. The Securities and Exchange Commission proposed on Tuesday to let broker-dealers hold bitcoin for customers. “The marketplace, not the Commission, should determine which technologies and business models prevail,” SEC Chairman Paul Atkins said this week. Democratic senators have argued that the SEC’s main crypto proposal exceeds its legal authority, and Senator Adam Schiff warned that the CFTC would answer to a new Congress in January."
-     ],
-     "w": "Final banking rules make it possible for regulated banks to issue dollar tokens, a policy shift that will outlast the current slump in crypto prices.",
-     "x": "Watch for the FDIC rule taking effect on January 18 and for the SEC and CFTC proposals, which a new Congress may try to reverse.",
-     "src": [
-      {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
-      },
-      {
-       "n": "Bitcoin Magazine",
-       "u": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse"
-      },
-      {
-       "n": "Fortune",
-       "u": "https://fortune.com/article/price-of-bitcoin-12-11-2026/"
-      }
-     ],
-     "art": {
-      "id": "popova-architectonic",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Architectonic_Painting_-_Lyubov_Popova.jpg/1280px-Architectonic_Painting_-_Lyubov_Popova.jpg",
-      "title": "Architectonic Painting",
-      "artist": "Lyubov Popova",
-      "year": "1917",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-     "m": 2
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Constancy",
-    "h": "The rock and the wave: on standing firm",
-    "d": "A prime minister and a senator both refused to bend this week, a reminder that firmness is a virtue only when it serves something larger than itself.",
-    "b": [
-     "On Thursday evening, with protesters massed outside the Grand Serail in Beirut and his cabinet unable to meet, Lebanon’s prime minister, Nawaf Salam, went on television to say that his government would not retreat under pressure or threat. He added that backing down might look like a quick way to save the holiday season. A day later, in Washington, a single senator held up the vote that would keep the federal government open, saying he would not consent until he got a vote of his own on daylight saving time.",
-     "Both men were refusing to bend. The two refusals differ greatly in scale and stakes, and the question they raise is an old one. When is holding firm a virtue, and when is it only stubbornness under a better name?",
-     "## What the philosophers asked",
-     "The Stoics prized firmness above almost everything. In his essay On the Firmness of the Wise Man, Seneca argues that a person of real virtue cannot truly be injured, because insults and losses touch only what was never his to keep. Marcus Aurelius, writing his Meditations in army camps along the Danube, gives the idea its most famous image: be like the headland against which the waves keep breaking, which stands still while the water around it falls quiet.",
-     "Yet the Stoics never praised firmness for its own sake. For them, steadiness was worth having only when it was anchored in reason and in duty to others. A rock that refuses to move is admirable when it shelters a harbour. It is merely an obstacle when it blocks a channel that ships need to pass.",
-     "Montaigne, who loved the Stoics but distrusted their sternness, wrote a short essay called Of Constancy. He observes that resolution does not forbid us from stepping aside when a blow can be avoided; it asks only that we bear patiently what cannot be. Constancy, on his account, is not stiffness. It is the refusal to be ruled by fear, which is different from the refusal ever to change one’s course.",
-     "Lincoln, closing his second inaugural address in 1865, joined firmness to humility in a single phrase. He asked the nation to act “with firmness in the right, as God gives us to see the right.” The qualifier matters. It admits that our sight is partial, and that the firmest people must also be willing to look again.",
-     "The Book of Ecclesiastes offers a quieter counsel. Its catalogue of seasons, a time to tear down and a time to build, a time to keep and a time to throw away, suggests that wisdom lies less in any fixed posture than in reading the hour. The same act of holding on can be loyalty in one season and folly in the next. Shakespeare saw the danger on the other side. In Julius Caesar, Caesar boasts that he is as constant as the northern star and brushes aside a petitioner’s plea, moments before he is struck down by men who had come to fear exactly that rigidity.",
-     "## The print",
-     "Utagawa Hiroshige’s A Great Wave by the Coast, from around 1835, shows the sea rising at the edge of the land. Nothing in it is still for long. The water gathers, curls and falls, and yet the shore remains, not because it resists in anger but because it is what it is. The wave is magnificent, and it passes. Hiroshige leaves the viewer to decide which deserves more admiration, the force that crashes or the ground that endures.",
-     "That is the question behind this week’s standoffs. A government that will not surrender its authority to crowds may be defending the basic promise that a state makes to all its citizens. A lawmaker who withholds consent on a must-pass bill to win a vote on his own priority is testing how far one member’s leverage should reach. Both are firm. The measure of each is what the firmness protects, and who bears its cost.",
-     "The Stoics would say that constancy is proved not in the moment of defiance but in the long patience afterward: in keeping the door to dialogue open, as Salam said his government would, and in knowing which ground is worth holding."
-    ],
-    "q": "When you refuse to bend, how do you tell whether you are standing for something or simply standing in the way?",
-    "art": {
-     "id": "hiroshige-wave",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hiroshige_A_great_wave_by_the_coast.jpg/1280px-Hiroshige_A_great_wave_by_the_coast.jpg",
-     "title": "A Great Wave by the Coast",
-     "artist": "Utagawa Hiroshige",
-     "year": "c. 1835",
-     "pos": "50% 40%"
-    },
-    "src": [
-     {
-      "n": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
-     },
-     {
-      "n": "Arab News",
-      "u": "https://www.arabnews.com/middle-east/lebanons-salam-rejects-hezbollah-supporters-pressure-to-reverse-course-on-disarmament-3016027"
-     },
-     {
-      "n": "Virginia Mercury (States Newsroom)",
-      "u": "https://warrencountyva.com/2026/12/11/us-senate-inches-toward-passing-stopgap-bill-as-midnight-deadline-approaches/"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261211-ev",
-   "label": "Friday, December 11, 2026",
-   "published": "2026-12-11T21:43:30+00:00"
   }
  ]
 }

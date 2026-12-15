@@ -1,6 +1,328 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-15",
+   "plate": {
+    "id": "nga-158587",
+    "src": "https://api.nga.gov/iiif/6340c60b-570f-4872-b3be-16858dccafd0/full/!1280,1280/0/default.jpg",
+    "title": "Sunset at Scheveningen:  A Fleet of Fishing Vessels at Anchor",
+    "artist": "Hendrik Willem Mesdag",
+    "year": "1894",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · G20",
+     "h": "G20 ends with a Doral Declaration silent on climate and Ukraine",
+     "d": "The closing text backs energy, deregulation and open sea lanes, but Brazil's refusal kept it from standing as an official joint G20 declaration.",
+     "b": [
+      "The Group of 20 summit at President Trump's Doral resort near Miami ended on Tuesday, December 15, with a statement the White House calls the Doral Declaration. Trump announced it at the closing session at about 2:30 p.m. Eastern time, JBizNews reported, describing it as an affirmation of the private sector's role, of cutting excessive regulation and of pro-growth policy, according to The Hill.",
+      "Its standing is disputed. Daily Sabah, citing the German news agency dpa, reported that 19 G20 members, among them China, Russia, Turkey and the European Union, backed the text along with invited guest countries, but that Brazil refused to endorse it. That refusal, the paper said, kept the document from being adopted as an official joint G20 declaration. Other outlets, including India's Tribune, described it simply as adopted. According to the South China Morning Post, as cited by EconoTimes, every G20 leaders' summit since 2008 had closed with a joint declaration or communique.",
+      "## What it says and what it leaves out",
+      "The text affirms each member's sovereign right to choose its own mix of energy sources and gives conventional fuels a place alongside low-emission technology, Daily Sabah reported, quoting the document. It calls for free and safe passage through the Strait of Hormuz, the Bab el-Mandeb Strait and the Black Sea, three waterways disrupted by war, and urges governments to avoid unnecessary export restrictions. On artificial intelligence, JBizNews said, it leaves the rules to each country and encourages voluntary cooperation. It does not change any tariffs.",
+      "Two subjects are missing. According to Daily Sabah, the declaration does not mention climate change, a first in the group's history, and makes no explicit reference to the war in Ukraine, a first since Russia's full-scale invasion in February 2022.",
+      "Trump then handed the G20 presidency to Britain's prime minister, Andy Burnham. The Tribune, carrying a report from the ANI news agency, said Burnham set out a year focused on trustworthy AI, universal health care and what he called good growth, and said the next leaders' summit would be held in Manchester next November. He also rebuked the Russian delegation, calling its remarks at the closing session \"a wildly inaccurate and highly insulting piece of propaganda.\"",
+      "After the summit, Trump was scheduled to hold a news conference and then host China's president, Xi Jinping, at a private dinner, their fourth in-person meeting this year, CBS News reported. No outcome had been reported by early evening."
+     ],
+     "w": "The G20 accounts for most of the world's output and trade. A closing text without climate or Ukraine, and without Brazil's backing, shows how far the U.S. presidency has moved the group's agenda and how thin its consensus has become.",
+     "x": "Britain now leads the G20, with leaders due in Manchester next November. Watch for any word on trade from Trump and Xi after their dinner.",
+     "src": [
+      {
+       "n": "Daily Sabah",
+       "u": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news"
+      },
+      {
+       "n": "The Tribune (ANI)",
+       "u": "https://www.tribuneindia.com/news/usa-news/trump-passes-g20-presidency-to-uk-as-burnham-unveils-ai-health-good-growth-agenda-for-2027"
+      },
+      {
+       "n": "The Hill (via Yahoo)",
+       "u": "https://www.yahoo.com/news/politics/articles/live-updates-trump-takes-shots-172152209.html"
+      },
+      {
+       "n": "JBizNews",
+       "u": "https://jbiznews.com/g20-leaders-agree-doral-declaration-energy-shipping-ai-safety/"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
+      }
+     ],
+     "art": {
+      "id": "nga-32724",
+      "src": "https://api.nga.gov/iiif/a6afb513-d3ef-44b7-a1eb-6b5d04bd41d9/full/!1280,1280/0/default.jpg",
+      "title": "La Piera del Bando. V.",
+      "artist": "Canaletto",
+      "year": "c. 1735/1746",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Turkey",
+     "h": "Trump says Turkey will get F-35s after giving up Russian missiles",
+     "d": "The deal would end a seven-year rift that pushed a NATO ally out of America's most advanced fighter program over its purchase of Russia's S-400 system.",
+     "b": [
+      "President Trump said at the G20 summit near Miami that the United States will sell F-35 fighter jets to Turkey, reversing a ban his first administration imposed in 2019, CBS News reported. Speaking to President Recep Tayyip Erdogan on Tuesday, December 15, Trump said he had talked with Secretary of State Marco Rubio and told him, \"your F-35s are all set to go.\" He said Turkey's F-16s were cleared as well.",
+      "The condition was Turkey's Russian-made S-400 air defense system. On Monday, Trump said Turkey had to get rid of the S-400s and had agreed to do so, according to CBS. Meduza, citing Bloomberg, reported that he went further and said Turkey had in fact already done it. Turkey's Defense Ministry declined to comment, Meduza said, and no Turkish confirmation had been reported.",
+      "## A long dispute",
+      "Turkey bought the S-400s in 2019. Washington responded by removing it from the F-35 program, arguing that the Russian system posed a security risk and could not work with NATO equipment, and by sanctioning Turkey's defense procurement agency under a U.S. law aimed at purchases of Russian weapons, Türkiye Today reported. Congress later passed legislation barring F-35 transfers to Turkey, CBS said, though the ban can be waived if the S-400s are moved to another country.",
+      "Turkey had planned to buy 100 F-35s and paid about $1.4 billion, according to Meduza's account of Bloomberg's reporting. Six jets were built for it, but their delivery was blocked. If the transfer goes ahead, delivery could take more than a year because of upgrades and pilot training.",
+      "Where the Russian missiles will go is unclear. Trump said he knew but would not say, Türkiye Today reported. Bloomberg, cited by Meduza, and Middle East Eye, cited by Türkiye Today, reported that Turkey would pass them to Indonesia. Indonesia's Defense Ministry said it had neither a decision nor a plan to buy them, and Russia's ambassador in Jakarta said Turkey had no right to transfer the systems without Moscow's consent. Trump separately said Iraq was looking at the S-400."
+     ],
+     "w": "Returning Turkey to the F-35 program would close one of the deepest rifts inside NATO and strengthen U.S. ties on the alliance's southeastern flank, while testing how much say Russia keeps over weapons it has sold.",
+     "x": "Watch for confirmation from Ankara, for whether Congress accepts a waiver, and for where the S-400s finally go.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/"
+      },
+      {
+       "n": "Meduza",
+       "u": "https://meduza.io/en/news/2026/12/15/trump-says-turkey-agreed-to-give-up-russian-s-400s-in-exchange-for-delivery-of-american-f-35-fighter-jets"
+      },
+      {
+       "n": "Türkiye Today",
+       "u": "https://www.turkiyetoday.com/world/trump-says-turkiye-and-us-struck-f-35-deal-in-talks-with-erdogan-at-g20-3234541"
+      }
+     ],
+     "art": {
+      "id": "veranzio-homovolans",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fausto_Veranzio_homo_volans.jpg/1280px-Fausto_Veranzio_homo_volans.jpg",
+      "title": "Homo Volans, from Machinae Novae",
+      "artist": "Fausto Veranzio",
+      "year": "1616",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
+     "m": 1
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran orders its forces to challenge the U.S. naval blockade",
+     "d": "A senior security official says Iranian commanders may fire on American warships that come too close to Iranian vessels, raising the risk of direct clashes at sea.",
+     "b": [
+      "Iran has ordered its armed forces to begin lifting the American naval blockade of its ports by force, according to Mohsen Rezaei, secretary of the Supreme National Security Council. Speaking in a state television interview on Monday, December 14, he said the General Staff had issued the first such order and that further phases would follow, Al Arabiya, citing Reuters, and The New Arab reported.",
+      "Rezaei said Iranian forces would strike U.S. Navy ships that came within a certain distance of Iranian vessels, without saying what that distance was. \"We will strike their vessels without a doubt,\" he said, according to both outlets. Gulf News reported that no attack on American ships had been reported by Tuesday, and The Defense Post said the order could not be independently verified.",
+      "## A blockade in its second phase",
+      "The United States first blockaded Iran's ports from April 13 to June 18, according to a timeline Gulf News compiled from U.S. Central Command statements, and reimposed the blockade in July after an interim arrangement broke down. By December 3, CENTCOM said, U.S. forces had turned back 163 vessels in the current phase. Iran's visible crude exports have fallen to near zero in recent months, Al Arabiya and The New Arab reported.",
+      "Rezaei also said he had not answered a letter from Vice President JD Vance seeking to revive talks, The Defense Post reported, and that if Washington wanted to deal directly, Iran's conditions would have to be accepted clearly and in writing. Iran has not published the full list.",
+      "There was no immediate American response to Rezaei's remarks, Gulf News said. CENTCOM has said its aircraft patrol the Strait of Hormuz around the clock both to protect commercial shipping and to enforce the blockade. Iran's Revolutionary Guards have claimed in recent days that tankers struck mines in the strait, claims CENTCOM has disputed, according to The Defense Post.",
+      "The war's other front stayed active. Early on Tuesday, the Saudi-led coalition said its air defenses had intercepted a Houthi ballistic missile fired toward Riyadh, Gulf News reported, and Khaleej Times later reported that six Houthi drones were intercepted around the capital and in the west of the kingdom. No casualties were reported."
+     ],
+     "w": "Iran has now set out a trigger for direct naval clashes with the United States in waters that carry much of the world's oil and liquefied gas, at a time when attacks on shipping are already rising.",
+     "x": "Watch for any U.S. response and for incidents near Iranian vessels in the Gulf. Vance's letter and Iran's written conditions are the only visible channel for talks.",
+     "src": [
+      {
+       "n": "Al Arabiya",
+       "u": "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/iran-issues-orders-aimed-breaking-us-naval-blockade"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/iranian-forces-ordered-to-break-us-blockade-in-first-step-rezaei-1.500784120"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/"
+      },
+      {
+       "n": "Khaleej Times",
+       "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-15-2026"
+      }
+     ],
+     "art": {
+      "id": "vandevelde-fleet",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg/1280px-A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg",
+      "title": "A Large Dutch Ship with a Fleet at Sea",
+      "artist": "Willem van de Velde the Elder",
+      "year": "c. 1672",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Dow erases its 2026 gains as rate fears and AI doubts deepen",
+     "d": "A second straight day of heavy selling left the blue-chip index lower for the year and more than 10% below its August record.",
+     "b": [
+      "U.S. stocks fell sharply for a second day on Tuesday, December 15, and the Dow Jones Industrial Average gave up all of its gains for the year. The Dow lost 786.04 points, or 1.62%, to close at 47,713.51, the Associated Press reported. The S&P 500 fell 1.30% to 6,893.46, the Nasdaq composite dropped 0.87% to 23,106.43, and the Russell 2000 index of smaller companies slid 1.34%.",
+      "By the AP's figures, the Dow is now down 0.7% for 2026 and the Nasdaq down 0.6%, while the S&P 500 is clinging to a 0.7% gain. Yahoo Finance noted that the Dow is in correction territory, more than 10% below its record close of 54,349 on August 5.",
+      "## Rates and the AI trade",
+      "Large technology companies did much of the damage. The AP named Nvidia, Apple and Microsoft among the heaviest weights. Nvidia fell 3.56% to $119.22, its lowest close since May 2025, according to Yahoo Finance, which linked the slide in part to congressional concern over its chips reaching China. Oracle went the other way, jumping about 9.7% after quarterly results beat forecasts and cloud revenue rose 80%.",
+      "Interest rates hung over the session. Treasury yields slipped after the November producer-price report showed wholesale inflation cooling slightly while remaining high, the AP said. Yahoo Finance reported that the figures strengthened the case for the Federal Reserve to raise rates again in January, and that Goldman Sachs had raised its estimate of the chance of a U.S. recession within a year to 20% from 15%.",
+      "Elsewhere, U.S. crude oil fell about 2% to $75.93 a barrel, gold rose about 1%, and the VIX, a gauge of expected stock swings, climbed to 25.3, according to Yahoo Finance's market data."
+     ],
+     "w": "When selling spreads from AI stocks to the broad market while the Fed is still expected to raise rates, it threatens household savings and corporate investment heading into 2027.",
+     "x": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on Thursday about Nvidia chips reaching China; the Fed's next decision comes in January.",
+     "src": [
+      {
+       "n": "Associated Press (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
+      }
+     ],
+     "art": {
+      "id": "brueghel-birdtrap",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg",
+      "title": "Winter Landscape with a Bird Trap",
+      "artist": "Pieter Brueghel the Younger",
+      "year": "1630s",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+     "m": 1
+    },
+    {
+     "k": "Health · Sjögren's",
+     "h": "FDA approves first targeted drug for severe Sjögren's disease",
+     "d": "Novartis's ianalumab gives adults with the most serious form of the autoimmune disease an approved therapy aimed at its cause, though its trial gains were modest.",
+     "b": [
+      "The Food and Drug Administration has approved ianalumab, which Novartis will sell as Khondaya, for adults with severe Sjögren's disease, the company announced on Tuesday, December 15, according to AJMC and BioPharm International. Novartis calls it the first targeted treatment for the disease in the United States.",
+      "Sjögren's is the second most common rheumatic autoimmune disease. More than half a million Americans have been diagnosed, and up to a quarter are estimated to have severe disease, according to Novartis. In severe cases, overactive immune cells called B cells invade glands and tissues throughout the body, driving inflammation that causes dryness, fatigue, joint pain and sometimes serious complications in other organs, both outlets reported.",
+      "Ianalumab is an antibody that works in two ways: it removes B cells and blocks a receptor, known as BAFF-R, that the cells need to stay active and survive. It is injected under the skin.",
+      "## What the trials showed",
+      "The approval rests on two year-long trials, NEPTUNUS-1 with 275 patients and NEPTUNUS-2 with 504. In both, a monthly dose reduced disease activity, measured on a standard scale, more than a placebo did after 48 weeks: by 6.4 points against 5.1 in the first trial and 6.5 against 5.5 in the second, AJMC reported. A dose given every three months did not differ significantly from placebo. BioPharm International noted that the gaps were small and that patients' own reports of their symptoms did not differ significantly from placebo. The results were published in the New England Journal of Medicine.",
+      "Side effects were broadly similar to placebo. The most common were reactions at or after the injection and a drop in a type of white blood cell. The label warns about infections, the reactivation of hepatitis B and a possible higher risk of some cancers.",
+      "\"For the first time, certain people living with Sjögren's have an FDA-approved disease-modifying therapy,\" said Janet Church, chief executive of the Sjögren's Foundation, according to AJMC."
+     ],
+     "w": "Patients with severe Sjögren's have had no approved treatment aimed at the disease itself. A therapy that targets its immune machinery is a first, even if the measured benefit is modest.",
+     "x": "Watch for the price, insurance coverage, and how doctors weigh the drug's modest gains against its infection risks.",
+     "src": [
+      {
+       "n": "AJMC",
+       "u": "https://www.ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease"
+      },
+      {
+       "n": "BioPharm International",
+       "u": "https://www.biopharminternational.com/view/fda-approves-novartis-khondaya-as-first-targeted-therapy-for-severe-sj-gren-s-disease"
+      }
+     ],
+     "art": {
+      "id": "nga-57022",
+      "src": "https://api.nga.gov/iiif/ad49efa3-2daf-4b3e-a673-7ee17e29789c/full/!1280,1280/0/default.jpg",
+      "title": "The Young Doctor",
+      "artist": "Eastman Johnson",
+      "year": "probably c. 1848",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slips back toward $45,000 as rate-rise talk hits risk assets",
+     "d": "Bitcoin gave back part of its recovery as a senior Fed official signaled more rate increases, and a central bank's gold sale raised questions about reserve demand.",
+     "b": [
+      "Bitcoin fell back toward $45,000 on Tuesday afternoon, December 15, giving back part of its recovery from an overnight low near $43,670, according to CoinDesk. CoinDesk put it at $44,800 at 12:24 p.m. Eastern time, down 4% over 24 hours, and at about $45,500 an hour later. Around the stock market's close, Yahoo Finance's market data showed it near $45,234, down about 2.4% over 24 hours. Ether traded near $1,405 later in the day, down about 1.3%, according to CoinDesk's price data, with a 24-hour low of about $1,354, crypto.news reported.",
+      "The pressure came mostly from rates. John Williams, president of the New York Federal Reserve, said further rate increases will be needed next year and described the AI boom as a persistent source of inflation, CoinDesk reported. The dollar index held near its highest level since March 2025, and the Dow turned negative for the year. Liquidations of leveraged bets over the past day were estimated at between $646 million and $742 million, depending on the data provider, according to MLQ and CoinDesk.",
+      "## A central bank's verdict on gold",
+      "A separate decision in Australia drew attention from crypto investors. The Reserve Bank of Australia said it had sold about 36 tonnes of gold, close to half its holdings, beginning in late September, its first gold sale since 1997, according to European Business Magazine and Nacionale. The sales raised about 7.2 billion Australian dollars, kept as foreign-currency reserves.",
+      "Assistant Governor Christopher Kent said in a speech in Sydney that gold's rally had made the reserves more volatile and less liquid, and the bank now caps gold at 10% of its unhedged reserve portfolio. He said the sale was not a bet on the gold price. Asked about digital assets, Kent said the bank had not given them \"the time of day,\" CoinDesk reported.",
+      "CoinDesk argued that if gold struggles to pass a central bank's tests for liquidity and stability, bitcoin, with a market value of about $900 billion against gold's roughly $26 trillion and with far wider price swings, faces a much longer road to becoming a reserve asset."
+     ],
+     "w": "Bitcoin is trading as a high-risk asset tied to interest rates, and a major central bank's retreat from even part of its gold shows how far reserve managers remain from holding cryptocurrency.",
+     "x": "Watch the Fed's January meeting, the dollar, and daily flows into U.S. spot bitcoin and ether funds.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+      },
+      {
+       "n": "European Business Magazine",
+       "u": "https://europeanbusinessmagazine.com/australia-sold-nearly-half-its-gold"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/ethereum-price-prediction-high-leverage-1300-support/"
+      }
+     ],
+     "art": {
+      "id": "kandinsky-raster",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Kandinsky_-_Albertina_23493%2C_Raster%2C_1923.jpg",
+      "title": "Grid",
+      "artist": "Wassily Kandinsky",
+      "year": "1923",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Concord",
+    "h": "What an agreement leaves unsaid",
+    "d": "The G20 found words it could share by setting aside the hardest subjects; the old question is when silence serves peace and when it only postpones it.",
+    "b": [
+     "On Tuesday afternoon near Miami, the leaders of the Group of 20 closed their summit with a document the host called the Doral Declaration. It spoke of energy, regulation, small businesses and safe passage through three troubled waterways. According to reporting by Daily Sabah, it did not mention climate change, for the first time in the group's history, and made no explicit reference to the war in Ukraine. Brazil still declined to endorse it, which kept the text from standing as an official joint declaration of the whole group.",
+     "It is easy to read a document like this as a failure, and easy to read it as a success. Both readings miss something. Every agreement among rivals is made partly of what it says and partly of what it agrees not to say. The question is never whether to leave things out. It is what is left out, and at what cost.",
+     "## The arithmetic of give and take",
+     "Edmund Burke understood this as well as anyone. In his Speech on Conciliation with America, delivered to Parliament in March 1775 as the quarrel with the colonies hardened, he argued that all government, and indeed every human benefit and every prudent act, rests on compromise and exchange. We give up some claims, he said, so that we may enjoy others. Burke was not counseling weakness. He was warning that insisting on every point of principle can lose the very thing the principles were meant to protect. Parliament did not take his advice, and the colonies were lost.",
+     "The writer of Ecclesiastes, listing the seasons of human life, set speech and silence side by side as equals: \"a time to keep silence, and a time to speak.\" The line does not tell us which time is which. That judgment is left to us, and it is the hardest one in diplomacy.",
+     "Pascal, in his Pensées, was more unsettling. He observed that if everyone knew what others said about them in their absence, there would hardly be four friends left in the world. His point was not that friendship is false, but that social peace depends on a measure of tact, on things known and not pronounced. Nations are not so different. Leaders who sat at one table this week, some of them on opposite sides of active wars, could share a text only by leaving their deepest disagreements off the page.",
+     "## A table seen from every side",
+     "The image beside this essay is Juan Gris's Still Life with Checked Tablecloth, painted in 1915, while much of Europe was at war. Gris sets ordinary objects on a table and shows them from more than one angle at once. Edges are cut and refitted; a surface seen from above meets another seen from the side. Nothing is presented whole, and yet the picture holds together. Beneath it all runs the steady grid of the checked cloth, the one pattern every fragment shares. In black and white, the checks become a quiet structure of light and dark that keeps the competing views from flying apart.",
+     "That is a fair picture of what a summit text can be at its best: a common surface on which very different perspectives can rest without pretending to be one. The danger is that the shared grid becomes the whole picture, and the objects that would not fit are simply painted out.",
+     "Marcus Aurelius, writing his Meditations in army camps along the Danube, reminded himself each morning that he would meet people who were difficult, ungrateful and hostile, and that he was made to work with them anyway, as the hands work with the feet and the upper teeth with the lower. Cooperation, for him, did not require agreement about everything. It required refusing to treat the other as an enemy by nature.",
+     "Britain's prime minister, Andy Burnham, now inherits the G20 and its unfinished business, with a summit planned for Manchester next November. The subjects left off this year's page have not gone away. The war in Ukraine continues, and the climate does not read communiqués. Silence can make room for agreement. It cannot do the work that only speech, at the right time, can do."
+    ],
+    "q": "In your own disagreements, how do you tell a silence that keeps the peace from one that only delays a reckoning?",
+    "art": {
+     "id": "gris-tablecloth",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg/1280px-Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg",
+     "title": "Still Life with Checked Tablecloth",
+     "artist": "Juan Gris",
+     "year": "1915",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Daily Sabah",
+      "u": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news"
+     },
+     {
+      "n": "The Tribune (ANI)",
+      "u": "https://www.tribuneindia.com/news/usa-news/trump-passes-g20-presidency-to-uk-as-burnham-unveils-ai-health-good-growth-agenda-for-2027"
+     },
+     {
+      "n": "JBizNews",
+      "u": "https://jbiznews.com/g20-leaders-agree-doral-declaration-energy-shipping-ai-safety/"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261215-ev",
+   "label": "Tuesday, December 15, 2026",
+   "published": "2026-12-15T21:40:28+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-15",
    "plate": {
