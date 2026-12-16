@@ -1,6 +1,383 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-16",
+   "plate": {
+    "id": "rembrandt-threetrees",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Three_Trees_-_Etching_-_600dpi.jpg/1280px-The_Three_Trees_-_Etching_-_600dpi.jpg",
+    "title": "The Three Trees",
+    "artist": "Rembrandt",
+    "year": "1643",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Missiles hit Kyiv as the war's largest prisoner swap enters day two",
+     "d": "Russia struck the capital while the first 1,000 captives were going home, a reminder of how far a humanitarian deal sits from a peace settlement.",
+     "b": [
+      "Russian ballistic missiles struck Kyiv late on Tuesday, December 15, killing at least seven people, even as Ukraine and Russia were in the middle of the biggest prisoner exchange of the war. Mayor Vitalii Klitschko said at least 12 people were wounded, according to Euronews; other Ukrainian reports put the injured higher and said children were among them.",
+      "The Kyiv Independent reported that the air force warned of incoming ballistic missiles at 9:19 p.m., and that its journalists heard explosions in the city centre, including the Podilskyi district, at 9:21 p.m. Klitschko said the strikes damaged essential infrastructure and cut heating in two districts as temperatures fell below freezing. Officials reported one more death in Dnipro and two in the central Kirovohrad region.",
+      "## A swap that keeps going",
+      "Hours earlier, each side had handed over 500 prisoners at the Belarus-Ukraine border, according to Russia's defence ministry. Ukraine's coordination headquarters said the Ukrainians who came home were aged 27 to 62 and included officers, amputees, seriously ill soldiers and men held since 2022, according to the business outlet IntelliNews. Russia's defence ministry credited the United Arab Emirates and the United States with mediating.",
+      "The second stage began on Wednesday, with planes carrying more Ukrainian prisoners landing at Gomel airport in Belarus. U.S. envoys Steve Witkoff and Jared Kushner arrived there shortly before midday local time to oversee the handover, Reuters reported, as cited by The Moscow Times. President Trump has said 1,702 prisoners from each side, about 3,400 in all, should eventually go home, though neither Kyiv nor Moscow has confirmed the full figure. No count for the second day had been published in the reports Pax reviewed by Wednesday morning.",
+      "The two sides have also confirmed that their forces will observe holiday ceasefires over both the Catholic and Orthodox Christmas dates and over New Year. The Moscow Times noted, however, that they remain far apart on the central question of territory.",
+      "## Zelensky offers to step aside",
+      "President Volodymyr Zelensky accused Moscow of undermining the exchange with the overnight attack. Writing on X, he said that while Russia fires ballistic missiles, \"peace does NOT come closer.\" According to Reuters and Ukrainian media, he also said he was ready to step down and not seek re-election if that would end the war, and that Ukraine was prepared to freeze the fighting along the current front line. On Tuesday, Trump had again accused Zelensky of being unwilling to make peace.",
+      "European Union leaders meet in Brussels on Wednesday evening, after a dinner with India's prime minister, Narendra Modi, with Ukraine the only item on their agenda. The European Council says leaders will discuss continued support for Kyiv and more pressure on Russia. European Pravda reported that a decision on Ukraine's funding for 2027, including an additional loan of about 45 billion euros, has been pushed back to the second half of January. Zelensky is expected in Brussels on Thursday."
+     ],
+     "w": "The exchange is one of the few concrete results of U.S.-led diplomacy this year, and the strike on Kyiv shows how quickly goodwill on prisoners can be undercut on the battlefield.",
+     "x": "Watch for the final count of the swap's second day, whether further stages follow before Christmas, what EU leaders agree in Brussels on Wednesday night, and Zelensky's meetings there on Thursday, December 17.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/16/at-least-seven-killed-as-russia-strikes-kyiv-despite-start-of-two-day-prisoner-swap"
+      },
+      {
+       "n": "The Moscow Times",
+       "u": "https://www.themoscowtimes.com/2026/12/16/white-house-envoys-arrive-in-belarus-for-second-day-of-major-pow-exchange-a812538"
+      },
+      {
+       "n": "The Kyiv Independent",
+       "u": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+      },
+      {
+       "n": "IntelliNews via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/ukraine-russia-swap-500-prisoners-103625672.html"
+      },
+      {
+       "n": "Council of the EU",
+       "u": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+      }
+     ],
+     "art": {
+      "id": "robert-aqueduct",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Aqueduct_in_Ruins_MET_DP230529.jpg/1280px-Aqueduct_in_Ruins_MET_DP230529.jpg",
+      "title": "Aqueduct in Ruins",
+      "artist": "Hubert Robert",
+      "year": "18th century",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2026/12/16/at-least-seven-killed-as-russia-strikes-kyiv-despite-start-of-two-day-prisoner-swap",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · China",
+     "h": "Beijing says Trump offered Xi more chips as Nvidia halts China sales",
+     "d": "China's account of the Doral dinner points to looser chip exports, just as Nvidia paused shipments that U.S. rules still allow and Congress turns up the pressure.",
+     "b": [
+      "President Trump told Xi Jinping that the United States is willing to export more chips to China, according to a Chinese Foreign Ministry readout published on Wednesday after the two leaders dined privately at Trump National Doral near Miami. The readout said the two sides had reached \"important common understandings\" and agreed to work together on chips to the benefit of both, Forbes reported. It did not say which chips, or whether the offer covered the advanced processors used to train artificial intelligence.",
+      "The reports Pax reviewed carried no White House account of the conversation. Before the dinner, Trump told reporters he had discussed the troubles at Nvidia with Xi. In November, Forbes noted, Trump had said he wanted to sell China only older chips, which would rule out Nvidia's most advanced designs.",
+      "The dinner on Tuesday, which followed the close of the G20 summit, lasted about two and a half hours, according to Outlook India. It was the pair's fourth meeting this year, Al Jazeera reported. The biggest open question, the trade truce between the two countries that expires on January 10, 2027, was left without a written extension. Trump said last week that the truce would be extended, but no new terms have been published, and Washington has separately proposed tariffs of up to 20 percent on some Chinese goods, with public hearings due to begin on January 25.",
+      "## Nvidia steps back",
+      "The chip remarks landed a day after Reuters reported that Nvidia had told Chinese customers it was suspending shipments of four AI chips that it is legally allowed to sell there, including the L20, the RTX Pro 5000 and the RTX Pro 6000D. According to TechSpot and TechCrunch, which cited the Reuters report, the company also cancelled small shipments of its RTX Pro 5500 planned for December, partly because one planned system would have exceeded U.S. export limits. ByteDance, Alibaba and Tencent had ordered more than $35 billion worth of that chip, Reuters reported in October. Nvidia did not respond to requests for comment.",
+      "The pause comes as Nvidia faces several U.S. government investigations into its compliance with export controls, which the company disclosed last week, according to TechSpot. A bipartisan group of senators, Elizabeth Warren, Jim Banks, John Kennedy and Andy Kim, has urged Commerce Secretary Howard Lutnick to revoke or suspend licenses for Nvidia exports to China and to intermediaries in Southeast Asia, Forbes reported.",
+      "China has become a large market again for the company. TechSpot reported that Nvidia's revenue from customers in China and Hong Kong reached $11.05 billion in the quarter that ended October 25, up from $2.97 billion a year earlier. Nvidia's shares fell 3.6 percent on Tuesday and have lost about half their value since an October record, according to the Associated Press, before edging up in premarket trading on Wednesday.",
+      "The politics may tighten further. Charles Lichfield of the Atlantic Council told Al Jazeera that the new Congress, which Democrats will control from January, is likely to push for tougher export controls."
+     ],
+     "w": "Advanced chips are the core of the U.S.-China technology contest, and mixed signals from the White House, Congress and Nvidia itself will shape how much computing power China can buy.",
+     "x": "Lutnick is due before the Senate Banking Committee on Thursday, December 17, to answer questions about Nvidia and chip exports. The trade truce expires on January 10.",
+     "src": [
+      {
+       "n": "Forbes",
+       "u": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer"
+      },
+      {
+       "n": "TechSpot",
+       "u": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html"
+      },
+      {
+       "n": "TechCrunch via Yahoo Finance",
+       "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-pauses-ai-chip-151114501.html"
+      },
+      {
+       "n": "Outlook India",
+       "u": "https://www.outlookindia.com/international/trump-xi-dinner-us-china-trade-ai-chip-tensions"
+      }
+     ],
+     "art": {
+      "id": "racknitz-turk",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Racknitz_-_The_Turk_3.jpg/1280px-Racknitz_-_The_Turk_3.jpg",
+      "title": "The Turk, a Chess-Playing Automaton",
+      "artist": "Joseph Racknitz",
+      "year": "1789",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/",
+     "m": 2
+    },
+    {
+     "k": "Politics · Congress",
+     "h": "Defense bill fails a second House test, putting a 65-year run at risk",
+     "d": "Four Republicans joined every Democrat to block the $1.15 trillion military policy bill, with less than a week left before Congress leaves for the year.",
+     "b": [
+      "The House of Representatives failed for the second time in a week to begin debate on the National Defense Authorization Act, the annual bill that sets policy and spending levels for the military. The procedural vote on Tuesday, December 15, went down 212 to 216, according to Roll Call and ABC News.",
+      "Four Republicans, Thomas Massie of Kentucky, Tim Burchett of Tennessee, Warren Davidson of Ohio and Victoria Spartz of Indiana, voted with all Democrats against the rule. Burchett told reporters the problem was cost and haste. \"It's just too much daggum money,\" he said, complaining that members were expected to read a 4,000-page bill in 12 hours. Massie called the defeat the result of multiple points of failure.",
+      "Most Democrats oppose the $1.15 trillion bill because it contains no restraints on the war with Iran. ABC News reported that many want specific language limiting the administration's use of military funds for offensive operations there.",
+      "## A tangle with spy powers",
+      "Last week's failed vote had paired the defense bill with an extension of Section 702 of the Foreign Intelligence Surveillance Act, the law that lets U.S. agencies collect the communications of foreigners abroad without a warrant. This time Republican leaders separated the two and pulled the surveillance measure from the schedule before debate, Roll Call reported. Members of the conservative House Freedom Caucus say the extension does not do enough to protect Americans, even after leaders offered to extend the powers only until September 30, 2027, rather than to the end of 2029. ABC News noted that the legal authority lapsed in June, though collection continues until March 2027 under court-approved certifications.",
+      "The defense bill has passed with bipartisan support every year for 65 years. ABC News said a failure would slow changes such as special pay and proposed raises for most service members. The Pentagon itself remains funded through a short-term spending bill passed last week, and the Senate is expected to vote on its own version before the holidays. There is still no compromise text between the two chambers.",
+      "Speaker Mike Johnson has told members they may have to return during the two-week holiday break on 72 hours' notice to take up legislation passed by the Senate, according to Roll Call. Republicans say they will keep trying.",
+      "## A different Congress in January",
+      "If the bill slips into the new year, it will face a changed Capitol. Democrats take control of both chambers in January. Representative Adam Smith of Washington, the incoming chairman of the House Armed Services Committee, said passage this year \"seems increasingly unlikely\" and suggested that a few essential authorities could be extended in the meantime. Senator Jack Reed of Rhode Island, who will lead the Senate Armed Services Committee, said he would bring the bill back in January if necessary and that any version would have to be bipartisan."
+     ],
+     "w": "The defense bill is one of the few measures Congress passes every year without fail, and its stall shows how the Iran war and surveillance powers have split both parties.",
+     "x": "Watch whether House leaders try a third vote before lawmakers leave for the year, and whether the Senate passes its own version first.",
+     "src": [
+      {
+       "n": "Roll Call",
+       "u": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+      },
+      {
+       "n": "ABC News via Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/articles/house-again-fails-advance-crucial-001351626.html"
+      },
+      {
+       "n": "JNS",
+       "u": "https://www.jns.org/news/u-s-news/us-house-fails-to-advance-annual-defense-bill-threatening-65-year-streak"
+      }
+     ],
+     "art": {
+      "id": "holbein-more",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg/1280px-Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg",
+      "title": "Sir Thomas More",
+      "artist": "Hans Holbein the Younger",
+      "year": "1527",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak",
+     "m": 2
+    },
+    {
+     "k": "Health · Ebola",
+     "h": "Ebola has now killed half of Congo's confirmed patients",
+     "d": "The outbreak's death rate has climbed past 50 percent, and an attack on a medical charity's post shows how conflict in the east is hampering the response.",
+     "b": [
+      "Congo's Ebola epidemic has reached 13,278 confirmed cases and 6,635 deaths, according to health ministry figures as of Sunday, December 13, reported by ABC News and Reuters. That means about half of all confirmed patients have died, up from about 20 percent in early June and 46 percent in mid-August, Reuters said.",
+      "The outbreak, declared in May, is caused by the Bundibugyo species of the virus, according to the European Centre for Disease Prevention and Control (ECDC). Reuters attributed the rising death rate to gaps in surveillance, detection and access to care, noting Africa CDC data that more than 60 percent of deaths occur outside Ebola treatment centres, where patients are less likely to survive.",
+      "## The east bears the brunt",
+      "Ituri and North Kivu provinces account for 98.5 percent of new infections, ABC News reported. Ituri has recorded 4,104 deaths, with a fatality rate of 47.7 percent, while North Kivu has recorded 2,233, with a rate of 57.1 percent that rises to 65 percent in the city of Beni, according to Reuters.",
+      "There are signs of progress in some places. ABC News reported that more than 3,700 people have recovered, and that at least 19 health zones have gone 42 days or more without a new case, the standard period for declaring local transmission over. About 1,082 patients were in isolation or hospital.",
+      "Insecurity is a large part of the problem. On Monday, Doctors Without Borders, known by its French initials MSF, said a health post it runs at the Plaine Savo displacement camp in Ituri had been hit by explosive weapons on Friday, damaging the vaccination room and the pharmacy. Staff and patients fled, and the charity said two patients later died of their injuries because they could not be moved to a suitable facility. \"We are appalled that fighting reached the grounds of a health post,\" said Frédéric Lai Manantsoa, MSF's head of mission in Ituri.",
+      "Eastern Congo has been torn by fighting between the M23 rebel group and government forces, which escalated after M23 seized territory in 2025. Last week the World Health Organization's director-general, Tedros Adhanom Ghebreyesus, asked the UN Security Council to demand a six-month truce so health workers can reach patients, warning that displacement caused by the fighting will sharply raise the risk of spread.",
+      "## Beyond Congo",
+      "The virus has crossed borders, though on a much smaller scale. The ECDC counts eight affected Congolese provinces, 20 cases in Uganda, where that outbreak has now ended, nine cases in Kenya in October and one case in Nigeria. Four health or aid workers have been treated in Europe after evacuation or importation since May. The agency rates the risk to people living in the European Union as very low."
+     ],
+     "w": "This is one of the largest Ebola epidemics on record, and a death rate of one in two shows the response is losing ground where fighting keeps patients from care.",
+     "x": "Watch whether the Security Council acts on the WHO's call for a truce, the weekly case counts from Ituri and North Kivu, and any further attacks on health facilities.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Health/doctors-borders-health-post-attacked-drc-amid-ebola/story?id=138936778"
+      },
+      {
+       "n": "Reuters via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/fatality-rate-congos-ebola-outbreak-152700191.html"
+      },
+      {
+       "n": "ECDC",
+       "u": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026"
+      }
+     ],
+     "art": {
+      "id": "leonardo-heartstudies",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Leonardo_da_Vinci_-_RCIN_919104%2C_Recto_Studies_of_the_heart%2C_lungs%2C_liver%2C_spleen%2C_etc.jpg",
+      "title": "Studies of the Heart",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1511",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Health/doctors-borders-health-post-attacked-drc-amid-ebola/story?id=138936778",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Stocks steady in Asia after Wall Street slide as rate-hike bets build",
+     "d": "Investors are weighing doubts about AI spending against the prospect of more interest-rate increases from the Fed and other central banks this week.",
+     "b": [
+      "Asian markets ended mixed on Wednesday, December 16, after another day of heavy losses for big technology stocks in New York, as investors braced for higher interest rates around the world.",
+      "On Tuesday the S&P 500 fell 1.3 percent, its second straight loss, leaving it up just 0.7 percent for the year after a record high in early October, according to the Associated Press. The Dow Jones Industrial Average dropped 1.6 percent, and the Nasdaq composite slipped 0.9 percent, which left it lower for 2026. Nvidia fell 3.6 percent and has lost about half its market value since its October peak; Apple and Microsoft also declined. Oracle was a bright spot, jumping 9.9 percent after beating sales and profit forecasts and saying it had brought new AI capacity online faster than expected.",
+      "## Asia recovers from early losses",
+      "Selling spread to Asia early, when Reuters reported that MSCI's broadest index of Asia-Pacific shares fell 1.9 percent to its lowest level since April. Many markets later recovered. By the close, the AP reported, Tokyo's Nikkei 225 was down only 0.3 percent at 58,033.11, helped by a 7.2 percent rise in SoftBank Group. South Korea's Kospi gained 0.6 percent to 5,039.69 and Taiwan's Taiex rose 2.1 percent. Hong Kong's Hang Seng fell 0.7 percent, Shanghai slipped 0.1 percent and Australia's S&P/ASX 200 lost 1.3 percent. Japan also reported another monthly trade deficit for November, as energy import costs outpaced exports.",
+      "Futures pointed to a firmer start in New York, with Nasdaq 100 futures up about 1.1 percent early on Wednesday, according to CoinDesk.",
+      "## Rates are the backdrop",
+      "The Federal Reserve raised its benchmark rate last week and projected at least two more increases in 2027. Traders now see an 81 percent chance of another hike in January, according to CME FedWatch data cited by Reuters. John Williams, president of the New York Fed, said on Tuesday that higher borrowing costs will probably be needed next year and that inflation will take longer than expected to return to target. CoinDesk reported that Williams pointed to the AI investment boom, rather than energy prices, as the main source of price pressure.",
+      "Rate expectations have lifted the dollar. Reuters said the dollar index held near 105.80, close to its highest level since early March 2025, and the AP reported the dollar at 162.04 yen and the euro at $1.0744. The Bank of England, the Bank of Japan and the European Central Bank are all widely expected to raise rates this week, Reuters reported.",
+      "Oil edged higher but remained near a four-month low. Brent crude rose 0.7 percent to $82.36 a barrel in Asian trading, according to the AP, and Reuters said it was on track for a 13 percent drop this month as worries about growth outweighed threats to Gulf shipping. Investors in the U.S. are waiting for November retail sales figures on Wednesday, which economists expect to be flat."
+     ],
+     "w": "A synchronized move toward higher rates in the U.S., Europe and Japan is testing stock prices that were built on cheap money and big bets on artificial intelligence.",
+     "x": "U.S. retail sales on Wednesday, then rate decisions from the Bank of England, the European Central Bank and the Bank of Japan later this week.",
+     "src": [
+      {
+       "n": "Associated Press via KSAT",
+       "u": "https://www.ksat.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+      },
+      {
+       "n": "Reuters via Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-sharply-worries-020653606.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
+      }
+     ],
+     "art": {
+      "id": "gris-cards",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/1916_Gris_Spielkarten_und_Siphon_anagoria.JPG/1280px-1916_Gris_Spielkarten_und_Siphon_anagoria.JPG",
+      "title": "Playing Cards and Siphon",
+      "artist": "Juan Gris",
+      "year": "1916",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.ksat.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Morocco",
+     "h": "Morocco names its first ambassador to Israel",
+     "d": "The appointment turns a liaison office into a full embassy and gives Israel's new government an early diplomatic win in the Arab world.",
+     "b": [
+      "King Mohammed VI of Morocco has appointed Zineb Bentahila as the country's first ambassador to Israel, raising Morocco's representation there from a liaison office to a full embassy. The appointment was announced on Monday, December 14, according to the Moroccan government and royal court, as reported by The National and Arab News.",
+      "Bentahila currently serves at Morocco's embassy in Washington, according to Ynet. Her appointment was approved at a council of ministers chaired by the king, as part of a wider round of 17 ambassadorial postings. Under Article 49 of Morocco's constitution, such appointments are made in that council on the proposal of the head of government, Ynet noted.",
+      "## From liaison office to embassy",
+      "Morocco was one of four Arab states, along with the United Arab Emirates, Bahrain and Sudan, that moved to normalize relations with Israel in 2020 under the U.S.-brokered Abraham Accords. In 2021 the two countries reopened liaison offices, Morocco's in Tel Aviv and Israel's in Rabat. The National reported that in September of this year the two sides agreed to upgrade those missions to embassies and to appoint ambassadors.",
+      "The sources differ on where things stand on the Israeli side. The National said Israel had yet to announce its own ambassador to Rabat, while Ynet reported that Israel already has an ambassador serving in Morocco.",
+      "## A welcome in Jerusalem and Washington",
+      "Israel's new prime minister, Gadi Eisenkot, thanked the king and called the move a historic step, Ynet reported. Arab News noted that Eisenkot, who took office this month after Benjamin Netanyahu's departure, has Moroccan roots and is the first Israeli prime minister with a Middle Eastern or North African background. He described the appointment as \"a moving moment for all Israeli citizens, particularly those with Moroccan roots.\"",
+      "Foreign Minister Yair Lapid also welcomed the decision and said Israel would receive the new ambassador warmly. In Washington, the U.S. envoys Steve Witkoff and Jared Kushner praised the move on social media, saying the administration's focus was now on strengthening and expanding the Abraham Accords.",
+      "The appointment is one of the first diplomatic gains for Eisenkot's government. In separate moves, The National reported that Eisenkot has named Ron Prosor, Israel's ambassador to Germany since 2022, as its new envoy to the United States.",
+      "The new government has moved quickly on foreign policy. Ynet reported that Lapid was in contact with Morocco's foreign minister, Nasser Bourita, shortly after the government was formed. Speaking at a handover ceremony at the foreign ministry on Sunday, December 13, days after taking office, Lapid cautioned that not everything would change within weeks, according to Arab News.",
+      "The Abraham Accords were negotiated during Trump's first term, and his envoys have now made widening them a stated priority."
+     ],
+     "w": "Turning a liaison office into an embassy cements one of the Abraham Accords' key relationships and signals that Arab governments are ready to deal with Israel's new leadership.",
+     "x": "Watch for the date Bentahila presents her credentials, for clarity on Israel's ambassador in Rabat, and for any further Arab or Muslim states joining the accords.",
+     "src": [
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/us/2026/12/14/morocco-appoints-its-first-ambassador-to-israel/"
+      },
+      {
+       "n": "Arab News (AFP)",
+       "u": "https://www.arabnews.com/middle-east/morocco-appoints-first-ever-ambassador-to-israel-3016475"
+      },
+      {
+       "n": "Ynet",
+       "u": "https://www.ynetnews.com/article/b1wwpatxqg"
+      }
+     ],
+     "art": {
+      "id": "nga-184172",
+      "src": "https://api.nga.gov/iiif/0dc1267b-874c-4283-8cc5-83f891b6edb4/full/!1280,1280/0/default.jpg",
+      "title": "A Street in Tangiers",
+      "artist": "Mariano Fortuny Marsal",
+      "year": "1860 or 1862",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.thenationalnews.com/news/us/2026/12/14/morocco-appoints-its-first-ambassador-to-israel/",
+     "m": 2
+    },
+    {
+     "k": "Science · Wildlife",
+     "h": "A tiny shrew is the first new U.S. land mammal found in decades",
+     "d": "Colorado scientists have described a shrew weighing less than a nickel, a reminder that even well-studied countries still hide undiscovered species.",
+     "b": [
+      "Scientists at the University of Colorado Boulder have described a new species of shrew from the San Juan Mountains of southwestern Colorado, the first new land mammal from the United States based on newly collected specimens in more than eight decades. The previous such find, according to the university and New Atlas, was a pocket mouse, Perognathus collis, described from Texas in 1938.",
+      "The animal has been named the Miipʉvʉchi shrew, Sorex miipuvuchi, after the Ute word for \"tiny.\" The study, led by Christy McCain, a professor of ecology and evolutionary biology and curator of vertebrates at the University of Colorado Museum of Natural History, was published in the Journal of Mammalogy this week.",
+      "## Small even for a shrew",
+      "According to the paper, adults measure 69 to 87 millimetres from head to rump, about three inches, and weigh between 1.1 and 3 grams, less than a nickel. The species lives in mixed conifer forests at middle elevations, between about 2,300 and 2,600 metres, or roughly 7,600 to 8,500 feet, in the southern San Juans.",
+      "It is also hard to find. Only nine individuals have been recorded, at two sites, despite more than 125,000 trap nights of survey work. Most were caught in 2012 as accidental catches in traps set for insects. McCain said one of those specimens stood out at once. \"The specimen looked so distinctive,\" she said in the university's announcement. Its skull, about half an inch long, had a long, pointed snout and unusual teeth. Two more animals were caught when the team returned in 2024 to search specifically for shrews.",
+      "Both sites lie on Haycamp Mesa in the San Juan National Forest, in Montezuma County, about 8.5 kilometres apart, according to the paper. The researchers did not find the shrew at other sites they surveyed nearby. A low-intensity wildfire burned part of the area in 2024, but the two most recent animals were caught inside the burned zone.",
+      "## How they proved it",
+      "To confirm the find, the researchers scanned skulls with micro-computed tomography, a form of high-resolution X-ray imaging, and sequenced the animal's genome. The skull measurements separated it completely from four closely related species, and the genetic analysis placed it as a distinct branch within the group that includes the widespread masked shrew, according to the paper.",
+      "McCain said the team chose a name that honours the Ute people, who have protected the land and the shrew's habitat for centuries, New Atlas reported. About 400 shrew species are known worldwide, 11 of them in Colorado, according to the university.",
+      "## A rare animal in a changing place",
+      "The researchers say the shrew's tiny range and low numbers make it a potential species of conservation concern. The areas where it has been found face rising temperatures, livestock grazing and wildfire, according to the university. McCain told New Atlas that this makes it especially important to learn more about where it lives, and the team plans wider surveys to map its range and estimate its population."
+     ],
+     "w": "Finding an unknown mammal in a well-mapped country shows how much remains to learn about biodiversity, and it gives conservationists a chance to protect a species before it is lost.",
+     "x": "The team plans broader surveys in the San Juan Mountains to learn how widespread the shrew is and whether it needs formal protection.",
+     "src": [
+      {
+       "n": "University of Colorado Boulder",
+       "u": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-eight-decades"
+      },
+      {
+       "n": "New Atlas",
+       "u": "https://newatlas.com/biology/first-us-land-mammal"
+      },
+      {
+       "n": "Journal of Mammalogy",
+       "u": "https://academic.oup.com/jmammal/advance-article/doi/10.1093/jmammal/gyag112/9230146"
+      }
+     ],
+     "art": {
+      "id": "durer-hare",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg",
+      "title": "Young Hare",
+      "artist": "Albrecht Dürer",
+      "year": "1502",
+      "pos": "50% 50%"
+     },
+     "good": true,
+     "u": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-eight-decades",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slips back under $44,000 as a strong dollar weighs on crypto",
+     "d": "Bitcoin and ether remain near their lows of the month as rate-hike expectations lift the dollar and investors pull money from bitcoin funds.",
+     "b": [
+      "Bitcoin fell back below $44,000 early on Wednesday, December 16, trading at about $43,965 shortly after 7 a.m. Eastern time, according to CoinDesk. CoinDesk's market ticker showed bitcoin down about 3.6 percent and ether down about 2 percent, with ether near $1,374.",
+      "The latest dip followed a sharp slide earlier in the week. The Block reported that bitcoin fell 7.3 percent in the 24 hours to early Tuesday, to about $44,044, its lowest level in nine days, while ether dropped 7.7 percent to about $1,369. That was its lowest point since December 5, when it plunged to around $41,000.",
+      "## The dollar and the Fed",
+      "The main pressure is coming from interest rates. The U.S. dollar index reached another high for this cycle on Wednesday as Federal Reserve officials grew more hawkish, CoinDesk reported. John Williams, president of the New York Fed and usually seen as one of its more cautious voices, said on Tuesday that the boom in artificial intelligence, rather than energy prices, is now the main driver of inflation, and that he expects further rate increases early in 2027.",
+      "A stronger dollar and higher rates make assets that pay no interest, such as bitcoin, less attractive, and they tend to hit risky investments across the board. CoinDesk noted a familiar pattern in recent weeks: crypto has fallen alongside stocks when they drop but has failed to join their rebounds.",
+      "Stocks have offered no support. The Block noted that the S&P 500, the Nasdaq composite and the Dow all fell about 1 percent or more on Monday, with Nvidia sliding to its lowest level since May 2025, and CoinDesk said the S&P 500 is on track for a third straight monthly decline.",
+      "\"The sell-off is being driven by macro uncertainty, leveraged liquidations and fading institutional demand,\" Dominick John, an analyst at Zeus Research, told The Block. Jeff Mei, chief operating officer of the exchange BTSE, pointed to year-end tax-loss selling and portfolio adjustments before the holidays.",
+      "## Fund flows stay negative",
+      "Money continues to leave U.S. exchange-traded funds that hold bitcoin. Spot bitcoin ETFs saw net withdrawals of $289 million on Monday, December 14, extending a three-day run of outflows, while spot ether funds lost $46.5 million, according to Farside Investors data cited by The Block. These funds, approved by U.S. regulators in 2024, are now one of the main channels through which large investors buy and sell the two coins.",
+      "There was also news on the technical side of the network. CoinDesk reported that SHRINCS, a proposed signature scheme meant to protect bitcoin against future quantum computers, has been assigned a formal improvement number, BIP 363. That is a step in the review process, not an approval, and no date has been set for it to take effect."
+     ],
+     "w": "With the Fed signalling more increases, crypto prices are moving with global interest rates and the dollar, not with industry news, which limits any quick recovery.",
+     "x": "Watch U.S. retail sales on Wednesday, jobless claims on Thursday, December 17, central bank decisions in Europe and Japan this week, and daily flows into spot bitcoin and ether funds.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
+      },
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+      }
+     ],
+     "art": {
+      "id": "lissitzky-selfportrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_lissitzky_self_portrait_1924.jpg/1280px-El_lissitzky_self_portrait_1924.jpg",
+      "title": "Self-Portrait (The Constructor)",
+      "artist": "El Lissitzky",
+      "year": "1924",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
+     "m": 2
+    }
+   ],
+   "id": "20261216-am",
+   "label": "Wednesday, December 16, 2026",
+   "published": "2026-12-16T12:47:46+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-15",
    "plate": {
