@@ -69,6 +69,13 @@ const isToday=ed=>ed&&ed.date===day;
 const backOf=ed=>isToday(ed)?{h:TYPES[ed.edition]?TYPES[ed.edition].key:"front",t:`The ${ed.edition} Edition`}:{h:"archive",t:"The archive"};
 
 
+/* ---------- Email sign-ups (Klaviyo). Pax list ID: Klaviyo > Lists & segments > Pax > Settings ---------- */
+const MAIL={key:"YAcQ2V",paxList:"",condoList:"R8X9EF"};
+async function kSub(email,list,src){if(!list)return false;const r=await fetch("https://a.klaviyo.com/client/subscriptions/?company_id="+MAIL.key,{method:"POST",headers:{"Content-Type":"application/vnd.api+json",revision:"2024-10-15"},body:JSON.stringify({data:{type:"subscription",attributes:{custom_source:src,profile:{data:{type:"profile",attributes:{email,subscriptions:{email:{marketing:{consent:"SUBSCRIBED"}}}}}}},relationships:{list:{data:{type:"list",id:list}}}}})});return r.ok}
+async function joinPax(email,condo,src){if(!MAIL.paxList)throw 0;const ok=await kSub(email,MAIL.paxList,src);if(ok&&condo)await kSub(email,MAIL.condoList,"Pax → Condo Club").catch(()=>0);if(ok)lsSet("pax-email",true);return ok}
+const signupForm=(id,title,btn)=>`<form class="box psign" id="${id}" novalidate><h3>${title}</h3><div class="prow"><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Email"><button type="submit">${btn}</button></div><label class="pchk"><input type="checkbox" name="condo"> Also get first access to Condo Club drops</label><p class="lsmsg" role="status"></p></form>`;
+function wireSignup(id,src,done){const f=$(id);if(!f)return;f.onsubmit=async e=>{e.preventDefault();const em=f.email.value.trim(),m=f.querySelector(".lsmsg");if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent="Enter a valid email.";return}m.textContent="Signing you up…";try{if(!await joinPax(em,f.condo.checked,src))throw 0;m.textContent="You're in. Pax arrives every morning.";if(done)done()}catch(_){m.textContent="Couldn't sign you up. Try again in a moment."}}}
+
 /* ---------- Pax Listen: stories read aloud (OpenAI voices via the pax-voice worker) ---------- */
 const LISTEN={api:"https://pax-voice.99thcondo.workers.dev",free:2,price:"$3.99 a month",link:""};
 const VOICE_NAMES={marin:"Woman",cedar:"Man"};
@@ -88,6 +95,7 @@ function wireListen(){const box=$("listen");if(!box)return;const id=box.dataset.
   if(lsAudio){lsAudio.play();icon(true);$("lsTxt").textContent="Pause";return}
   if(lsBusy)return;const key=id+"-"+n,heard=lsGet("pax-heard",[]),pro=lsGet("pax-listen-pro",false);
   if(!pro&&!heard.includes(key)&&heard.length>=LISTEN.free){if(!document.querySelector(".lspay"))lsPaywall();return}
+  if(!pro&&!lsGet("pax-email",false)){if(!$("lsSign")){box.insertAdjacentHTML("afterend",signupForm("lsSign","Enter your email to listen free","Listen"));wireSignup("lsSign","Pax Listen",()=>{$("lsSign").remove();$("lsPlay").click()})}return}
   const v=lsGet("pax-voice","marin");lsBusy=true;$("lsTxt").textContent="Preparing…";$("lsMsg").textContent="The first listen can take up to 30 seconds.";
   try{const r=await fetch(`${LISTEN.api}/tts?ed=${encodeURIComponent(id)}&n=${n}&v=${v}`);if(!r.ok)throw new Error(r.status);
    const blob=await r.blob();lsStop();lsUrl=URL.createObjectURL(blob);lsAudio=new Audio(lsUrl);
@@ -103,12 +111,12 @@ function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kep
  <span class="kick">${RN[i]||i+1} · ${esc(s.k)}</span><h2>${esc(s.h)}</h2><p class="dek">${esc(s.d)}</p>
  <div class="meta"><span>${esc(ed.edition)} Edition · ${esc(ed.label)}${s.m?" · "+esc(s.m)+" min read":""}</span><button id="keep" aria-pressed="${on}">${on?"Kept":"Keep"}</button></div>
  ${listenBar(ed.id,i+1)}
- <div class="body">${(s.b||[]).map(p=>String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`).join("")}</div>
+ <div class="body">${(s.b||[]).map((p,j)=>(String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`)+(j===1&&!lsGet("pax-email",false)?signupForm("inSign","Get Pax every morning, free","Sign up"):"")).join("")}</div>
  ${s.w||s.x?`<div class="box">${s.w?`<h3>Why it matters</h3><p>${esc(s.w)}</p>`:""}${s.x?`<h3>What to watch</h3><p>${esc(s.x)}</p>`:""}</div>`:""}
  <p class="srcs"><b>Sources</b><br>${(s.src&&s.src.length?s.src:[{n:"Source",u:s.u}]).map(x=>`<a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join(" · ")}</p>
  ${SPON_S}
  <div class="pager">${i>0?`<button data-go="s-${esc(ed.id)}-${i}"><span>Previous</span><b>${esc(ed.stories[i-1].h)}</b></button>`:"<span></span>"}${i<n-1?`<button data-go="s-${esc(ed.id)}-${i+2}"><span>Next</span><b>${esc(ed.stories[i+1].h)}</b></button>`:`<button data-go="${b.h}"><span>Finished</span><b>Back to ${esc(b.t)}</b></button>`}</div>`;
- wireListen();
+ wireListen();wireSignup("inSign","Pax story");
  $("keep").onclick=e=>{const k=kept.indexOf(key);k<0?kept.push(key):kept.splice(k,1);saveKept();const now=kept.includes(key);e.target.textContent=now?"Kept":"Keep";e.target.setAttribute("aria-pressed",now)};
 }
 
