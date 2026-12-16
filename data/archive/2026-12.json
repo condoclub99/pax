@@ -1,6 +1,240 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-16",
+   "plate": {
+    "id": "nga-79933",
+    "src": "https://api.nga.gov/iiif/1155a052-5f8d-4168-80dc-750ca9c5e497/full/!1280,1280/0/default.jpg",
+    "title": "Home, Sweet Home",
+    "artist": "Winslow Homer",
+    "year": "c. 1863",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "U.S. envoys hail prisoner swap as Zelensky presses for air defence",
+     "d": "The war's largest exchange of captives moved into its second day, but Kyiv warns that missile defences are running short as Russian strikes continue.",
+     "b": [
+      "The second day of the largest prisoner exchange of the war got under way on Wednesday, December 16, with the U.S. envoys Steve Witkoff and Jared Kushner on hand in Belarus to watch it. They flew into Gomel airport, close to the Ukrainian border, according to The Moscow Times, citing Reuters, and the German agency dpa.",
+      "Under the deal, first agreed in Abu Dhabi in November, each side is to hand back 1,702 prisoners of war, or 3,404 in all, dpa reported. Five hundred went each way on Tuesday at the Nova Huta border crossing. Kushner wrote on X on Wednesday that all 3,404 were coming home, though neither government had published a separate count for the second day in the reports Pax reviewed. Some of those transferred were seen on crutches and in wheelchairs. Both sides say more than 18,000 people have been returned since February 2022.",
+      "Kushner called the exchange a \"great breakthrough\" in talks led by Washington, and pointed to three holiday ceasefires, covering Western and Orthodox Christmas and New Year, that both sides have accepted. Dpa said it is the first time three truces have been agreed together, six days in all. The envoys held closed-door meetings with both delegations in a building near the border; no outcome had been reported by Wednesday afternoon. Russia has signalled that it intends to keep fighting, dpa noted.",
+      "## Zelensky's other message",
+      "In an interview with Reuters published on Tuesday night, President Volodymyr Zelensky repeated that he would leave office and not run again if that would end the war, and said Ukraine could accept freezing the fighting along the current front line. He said he had turned down a request from President Trump, made in a phone call on Friday, to travel to Moscow, but would meet Vladimir Putin in a neutral country or by video.",
+      "He also said the United States has delivered no Patriot interceptors since September. They are the only weapons Ukraine has that can stop Russian ballistic missiles, and he said deliveries of another system, NASAMS, have also slipped. Asked about the interview, Trump said that if Zelensky truly wanted to step aside, he should do so, ABC News reported. Russian strikes since late Tuesday have killed 11 people, Ukraine's prime minister, Sergii Koretskyi, said, according to dpa."
+     ],
+     "w": "Prisoner exchanges and holiday truces are the first concrete results of the U.S.-led talks, but they leave the core disputes over territory and security untouched.",
+     "x": "Watch for a final count of the exchange, any readout from the envoys' meetings near the border, and the first of the holiday ceasefires at Western Christmas on December 25.",
+     "src": [
+      {
+       "n": "The Moscow Times",
+       "u": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538"
+      },
+      {
+       "n": "Yahoo News (dpa)",
+       "u": "https://www.yahoo.com/news/world/articles/witkoff-kushner-observe-largest-ukraine-140324308.html"
+      },
+      {
+       "n": "Defense News (Reuters)",
+       "u": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/"
+      },
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"
+      }
+     ],
+     "art": {
+      "id": "vangogh-zouave",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG/1280px-The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG",
+      "title": "The Zouave (drawing)",
+      "artist": "Vincent van Gogh",
+      "year": "1888",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
+     "m": 2
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran says it has taken first steps to break the U.S. blockade",
+     "d": "Iranian commanders now talk of preemptive action against American warships, raising the risk that a months-long standoff at sea turns into direct combat.",
+     "b": [
+      "A senior Iranian army officer said on Wednesday, December 16, that the armed forces had taken initial steps to break the U.S. naval blockade of Iran, and that preemptive operations against American vessels could follow soon. Brigadier General Ahmadreza Pourdastan, who heads the army's centre for strategic studies, made the remarks to the Student News Network in Tehran, according to Arab News, citing Reuters.",
+      "His comments built on statements earlier in the week by Mohsen Rezaei, secretary of Iran's Supreme National Security Council. Rezaei told state television on Monday that Iran regards the blockade as a full act of war and warned: \"We will strike their vessels without a doubt,\" Al Jazeera reported. On Tuesday he wrote that the military had received a first directive allowing action against U.S. ships under certain conditions, while adding that Iran would not act hastily, according to the Associated Press as cited by Arab News.",
+      "## How the standoff began",
+      "The United States and Israel went to war with Iran in late February. Washington first imposed the blockade in April, lifted it in June under an interim understanding, and reimposed it on July 14 when that arrangement collapsed, Al Jazeera reported. U.S. Central Command said on Monday that it had turned back 170 commercial ships trying to reach or leave Iranian ports since July. Citing the International Monetary Fund, Al Jazeera said Iran's oil exports fell from about 1.8 million barrels a day before the war to roughly 300,000 between May and August; U.S. officials say Iran will have no crude income by the end of the year, Arab News reported.",
+      "The squeeze shows inside Iran. Inflation has run above 80 percent for seven straight months and the rial has lost about 60 percent of its value against the dollar in a year, Al Jazeera said. Shipping in the region remains dangerous: Gulf News reported, citing the UK maritime agency UKMTO, that two tankers were hit in the Strait of Hormuz this week, one linked to Qatar.",
+      "Analysts quoted by Al Jazeera doubt Iran can break the blockade by force. Mehran Kamrava of Georgetown University in Qatar said Tehran lacks the firepower and may hope Washington shoots first. Rob Geist Pinfold of King's College London expects lower-level attacks meant to make the blockade too costly, though he warned they could bring renewed U.S. strikes. At the G20 on Tuesday, President Trump called higher oil prices a small price to pay, Gulf News reported."
+     ],
+     "w": "Any Iranian attack on a U.S. warship would mark a sharp escalation in a war centred on the Strait of Hormuz, a main route for Gulf oil and gas.",
+     "x": "Watch for any confrontation at sea, statements from U.S. Central Command, and whether oil prices, now near four-month lows, react.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+      },
+      {
+       "n": "Arab News",
+       "u": "https://www.arabnews.com/middle-east/iranian-army-official-warns-of-attacks-on-us-ships-enforcing-blockade-3016708"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+      }
+     ],
+     "art": {
+      "id": "dore-albatross",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg/1280px-Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
+      "title": "The Albatross, from The Rime of the Ancient Mariner",
+      "artist": "Gustave Doré",
+      "year": "1876",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
+     "m": 2
+    },
+    {
+     "k": "World · Iraq",
+     "h": "Iraq orders Iran-backed Kataib Hezbollah brigades to disband",
+     "d": "Baghdad's most direct move yet against a powerful Tehran-aligned militia tests whether the state can bring armed factions under its control during a regional war.",
+     "b": [
+      "Iraq's prime minister, Ali al-Zaidi, has ordered three brigades linked to Kataib Hezbollah, one of the strongest Iran-backed militias in the country, to disband and hand their weapons, vehicles and buildings to the state. The order was announced on Tuesday, December 15, by military spokesman Sabah al-Numan, according to Reuters and Al Jazeera. Al Jazeera identified the units as the 45th, 46th and 47th brigades and a body called the Peninsula Operations Command.",
+      "Fighters are to report to designated camps within 72 hours, although reports differ on whether that deadline applies to the fighters themselves or to the Popular Mobilisation Forces, the state-funded umbrella of mostly Shia armed groups, which must set up the camps. Reuters said anyone who keeps carrying weapons outside that structure will be treated as an outlaw and face arrest warrants.",
+      "## A standoff south of Baghdad",
+      "The move followed Kataib Hezbollah's refusal to leave its stronghold at Jurf al-Sakhar, south of Baghdad, by a Tuesday deadline, security officials told Reuters. At least 2,000 of its fighters still held four positions there. Last month the government accused the group of oil smuggling in the area, and a settlement to avoid a clash was brokered with help from Esmail Qaani, the commander of Iran's Quds Force, AFP reported via Arab News. The New Arab said allies of the group had asked for more time before Zaidi, who took office in May, moved to dissolve the units.",
+      "A Kataib Hezbollah spokesman, Jaafar al-Hussaini, called the decision \"impulsive\" and said it broke agreements with the ruling Shia coalition, but urged members to show restraint. Iraq's interior and defence ministries warned that anyone who takes up arms against the state will face firm legal action, Al Jazeera reported.",
+      "Founded in 2003, the group has been designated a terrorist organisation by the United States since 2009. Groups in its alliance claimed hundreds of attacks on U.S. targets during the regional war that began in February, and U.S. strikes killed several of its leaders, AFP reported. Iraqi political sources told AFP that Tehran would not accept the disarming of its allies, while Washington has pressed Zaidi to curb Iranian influence. Zaidi has also threatened to send forces to take over oilfields run by Iraq's Kurdish authorities, Al Jazeera said."
+     ],
+     "w": "Iraq sits between Washington and Tehran, and a showdown with Iran's closest Iraqi ally could either strengthen the state or set off fighting inside the country.",
+     "x": "The 72-hour window set on Tuesday runs out late this week; watch whether Kataib Hezbollah's fighters report to the camps or dig in at Jurf al-Sakhar.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+      },
+      {
+       "n": "Yahoo News (Reuters)",
+       "u": "https://www.yahoo.com/news/articles/iraq-pm-orders-disbandment-three-185858696.html"
+      },
+      {
+       "n": "Arab News (AFP)",
+       "u": "https://www.arabnews.com/middle-east/who-are-kataeb-hezbollah-the-group-iraqs-prime-minister-ordered-disbanded-3016741"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/iraq-pm-escalates-push-disarm-kataib-hezbollah-militia"
+      }
+     ],
+     "art": {
+      "id": "titian-venier",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Titian_-_Portrait_of_the_Doge_Francesco_Venier_-_WGA22975.jpg",
+      "title": "Portrait of Doge Francesco Venier",
+      "artist": "Titian",
+      "year": "1554–56",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
+     "m": 2
+    },
+    {
+     "k": "Economy · Consumers",
+     "h": "Retail sales flat in November as cheaper gas hides solid spending",
+     "d": "Shoppers kept buying clothes, electronics and gifts despite high inflation and rising interest rates, a sign that consumer demand is holding up into the holidays.",
+     "b": [
+      "U.S. retail sales were unchanged in November from October, the Commerce Department reported on Wednesday, December 16, a result in line with economists' expectations, according to Reuters. October's figure was revised up to a 0.3 percent gain. The numbers are not adjusted for inflation.",
+      "The flat headline mostly reflects cheaper fuel. Sales at gas stations fell 5.3 percent after jumping 19.5 percent in October, the Associated Press reported, as the national average price of gasoline dropped about 11 percent during the month. AAA says pump prices are still about 50 cents a gallon higher than a year ago. Leaving out gas stations, sales rose 0.5 percent.",
+      "## Shoppers pick their spots",
+      "Spending elsewhere was firm. Clothing stores posted a 1.8 percent rise, electronics and appliance stores 1.1 percent, online sellers 0.9 percent and restaurants 0.8 percent, the AP said. Building-material and garden stores were the weak spot. A measure of core sales that strips out autos, gasoline, building materials and food services climbed 0.7 percent, Reuters reported, well above the 0.4 percent economists had forecast, though October's core gain was revised down to 0.4 percent.",
+      "\"Don't mistake flat retail sales for a flat consumer,\" Chris Osmond of Fifth Third Wealth Advisors told the AP. Others were more cautious. Brian LeBlanc of PNC Financial told Reuters that the trend over the past year has been one of slow erosion, as inflation eats into pay. Consumer prices were 3.7 percent higher in November than a year earlier, and the Federal Reserve raised its benchmark rate last week for the second time this year.",
+      "The National Retail Federation expects holiday spending in November and December to reach $1.01 trillion, up 4.2 percent from last year, though the AP noted that about half of that growth comes from higher prices.",
+      "Stocks opened higher after the report as technology shares bounced back from Tuesday's losses. In early trading the S&P 500 rose 0.5 percent and the Nasdaq composite about 1 percent, while the Dow edged up 0.1 percent, Reuters reported."
+     ],
+     "w": "Consumer spending drives most of the U.S. economy, and resilient demand makes it more likely the Fed keeps raising rates to bring inflation down.",
+     "x": "The European Central Bank announces its rate decision on Thursday, December 17, and the Federal Reserve next meets on January 26–27.",
+     "src": [
+      {
+       "n": "AP via WSLS",
+       "u": "https://www.wsls.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/"
+      },
+      {
+       "n": "Reuters via WHBL",
+       "u": "https://whbl.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/"
+      },
+      {
+       "n": "Reuters via Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-higher-open-144228859.html"
+      }
+     ],
+     "art": {
+      "id": "bruegel-carnival",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Fight_Between_Carnival_and_Lent.jpg/1280px-The_Fight_Between_Carnival_and_Lent.jpg",
+      "title": "The Fight Between Carnival and Lent",
+      "artist": "Pieter Bruegel the Elder",
+      "year": "1559",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://www.wsls.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slides toward $43,000 as ETF withdrawals reach a fourth day",
+     "d": "Four days of withdrawals from U.S. bitcoin funds and a firm dollar have pushed the coin toward $43,000, while ether has held up slightly better.",
+     "b": [
+      "Bitcoin fell again early on Wednesday, December 16, touching about $43,360 on Coinbase, the bottom of its 24-hour range, according to market data compiled by CryptoTicker. It traded near $43,800 before U.S. markets opened, about 2.4 percent below its level 24 hours earlier. Fortune put bitcoin at $43,957 at 6:45 a.m. Eastern time, down about $1,330, or 2.9 percent, from a day earlier. Ether was steadier, near $1,368 on Coinbase, about 0.4 percent lower over 24 hours.",
+      "By mid-morning in New York, bitcoin was drifting toward $43,000 and was down about 8 percent for the week, FXStreet reported. That leaves it below where it stood when the morning edition of Pax went out, and far from its record of about $126,000 in October 2025.",
+      "## Money keeps leaving the funds",
+      "The clearest new signal is in the exchange-traded funds that hold bitcoin. U.S. spot bitcoin ETFs saw net withdrawals of $250.8 million on Tuesday, December 15, led by BlackRock's IBIT and Fidelity's FBTC, according to Farside Investors data cited by The Crypto Basic. That makes four straight days of outflows totalling $777.8 million, wiping out most of the $809 million that came in during the three sessions before. Ether funds went the other way, taking in about $14 million on Tuesday.",
+      "The wider backdrop has not changed. FXStreet pointed to a strong dollar, doubts about the value of AI stocks, and the Federal Reserve's signal of further rate rises after last week's increase. Higher rates make assets that pay no interest, like bitcoin, less appealing. Wednesday's flat U.S. retail sales report did little to change that view.",
+      "There is also a slower-moving worry about security. Coinbase is speeding up work on a vault designed to resist future quantum computers, The Block reported, after the U.S. National Security Agency urged organisations earlier this month to move faster to new cryptography. Yehuda Lindell, Coinbase's head of cryptography, said the firm had gone \"all hands on deck\", and that he believes bitcoin could adopt a quantum-safe upgrade as early as March. No such upgrade has been approved."
+     ],
+     "w": "Fund flows show whether large investors are still buying, and four days of withdrawals suggest institutional demand is fading as interest rates rise.",
+     "x": "Watch Wednesday's ETF flow data after the U.S. close, the European Central Bank decision on Thursday, December 17, and whether bitcoin can find a floor above $43,000.",
+     "src": [
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-16-2026/"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/crypto-market-december-16-2026/"
+      },
+      {
+       "n": "FXStreet",
+       "u": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-drifts-in-the-red-as-it-searches-for-a-floor-202612161501"
+      },
+      {
+       "n": "The Crypto Basic",
+       "u": "https://thecryptobasic.com/2026/12/16/bitcoin-etfs-lose-777-8-million-in-four-trading-days-as-ethereum-etfs-return-to-positive-inflows/"
+      },
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
+      }
+     ],
+     "art": {
+      "id": "nga-54946",
+      "src": "https://api.nga.gov/iiif/e53de9e6-93b7-4992-bc12-d51def477309/full/!1280,1280/0/default.jpg",
+      "title": "A Grain Merchant",
+      "artist": "Guercino",
+      "year": "c. 1620",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://fortune.com/article/price-of-bitcoin-12-16-2026/",
+     "m": 2
+    }
+   ],
+   "id": "20261216-pm",
+   "label": "Wednesday, December 16, 2026",
+   "published": "2026-12-16T17:42:58+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-16",
    "plate": {
