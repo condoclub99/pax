@@ -1,6 +1,228 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-17",
+   "plate": {
+    "id": "matejko-stanczyk",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jan_Matejko%2C_Sta%C5%84czyk.jpg/1280px-Jan_Matejko%2C_Sta%C5%84czyk.jpg",
+    "title": "Stańczyk",
+    "artist": "Jan Matejko",
+    "year": "1862",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Iran hits at least eight tankers in a day as Gulf attacks widen",
+     "d": "The biggest one-day toll since the war began lifted oil and showed Tehran targeting the routes Gulf producers use to skirt the U.S. blockade.",
+     "b": [
+      "At least eight oil tankers were struck across the Middle East in the 24 hours to Thursday morning, Reuters reported, citing maritime security sources. It was the largest number of ships hit in one day since the war with Iran began in February, and six of the eight were carrying crude.",
+      "The strikes were spread across the region. Drones hit two tankers near Iraq’s southern oil port of Basra on Wednesday, setting one ablaze; Iraqi officials said both crews were evacuated. At least two more were damaged off Fujairah in the United Arab Emirates, where cargoes are passed between ships in the Gulf of Oman. Early on Thursday another tanker was hit by an unidentified projectile while trying to cross the Strait of Hormuz, according to the British military’s UKMTO maritime agency. A tanker about 96 nautical miles off Saudi Arabia’s coast also reported an engine-room fire after being struck, The National reported.",
+      "The Lilac, a Dominica-flagged, Saudi-linked tanker that caught fire more than 30 nautical miles off Djibouti on Wednesday evening, had 26 people aboard. Djibouti’s government said 19 were rescued and seven were missing, according to Reuters, while The National, citing the security firm Vanguard Tech, put the number missing at four.",
+      "## Who is behind the strikes",
+      "Iran’s Revolutionary Guards navy said on Wednesday that four tankers were burning in the Strait of Hormuz and declared a “new phase of management” of the waterway. That claim could not be independently verified, and Iranian officials did not answer Reuters’ questions on Thursday. Maritime security sources told Reuters the Lilac may have been hit by Yemen’s Houthis, though the group has not claimed it. No one has claimed the attacks near Basra, Fujairah or the Saudi coast.",
+      "Security analysts see a pattern. The attacks have increasingly targeted the Omani side of the Hormuz shipping lanes and the ship-to-ship transfer hubs that Gulf producers have relied on to move oil around the U.S. naval blockade of Iran’s ports. Corey Ranslem, chief executive of Dryad Global, told Reuters he expects Iran to keep striking maritime and oil targets to push Gulf governments into pressing Washington to lift the blockade.",
+      "Iraq condemned the strikes near Basra as a serious violation of its sovereignty. Oil prices rose for a second day: Brent crude was up about 2% at roughly $88 a barrel on Thursday morning, a gain of about 5.5% over two sessions after it touched a four-month low earlier in the week, The National reported."
+     ],
+     "w": "The strikes target the workaround that has kept Gulf oil moving during the blockade; if those routes become too dangerous, energy prices and inflation could climb again far beyond the region.",
+     "x": "Watch whether Iran acts on hints of pre-emptive operations against the U.S. ships enforcing the blockade, and whether traffic through the Fujairah transfer zone thins in the coming days.",
+     "src": [
+      {
+       "n": "Reuters (via Al-Monitor)",
+       "u": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+      }
+     ],
+     "art": {
+      "id": "nga-119963",
+      "src": "https://api.nga.gov/iiif/e392684c-7393-4692-9dde-fc2fb403d618/full/!1280,1280/0/default.jpg",
+      "title": "Fishing Boats Tossed before a Storm",
+      "artist": "Eugène Isabey",
+      "year": "c. 1840",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say",
+     "m": 2
+    },
+    {
+     "k": "Politics · Congress",
+     "h": "House votes 415-5 to override Trump’s veto of the Epstein files bill",
+     "d": "More than 200 Republicans broke with the president, putting the first override of his second term within reach if the Senate follows.",
+     "b": [
+      "The House voted 415 to 5 on Thursday to override President Trump’s veto of a bill meant to force the Justice Department to release more of its records on Jeffrey Epstein, according to CBS News and Axios. All five votes against came from Republicans, and more than 200 members of the president’s party joined Democrats to clear the two-thirds threshold.",
+      "Trump vetoed the measure late on Wednesday, less than an hour before it would have become law without his signature, CBS reported. In a long statement he called the bill a disaster and a Democratic diversion, argued that the department had already released everything the law allows, and warned that it could expose survivors’ identities. The Justice Department called the bill deeply flawed.",
+      "The measure builds on a 2025 law led by Representatives Thomas Massie, a Kentucky Republican, and Ro Khanna, a California Democrat. That law required the department to publish its unclassified files on Epstein and Ghislaine Maxwell, with some redactions allowed to protect victims. Trump was at first skeptical, then endorsed and signed it once it had enough Republican support to pass. The department began releasing records in December 2025 and says its search turned up about 6 million pages, roughly half of which it withheld as duplicates, privileged or irrelevant.",
+      "Lawmakers accused the administration of holding back and over-redacting files, which led to the new bill. It would let survivors, members of Congress and state attorneys general sue the department if it fails to comply. It passed the House 419 to 4 on December 1 and the Senate unanimously the next day.",
+      "## A rare rebuke",
+      "Massie told reporters the veto was the worst thing the president could have done for his own party. Even allies objected: Oversight Committee Chairman James Comer told Axios he would not have vetoed it, and Senator Tom Cotton of Arkansas wrote that he strongly disagreed with the decision. Trump had said on social media that he would veto the bill again if it were resubmitted.",
+      "Congress has overridden presidential vetoes 112 times in the nation’s history, according to CBS. The most recent came in January 2021, when both chambers reversed Trump’s veto of a defense policy bill. Once both chambers override, a bill becomes law without the president’s approval."
+     ],
+     "w": "A Senate override would be the first of Trump’s second term and would turn a long fight over the Epstein records into an enforceable legal duty for the Justice Department.",
+     "x": "The Senate, which passed the bill unanimously, has only a few days to hold its own override vote before lawmakers leave Washington for the holidays.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+      },
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+      }
+     ],
+     "art": {
+      "id": "holbein-moredrawing",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Thomas_More%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
+      "title": "Thomas More (drawing)",
+      "artist": "Hans Holbein the Younger",
+      "year": "1526–27",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+     "m": 2
+    },
+    {
+     "k": "Economy · Central banks",
+     "h": "ECB raises rates to 2.75% as war-driven energy costs linger",
+     "d": "Europe’s central bank followed the Federal Reserve with a quarter-point increase, aiming to stop expensive energy from feeding a broader rise in prices.",
+     "b": [
+      "The European Central Bank raised its three key interest rates by a quarter of a percentage point on Thursday. The deposit rate, its main policy tool, rises to 2.75% from 2.5%, while the main refinancing rate goes to 2.9% and the marginal lending rate to 3.15%. The changes take effect on December 23, the bank said.",
+      "The bank said the energy shock that began in March has lasted longer than expected and is likely to keep inflation elevated in the near term, although it has so far done little to push up wages or underlying prices. The Associated Press tied the jump in energy costs to the war in Iran. Inflation in the euro area was 3.7% in November, well above the bank’s 2% goal.",
+      "New staff forecasts show inflation averaging 3.1% in both 2026 and 2027 before easing to 2.3% in 2028, and EU Perspectives reported that the bank does not see a return to its target until 2029. Growth is projected at 1.1% this year and 1.4% in each of the next two. The bank said investment in artificial intelligence, along with public spending on infrastructure and defence, was keeping the economy expanding, if more slowly.",
+      "## An uncertain path",
+      "President Christine Lagarde would not say whether more increases will follow. “We are really under a cloud of uncertainty,” she said, adding that decisions would be made one meeting at a time. She warned that the longer energy stays expensive, the more likely it is to seep into wider prices.",
+      "The move came a week after the Federal Reserve raised its own rates and signalled two or three more increases in 2027, the AP reported. The Bank of England went the other way on Thursday, surprising markets by holding its rate at 4%, CoinDesk reported. Some analysts told the AP that this may be the last increase in the ECB’s current series. The euro traded near $1.07, down from more than $1.16 at the start of the year.",
+      "Thursday’s meeting was Lagarde’s next-to-last. Pablo Hernández de Cos has been chosen to succeed her."
+     ],
+     "w": "Higher borrowing costs will reach mortgages and business loans across the euro area at a time when unemployment is already rising, a sign of how far the Iran war’s energy shock has spread.",
+     "x": "The next decision is due on February 4, 2027, Lagarde’s final meeting; oil prices, now climbing again on the Gulf tanker attacks, will weigh heavily on it.",
+     "src": [
+      {
+       "n": "European Central Bank",
+       "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+       "n": "AP (via ABC News)",
+       "u": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251"
+      },
+      {
+       "n": "EU Perspectives",
+       "u": "https://euperspectives.eu/2026/12/higher-prices-dearer-loans-ecb-raises-key-rate-to-2-75-per-cent/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      }
+     ],
+     "art": {
+      "id": "titian-gritti",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Titian_-_Portrait_of_Doge_Andrea_Gritti_%28detail%29_-_WGA22957.jpg",
+      "title": "Doge Andrea Gritti",
+      "artist": "Titian",
+      "year": "c. 1546",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+     "m": 2
+    },
+    {
+     "k": "Health · Cancer",
+     "h": "Moderna-Merck cancer vaccine clears an early test in bladder cancer",
+     "d": "An interim look suggests a personalised mRNA vaccine can help a second kind of cancer, though the companies have not released the numbers.",
+     "b": [
+      "A personalised cancer vaccine from Moderna and Merck showed encouraging early results against bladder cancer, the companies said on Thursday. The same vaccine succeeded in a large melanoma trial earlier this year, which Reuters described as the first late-stage success for a therapeutic cancer vaccine after more than a century of failed attempts.",
+      "The trial, called INTerpath-005, enrolled 210 patients with high-risk, muscle-invasive bladder cancer who had already had surgery to remove the bladder. Half received the vaccine, intismeran autogene, together with Merck’s immunotherapy drug Keytruda; the other half received Keytruda and a placebo. A planned interim analysis found the vaccine group cleared a preset bar for disease-free survival, the time until the cancer returns or the patient dies, and the companies said the result met their criteria for expanding the program. No new safety problems appeared.",
+      "Each dose is made for one patient. Scientists sequence DNA from the tumour and from healthy tissue, and the vaccine carries mRNA instructions for up to 34 mutations found only in that patient’s cancer, training the immune system’s T cells to hunt cells that carry them. Keytruda removes a brake that tumours use to hide from those same cells.",
+      "## A harder target",
+      "Bladder tumours carry fewer mutations than melanoma or lung cancer, giving the immune system fewer targets, Reuters noted, so the result is an early sign that the approach may work beyond the most mutation-heavy cancers. About half of patients with this form of the disease relapse within five years of standard treatment, according to BioPharm International.",
+      "There are important caveats. The companies released no figures, the interim analysis did not involve formal statistical testing, and the data have not been peer reviewed or presented at a medical meeting. Results can change by the final analysis. Analysts at RBC said it remains unclear how well the vaccine will work in tumours with even fewer mutations, and Scotiabank’s Louise Chen said more detailed data are needed.",
+      "Moderna shares jumped about 22% before the opening bell and Merck rose about 4%. The partners now have nine mid- and late-stage trials under way in melanoma, lung, bladder and kidney cancer."
+     ],
+     "w": "If the benefit holds up, personalised mRNA vaccines could become a standard partner to immunotherapy across several common cancers rather than a treatment for melanoma alone.",
+     "x": "Watch for the full results at a medical meeting and for the trial’s final analysis, which will formally test whether the vaccine delays relapse; no date has been given.",
+     "src": [
+      {
+       "n": "Reuters (via CP24)",
+       "u": "https://www.cp24.com/news/money/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/"
+      },
+      {
+       "n": "BioPharm International",
+       "u": "https://biopharminternational.com/view/intismeran-pembrolizumab-bladder-cancer-merck-moderna"
+      }
+     ],
+     "art": {
+      "id": "wright-alchemist",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Joseph_Wright_of_Derby_The_Alchemist.jpg/1280px-Joseph_Wright_of_Derby_The_Alchemist.jpg",
+      "title": "The Alchemist Discovering Phosphorus",
+      "artist": "Joseph Wright of Derby",
+      "year": "1771",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.cp24.com/news/money/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Ether jumps 10% and bitcoin tops $46,000 as technology stocks surge",
+     "d": "Crypto extended its overnight rebound as Wall Street rallied and short sellers were forced out, but steady fund withdrawals show investors remain wary.",
+     "b": [
+      "Bitcoin climbed back above $46,000 on Thursday morning in New York, up about 6% over 24 hours, CoinDesk reported shortly after 10 a.m. Eastern time. Ether did better, rising about 10.5%. At 15:30 UTC, CoinGecko figures cited by The Crypto Times put ether near $1,461, up 10.7%, and bitcoin near $45,330, up 5.3%; prices varied by the minute and by exchange. Bitcoin had been just above $45,000 earlier in the morning.",
+      "The lift came from a broad rush back into risk. The Nasdaq rose nearly 3% in its first hour of trading and the S&P 500 more than 2%, with Nvidia up 8%, according to CoinDesk, which also pointed to a softer dollar.",
+      "Much of the jump appears to have been forced buying. About $503 million in crypto trading positions were liquidated over 24 hours, roughly three-quarters of them bets on falling prices, according to CoinGlass data cited by The Crypto Times. When prices rise quickly, exchanges close out such short positions, which adds to the buying.",
+      "## Central banks and fund flows",
+      "The policy backdrop remains tight. The European Central Bank raised its deposit rate to 2.75% on Thursday, a week after the Federal Reserve raised its own rates, while the Bank of England unexpectedly held steady. Higher rates usually weigh on speculative assets, but markets looked past them on Thursday.",
+      "Fund investors kept pulling out. U.S. spot bitcoin exchange-traded funds lost a net $282 million on Wednesday, led by Fidelity’s and BlackRock’s funds, according to SoSoValue data, and TechBullion, citing Farside, counted five straight days of withdrawals. Ether funds lost about $12 million. Bitcoin remains roughly 30% below its level of a month ago, and a widely watched sentiment index still reads extreme fear.",
+      "One gauge suggests the panic is easing. CoinDesk reported that a measure of expected bitcoin volatility, which hit a record on December 4, has fallen back sharply, though it cautioned that its history offers only a small sample."
+     ],
+     "w": "Thursday’s gains came largely from traders being forced out of bearish bets while fund investors kept withdrawing, so it is not yet clear the rebound has lasting buyers behind it.",
+     "x": "Watch daily ETF flows for an end to the withdrawals, and Micron’s results after Thursday’s close, which could set the tone for technology shares and crypto into Friday.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history"
+      },
+      {
+       "n": "The Crypto Times",
+       "u": "https://www.cryptotimes.io/2026/12/17/crypto-market-gains-4-2-as-bitcoin-climbs-5-and-ethereum-jumps-10/"
+      },
+      {
+       "n": "TechBullion",
+       "u": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-48579",
+      "src": "https://api.nga.gov/iiif/e4ebe7a4-1966-4eed-8813-3194da4c072d/full/!1280,1280/0/default.jpg",
+      "title": "Clement de Jonghe",
+      "artist": "Rembrandt van Rijn",
+      "year": "1651",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+     "m": 1
+    }
+   ],
+   "id": "20261217-pm",
+   "label": "Thursday, December 17, 2026",
+   "published": "2026-12-17T17:37:34+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-17",
    "plate": {
