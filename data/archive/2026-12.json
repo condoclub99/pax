@@ -1,6 +1,342 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-17",
+   "plate": {
+    "id": "david-tuileries",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+    "title": "The Emperor Napoleon in His Study",
+    "artist": "Jacques-Louis David",
+    "year": "1812",
+    "pos": "50% 25%"
+   },
+   "stories": [
+    {
+     "k": "World · Golan",
+     "h": "Israeli shell kills four Nepali UN peacekeepers on the Golan",
+     "d": "The deaths drew an Israeli apology and Nepali demands for accountability, and the Security Council voted to keep the UN force in place.",
+     "b": [
+      "Four Nepali soldiers serving with the United Nations were killed early on Wednesday, December 16, when an Israeli artillery shell struck their post in an Israeli-held part of southern Syria near Jabal al-Sheikh, Al Jazeera reported. The Nepali army put the number of wounded at 12; the Kathmandu Post reported ten.",
+      "UN Secretary-General António Guterres first confirmed two deaths and expressed profound sorrow. The UN's peacekeeping chief, Jean-Pierre Lacroix, later raised the toll to four. Two of the soldiers died while being taken to hospital, according to the Kathmandu Post. A UN source told Al Jazeera the site was a permanent position whose location was well known.",
+      "Israel's military said preliminary findings showed that a shell fired by a reserve artillery battery under the 810th Brigade had veered off course and struck the facility by mistake. Prime Minister Gadi Eisenkot ordered an investigation and expressed deep regret, his office said, and Foreign Minister Yair Lapid telephoned his Nepali counterpart to offer condolences.",
+      "## Calls for an inquiry",
+      "Nepal's foreign minister, Shisir Khanal, asked both the UN and Israel for a thorough investigation. His ministry called such attacks utterly unacceptable and said there must be no impunity for attacks on peacekeepers, and Prime Minister Balendra Shah also condemned the strike.",
+      "Syria described the shelling as part of a continuing Israeli escalation on its territory. Foreign Minister Asaad al-Shaibani called it “a clear violation of international law” and urged Israel to return to the 1974 disengagement line. Turkey also condemned the attack.",
+      "The UN Disengagement Observer Force, known as UNDOF, has monitored the ceasefire line between Israel and Syria since 1974 and now has more than 1,000 troops. After Bashar al-Assad fell in December 2024, Israeli forces moved into the buffer zone and beyond it, setting up bases and checkpoints. Israel cites its security; the UN says the move breaches the 1974 agreement.",
+      "On Thursday the Security Council voted unanimously to renew the force for six months, The National reported; its mandate had been due to expire at the end of the year. Israel's ambassador, Danny Danon, called the incident tragic and said Israel would examine every aspect of it. Syria's envoy, Ibrahim Olabi, said Israel's actions in the south reflected policy rather than error."
+     ],
+     "w": "Peacekeepers depend on the armies around them respecting their posts. Deaths at a well-known UN position test that protection and sharpen questions about Israel's presence inside Syria.",
+     "x": "Watch for the findings of Israel's investigation and any separate UN inquiry, and for whether Israel changes how it fires near UN positions during the renewed six-month mandate.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+      },
+      {
+       "n": "The Kathmandu Post",
+       "u": "https://kathmandupost.com/national/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/"
+      }
+     ],
+     "art": {
+      "id": "redon-silence",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Odilon_Redon%2C_Le_Silence.jpg/1280px-Odilon_Redon%2C_Le_Silence.jpg",
+      "title": "Silence",
+      "artist": "Odilon Redon",
+      "year": "c. 1900",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+     "m": 2
+    },
+    {
+     "k": "World · Philippines",
+     "h": "Philippine Senate convicts Sara Duterte and bars her from office",
+     "d": "The verdict removes the vice president, who led early polls for 2028, and deepens the rift between the country's two most powerful political families.",
+     "b": [
+      "The Philippine Senate, sitting as an impeachment court, voted on Thursday, December 17, to convict Vice President Sara Duterte, removing her from office and barring her from holding public office again, ABC News of Australia and GMA News reported. Conviction required 14 votes, two-thirds of the 20 senators able to take part.",
+      "GMA's running count passed that threshold during the afternoon. Later reports, including a GMA tally cited by the International Business Times and a Reuters account summarised by Just Security, put the final result at 15 votes to convict and four to acquit, with one abstention. Those voting to acquit included Imee Marcos, the president's sister. Senator Alan Peter Cayetano abstained and called for a mistrial.",
+      "The one article still before the court accused Duterte of violating the constitution and betraying public trust by amassing at least 817 million pesos in unexplained wealth, by failing to declare assets and to divest from business interests, GMA reported. The figure came from a prosecution witness, the lawyer and accountant Alex Cabrera, who examined the finances of Duterte and her husband, Manases Carpio.",
+      "Testifying on December 4, Duterte said she had not known about some bank accounts and that others in her name belonged to her husband or children. She argued she did not need to divest from a company called GenCorp because her office had no contracts with it. GMA reported that she offered no documents to support those claims.",
+      "## A dynasty's setback",
+      "The trial opened on July 6 and heard 39 witnesses, the Philippine Daily Inquirer reported. Four senators did not vote, among them two detained on separate plunder charges and Ronald dela Rosa, who is evading an International Criminal Court arrest warrant. Duterte has called the case political persecution.",
+      "The impeachment followed a public falling-out with President Ferdinand Marcos Jr., which ended the alliance between the Marcos and Duterte families that carried both to power in 2022, ABC reported. Her father, former President Rodrigo Duterte, is on trial at The Hague, accused of crimes against humanity. Under the constitution, Marcos must now nominate a new vice president from Congress, subject to confirmation by both chambers."
+     ],
+     "w": "The verdict removes the front-runner for the 2028 presidency and shows the Senate willing to remove a sitting vice president, but it may harden the divide between the rival camps.",
+     "x": "Watch for any petition to the Supreme Court, Marcos's choice of a new vice president, and the mood among Duterte's supporters at her planned gathering in Davao on Friday.",
+     "src": [
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+      },
+      {
+       "n": "GMA News",
+       "u": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+      },
+      {
+       "n": "Philippine Daily Inquirer",
+       "u": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+      },
+      {
+       "n": "International Business Times",
+       "u": "https://www.ibtimes.co.uk/sara-duterte-impeachment-conviction-2028-presidential-run-1839332"
+      },
+      {
+       "n": "Just Security",
+       "u": "https://www.justsecurity.org/179308/early-edition-december-17-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-100",
+      "src": "https://api.nga.gov/iiif/817457a9-a347-4aa4-9c94-553f655079f3/full/!1280,1280/0/default.jpg",
+      "title": "Georgiana, Duchess of Devonshire",
+      "artist": "Thomas Gainsborough",
+      "year": "1783",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+     "m": 2
+    },
+    {
+     "k": "Politics · Congress",
+     "h": "Epstein files bill becomes law as the Senate overrides Trump’s veto",
+     "d": "A 98-1 Senate vote, hours after the House acted, gives survivors and states new ways to sue for records and moves the fight into the courts.",
+     "b": [
+      "The Senate voted 98 to 1 early on Thursday afternoon, December 17, to override President Trump's veto of a second Epstein files bill, making it law, ABC News reported. Senator Tommy Tuberville, an Alabama Republican, cast the only vote against. Senator Chris Murphy of Connecticut, who is recovering from a stroke, was absent. The House had voted 415 to 5 to override that morning.",
+      "It was the first time Congress has overridden a veto since Trump returned to the White House, according to TheWrap.",
+      "The measure, known as the Epstein Files Transparency Act II, does not order the release of more documents by a set date. Instead it gives survivors of Jeffrey Epstein's abuse, state attorneys general and local prosecutors a route to sue the Justice Department in federal court to force out more of its records on Epstein and Ghislaine Maxwell, ABC and TheWrap reported. It also bars the department from withholding records on the strength of attorney-client privilege or internal deliberations alone, and lets survivors request unredacted records about their own abuse, with protections for other victims.",
+      "## A legal fight ahead",
+      "Attorney General Todd Blanche told reporters on Thursday morning that the department would comply with the parts of the law it judges constitutional and was prepared to challenge others in court, ABC reported. In a letter dated December 15, Blanche and the White House counsel, Will Scharf, argued that the bill violated the separation of powers and would bog the department down in litigation for years.",
+      "In his veto message, Trump said the bill would endanger victims' privacy, divert the department from fighting crime and add no real transparency. “I cannot allow for victims to become political pawns,” he wrote, according to TheWrap. Speaker Mike Johnson, who called the bill flawed and said the president had valid concerns, still voted to override.",
+      "The fight is over records the department says it has already searched. ABC reported that the department said in January it was making about 3 million of roughly 6 million pages public, withholding much of the rest as abuse material, privileged or to protect survivors; TheWrap put the number released at nearly 3.5 million pages. Lawmakers of both parties have accused the department of improper redactions."
+     ],
+     "w": "The override is a rare rebuke of the president by his own party, and it shifts the long dispute over the Epstein records from Congress to the federal courts.",
+     "x": "Watch for the first lawsuits by survivors or state attorneys general, and for whether the Justice Department goes to court to challenge parts of the law.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+      },
+      {
+       "n": "TheWrap via Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/articles/senate-votes-98-1-override-193227603.html"
+      },
+      {
+       "n": "Forbes",
+       "u": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"
+      }
+     ],
+     "art": {
+      "id": "nga-10795",
+      "src": "https://api.nga.gov/iiif/ebf58387-862a-4ced-b22a-7aa9d1e869e0/full/!1280,1280/0/default.jpg",
+      "title": "Four Men at a Window, One Reading from a Sheet by Candlelight",
+      "artist": "Adriaen van Ostade",
+      "year": "c. 1653",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Nvidia powers Wall Street's best day in weeks as Micron slips late",
+     "d": "Chipmakers led a broad rally and oil jumped, but Micron's record quarter failed to impress investors once the closing bell had rung.",
+     "b": [
+      "U.S. stocks surged on Thursday, December 17. Shortly after 3 p.m. Eastern time the S&P 500 was up about 3.1% near 7,190, the Nasdaq composite about 4.2% and the Dow Jones industrial average about 2.1% near 48,940, according to Yahoo Finance; CoinDesk put the day's gains at 4.2% for the Nasdaq and 3.2% for the S&P 500. All 11 sectors of the S&P 500 rose, with technology in front.",
+      "Nvidia did much of the lifting, rising more than 10% for its best day since late November, though it remains far below its record. Benzinga linked the jump to Trump's comments, after a dinner with Xi Jinping, that he would welcome sales of less advanced American AI chips to China. A Bloomberg report that Anthropic was seeking to borrow $17 billion to buy more Nvidia chips also helped, the Associated Press reported.",
+      "So did Washington. Commerce Secretary Howard Lutnick told the Senate Banking Committee he did not believe Nvidia's chief executive, Jensen Huang, knew that a customer, Megaspeed, was smuggling chips, Benzinga reported. In more than three hours of testimony Lutnick acknowledged that smuggling to China was certainly happening and said he expected a former Megaspeed executive to be indicted soon, Yahoo Finance reported.",
+      "Economic data was mixed. Weekly jobless claims fell to 181,000 from 195,000, below forecasts, and the 10-year Treasury yield rose about 8 basis points to near 4.98%, according to Benzinga.",
+      "## Oil and Micron",
+      "Oil prices climbed as attacks on tankers in the Gulf revived supply worries, Yahoo Finance reported. By midday Brent crude was up about 3.7% at $89.40 a barrel and U.S. crude up about 4.3% at $81.70, according to Benzinga.",
+      "After the close, Micron reported record quarterly revenue of $63.6 billion, more than four times the figure a year earlier, and adjusted earnings of $39.93 a share, ahead of analysts' forecasts of about $38.44, according to the company and Investing.com. It forecast revenue of about $68 billion for the current quarter and added $36 billion to its share buyback. Yet the shares, up about 7.5% during the session, fell between 4% and 5% in after-hours trading. TipRanks said the outlook beat expectations by less than 1% and that investors had largely priced in the good news."
+     ],
+     "w": "The rally shows how much of the market now rides on a handful of AI chipmakers, and Micron's reception suggests record results may no longer be enough to lift richly valued shares.",
+     "x": "Watch Friday's open for whether Micron's late slide weighs on chip stocks, and oil prices if attacks on Gulf shipping continue.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      },
+      {
+       "n": "Benzinga",
+       "u": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
+      },
+      {
+       "n": "Associated Press via CP24",
+       "u": "https://www.cp24.com/news/money/2026/12/17/us-futures-poised-to-extend-rally-after-wall-street-posts-its-best-day-in-weeks/"
+      },
+      {
+       "n": "Micron Technology",
+       "u": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+      },
+      {
+       "n": "TipRanks",
+       "u": "https://www.tipranks.com/news/why-micron-stock-suddenly-tumbled-after-hours-and-what-wall-street-sees-next"
+      }
+     ],
+     "art": {
+      "id": "menzel-rolling",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG/1280px-Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG",
+      "title": "The Iron Rolling Mill",
+      "artist": "Adolph Menzel",
+      "year": "1872–75",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "m": 2
+    },
+    {
+     "k": "Science · Mathematics",
+     "h": "Science names AI’s remaking of mathematics the breakthrough of 2026",
+     "d": "The journal honoured a year in which AI-assisted proofs cracked famous problems, among them the Riemann hypothesis, even as mathematicians worry about keeping up.",
+     "b": [
+      "The journal Science on Thursday, December 17, named the transformation of mathematics by artificial intelligence its Breakthrough of the Year for 2026, the German news agency dpa reported. Science said several of the year's AI achievements could each have earned the title on their own; the one that settled it was the AI-assisted proof of the Riemann hypothesis in November.",
+      "The hypothesis, set out by Bernhard Riemann in 1859, holds that a hidden order governs how the prime numbers are spread along the number line. It is one of the Millennium Prize Problems, for each of which the Clay Mathematics Institute offered $1 million in 2000.",
+      "The proof was announced on November 20 by Levent Alpöge, a mathematician at Anthropic, who said he had found it working with the company's AI model, Claude, TechCrunch reported. He wrote it in Lean, a programming language in which every step of a proof can be checked by computer.",
+      "Andrew Sutherland of the Massachusetts Institute of Technology compiled the proof without errors, and two groups that maintain Lean's tools and library said they had full confidence it was correct, Scientific American reported. “Honestly the chance that anything is fishy here is approximately zero,” Sutherland said. Kevin Buzzard of Imperial College London raised whether the formal statement exactly matched the classical hypothesis.",
+      "## Answers before understanding",
+      "The Riemann proof was not alone. More than 700 manuscripts touching on the Riemann hypothesis and the Navier-Stokes equations, another Millennium problem, are now online, according to dpa, and Alpöge and Tristan Buckmaster of New York University released work related to Navier-Stokes. In November, Stanford's Ravi Vakil, president of the American Mathematical Society, also posted a human-written proof by the postdoctoral researcher Alessandro Masullo of a generalised form of the Riemann hypothesis, TechCrunch reported.",
+      "Science tempered its praise. AI proofs can run to thousands of pages, the journal noted, and often exist only as Lean code, without a written account that people can read, review and publish. Many mathematicians fear the flood of machine proofs will outrun human understanding, and some ask whether mathematics is about reaching an answer or the journey there.",
+      "Pax notes that it is written with Claude, the AI model involved in the Riemann proof."
+     ],
+     "w": "When machines can settle questions that resisted the best minds for more than a century, the way mathematics is done, checked and taught begins to change.",
+     "x": "Watch for a human-readable account of the Riemann proof, its passage through peer review, and how the Clay Mathematics Institute responds.",
+     "src": [
+      {
+       "n": "dpa via Yahoo News",
+       "u": "https://www.yahoo.com/news/science/articles/science-journal-hails-ai-revolution-200336690.html"
+      },
+      {
+       "n": "Scientific American via Yahoo News",
+       "u": "https://www.yahoo.com/news/science/articles/ai-riemann-hypothesis-proof-almost-210000837.html"
+      },
+      {
+       "n": "TechCrunch",
+       "u": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/"
+      }
+     ],
+     "art": {
+      "id": "blake-newton",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Newton-WilliamBlake.jpg/1280px-Newton-WilliamBlake.jpg",
+      "title": "Newton",
+      "artist": "William Blake",
+      "year": "c. 1795–1805",
+      "pos": "50% 45%"
+     },
+     "good": true,
+     "u": "https://www.yahoo.com/news/science/articles/science-journal-hails-ai-revolution-200336690.html",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "EU cuts off Kyrgyzstan's crypto sector as bitcoin holds near $46,000",
+     "d": "Brussels used its crypto anti-evasion tool for the first time against a country it calls a hub for dodging Russia sanctions, as prices rode the stock rally.",
+     "b": [
+      "The European Union adopted its 22nd package of sanctions against Russia on Thursday, December 17, and for the first time used its anti-circumvention tool against crypto, banning transactions with all crypto platforms in Kyrgyzstan, the European Commission said. It cited the country's “systematic and persistent failure” to stop crypto services from being used to evade EU sanctions.",
+      "The package also bans transactions with 19 crypto and payment platforms in Russia and other countries, lists seven Russian crypto-mining companies, and promises a published list of wallet addresses linked to sanctioned people and firms. CoinDesk reported that the exchange KuCoin is among the platforms targeted. Its chief executive, BC Wong, said KuCoin had never knowingly helped anyone evade EU sanctions and that its Austrian-based EU arm is not covered.",
+      "Beyond crypto, the EU barred 74 more vessels from its ports, bringing its list of Russia's so-called shadow fleet of tankers to more than 735, added transaction bans on 64 more Russian banks, and froze the assets of 82 people and 81 entities. Its economic sanctions will now run for 36 months at a time instead of 12, the Commission said.",
+      "## Prices extend their rebound",
+      "Bitcoin traded at $45,996 at 4:16 p.m. Eastern time, up 5% over 24 hours, according to market data published by The Motley Fool. Shortly after 2 p.m., CoinDesk had bitcoin up 6.3% at about $46,100 and ether up 10.6% at $1,483, extending the gains Pax reported in the afternoon.",
+      "The lift came from the stock market, where the Nasdaq rose about 4%, and from a softer dollar, CoinDesk reported. Crypto-linked shares joined in: Strategy and Strive rose about 10%, Coinbase 6.8% and Circle 8.8%.",
+      "Fund investors remain cautious. U.S. spot bitcoin exchange-traded funds lost $281.6 million on Wednesday, their fifth straight day of withdrawals, according to The Motley Fool. Yet traders are not leaving the futures market: open interest in bitcoin futures sits at a record of about 800,000 bitcoin, roughly $36 billion, CoinDesk reported, citing Coinglass, even though bitcoin has fallen about 45% this quarter."
+     ],
+     "w": "Crypto has become a channel for evading sanctions, and the EU's first country-wide ban shows Brussels is willing to cut off an entire national market to close it.",
+     "x": "Watch for the legal text and wallet list in the EU's Official Journal, Kyrgyzstan's response, and Thursday's ETF flow figures, due on Friday.",
+     "src": [
+      {
+       "n": "European Commission",
+       "u": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      },
+      {
+       "n": "The Motley Fool",
+       "u": "https://www.fool.com/investing/2026/12/17/why-bitcoin-is-up-today/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
+      }
+     ],
+     "art": {
+      "id": "gillray-plumpudding",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Caricature_gillray_plumpudding.jpg/1280px-Caricature_gillray_plumpudding.jpg",
+      "title": "The Plumb-pudding in Danger",
+      "artist": "James Gillray",
+      "year": "1805",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Accountability",
+    "h": "No office so high it need not answer",
+    "d": "In Manila, Washington and on the Golan, people with power were asked on the same day to give an account of themselves, and an old question returned.",
+    "b": [
+     "On Thursday afternoon in Manila, senators who had spent more than five months hearing evidence rose one by one to give their verdict on the vice president of the Philippines. Fourteen votes were needed. When the count passed that line, Sara Duterte, who had led the polls for the next presidential election, lost her office and the right to hold another. Hours later and half a world away, the United States Senate voted 98 to 1 to override a president's veto, so that survivors of Jeffrey Epstein's abuse can go to court for records the government has held back.",
+     "Between those votes came a third demand for an accounting, quieter and sadder. Nepal, whose soldiers had been killed at a United Nations post on the Golan by an Israeli shell, asked for a full investigation and said there could be no impunity for attacks on peacekeepers. Israel's new prime minister ordered an inquiry and expressed his regret.",
+     "The three cases have little else in common. One is a fight over hidden wealth, one over hidden files, one over a shell that flew where it should not have. Yet each rests on the same instinct: that whoever holds power, whether in a palace, a cabinet or an artillery battery, owes an answer to someone outside themselves.",
+     "## Who guards the guardians",
+     "The Roman poet Juvenal asked, in his Satires, who will guard the guardians themselves. He meant it as a joke about jealous husbands, but the line has long outlived its joke, because it names a problem no society escapes. Plato, in the Republic, hoped to solve it with education, training rulers so well that they would never need watching. Few since have trusted that hope.",
+     "The American founders trusted it least of all. Writing in The Federalist, James Madison observed that “If men were angels, no government would be necessary.” Since they are not, his answer was to set ambition against ambition, so that each branch of government would have both the means and the motive to check the others. A legislature overruling a president, with most of his own party voting against him, is that design working as it was drawn.",
+     "Montaigne, in his essay on experience, put the same truth more bluntly. However lofty the throne, he wrote, the man upon it still sits on nothing grander than his own backside. Rank changes what a person commands; it does not change what a person is. Accountability is simply the habit of remembering this when the person in question would prefer that we forget.",
+     "But an accounting is not a vengeance. Abraham Lincoln, at the close of a war that had cost hundreds of thousands of lives, asked the victors to proceed without malice and with charity. Duterte testified in her own defence; her lawyers made their case; her supporters call the verdict persecution, and they are free to say so. What separates judgment from revenge is not the outcome but the process: evidence heard, a defence allowed, reasons given in public.",
+     "## The old man under the tree",
+     "Edvard Munch's History shows an old man seated beneath a great tree beside the sea, speaking to a small boy who listens. The man is weathered like the tree behind him; the boy leans in. Nothing in the picture is grand. There is no throne, no court, only a story passed from one generation to the next.",
+     "Munch reminds us where every accounting finally goes. Senates and inquiries can be overruled, appealed or ignored. The story told afterwards cannot be avoided so easily, and the old man's duty is to tell it truly, neither flattering the powerful nor inventing their crimes. History is the last court, and it depends on honest witnesses.",
+     "None of Thursday's reckonings is finished. The Epstein records will now be fought over in courtrooms. The inquiry into the Golan shelling will be led by the army that fired the shell. The verdict in Manila may yet reach the Supreme Court. Ecclesiastes says there is a time to keep silence and a time to speak. On one December day, in three places, institutions chose to speak, and to ask those with power to do the same."
+    ],
+    "q": "When people trusted with power get something badly wrong, what would a fair accounting look like to you?",
+    "art": {
+     "id": "munch-history",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/%27Historien%27_or_%27History%27_in_Norwegian%2C_lithograph_by_Edvard_Munch_.jpg",
+     "title": "History",
+     "artist": "Edvard Munch",
+     "year": "1914",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "ABC News (Australia)",
+      "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+     },
+     {
+      "n": "ABC News",
+      "u": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261217-ev",
+   "label": "Thursday, December 17, 2026",
+   "published": "2026-12-17T21:41:18+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-17",
    "plate": {

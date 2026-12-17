@@ -1,6 +1,342 @@
 {
- "updated": "2026-12-17T17:37:34+00:00",
+ "updated": "2026-12-17T21:41:18+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2026-12-17",
+   "plate": {
+    "id": "david-tuileries",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+    "title": "The Emperor Napoleon in His Study",
+    "artist": "Jacques-Louis David",
+    "year": "1812",
+    "pos": "50% 25%"
+   },
+   "stories": [
+    {
+     "k": "World · Golan",
+     "h": "Israeli shell kills four Nepali UN peacekeepers on the Golan",
+     "d": "The deaths drew an Israeli apology and Nepali demands for accountability, and the Security Council voted to keep the UN force in place.",
+     "b": [
+      "Four Nepali soldiers serving with the United Nations were killed early on Wednesday, December 16, when an Israeli artillery shell struck their post in an Israeli-held part of southern Syria near Jabal al-Sheikh, Al Jazeera reported. The Nepali army put the number of wounded at 12; the Kathmandu Post reported ten.",
+      "UN Secretary-General António Guterres first confirmed two deaths and expressed profound sorrow. The UN's peacekeeping chief, Jean-Pierre Lacroix, later raised the toll to four. Two of the soldiers died while being taken to hospital, according to the Kathmandu Post. A UN source told Al Jazeera the site was a permanent position whose location was well known.",
+      "Israel's military said preliminary findings showed that a shell fired by a reserve artillery battery under the 810th Brigade had veered off course and struck the facility by mistake. Prime Minister Gadi Eisenkot ordered an investigation and expressed deep regret, his office said, and Foreign Minister Yair Lapid telephoned his Nepali counterpart to offer condolences.",
+      "## Calls for an inquiry",
+      "Nepal's foreign minister, Shisir Khanal, asked both the UN and Israel for a thorough investigation. His ministry called such attacks utterly unacceptable and said there must be no impunity for attacks on peacekeepers, and Prime Minister Balendra Shah also condemned the strike.",
+      "Syria described the shelling as part of a continuing Israeli escalation on its territory. Foreign Minister Asaad al-Shaibani called it “a clear violation of international law” and urged Israel to return to the 1974 disengagement line. Turkey also condemned the attack.",
+      "The UN Disengagement Observer Force, known as UNDOF, has monitored the ceasefire line between Israel and Syria since 1974 and now has more than 1,000 troops. After Bashar al-Assad fell in December 2024, Israeli forces moved into the buffer zone and beyond it, setting up bases and checkpoints. Israel cites its security; the UN says the move breaches the 1974 agreement.",
+      "On Thursday the Security Council voted unanimously to renew the force for six months, The National reported; its mandate had been due to expire at the end of the year. Israel's ambassador, Danny Danon, called the incident tragic and said Israel would examine every aspect of it. Syria's envoy, Ibrahim Olabi, said Israel's actions in the south reflected policy rather than error."
+     ],
+     "w": "Peacekeepers depend on the armies around them respecting their posts. Deaths at a well-known UN position test that protection and sharpen questions about Israel's presence inside Syria.",
+     "x": "Watch for the findings of Israel's investigation and any separate UN inquiry, and for whether Israel changes how it fires near UN positions during the renewed six-month mandate.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+      },
+      {
+       "n": "The Kathmandu Post",
+       "u": "https://kathmandupost.com/national/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/17/un-vote-peacekeeping-israel-golan/"
+      }
+     ],
+     "art": {
+      "id": "redon-silence",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Odilon_Redon%2C_Le_Silence.jpg/1280px-Odilon_Redon%2C_Le_Silence.jpg",
+      "title": "Silence",
+      "artist": "Odilon Redon",
+      "year": "c. 1900",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+     "m": 2
+    },
+    {
+     "k": "World · Philippines",
+     "h": "Philippine Senate convicts Sara Duterte and bars her from office",
+     "d": "The verdict removes the vice president, who led early polls for 2028, and deepens the rift between the country's two most powerful political families.",
+     "b": [
+      "The Philippine Senate, sitting as an impeachment court, voted on Thursday, December 17, to convict Vice President Sara Duterte, removing her from office and barring her from holding public office again, ABC News of Australia and GMA News reported. Conviction required 14 votes, two-thirds of the 20 senators able to take part.",
+      "GMA's running count passed that threshold during the afternoon. Later reports, including a GMA tally cited by the International Business Times and a Reuters account summarised by Just Security, put the final result at 15 votes to convict and four to acquit, with one abstention. Those voting to acquit included Imee Marcos, the president's sister. Senator Alan Peter Cayetano abstained and called for a mistrial.",
+      "The one article still before the court accused Duterte of violating the constitution and betraying public trust by amassing at least 817 million pesos in unexplained wealth, by failing to declare assets and to divest from business interests, GMA reported. The figure came from a prosecution witness, the lawyer and accountant Alex Cabrera, who examined the finances of Duterte and her husband, Manases Carpio.",
+      "Testifying on December 4, Duterte said she had not known about some bank accounts and that others in her name belonged to her husband or children. She argued she did not need to divest from a company called GenCorp because her office had no contracts with it. GMA reported that she offered no documents to support those claims.",
+      "## A dynasty's setback",
+      "The trial opened on July 6 and heard 39 witnesses, the Philippine Daily Inquirer reported. Four senators did not vote, among them two detained on separate plunder charges and Ronald dela Rosa, who is evading an International Criminal Court arrest warrant. Duterte has called the case political persecution.",
+      "The impeachment followed a public falling-out with President Ferdinand Marcos Jr., which ended the alliance between the Marcos and Duterte families that carried both to power in 2022, ABC reported. Her father, former President Rodrigo Duterte, is on trial at The Hague, accused of crimes against humanity. Under the constitution, Marcos must now nominate a new vice president from Congress, subject to confirmation by both chambers."
+     ],
+     "w": "The verdict removes the front-runner for the 2028 presidency and shows the Senate willing to remove a sitting vice president, but it may harden the divide between the rival camps.",
+     "x": "Watch for any petition to the Supreme Court, Marcos's choice of a new vice president, and the mood among Duterte's supporters at her planned gathering in Davao on Friday.",
+     "src": [
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+      },
+      {
+       "n": "GMA News",
+       "u": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+      },
+      {
+       "n": "Philippine Daily Inquirer",
+       "u": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+      },
+      {
+       "n": "International Business Times",
+       "u": "https://www.ibtimes.co.uk/sara-duterte-impeachment-conviction-2028-presidential-run-1839332"
+      },
+      {
+       "n": "Just Security",
+       "u": "https://www.justsecurity.org/179308/early-edition-december-17-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-100",
+      "src": "https://api.nga.gov/iiif/817457a9-a347-4aa4-9c94-553f655079f3/full/!1280,1280/0/default.jpg",
+      "title": "Georgiana, Duchess of Devonshire",
+      "artist": "Thomas Gainsborough",
+      "year": "1783",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+     "m": 2
+    },
+    {
+     "k": "Politics · Congress",
+     "h": "Epstein files bill becomes law as the Senate overrides Trump’s veto",
+     "d": "A 98-1 Senate vote, hours after the House acted, gives survivors and states new ways to sue for records and moves the fight into the courts.",
+     "b": [
+      "The Senate voted 98 to 1 early on Thursday afternoon, December 17, to override President Trump's veto of a second Epstein files bill, making it law, ABC News reported. Senator Tommy Tuberville, an Alabama Republican, cast the only vote against. Senator Chris Murphy of Connecticut, who is recovering from a stroke, was absent. The House had voted 415 to 5 to override that morning.",
+      "It was the first time Congress has overridden a veto since Trump returned to the White House, according to TheWrap.",
+      "The measure, known as the Epstein Files Transparency Act II, does not order the release of more documents by a set date. Instead it gives survivors of Jeffrey Epstein's abuse, state attorneys general and local prosecutors a route to sue the Justice Department in federal court to force out more of its records on Epstein and Ghislaine Maxwell, ABC and TheWrap reported. It also bars the department from withholding records on the strength of attorney-client privilege or internal deliberations alone, and lets survivors request unredacted records about their own abuse, with protections for other victims.",
+      "## A legal fight ahead",
+      "Attorney General Todd Blanche told reporters on Thursday morning that the department would comply with the parts of the law it judges constitutional and was prepared to challenge others in court, ABC reported. In a letter dated December 15, Blanche and the White House counsel, Will Scharf, argued that the bill violated the separation of powers and would bog the department down in litigation for years.",
+      "In his veto message, Trump said the bill would endanger victims' privacy, divert the department from fighting crime and add no real transparency. “I cannot allow for victims to become political pawns,” he wrote, according to TheWrap. Speaker Mike Johnson, who called the bill flawed and said the president had valid concerns, still voted to override.",
+      "The fight is over records the department says it has already searched. ABC reported that the department said in January it was making about 3 million of roughly 6 million pages public, withholding much of the rest as abuse material, privileged or to protect survivors; TheWrap put the number released at nearly 3.5 million pages. Lawmakers of both parties have accused the department of improper redactions."
+     ],
+     "w": "The override is a rare rebuke of the president by his own party, and it shifts the long dispute over the Epstein records from Congress to the federal courts.",
+     "x": "Watch for the first lawsuits by survivors or state attorneys general, and for whether the Justice Department goes to court to challenge parts of the law.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+      },
+      {
+       "n": "TheWrap via Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/articles/senate-votes-98-1-override-193227603.html"
+      },
+      {
+       "n": "Forbes",
+       "u": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"
+      }
+     ],
+     "art": {
+      "id": "nga-10795",
+      "src": "https://api.nga.gov/iiif/ebf58387-862a-4ced-b22a-7aa9d1e869e0/full/!1280,1280/0/default.jpg",
+      "title": "Four Men at a Window, One Reading from a Sheet by Candlelight",
+      "artist": "Adriaen van Ostade",
+      "year": "c. 1653",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Nvidia powers Wall Street's best day in weeks as Micron slips late",
+     "d": "Chipmakers led a broad rally and oil jumped, but Micron's record quarter failed to impress investors once the closing bell had rung.",
+     "b": [
+      "U.S. stocks surged on Thursday, December 17. Shortly after 3 p.m. Eastern time the S&P 500 was up about 3.1% near 7,190, the Nasdaq composite about 4.2% and the Dow Jones industrial average about 2.1% near 48,940, according to Yahoo Finance; CoinDesk put the day's gains at 4.2% for the Nasdaq and 3.2% for the S&P 500. All 11 sectors of the S&P 500 rose, with technology in front.",
+      "Nvidia did much of the lifting, rising more than 10% for its best day since late November, though it remains far below its record. Benzinga linked the jump to Trump's comments, after a dinner with Xi Jinping, that he would welcome sales of less advanced American AI chips to China. A Bloomberg report that Anthropic was seeking to borrow $17 billion to buy more Nvidia chips also helped, the Associated Press reported.",
+      "So did Washington. Commerce Secretary Howard Lutnick told the Senate Banking Committee he did not believe Nvidia's chief executive, Jensen Huang, knew that a customer, Megaspeed, was smuggling chips, Benzinga reported. In more than three hours of testimony Lutnick acknowledged that smuggling to China was certainly happening and said he expected a former Megaspeed executive to be indicted soon, Yahoo Finance reported.",
+      "Economic data was mixed. Weekly jobless claims fell to 181,000 from 195,000, below forecasts, and the 10-year Treasury yield rose about 8 basis points to near 4.98%, according to Benzinga.",
+      "## Oil and Micron",
+      "Oil prices climbed as attacks on tankers in the Gulf revived supply worries, Yahoo Finance reported. By midday Brent crude was up about 3.7% at $89.40 a barrel and U.S. crude up about 4.3% at $81.70, according to Benzinga.",
+      "After the close, Micron reported record quarterly revenue of $63.6 billion, more than four times the figure a year earlier, and adjusted earnings of $39.93 a share, ahead of analysts' forecasts of about $38.44, according to the company and Investing.com. It forecast revenue of about $68 billion for the current quarter and added $36 billion to its share buyback. Yet the shares, up about 7.5% during the session, fell between 4% and 5% in after-hours trading. TipRanks said the outlook beat expectations by less than 1% and that investors had largely priced in the good news."
+     ],
+     "w": "The rally shows how much of the market now rides on a handful of AI chipmakers, and Micron's reception suggests record results may no longer be enough to lift richly valued shares.",
+     "x": "Watch Friday's open for whether Micron's late slide weighs on chip stocks, and oil prices if attacks on Gulf shipping continue.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      },
+      {
+       "n": "Benzinga",
+       "u": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
+      },
+      {
+       "n": "Associated Press via CP24",
+       "u": "https://www.cp24.com/news/money/2026/12/17/us-futures-poised-to-extend-rally-after-wall-street-posts-its-best-day-in-weeks/"
+      },
+      {
+       "n": "Micron Technology",
+       "u": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+      },
+      {
+       "n": "TipRanks",
+       "u": "https://www.tipranks.com/news/why-micron-stock-suddenly-tumbled-after-hours-and-what-wall-street-sees-next"
+      }
+     ],
+     "art": {
+      "id": "menzel-rolling",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG/1280px-Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG",
+      "title": "The Iron Rolling Mill",
+      "artist": "Adolph Menzel",
+      "year": "1872–75",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "m": 2
+    },
+    {
+     "k": "Science · Mathematics",
+     "h": "Science names AI’s remaking of mathematics the breakthrough of 2026",
+     "d": "The journal honoured a year in which AI-assisted proofs cracked famous problems, among them the Riemann hypothesis, even as mathematicians worry about keeping up.",
+     "b": [
+      "The journal Science on Thursday, December 17, named the transformation of mathematics by artificial intelligence its Breakthrough of the Year for 2026, the German news agency dpa reported. Science said several of the year's AI achievements could each have earned the title on their own; the one that settled it was the AI-assisted proof of the Riemann hypothesis in November.",
+      "The hypothesis, set out by Bernhard Riemann in 1859, holds that a hidden order governs how the prime numbers are spread along the number line. It is one of the Millennium Prize Problems, for each of which the Clay Mathematics Institute offered $1 million in 2000.",
+      "The proof was announced on November 20 by Levent Alpöge, a mathematician at Anthropic, who said he had found it working with the company's AI model, Claude, TechCrunch reported. He wrote it in Lean, a programming language in which every step of a proof can be checked by computer.",
+      "Andrew Sutherland of the Massachusetts Institute of Technology compiled the proof without errors, and two groups that maintain Lean's tools and library said they had full confidence it was correct, Scientific American reported. “Honestly the chance that anything is fishy here is approximately zero,” Sutherland said. Kevin Buzzard of Imperial College London raised whether the formal statement exactly matched the classical hypothesis.",
+      "## Answers before understanding",
+      "The Riemann proof was not alone. More than 700 manuscripts touching on the Riemann hypothesis and the Navier-Stokes equations, another Millennium problem, are now online, according to dpa, and Alpöge and Tristan Buckmaster of New York University released work related to Navier-Stokes. In November, Stanford's Ravi Vakil, president of the American Mathematical Society, also posted a human-written proof by the postdoctoral researcher Alessandro Masullo of a generalised form of the Riemann hypothesis, TechCrunch reported.",
+      "Science tempered its praise. AI proofs can run to thousands of pages, the journal noted, and often exist only as Lean code, without a written account that people can read, review and publish. Many mathematicians fear the flood of machine proofs will outrun human understanding, and some ask whether mathematics is about reaching an answer or the journey there.",
+      "Pax notes that it is written with Claude, the AI model involved in the Riemann proof."
+     ],
+     "w": "When machines can settle questions that resisted the best minds for more than a century, the way mathematics is done, checked and taught begins to change.",
+     "x": "Watch for a human-readable account of the Riemann proof, its passage through peer review, and how the Clay Mathematics Institute responds.",
+     "src": [
+      {
+       "n": "dpa via Yahoo News",
+       "u": "https://www.yahoo.com/news/science/articles/science-journal-hails-ai-revolution-200336690.html"
+      },
+      {
+       "n": "Scientific American via Yahoo News",
+       "u": "https://www.yahoo.com/news/science/articles/ai-riemann-hypothesis-proof-almost-210000837.html"
+      },
+      {
+       "n": "TechCrunch",
+       "u": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/"
+      }
+     ],
+     "art": {
+      "id": "blake-newton",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Newton-WilliamBlake.jpg/1280px-Newton-WilliamBlake.jpg",
+      "title": "Newton",
+      "artist": "William Blake",
+      "year": "c. 1795–1805",
+      "pos": "50% 45%"
+     },
+     "good": true,
+     "u": "https://www.yahoo.com/news/science/articles/science-journal-hails-ai-revolution-200336690.html",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "EU cuts off Kyrgyzstan's crypto sector as bitcoin holds near $46,000",
+     "d": "Brussels used its crypto anti-evasion tool for the first time against a country it calls a hub for dodging Russia sanctions, as prices rode the stock rally.",
+     "b": [
+      "The European Union adopted its 22nd package of sanctions against Russia on Thursday, December 17, and for the first time used its anti-circumvention tool against crypto, banning transactions with all crypto platforms in Kyrgyzstan, the European Commission said. It cited the country's “systematic and persistent failure” to stop crypto services from being used to evade EU sanctions.",
+      "The package also bans transactions with 19 crypto and payment platforms in Russia and other countries, lists seven Russian crypto-mining companies, and promises a published list of wallet addresses linked to sanctioned people and firms. CoinDesk reported that the exchange KuCoin is among the platforms targeted. Its chief executive, BC Wong, said KuCoin had never knowingly helped anyone evade EU sanctions and that its Austrian-based EU arm is not covered.",
+      "Beyond crypto, the EU barred 74 more vessels from its ports, bringing its list of Russia's so-called shadow fleet of tankers to more than 735, added transaction bans on 64 more Russian banks, and froze the assets of 82 people and 81 entities. Its economic sanctions will now run for 36 months at a time instead of 12, the Commission said.",
+      "## Prices extend their rebound",
+      "Bitcoin traded at $45,996 at 4:16 p.m. Eastern time, up 5% over 24 hours, according to market data published by The Motley Fool. Shortly after 2 p.m., CoinDesk had bitcoin up 6.3% at about $46,100 and ether up 10.6% at $1,483, extending the gains Pax reported in the afternoon.",
+      "The lift came from the stock market, where the Nasdaq rose about 4%, and from a softer dollar, CoinDesk reported. Crypto-linked shares joined in: Strategy and Strive rose about 10%, Coinbase 6.8% and Circle 8.8%.",
+      "Fund investors remain cautious. U.S. spot bitcoin exchange-traded funds lost $281.6 million on Wednesday, their fifth straight day of withdrawals, according to The Motley Fool. Yet traders are not leaving the futures market: open interest in bitcoin futures sits at a record of about 800,000 bitcoin, roughly $36 billion, CoinDesk reported, citing Coinglass, even though bitcoin has fallen about 45% this quarter."
+     ],
+     "w": "Crypto has become a channel for evading sanctions, and the EU's first country-wide ban shows Brussels is willing to cut off an entire national market to close it.",
+     "x": "Watch for the legal text and wallet list in the EU's Official Journal, Kyrgyzstan's response, and Thursday's ETF flow figures, due on Friday.",
+     "src": [
+      {
+       "n": "European Commission",
+       "u": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      },
+      {
+       "n": "The Motley Fool",
+       "u": "https://www.fool.com/investing/2026/12/17/why-bitcoin-is-up-today/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
+      }
+     ],
+     "art": {
+      "id": "gillray-plumpudding",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Caricature_gillray_plumpudding.jpg/1280px-Caricature_gillray_plumpudding.jpg",
+      "title": "The Plumb-pudding in Danger",
+      "artist": "James Gillray",
+      "year": "1805",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Accountability",
+    "h": "No office so high it need not answer",
+    "d": "In Manila, Washington and on the Golan, people with power were asked on the same day to give an account of themselves, and an old question returned.",
+    "b": [
+     "On Thursday afternoon in Manila, senators who had spent more than five months hearing evidence rose one by one to give their verdict on the vice president of the Philippines. Fourteen votes were needed. When the count passed that line, Sara Duterte, who had led the polls for the next presidential election, lost her office and the right to hold another. Hours later and half a world away, the United States Senate voted 98 to 1 to override a president's veto, so that survivors of Jeffrey Epstein's abuse can go to court for records the government has held back.",
+     "Between those votes came a third demand for an accounting, quieter and sadder. Nepal, whose soldiers had been killed at a United Nations post on the Golan by an Israeli shell, asked for a full investigation and said there could be no impunity for attacks on peacekeepers. Israel's new prime minister ordered an inquiry and expressed his regret.",
+     "The three cases have little else in common. One is a fight over hidden wealth, one over hidden files, one over a shell that flew where it should not have. Yet each rests on the same instinct: that whoever holds power, whether in a palace, a cabinet or an artillery battery, owes an answer to someone outside themselves.",
+     "## Who guards the guardians",
+     "The Roman poet Juvenal asked, in his Satires, who will guard the guardians themselves. He meant it as a joke about jealous husbands, but the line has long outlived its joke, because it names a problem no society escapes. Plato, in the Republic, hoped to solve it with education, training rulers so well that they would never need watching. Few since have trusted that hope.",
+     "The American founders trusted it least of all. Writing in The Federalist, James Madison observed that “If men were angels, no government would be necessary.” Since they are not, his answer was to set ambition against ambition, so that each branch of government would have both the means and the motive to check the others. A legislature overruling a president, with most of his own party voting against him, is that design working as it was drawn.",
+     "Montaigne, in his essay on experience, put the same truth more bluntly. However lofty the throne, he wrote, the man upon it still sits on nothing grander than his own backside. Rank changes what a person commands; it does not change what a person is. Accountability is simply the habit of remembering this when the person in question would prefer that we forget.",
+     "But an accounting is not a vengeance. Abraham Lincoln, at the close of a war that had cost hundreds of thousands of lives, asked the victors to proceed without malice and with charity. Duterte testified in her own defence; her lawyers made their case; her supporters call the verdict persecution, and they are free to say so. What separates judgment from revenge is not the outcome but the process: evidence heard, a defence allowed, reasons given in public.",
+     "## The old man under the tree",
+     "Edvard Munch's History shows an old man seated beneath a great tree beside the sea, speaking to a small boy who listens. The man is weathered like the tree behind him; the boy leans in. Nothing in the picture is grand. There is no throne, no court, only a story passed from one generation to the next.",
+     "Munch reminds us where every accounting finally goes. Senates and inquiries can be overruled, appealed or ignored. The story told afterwards cannot be avoided so easily, and the old man's duty is to tell it truly, neither flattering the powerful nor inventing their crimes. History is the last court, and it depends on honest witnesses.",
+     "None of Thursday's reckonings is finished. The Epstein records will now be fought over in courtrooms. The inquiry into the Golan shelling will be led by the army that fired the shell. The verdict in Manila may yet reach the Supreme Court. Ecclesiastes says there is a time to keep silence and a time to speak. On one December day, in three places, institutions chose to speak, and to ask those with power to do the same."
+    ],
+    "q": "When people trusted with power get something badly wrong, what would a fair accounting look like to you?",
+    "art": {
+     "id": "munch-history",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/%27Historien%27_or_%27History%27_in_Norwegian%2C_lithograph_by_Edvard_Munch_.jpg",
+     "title": "History",
+     "artist": "Edvard Munch",
+     "year": "1914",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "ABC News (Australia)",
+      "u": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+     },
+     {
+      "n": "ABC News",
+      "u": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261217-ev",
+   "label": "Thursday, December 17, 2026",
+   "published": "2026-12-17T21:41:18+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2026-12-17",
@@ -2459,312 +2795,6 @@
    "id": "20261215-am",
    "label": "Tuesday, December 15, 2026",
    "published": "2026-12-15T12:40:26+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-14",
-   "plate": {
-    "id": "aivazovsky-ninthwave",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Aivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg/1280px-Aivazovsky%2C_Ivan_-_The_Ninth_Wave.jpg",
-    "title": "The Ninth Wave",
-    "artist": "Ivan Aivazovsky",
-    "year": "1850",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · G20",
-     "h": "Putin tells the G20 his war is no invasion as Europe pushes back",
-     "d": "Russia's leader praised U.S. peace efforts by video while questioning Kyiv's legitimacy, and European leaders answered him directly.",
-     "b": [
-      "Vladimir Putin told leaders of the Group of 20 on Monday that Russia's war in Ukraine should not be called an invasion. Speaking by video link to the summit at President Donald Trump's Doral resort near Miami, he presented the war as a defence of the right of people in eastern Ukraine to self-determination, according to the BBC and the Kyiv Post.",
-      "Putin thanked Trump for helping to bring peace closer and said he had heard that Ukraine was ready to negotiate a peace treaty, which he welcomed, ABC News reported. He then attached a condition: Ukraine's authorities, he said, must first \"confirm their legitimacy,\" a long-standing Kremlin line against President Volodymyr Zelensky. He also attacked Western sanctions, the BBC said. The Kyiv Post, citing the Russian agency TASS, reported that he spoke from the Valdai area of Russia's Novgorod region.",
-      "## Europe answers",
-      "Britain's prime minister, Andy Burnham, who spoke just before Putin, told the room that only one person could end the killing and bring about a permanent ceasefire, and that it was Putin, the BBC reported. Ursula von der Leyen, president of the European Commission, said one member of the G20 stood in the way of peace and asked Putin why he would not end the war that very day, according to the Italian agency LaPresse and the Kyiv Post.",
-      "Canada's Mark Carney directed Putin to Article 2 of the UN Charter, which protects the territorial integrity of states, and Italy's Giorgia Meloni said the best thing Moscow could do for global growth and peace was to stop the war, the Kyiv Post reported. Germany's chancellor, Friedrich Merz, noted that Putin had been invited to attend in person, chose to join remotely and disconnected once he had spoken.",
-      "Trump, opening the session, said there was tremendous hatred between the two warring leaders but that both wanted a deal, the BBC reported. He also told the summit he had just spoken with Putin and that the two sides had agreed to a complete ceasefire on December 24, 25 and 26, ABC News said. Russia confirmed it would observe a Christmas ceasefire, the BBC said. The December dates had not been part of the truces Trump announced on Friday for New Year and Orthodox Christmas, according to ABC.",
-      "Zelensky was not invited to the summit and had not commented on Monday's announcement, ABC reported, though he said over the weekend that Ukraine would support the holiday pauses. Russia's foreign minister, Sergei Lavrov, represented Moscow in person."
-     ],
-     "w": "The exchange showed how far apart Moscow and Europe remain on the basic facts of the war, even as Washington brokers short pauses in the fighting.",
-     "x": "Whether the first truce begins as announced on December 24, progress on the large prisoner exchange both sides are preparing, and Trump's dinner with Xi Jinping as the summit closes on Tuesday, December 15.",
-     "src": [
-      {
-       "n": "BBC News (via Yahoo)",
-       "u": "https://www.yahoo.com/news/world/articles/putin-tells-g20-ukraine-war-181747422.html"
-      },
-      {
-       "n": "Kyiv Post",
-       "u": "https://www.kyivpost.com/post/92959"
-      },
-      {
-       "n": "ABC News",
-       "u": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
-      },
-      {
-       "n": "LaPresse",
-       "u": "https://uk.lapresse.it/world-en/2026/12/14/ukraine-von-der-leyen-to-putin-you-can-stop-the-war-why-not-today"
-      }
-     ],
-     "art": {
-      "id": "nga-32586",
-      "src": "https://api.nga.gov/iiif/8a881b40-973c-4b5a-b2aa-a608edab082a/full/!1280,1280/0/default.jpg",
-      "title": "Procession in the Courtyard of the Ducal Palace, Venice",
-      "artist": "Antonio Joli",
-      "year": "1742 or after",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.yahoo.com/news/world/articles/putin-tells-g20-ukraine-war-181747422.html",
-     "m": 2
-    },
-    {
-     "k": "War · Gulf",
-     "h": "Iran's Guards target a Kuwait air base as another tanker is hit",
-     "d": "New attacks around the Gulf lifted oil off its four-month low on Monday, a sign markets still price real risk to supplies through Hormuz.",
-     "b": [
-      "Iran's Revolutionary Guards said they struck a communications centre at Ali Al Salem air base in Kuwait, which they claimed was used to guide U.S. drones, according to Iran's state news agency IRNA as cited by Reuters. Kuwait's army said its air defences were countering hostile drone threats, The National reported. Neither report mentioned casualties.",
-      "Separately, the maritime risk group Vanguard said an unidentified projectile struck a tanker in the Strait of Hormuz on Monday, setting the ship on fire and causing its cargo to leak, Reuters reported. The vessel was not named in the reports Pax reviewed.",
-      "The incident followed claims by Iran's Revolutionary Guards navy that five tankers caught fire after hitting naval mines on Sunday, including two north of Ghanem Island off the Musandam peninsula. U.S. Central Command called those claims false, and they could not be independently verified, according to The National.",
-      "## Pressure on Saudi Arabia",
-      "In Yemen, the Houthi movement's military spokesman said on Saturday that the group had carried out five operations against Saudi targets, including the port of Jeddah and a pumping station on the East-West pipeline, the route Saudi Arabia uses to move crude to the Red Sea without passing through Hormuz. Saudi Arabia did not immediately comment, Reuters said. President Trump said he was not happy about the Houthi attacks, according to The National.",
-      "Oil recovered part of Friday's sharp fall. Brent crude was up 0.8% at $85.48 a barrel in mid-afternoon London trading, and U.S. crude rose 1.1% to $78.03, Reuters reported. Both had dropped to their lowest since August on Friday and lost more than 7% over the week. \"The conflict in the Middle East is still ongoing,\" said Tamas Varga of the brokerage PVM.",
-      "Economists at Commonwealth Bank of Australia expect only limited escalation, but see Brent possibly climbing to $100 to $115 a barrel before falling sharply once a deal is reached, which they expect within three to six months, The National reported, citing Bloomberg."
-     ],
-     "w": "Each attack near Hormuz raises the cost and risk of shipping through one of the world's most important oil routes, keeping a premium in prices just as central banks fight inflation.",
-     "x": "Whether Saudi Arabia confirms damage from the Houthi strikes, any U.S. response to the claimed attack on the Kuwait base, and the identity and condition of the tanker hit on Monday.",
-     "src": [
-      {
-       "n": "Reuters (via GV Wire)",
-       "u": "https://gvwire.com/2026/12/14/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east/"
-      },
-      {
-       "n": "The National",
-       "u": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
-      },
-      {
-       "n": "Reuters (via Arab News)",
-       "u": "https://www.arabnews.com/energy/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks-3016393"
-      }
-     ],
-     "art": {
-      "id": "turner-snowstorm",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg/1280px-Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
-      "title": "Snow Storm: Steam-Boat off a Harbour’s Mouth",
-      "artist": "J. M. W. Turner",
-      "year": "1842",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://gvwire.com/2026/12/14/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east/",
-     "m": 1
-    },
-    {
-     "k": "World · Israel",
-     "h": "Israel's new cabinet orders a state inquiry into October 7 failures",
-     "d": "Gadi Eisenkot's government unanimously approved the independent commission that his predecessor, Benjamin Netanyahu, refused to create for more than three years.",
-     "b": [
-      "Israel's cabinet voted unanimously on Monday to set up a state commission of inquiry into the failures that allowed Hamas's attack of October 7, 2023, according to the Times of Israel and the Jewish Telegraphic Agency. It was one of the first major decisions of Prime Minister Gadi Eisenkot, who replaced Benjamin Netanyahu last week.",
-      "About 1,200 people, most of them civilians, were killed in the attack and some 250 were taken hostage into Gaza, JTA noted. Bereaved families and relatives of hostages had demanded a state inquiry for most of the war that followed.",
-      "## What it will examine",
-      "Under the government's decision, the commission will study the policies and conduct of political leaders, the military and security services and government ministries from the end of the 2014 Gaza war until January 26, 2026, when the body of the last hostage was returned, the Times of Israel reported. It will also look at how the state performed during the attack and the war, including evacuations, war aims and efforts to free hostages, and will give its view of the 2005 withdrawal from Gaza and Hamas's takeover in 2007.",
-      "A state commission is Israel's most powerful form of inquiry. It can compel witnesses, make recommendations about individuals and act independently of the government that created it. Its five members are chosen by the president of the Supreme Court, Isaac Amit, who is reported to favour the former chief justice Esther Hayut as chair, according to the Times of Israel. Interim findings are due within a year and final conclusions within two.",
-      "The period covered includes Eisenkot's own term as military chief of staff, from 2015 to 2019. Eisenkot, whose son Gal was killed in the Gaza war, said Israelis had lived with unanswered questions for too long, JTA reported.",
-      "Netanyahu had argued that a commission chosen through the Supreme Court would be biased against him and pushed instead for a panel shaped by politicians. Two outgoing ministers, Itamar Ben-Gvir and Bezalel Smotrich, called the new body political, and Smotrich said their camp would abolish it by law when it returned to power, JTA reported. Foreign Minister Yair Lapid said the step came too late but was finally happening."
-     ],
-     "w": "The inquiry may assign personal responsibility for the deadliest day in Israel's history, and its findings are likely to shape the country's politics for years.",
-     "x": "Whether Esther Hayut accepts the chair and how quickly the five members are named. Eisenkot could also meet President Trump in Florida in the coming days, JTA reported.",
-     "src": [
-      {
-       "n": "Times of Israel",
-       "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
-      },
-      {
-       "n": "Jewish Telegraphic Agency",
-       "u": "https://www.jta.org/2026/12/14/israel/eisenkot-government-unanimously-approves-oct-7-state-commission-of-inquiry"
-      }
-     ],
-     "art": {
-      "id": "nga-6423",
-      "src": "https://api.nga.gov/iiif/aabb0717-4bc5-4440-a813-50fe046629f1/full/!1280,1280/0/default.jpg",
-      "title": "Scene in a Palace of Justice",
-      "artist": "Honoré Daumier",
-      "year": "1808",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/",
-     "m": 2
-    },
-    {
-     "k": "Markets · Stocks",
-     "h": "Stocks lose an early rally; Oracle beats forecasts after the bell",
-     "d": "The S&P 500 fell 1.2% as rate worries hit banks, before Oracle's stronger-than-expected quarter lifted its shares in late trading.",
-     "b": [
-      "U.S. stocks gave up an early gain and closed lower on Monday. The S&P 500 fell 81.59 points, or 1.2%, to 6,984.58 after being up nearly 1% in the morning, according to the Associated Press. The Dow Jones Industrial Average lost 494.33 points, or 1%, to 48,499.55, and the Nasdaq composite fell 279.21 points, or 1.2%, to 23,308.75. The Russell 2000 index of smaller companies dropped 1%.",
-      "Banks were among the heaviest weights, the AP said, on worries that higher interest rates will slow the economy. The Federal Reserve raised rates by a quarter point last week, and its projections point to at least two more increases in 2027, Yahoo Finance reported. Several AI-related stocks rose but gave back most of their morning gains.",
-      "Investors are also uneasy about how the AI build-out is being financed. Rising borrowing costs have weighed on the sector, according to Yahoo Finance, and Nvidia has faced scrutiny in Congress over hardware sent to China.",
-      "## Oracle's quarter",
-      "After the close, Oracle reported revenue of $22.09 billion for its fiscal second quarter, above the roughly $21.3 billion analysts had expected, Yahoo Finance reported. Adjusted earnings came to $2.04 a share, against forecasts of $1.89. The shares rose about 4% in after-hours trading, having closed up 1.5% at $98.61.",
-      "The result was watched well beyond Oracle. The company has spent and borrowed heavily to build data centres for AI customers, S&P Global cut its credit rating to BBB-, the lowest investment grade, earlier this year, and its shares had lost nearly half their value in 2026 before Monday. Several brokerages cut their price targets ahead of the report, according to Yahoo Finance.",
-      "Elsewhere, oil rose about 1% after fresh attacks around the Gulf, and the yield on the 10-year Treasury note eased to about 4.86%."
-     ],
-     "w": "Higher rates are testing both bank shares and the debt-funded AI spending that has powered the market, and Oracle's numbers are an early read on whether that spending is paying off.",
-     "x": "U.S. producer prices on Tuesday, December 15, retail sales later in the week, Micron's results on Thursday, December 17, and a large quarterly options expiry on Friday.",
-     "src": [
-      {
-       "n": "Associated Press (via KRMG)",
-       "u": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
-      },
-      {
-       "n": "Yahoo Finance (live)",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-      }
-     ],
-     "art": {
-      "id": "nga-41657",
-      "src": "https://api.nga.gov/iiif/e7c96521-c176-435a-a019-3b9f012742ce/full/!1280,1280/0/default.jpg",
-      "title": "Landscape with Merchants",
-      "artist": "Claude Lorrain",
-      "year": "c. 1629",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/",
-     "m": 1
-    },
-    {
-     "k": "Health · Myeloma",
-     "h": "Single antibody beats a three-drug regimen in relapsed myeloma",
-     "d": "In a phase 3 trial, elranatamab alone kept more patients free of progression than a standard combination, a simpler option for a cancer that tends to return.",
-     "b": [
-      "A single drug outperformed a standard three-drug combination for people whose multiple myeloma had come back after treatment, according to results presented at the American Society of Hematology's annual meeting in New Orleans. The phase 3 trial, MagnetisMM-5, tested elranatamab, made by Pfizer.",
-      "Multiple myeloma is a cancer of plasma cells in the bone marrow. Most patients respond to their first treatments but relapse, and each later therapy tends to work for a shorter time. Elranatamab is a bispecific antibody, built to bind both the myeloma cells and the patient's own T cells so that the immune system attacks the cancer.",
-      "The study enrolled 727 patients in 26 countries who had already received a median of two lines of treatment, ASH said. Its main analysis covered 497 of them, given either elranatamab alone or daratumumab, pomalidomide and dexamethasone, a common combination at this stage.",
-      "## The results",
-      "After a median follow-up of 31.6 months, elranatamab lowered the risk of the disease progressing or the patient dying by about 44%, a hazard ratio of 0.56, Targeted Oncology reported. Median progression-free survival had not yet been reached with elranatamab, compared with 27.1 months with the combination. At three years, 63.5% of patients on elranatamab were alive without progression, against 41.1%.",
-      "Responses were deeper, too. Complete remission rates were 63.7% versus 32.9%, and 47.3% of elranatamab patients had no detectable disease on sensitive testing, compared with 15.9%. Serious or life-threatening side effects were common in both groups, at 81.6% with elranatamab and 88.7% with the combination, and most patients in each arm had an infection. It is too early to judge overall survival.",
-      "A third arm that paired elranatamab with daratumumab was stopped in 2023 after an excess of early deaths, mostly from infections, ASH noted. The lead author, Salomon Manier of Lille University Hospital, said the findings support elranatamab alone as a safe, effective and ready-made treatment option. The drug already has accelerated U.S. approval for patients who have tried many earlier therapies."
-     ],
-     "w": "A single drug that beats a three-drug standard could simplify care for patients whose myeloma has returned, and the deep responses point to longer remissions.",
-     "x": "Overall survival data with longer follow-up, and whether Pfizer seeks approval to use elranatamab earlier in treatment. The ASH meeting runs through Tuesday, December 15.",
-     "src": [
-      {
-       "n": "American Society of Hematology (EurekAlert!)",
-       "u": "https://www.eurekalert.org/news-releases/1155709"
-      },
-      {
-       "n": "Targeted Oncology",
-       "u": "https://www.targetedonc.com/view/ash-2026-myeloma-iberdomide-pfs-bispecifics-trispecifics"
-      }
-     ],
-     "art": {
-      "id": "michelangelo-leg",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Anatomical_Studies_of_a_Leg_%28recto%29%3B_Study_of_a_Leg_%28verso%29_MET_DP810668.jpg/1280px-Anatomical_Studies_of_a_Leg_%28recto%29%3B_Study_of_a_Leg_%28verso%29_MET_DP810668.jpg",
-      "title": "Anatomical Studies of a Leg",
-      "artist": "Michelangelo",
-      "year": "c. 1515",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.eurekalert.org/news-releases/1155709",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "U.S. opens stablecoin licensing as bitcoin slips toward $46,600",
-     "d": "Bank regulators began taking applications under the GENIUS Act five weeks before its deadline, while bitcoin and ether extended Monday's losses.",
-     "b": [
-      "The Office of the Comptroller of the Currency began accepting applications on Monday from companies that want to issue payment stablecoins in the United States, the first licensing window under the GENIUS Act, according to Crypto Briefing and crypto.news. Comptroller Jonathan Gould said the agency was \"open for business\" for such issuers.",
-      "Stablecoins are crypto tokens pegged to a currency, usually the dollar, and are widely used to move money between trading platforms. The GENIUS Act, passed by Congress in July 2025, set up the first federal framework for them. From January 18, 2027, issuers will generally need approval to offer payment stablecoins in the U.S., and issuing without it can bring criminal penalties, crypto.news reported, citing an OCC bulletin.",
-      "## Waivers and deadlines",
-      "Companies already issuing stablecoins can seek temporary relief of up to 12 months if their applications are substantially complete by January 18, and the OCC said it generally expects to grant it. The agency must decide complete applications within 120 days or they are treated as approved, Crypto Briefing reported. The Federal Deposit Insurance Corporation approved matching rules for state-chartered banks on December 10.",
-      "Prices kept sliding. Bitcoin traded near $46,600 on Monday afternoon, almost $1,000 below its weekly close, TokenPost reported. Price data shown by Crypto Briefing and crypto.news put it around $46,750, down roughly 2.5% over 24 hours, with ether near $1,446, down about 2%. Both were slightly below their levels in Pax's afternoon edition.",
-      "Interest rates remain the main weight. Bitcoin was already down more than 2% by late morning, Yahoo Finance reported, as St. Louis Fed president Alberto Musalem said rates were still too low, adding to expectations of further increases.",
-      "Fund flows were firmer. Crypto investment products worldwide took in $1.13 billion last week, reversing $1.73 billion of outflows the week before, with $1.04 billion going to bitcoin products, TokenPost reported. A widely followed sentiment index stood at 6 out of 100, a reading of extreme fear."
-     ],
-     "w": "Licensing turns the stablecoin law into a working regime, putting dollar-linked tokens under bank-style federal oversight as their use spreads.",
-     "x": "Which issuers apply before January 18, 2027, U.S. producer prices on Tuesday, December 15, and retail sales later in the week.",
-     "src": [
-      {
-       "n": "Crypto Briefing",
-       "u": "https://cryptobriefing.com/occ-urges-stablecoin-issuers-genius-act-licenses/"
-      },
-      {
-       "n": "crypto.news",
-       "u": "https://crypto.news/occ-opens-genius-act-stablecoin-licensing/"
-      },
-      {
-       "n": "TokenPost",
-       "u": "https://www.tokenpost.com/news/investing/74774"
-      },
-      {
-       "n": "Yahoo Finance (live)",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-      }
-     ],
-     "art": {
-      "id": "mondrian-xvi",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Piet_Mondriaan_-_Composition_No._XVI%2C_Compositie_1_%28Arbres%29%2C_1912_-_1913_-_Fondation_Beyeler.jpg",
-      "title": "Composition No. XVI",
-      "artist": "Piet Mondrian",
-      "year": "1915",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://cryptobriefing.com/occ-urges-stablecoin-issuers-genius-act-licenses/",
-     "m": 1
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Truth",
-    "h": "The courage to call a thing by its name",
-    "d": "On one day, one leader denied what his war is and another government chose to examine its own failures; the oldest thinkers knew why naming matters.",
-    "b": [
-     "On Monday, speaking by video to the leaders of the Group of 20 gathered near Miami, Vladimir Putin told them that the war his army has waged in Ukraine since 2022 is not an invasion. On the same day in Israel, Israel's new cabinet voted unanimously to create a state commission to examine how the country's own leaders, generals and agencies failed before the attack of October 7, 2023.",
-     "The two situations differ in almost every respect, and it would be glib to set them side by side as mirror images. What links them is narrower and older: the question of whether a state will let words describe what happened, even when the description costs it something.",
-     "## Names and things",
-     "Confucius, asked in the Analects what he would do first if entrusted with government, answered that he would correct the names of things. When names are wrong, he reasoned, speech no longer matches reality, and when speech fails, nothing that depends on it can succeed: not ritual, not law, not punishment. It sounds like a scholar's fussiness. It is really a theory of how public life breaks down.",
-     "Thucydides saw the breakdown happen. Describing the civil war in Corcyra in his History of the Peloponnesian War, he wrote that as violence spread, words lost their usual meanings and were bent to serve whoever used them. Reckless aggression was praised as loyal courage; caution was sneered at as cowardice. He did not treat this as a side effect of the fighting. He treated it as part of its machinery.",
-     "Montaigne, in his essay Of Liars, put the same danger in a single image. If falsehood had only one face, as truth does, we could live with it, because we would simply believe the opposite of what the liar said. But the reverse of truth has countless shapes and no boundary. An accurate name is valuable precisely because it closes off a whole field of evasions at once.",
-     "Naming the truth about one's own side is harder still. The Israeli commission's mandate reaches back to 2014 and includes the years when Gadi Eisenkot himself commanded the army. It can summon witnesses and make recommendations about individuals. Eisenkot, whose son was killed in the Gaza war, said his country had lived too long with unanswered questions. Not everyone agrees with the step; two outgoing ministers called the body political and promised to abolish it. An inquiry is no guarantee of truth. It can be delayed, captured or ignored. But it binds those who create it to a process they cannot fully control, and that is the point.",
-     "## Light through many panes",
-     "The image beside this essay is Robert Delaunay's Windows, painted in 1912. In this series Delaunay let the view through a window dissolve into interlocking planes, each pane catching and bending the light in its own way. There is no single vantage point and no one authoritative line; the eye has to assemble the scene from overlapping fragments until it holds together. Seen here in black and white, the colours become pure gradations of light and shadow, edge meeting edge. The poet Guillaume Apollinaire wrote a poem named for the series.",
-     "It is a fair picture of how a public truth gets made. Rarely from one throne or one podium, but from many accounts set side by side, tested against each other, until a shape emerges that no single party could have dictated. That is what a commission of inquiry tries to do, slowly and imperfectly, and what a summit speech cannot do alone.",
-     "In December 1862, with the Union's survival in doubt, Abraham Lincoln closed his annual message to Congress with a warning: \"Fellow-citizens, we cannot escape history.\" He meant that the record would judge them by what they actually did, whatever they said about it at the time.",
-     "In Doral, Ursula von der Leyen answered Putin by asking why he would not end the war that day, and the summit's host spoke of a holiday truce between leaders who, in his words, hate each other. Words do not stop shells. Yet any truce, short or lasting, eventually has to rest on some shared account of what is being ended. Getting the names right is not the whole of peace, but it may be where peace begins."
-    ],
-    "q": "When the plain truth about something would cost you, what helps you name it anyway?",
-    "art": {
-     "id": "delaunay-windows",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg/1280px-Robert_Delaunay_-_Windows_-_1912_-_Museum_of_Modern_Art.jpg",
-     "title": "Windows",
-     "artist": "Robert Delaunay",
-     "year": "1912",
-     "pos": "50% 40%"
-    },
-    "src": [
-     {
-      "n": "BBC News (via Yahoo)",
-      "u": "https://www.yahoo.com/news/world/articles/putin-tells-g20-ukraine-war-181747422.html"
-     },
-     {
-      "n": "Times of Israel",
-      "u": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/"
-     },
-     {
-      "n": "Jewish Telegraphic Agency",
-      "u": "https://www.jta.org/2026/12/14/israel/eisenkot-government-unanimously-approves-oct-7-state-commission-of-inquiry"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261214-ev",
-   "label": "Monday, December 14, 2026",
-   "published": "2026-12-14T21:41:21+00:00"
   }
  ]
 }
