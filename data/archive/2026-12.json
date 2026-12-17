@@ -1,6 +1,381 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-17",
+   "plate": {
+    "id": "nga-60",
+    "src": "https://api.nga.gov/iiif/b705a403-3496-42e8-abf5-a37e34c32198/full/!1280,1280/0/default.jpg",
+    "title": "Girl with the Red Hat",
+    "artist": "Johannes Vermeer",
+    "year": "c. 1669",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Tanker sinks off Djibouti as attacks on Gulf shipping spread",
+     "d": "Days after Iran vowed to break the U.S. naval blockade, ships were hit from the Gulf of Aden to Iraq's oil terminals, lifting oil prices.",
+     "b": [
+      "A Saudi-linked oil tanker sank near the Bab el-Mandeb Strait on Wednesday, December 16, after an unidentified projectile struck it about 61 kilometres northeast of Djibouti, according to the Associated Press, citing the British military's maritime agency, UKMTO. The vessel, the Dominica-flagged Lilac, had just unloaded fuel at Djibouti's port and was sailing for Fujairah in the United Arab Emirates when a fire broke out in international waters.",
+      "Djibouti's presidency said 23 sailors and three security guards were on board. Nineteen people were picked up by a passing yacht, two of them injured, and seven were still missing, the presidency said. Other counts differ: a maritime security firm and India's shipping minister put the number of missing at four, including two Indian nationals, the AP reported. Djibouti's navy and coast guard searched the area with help from two French military helicopters.",
+      "No one has claimed the attack, and Djibouti's government said the cause of the fire was not yet known. Finance Minister Ilyas Moussa Dawaleh urged people not to speculate before the investigation is complete. According to Lloyd's List, cited by the AP, the ship is operated by a Dubai company controlled by Saudi Arabia's Bakri Group.",
+      "## Strikes in the northern Gulf",
+      "The same day, a Hong Kong-flagged crude tanker, the Mulberry, reported that an unknown projectile had hit its stern and started a fire in the engine room. UKMTO placed the ship about 96 nautical miles east of Ras Al-Khafji in Saudi Arabia, far up the Gulf from the Strait of Hormuz. A U.S. official told The War Zone that Iranian projectiles were responsible, while adding that a drone was the likely weapon. If confirmed, it would be the farthest north an Iranian strike has reached since early November, the outlet said.",
+      "Drones also hit tankers waiting at Iraq's oil terminals near Basra, including the Iraqi-chartered Sumer and the Saint Kitts and Nevis-flagged Pure Point, whose crew were reported safe. Iraq's security media cell did not say who launched them. Iraqi counterterrorism forces separately seized six Iranian-made drones in Al Muthanna province, The National reported, as cited by The War Zone.",
+      "The attacks follow a statement on Tuesday by Mohsen Rezaei, secretary of Iran's Supreme National Security Council, that the armed forces had been ordered to break the U.S. blockade of Iranian ports in stages on a set timeline. Al Jazeera and The New Arab both reported that he gave no details of what those stages involve. The U.S. reimposed the blockade in July after a short-lived deal collapsed, and Central Command says it has turned back 170 commercial vessels heading to or from Iranian ports since then.",
+      "A U.S. Central Command spokesman, Navy Captain Tim Hawkins, told The War Zone that Iran's threats were “hollow and not new.” Analysts quoted by Al Jazeera doubted that Iran has the naval strength to break the blockade outright, but said each side is trying to raise the cost of the standoff for the other.",
+      "Oil markets reacted. Brent crude was up about 1.9% at $87.83 a barrel early on Thursday, according to the AP, after climbing more than 3% on Wednesday. Qatar's prime minister met President Trump at the G20 in Miami on Tuesday to discuss lowering tensions, The New Arab reported, but no talks between Washington and Tehran have resumed."
+     ],
+     "w": "Attacks reaching from the Gulf of Aden to Iraq's oil terminals widen the risk to the world's busiest energy routes and keep pressure on oil prices and inflation.",
+     "x": "Watch for the results of Djibouti's investigation, whether Iran claims any of the strikes, and what Tehran's promised next stages against the blockade look like.",
+     "src": [
+      {
+       "n": "Associated Press (via ABC News)",
+       "u": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939"
+      },
+      {
+       "n": "The War Zone (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/oil-tankers-face-threat-northern-201144556.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/iran-orders-military-break-us-blockade-qatar-pushes-talks"
+      },
+      {
+       "n": "Associated Press (via BNN Bloomberg)",
+       "u": "https://www.bnnbloomberg.ca/markets/2026/12/17/global-shares-advance-and-us-futures-gain-after-wall-street-rallies-to-its-best-day-in-weeks/"
+      }
+     ],
+     "art": {
+      "id": "nga-148426",
+      "src": "https://api.nga.gov/iiif/bfc889b9-de35-4116-9496-325fc76ff64c/full/!1280,1280/0/default.jpg",
+      "title": "The Signal of Distress",
+      "artist": "Winslow Homer",
+      "year": "1891",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "EU pays Ukraine €3 billion as Russian strikes kill 12 in a day",
+     "d": "Brussels released new money, signed a defence-industry pact and moved to open Ukraine's last membership talks, even as overnight drone attacks cut power across seven regions.",
+     "b": [
+      "The European Commission approved a further €3 billion for Ukraine on Thursday, December 17, as President Volodymyr Zelensky met EU leaders in Brussels, the Kyiv Independent reported. Commission President Ursula von der Leyen announced the payment on social media after meeting Zelensky and European Council President António Costa.",
+      "The money comes from the Ukraine Facility, an EU fund that pays Kyiv in instalments as it completes reforms agreed in advance with Brussels. Ukraine's prime minister, Serhii Koretskyi, said the EU had judged 14 reform targets to be met and that the funds would go to priority budget spending and recovery, according to the Kyiv Independent.",
+      "“Today we are disbursing a further three billion euros,” von der Leyen wrote. A separate final tranche of €1.45 billion in EU macro-financial aid, tied to reforms requested by the International Monetary Fund, is expected the week of December 21, an EU official told the Kyiv Independent. That money rewards changes meant to strengthen Ukraine's public finances.",
+      "## Defence industry and membership",
+      "The two sides also signed a memorandum on closer cooperation between European and Ukrainian arms makers, both the Kyiv Independent and Ukraine's UNN news agency reported. EU Defence Commissioner Andrius Kubilius said on Monday that the partnership would be backed by €1 billion from the EU's €90 billion loan to Ukraine, for grants to help companies raise production in 2027.",
+      "On membership, EU ambassadors formally agreed on Thursday to unlock the last two groups of negotiating chapters for Ukraine and Moldova, covering agriculture and transport, the Kyiv Independent said. Those areas are sensitive for some member states, including Poland, because of competition from Ukrainian farmers and hauliers. EU leaders had already said they backed opening all remaining clusters before the end of the year. UNN reported that the formal opening is expected on Friday, December 18.",
+      "Zelensky arrived in Brussels on Wednesday for an EU summit held straight after the G20 meeting in Miami. He said the timing of the talks was symbolic.",
+      "## Attacks continue",
+      "The diplomacy came against a backdrop of continued Russian strikes. Russian attacks killed 12 people, including a child, and injured at least 73 across Ukraine over the previous day, according to regional officials cited by the Kyiv Independent. Overnight, Russia launched 152 drones, of which Ukraine's air force said 105 were shot down or jammed. Homes and businesses in seven regions were without electricity on Thursday morning, First Deputy Energy Minister Artem Nekrasov said.",
+      "The worst-hit areas were the Zaporizhzhia and Kharkiv regions, each reporting four deaths. In the Zaporizhzhia region alone, local authorities counted 748 drone and artillery attacks on 47 towns and villages over the day. Russia and Ukraine have agreed to three 48-hour pauses in fighting over Christmas and New Year, mediated by the United States, Al Jazeera reported, but talks on a wider settlement remain stuck on territory and security guarantees."
+     ],
+     "w": "Europe is tying Ukraine more closely to its budget, its arms industry and its membership path while U.S.-led peace talks remain stalled.",
+     "x": "Watch for the formal opening of the final accession clusters, expected Friday, the €1.45 billion tranche the week of December 21, and the first holiday ceasefire on December 24–25.",
+     "src": [
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/eu-greenlights-3-billion-euros-for-ukraine-during-zelensky-visit-to-brussels/"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/"
+      },
+      {
+       "n": "UNN",
+       "u": "https://unn.ua/en/news/the-eu-has-allocated-ukraine-another-3-billion-euros-and-signed-a-defense-agreement"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war"
+      }
+     ],
+     "art": {
+      "id": "nga-38874",
+      "src": "https://api.nga.gov/iiif/dc224216-88aa-47e3-8db7-a47dc3da6056/full/!1280,1280/0/default.jpg",
+      "title": "William, Count of Nassau, Prince of Orange",
+      "artist": "Hendrick Goltzius",
+      "year": "1581",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://kyivindependent.com/eu-greenlights-3-billion-euros-for-ukraine-during-zelensky-visit-to-brussels/",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Trade",
+     "h": "India and the EU sign their biggest-ever trade deal",
+     "d": "After nearly two decades of on-and-off talks, two economies covering about a quarter of the world's population agreed to scrap most tariffs, hedging against U.S. trade policy.",
+     "b": [
+      "India and the European Union signed a free trade agreement in Brussels on Wednesday, December 16, ending negotiations that began almost 20 years ago, the Associated Press and Reuters reported. Prime Minister Narendra Modi attended the ceremony with Commission President Ursula von der Leyen and Council President António Costa. According to an AP photo caption, the text was signed by EU Trade Commissioner Maroš Šefčovič and India's commerce minister, Piyush Goyal.",
+      "Costa called it the largest trade agreement either side has ever concluded. Modi said the deal “marks the beginning of a new golden chapter in our relations,” the AP reported. The two sides reached a political agreement in January, and EU governments authorised the signing on December 9.",
+      "## What changes",
+      "According to the EU Council, India will fully remove tariffs on goods making up 93% of the value of its current imports from the EU, and partly cut them on another 3.6%. The EU will fully liberalise 91.4% of imports from India and partly open almost all the rest. Most cuts apply at once, with others phased in over three, five or seven years.",
+      "Some of India's highest barriers come down sharply. Duties on European cars will fall from as much as 110% to 10% for up to 250,000 vehicles a year. Tariffs on wine drop from 150% to between 20% and 30%, and on spirits to 40%. Duties on machinery, pharmaceuticals, chemicals and olive oil go to zero, the Council said.",
+      "The EU, for its part, keeps its tariffs on sensitive farm goods such as beef, sugar, rice, chicken, milk powder and honey, according to the European Commission, and the deal includes a safeguard that either side can use if imports surge. It also contains binding commitments on labour rights and the environment.",
+      "The two sides already trade more than €180 billion in goods and services a year, Reuters reported. The Commission estimates the deal will save EU exporters about €4 billion a year in duties and expects EU exports to India to rise 54% by 2037.",
+      "## A hedge against Washington",
+      "Both reports framed the deal as part of a wider effort to reduce dependence on China and on an unpredictable United States. Last month the Trump administration announced broad new tariffs on the EU, India, China and 11 other countries, the AP noted. India signed an interim trade agreement with the U.S. on the sidelines of the G20 in Miami this week and concluded talks with Canada on Saturday, while the EU has signed deals with Indonesia and Mexico this year.",
+      "The agreement now needs the consent of the European Parliament, which lawmakers expect in the first half of 2027, the AP said. India's commerce secretary, Rajesh Agrawal, told Reuters that ratification could take three to four months, with about a month more to put it into effect, so the deal could be working by mid-2027."
+     ],
+     "w": "The pact links the world's most populous country with its largest trading bloc at a time of rising U.S. tariffs, and could redraw supply chains for cars, drugs and machinery.",
+     "x": "Watch for the European Parliament's vote, expected in the first half of 2027, and whether the deal starts applying provisionally before full ratification.",
+     "src": [
+      {
+       "n": "Associated Press (via ClickOrlando)",
+       "u": "https://www.clickorlando.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+      },
+      {
+       "n": "Reuters (via Onmanorama)",
+       "u": "https://www.onmanorama.com/news/business/2026/12/16/india-eu-sign-landmark-free-trade-agreeement.html"
+      },
+      {
+       "n": "Council of the EU",
+       "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+      },
+      {
+       "n": "European Commission",
+       "u": "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en"
+      }
+     ],
+     "art": {
+      "id": "charles-v",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_of_Emperor_Charles_V_MET_DP879923.jpg/1280px-Portrait_of_Emperor_Charles_V_MET_DP879923.jpg",
+      "title": "Portrait of Emperor Charles V",
+      "artist": "Lucas Vorsterman",
+      "year": "c. 1620–30",
+      "pos": "50% 30%"
+     },
+     "good": true,
+     "u": "https://www.clickorlando.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/",
+     "m": 2
+    },
+    {
+     "k": "Politics · Congress",
+     "h": "House sinks the defense bill a third time, imperiling a 65-year run",
+     "d": "The $1.15 trillion military policy bill fell short again late Wednesday, likely breaking a 65-year run of annual passage as Democrats demand limits on the Iran war.",
+     "b": [
+      "The House of Representatives voted 205 to 216 late on Wednesday, December 16, against the annual National Defense Authorization Act, the third time this month that the $1.15 trillion bill has failed on the floor, according to Stars and Stripes and The Hill. Pax reported the second failure on Wednesday morning.",
+      "Speaker Mike Johnson brought the bill up under a fast-track procedure that skips a rules vote but needs a two-thirds majority. It did not even win a simple majority. Four Democrats voted for it, and 15 Republicans voted against it, both outlets reported. Conservative rebels had twice blocked the procedural rule needed to debate the bill in the normal way, including four Republicans who sank Tuesday's attempt. The defense bill was one of 14 measures the House voted on during a long day that began at noon, Stars and Stripes reported.",
+      "## Why it failed",
+      "Most Democrats oppose the bill because it contains no limits on the war with Iran, which began on February 28. Representative Adam Smith of Washington, the senior Democrat on the Armed Services Committee, said ending the war would do more for troops than the bill would, and objected to money being pulled from other military needs, The Hill reported. Some Republicans, including Tim Burchett of Tennessee, objected to the bill's size and the short time members had to read its roughly 4,100 pages, according to Stars and Stripes.",
+      "The bill includes a pay raise of 5% to 6% for service members, funding for the Golden Dome missile-defence programme and a new class of battleships, a new four-star command for drone warfare and export controls on advanced chips, The Hill said. It also carried unrelated measures on forest management and crime. The final text dropped the Department of War name for the Pentagon, which both chambers had removed from their versions last week, Stars and Stripes said.",
+      "The Armed Services Committee chairman, Representative Mike Rogers of Alabama, said Democrats and several Republicans had now blocked a troop pay raise three times, calling it “unpatriotic and unprecedented.” He said he hoped President Trump and congressional leaders could find a way forward.",
+      "## What comes next",
+      "Congress has passed a defense authorization every year for 65 years. Stars and Stripes said that streak will likely end, and that any hope now rests with the Senate. It is unclear whether the Senate can act before the session ends or will leave the bill to the next Congress, when Democrats take control. Senator Jack Reed of Rhode Island, who will lead the Senate Armed Services Committee, told The Hill that senators were working on it.",
+      "The same night, the House passed a short extension of Section 702 of the Foreign Intelligence Surveillance Act, which lets agencies collect communications of foreigners abroad, until June 17, by 333 to 88, Stars and Stripes reported. President Trump also vetoed a second Epstein files transparency bill shortly after the votes. The House is due to vote on overriding that veto on Thursday."
+     ],
+     "w": "The defense bill sets military pay, programmes and policy, and its collapse shows how deeply the Iran war has divided Congress as power in Washington is about to shift.",
+     "x": "Watch the House vote on overriding Trump's Epstein veto on Thursday, December 17, and whether the Senate tries to pass its own defense bill before the session ends.",
+     "src": [
+      {
+       "n": "Stars and Stripes",
+       "u": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html"
+      },
+      {
+       "n": "The Hill (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/house-rejects-1-15-trillion-034109966.html"
+      }
+     ],
+     "art": {
+      "id": "nga-34045",
+      "src": "https://api.nga.gov/iiif/0b4bee4d-350a-4efb-8417-abcff7820fa1/full/!1280,1280/0/default.jpg",
+      "title": "General Washington at Princeton",
+      "artist": "Charles Peale Polk",
+      "year": "c. 1790",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html",
+     "m": 2
+    },
+    {
+     "k": "Markets · Central banks",
+     "h": "Bank of England surprises with a hold as chip stocks lift Asia",
+     "d": "Britain's central bank paused its rate rises in a 5-4 vote, while a rebound in technology shares carried Tokyo, Seoul and Taipei sharply higher.",
+     "b": [
+      "The Bank of England kept its main interest rate at 4% on Thursday, December 17, defying many economists and traders who had expected a second increase in a row, the Press Association and City AM reported. The Monetary Policy Committee split 5 to 4, with Governor Andrew Bailey among the majority and four members, including Catherine Mann, voting to raise the rate to 4.25%. Committee member Huw Pill called the pause a missed opportunity, City AM reported.",
+      "The bank raised rates in November, as the energy shock from the war in the Middle East pushed up prices. Consumer price inflation held at 3.6% in November. The bank now expects inflation to peak at about 4% by the middle of 2027, well below the roughly 5% it forecast a month ago, because oil and gas prices have eased since its last meeting, though they remain above pre-war levels.",
+      "“But it was a close decision,” Bailey said. The committee said in its minutes that another increase could come as early as February, when it will have new forecasts and fuller data on pay deals and prices. Britain's energy price cap will rise by 26% on January 1, the Press Association noted, and City AM said official figures showed the economy was flat in October.",
+      "## Tech rally spreads",
+      "Elsewhere, markets rode a rebound in technology shares. On Wall Street on Wednesday, the S&P 500 rose 1.2%, its first gain in three days and its best day since late November, while the Nasdaq climbed 1.5% and the Dow added 0.4%, the AP reported. Chipmakers led after reports that the U.S. is willing to sell more advanced chips to China, with AMD up 9.2% and Nvidia up 3.4%.",
+      "In Asia on Thursday, Taiwan's Taiex closed up 3.8%, Japan's Nikkei 225 rose 3% to 59,765.96 and South Korea's Kospi gained 2.3%, according to the AP and Al Jazeera. SoftBank Group jumped 11.2% and Kioxia 10.7% in Tokyo, while SK Hynix gained 4.1% in Seoul. Taiwan's TSMC rose 3.5% after confirming plans for a new chip plant in Texas worth about $22.6 billion, the AP said. Hong Kong's Hang Seng slipped 0.4% and Shanghai edged lower. In early European trading, Germany's DAX was up 1.2%.",
+      "Tim Waterer of KCM Trade told Al Jazeera that the recent tech sell-off looked overdone given the sector's earnings, but warned it was too early to declare a lasting recovery. Jonas Goltermann of Capital Economics told the AP that stocks would probably stay under pressure into next year as doubts grow about the pace of data-centre building.",
+      "Oil rose about 2%, with Brent at $87.83 a barrel, as attacks on tankers in the Gulf continued. The U.S. dollar was at 162.05 yen, and the euro at $1.0698. The European Central Bank announces its own rate decision later on Thursday, a week after the U.S. Federal Reserve raised rates."
+     ],
+     "w": "The split vote shows central banks struggling to judge whether the war-driven energy shock will feed lasting inflation, a call that shapes mortgage costs and growth across Europe.",
+     "x": "Watch the European Central Bank's decision later on Thursday, December 17, and the Bank of England's February meeting, which it says could bring another rise.",
+     "src": [
+      {
+       "n": "Press Association (via Yahoo News UK)",
+       "u": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-121116596.html"
+      },
+      {
+       "n": "City AM",
+       "u": "https://cityam.com/bank-of-england-holds-interest-rates-at-four-per-cent"
+      },
+      {
+       "n": "Associated Press (via BNN Bloomberg)",
+       "u": "https://www.bnnbloomberg.ca/markets/2026/12/17/global-shares-advance-and-us-futures-gain-after-wall-street-rallies-to-its-best-day-in-weeks/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom"
+      }
+     ],
+     "art": {
+      "id": "gris-anis",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg/1280px-Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg",
+      "title": "The Bottle of Anís del Mono",
+      "artist": "Juan Gris",
+      "year": "1914",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-121116596.html",
+     "m": 2
+    },
+    {
+     "k": "Health · Malaria",
+     "h": "Bhutan is certified malaria-free after six decades of work",
+     "d": "The Himalayan kingdom, which recorded nearly 40,000 cases in 1994, became the latest country to eliminate the disease, showing what steady surveillance can achieve.",
+     "b": [
+      "The World Health Organization certified Bhutan as free of malaria on Wednesday, December 16, making it one of 48 countries and one territory to reach that status, according to the WHO and HealthCare Middle East & Africa. Bhutan is the fourth country in WHO's South-East Asia region to be certified, after the Maldives, Sri Lanka and Timor-Leste.",
+      "Malaria is caused by parasites spread through the bites of infected mosquitoes. To be certified, a country must show that local transmission has stopped nationwide for at least three years in a row, and that it has a surveillance system able to stop the disease from returning. Bhutan recorded its last locally acquired case in November 2021, the WHO said. Cases caught abroad and diagnosed after travellers arrive do not count against certification, as long as they do not lead to local spread.",
+      "The scale of the change is large. At the height of the epidemic in 1994, the country recorded nearly 40,000 cases. Cases then fell by more than 95% between 2006 and 2012, according to the WHO.",
+      "## How Bhutan did it",
+      "Bhutan launched a national malaria eradication programme in 1964, but transmission persisted and later resurged. Control efforts intensified from the mid-1990s, and the Global Fund began providing support in 2006. A national elimination strategy adopted in 2010 strengthened how cases were found, investigated and contained, and drew in local communities, the WHO said. The WHO also highlighted the work of frontline health workers.",
+      "Under the current system, anyone diagnosed with malaria is treated free on the same day. Health workers begin house-to-house screening around a case within 24 to 48 hours, and most investigations are finished within one to three days. All foreign workers entering the country are screened for the disease at border posts, under a partnership between the health, labour and security ministries.",
+      "Cross-border cooperation was also central. Bhutan shares a border of about 699 kilometres with India, and the two countries have monitored it jointly since 2019, according to the WHO and HealthCare Middle East & Africa.",
+      "“Bhutan's success is a powerful reminder of what countries can achieve,” said WHO Director-General Tedros Adhanom Ghebreyesus. He noted that the disease had threatened Bhutanese families for generations. Bhutan's health minister, Lyonpo Tandin Wangchuk, called elimination a historic public health achievement and said the country would keep working to prevent the disease from becoming re-established.",
+      "Certification is WHO's formal recognition that a country has ended local spread, and it is granted only after an independent review of the evidence. The WHO noted that progress against malaria is under pressure around the world, which makes holding on to gains like Bhutan's all the more important to the agency. Malaria still kills hundreds of thousands of people a year, most of them young children in Africa."
+     ],
+     "w": "Bhutan shows that a small, mountainous country with a long, porous border can end local malaria transmission through fast diagnosis, free treatment and cross-border cooperation.",
+     "x": "Watch whether Bhutan keeps cases at zero as cross-border travel and work continue, and which South-East Asian country is next to seek certification.",
+     "src": [
+      {
+       "n": "World Health Organization",
+       "u": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+      },
+      {
+       "n": "HealthCare Middle East & Africa",
+       "u": "https://www.healthcaremea.com/2026/12/17/who-certifies-bhutan-malaria-free-after-six-decades-of-elimination-efforts/"
+      }
+     ],
+     "art": {
+      "id": "nga-5928",
+      "src": "https://api.nga.gov/iiif/a3c40063-1609-416f-a2b6-2db5009317fc/full/!1280,1280/0/default.jpg",
+      "title": "In the Omnibus",
+      "artist": "Mary Cassatt",
+      "year": "1890-1891",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+     "m": 2
+    },
+    {
+     "k": "Technology · AI",
+     "h": "Google to pay a record $1 billion over Gemini and children",
+     "d": "Regulators say Google switched its AI chatbot on for under-13s without parental consent; the deal gives parents and schools an off switch.",
+     "b": [
+      "Google has agreed to pay $1 billion to settle charges that it broke the U.S. children's privacy law by turning on its Gemini artificial intelligence service by default for children under 13, the Federal Trade Commission said on Wednesday, December 16. The FTC called it the largest penalty ever obtained under the Children's Online Privacy Protection Act, known as COPPA.",
+      "The previous record under the law was far smaller. Google paid $170 million in 2019 over YouTube, and TikTok agreed in August to pay $400 million in a case brought by the Justice Department, Fortune reported. The money goes to the U.S. Treasury as a civil penalty, not to families.",
+      "## What the FTC alleged",
+      "COPPA requires companies to notify parents and get their consent before making material changes in how they collect and use young children's data. According to the FTC, Google skipped that step when it rolled out Gemini to children. When it updated its notice to parents in April 2025, the agency said, references to Gemini were tucked behind show-more buttons, and an email to existing account holders never clearly said the chatbot would be switched on.",
+      "The FTC also alleges that Google gave under-13s the same version of Gemini it offered teenagers, without added safeguards and despite warnings from its own employees, and that internal tests showed it would discuss topics such as vaping and sex. It said children using Google Search were pushed into Gemini-powered chat features that parents and schools could not disable.",
+      "## What changes",
+      "Under the proposed order, Google must offer a version of Search without AI chatbot features to users under 13, and give parents and schools a setting that limits children to a plain web results mode. It may not charge more or retaliate against those who choose it. Google must also give parents controls to switch Gemini on and off, delete children's data collected through Gemini unless parents agree to keep it, and run a compliance programme.",
+      "“Parents, not technology companies, get to decide,” said Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection. The commission voted 2 to 0 to file the complaint and the agreed order in federal court in Northern California, where a judge must approve it.",
+      "In a blog post, Google's education chief, Chris Phillips, said school administrators worldwide would be able in the coming months to choose a version of Search without AI Overviews, AI Mode or Lens, and that parents could do the same through Google's Family Link controls, Fortune reported.",
+      "The case adds to scrutiny of AI in children's lives. Parents in eight states filed a proposed class action in Texas on December 1 alleging that Google's AI push harms students, and a Pew survey released December 9 found about half of U.S. adults expect AI to hurt schooling over the next 20 years, Fortune said."
+     ],
+     "w": "The settlement sets the first major U.S. price on deploying AI chatbots to young children without parental consent, and gives schools worldwide an off switch.",
+     "x": "Watch for a federal judge's approval of the order and for Google's rollout of AI-free Search for schools and families in the coming months.",
+     "src": [
+      {
+       "n": "Federal Trade Commission",
+       "u": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+      }
+     ],
+     "art": {
+      "id": "nga-46632",
+      "src": "https://api.nga.gov/iiif/c3b6258a-5fc9-4815-9491-acde75248a37/full/!1280,1280/0/default.jpg",
+      "title": "The Early Scholar",
+      "artist": "Eastman Johnson",
+      "year": "c. 1865",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin climbs back above $45,000 as the dollar eases",
+     "d": "Crypto joined the rebound in technology stocks overnight, but fund withdrawals and extreme fear show investors are not yet convinced the slide is over.",
+     "b": [
+      "Bitcoin rose back above $45,000 early on Thursday, December 17, recovering from a drop to about $42,500 on Wednesday. It had closed Wednesday near $43,980, slightly below Tuesday's close, according to The Crypto Basic. It traded at $45,157 at 7:45 a.m. London time, up 2.1% over 24 hours, according to CoinGecko data cited by The Cryptonomist. CoinDesk's market data later in the morning showed bitcoin near $45,800, up about 4% on the day. The figures differ because data providers take their snapshots at different times.",
+      "Ether, the second-largest cryptocurrency, rose more sharply. It traded near $1,440 on Thursday morning, up nearly 5% over 24 hours, according to CoinDesk. Other large tokens also gained, with solana near $57 and XRP near $0.76.",
+      "## Why it moved",
+      "The rebound followed a turn in broader markets. Technology shares rallied on Wednesday after Beijing said President Trump had told Chinese leader Xi Jinping that the U.S. was willing to export more chips to China, The Cryptonomist reported. The U.S.-China trade truce is due to expire on January 10, so signs of a softer line on chip exports matter for markets well beyond semiconductors.",
+      "The U.S. dollar also slipped, with the dollar index easing to 106.2, giving risk assets room to rise, according to CoinDesk. A stronger dollar and the prospect of higher interest rates had weighed on crypto for weeks. The Bank of England's surprise decision on Thursday to hold rates at 4% in a 5-4 vote, rather than raise them, added to the calmer mood, CoinDesk noted. The European Central Bank was expected to raise its key rate by a quarter point to 2.75% later on Thursday, which would be its third increase this year, The Cryptonomist reported.",
+      "## Funds still pulling out",
+      "The recovery is fragile. U.S. spot bitcoin exchange-traded funds have seen more than $1 billion in net withdrawals over five straight trading sessions, according to Farside Investors data cited by The Cryptonomist. The Crypto Fear and Greed Index, a sentiment gauge, stood at 8 out of 100 on Thursday, in its extreme fear zone, after matching its record low of 5 on Tuesday.",
+      "Some measures suggest selling pressure may be easing. CoinDesk said bitcoin's expected volatility, as priced in the options market, had fallen back to about 70% on its BVIV index, a sign that fear is easing, and that a widely watched valuation measure from the analytics firm Glassnode had turned negative, a level that in the past has appeared near market bottoms. That gauge, known as the MVRV Z-score, compares bitcoin's market value with the price at which coins last changed hands.",
+      "Analysts at The Crypto Basic put near-term resistance around $46,100, Tuesday's high, with support at Wednesday's low and then near $40,700, the low of December 5."
+     ],
+     "w": "Crypto is trading as a bet on interest rates and the dollar, so central bank decisions and U.S.-China trade signals now move it more than industry news.",
+     "x": "Watch the European Central Bank's decision on Thursday, December 17, daily ETF flows, and whether bitcoin can hold above $45,000 into the weekend.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      },
+      {
+       "n": "The Cryptonomist",
+       "u": "https://en.cryptonomist.ch/2026/12/17/bitcoin-technology-stock-rally/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history"
+      },
+      {
+       "n": "The Crypto Basic",
+       "u": "https://thecryptobasic.com/2026/12/17/crypto-price-analysis-btc-xrp-sol-tao-and-hype-dec-17-bitcoin-retakes-45000-xrp-holds-its-floor-despite-a-drop-as-hyperliquid-clears-65-29/"
+      }
+     ],
+     "art": {
+      "id": "klee-dice",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg/1280px-Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg",
+      "title": "Still Life with Dice",
+      "artist": "Paul Klee",
+      "year": "1923",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+     "m": 2
+    }
+   ],
+   "id": "20261217-am",
+   "label": "Thursday, December 17, 2026",
+   "published": "2026-12-17T12:40:36+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-16",
    "plate": {
