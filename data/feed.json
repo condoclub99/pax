@@ -1,6 +1,249 @@
 {
- "updated": "2026-12-18T12:42:08+00:00",
+ "updated": "2026-12-18T17:39:22+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-18",
+   "plate": {
+    "id": "nga-46473",
+    "src": "https://api.nga.gov/iiif/0fc702fd-1631-4ced-9f60-cb88f28feda2/full/!1280,1280/0/default.jpg",
+    "title": "Agrippina and Germanicus",
+    "artist": "Sir Peter Paul Rubens",
+    "year": "c. 1614",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Crimea",
+     "h": "Ukraine strikes the Kerch Bridge again days before holiday truces",
+     "d": "The attack on Russia's road and rail link to Crimea came as Kyiv pressed for one unbroken ceasefire in place of Moscow's three short pauses.",
+     "b": [
+      "Ukraine attacked the Kerch Bridge on Friday, according to Sergei Aksyonov, the Moscow-installed head of annexed Crimea. He said traffic across the span had been halted and emergency services were at the scene, but he did not describe any damage.",
+      "Russia's transport ministry said Ukrainian drones were used and that no one was hurt. It said engineers were inspecting the structure and that traffic should resume within hours, with trains expected to run again later on Friday, ABC News reported. Kyiv made no immediate comment and did not claim the strike.",
+      "The bridge, which carries both road and rail traffic from southern Russia to the peninsula, is one of the Kremlin's most prized pieces of infrastructure. It has been hit repeatedly during the war: by a truck bomb in October 2022, again in 2023 and 2025, and several times in November, when drone strikes brought down part of the road section. Kremlin spokesman Dmitry Peskov has said it will be rebuilt better than before.",
+      "Russia's defence ministry said its air defences had downed 341 Ukrainian drones overnight over Crimea and other Russian territory, Al Jazeera reported. Moscow-installed officials said Ukrainian attacks killed four people and injured 11 in the occupied parts of the Luhansk and Zaporizhzhia regions. Ukrainian police said Russian strikes on 20 settlements in the Sumy region killed one person and injured three over 24 hours.",
+      "## A fight over the shape of the truce",
+      "The strike came less than a week before the first of three holiday ceasefires that Russia announced after talks between Presidents Trump and Putin. According to Meduza, Moscow's pauses run from December 24 to 26, from December 31 to January 2, and from January 6 to 8, Moscow time.",
+      "On Friday President Zelenskiy said Ukraine wants a single, uninterrupted truce from December 24 through January 8. He said he had raised the idea with the U.S. envoy Steve Witkoff and had discussed with Mr. Trump extending it beyond January 8, but had heard no positive signal from Moscow. \"I really want the fighting to stop completely everywhere,\" he said.",
+      "He also wants the pause to cover the Black Sea, where Ukraine's grain exports sail. Reports differ on Russia's position: Peskov said the defence ministry's terms did not mention Black Sea waters, while ABC News reported that Russia said on Thursday it would extend the pauses to the sea. The two sides exchanged 1,002 prisoners each in two stages on Tuesday and Thursday."
+     ],
+     "w": "The bridge strike shows Kyiv keeping military pressure on Crimea even as both sides prepare for the holiday pauses, and the dispute over their length and reach will test how much either side wants them to hold.",
+     "x": "Watch whether the bridge reopens on schedule, whether Moscow answers Zelenskiy's call for an unbroken truce before December 24, and whether the pauses are extended to the Black Sea.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/"
+      },
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126"
+      },
+      {
+       "n": "Meduza",
+       "u": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+      }
+     ],
+     "art": {
+      "id": "nga-53188",
+      "src": "https://api.nga.gov/iiif/b362f68d-b019-4dcf-8a8f-5a849a410d5c/full/!1280,1280/0/default.jpg",
+      "title": "The Ponte Molle",
+      "artist": "Jan Both",
+      "year": "1615",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
+     "m": 2
+    },
+    {
+     "k": "Health · Ebola",
+     "h": "WHO chief presses for truces as Congo's Ebola deaths pass 6,600",
+     "d": "Tedros returned to Congo to argue that armed violence is now the main obstacle to stopping the country's deadliest Ebola outbreak on record.",
+     "b": [
+      "The head of the World Health Organization, Tedros Adhanom Ghebreyesus, arrived in the Democratic Republic of Congo on Thursday for his third visit since the outbreak was declared in May. On Friday he met officials and aid partners in Kinshasa, and he was expected to travel to Bunia and Beni in the east over the weekend, Al Jazeera reported.",
+      "His message was that the epidemic cannot be controlled while fighting continues. On social media he called for a pause in hostilities in all affected areas to protect medical teams. Last week he asked the UN Security Council to secure truces of at least six months between all parties in every affected province.",
+      "The scale of the outbreak has grown steadily since Pax last reported on it. As of December 14, the WHO counted 13,346 confirmed cases and 6,678 deaths across eight provinces, a fatality rate of about one in two. About 3,760 people have recovered. The WHO says six in ten deaths have occurred outside treatment centres, where patients are less likely to be found and cared for.",
+      "## A virus without a vaccine",
+      "The outbreak is caused by the Bundibugyo species of Ebola, for which there is no approved vaccine or treatment, the Associated Press noted. Trials are under way in the hardest-hit areas. A vaccine study launched in Bunia on October 23 had enrolled more than 530 people by December 9 and is testing two candidates designed for this virus. Separate trials of treatments and of drugs given after exposure have each enrolled more than 1,000 people, according to the WHO.",
+      "Violence keeps interrupting that work. The WHO has recorded 138 attacks on health care since May, roughly one every other day, which have killed seven people and injured 42. Doctors Without Borders said its Ebola treatment centre in Beni, which was caring for 36 patients, was hit by two arson attacks on Wednesday, the third attack there in 40 days. No one was hurt.",
+      "Fear is also keeping people away. In a survey released Friday by the International Rescue Committee, nearly 45% of 334 households in five areas around Beni said they had delayed or avoided care because of Ebola. The AP reported that some responders are on strike over late pay."
+     ],
+     "w": "With half of known patients dying and no licensed vaccine, the outbreak's course depends on whether responders can safely reach communities in Congo's conflict zones.",
+     "x": "Watch Tedros's visits to Bunia and Beni, any response from armed groups or the Security Council to his call for truces, and early results from the vaccine and treatment trials.",
+     "src": [
+      {
+       "n": "World Health Organization",
+       "u": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+      },
+      {
+       "n": "Associated Press (via WSLS)",
+       "u": "https://www.wsls.com/health/2026/12/18/who-chief-arrives-in-congo-to-push-for-truce-in-the-rebel-conflict-disrupting-ebola-response/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+      }
+     ],
+     "art": {
+      "id": "nga-33348",
+      "src": "https://api.nga.gov/iiif/d58c9873-5ed3-4205-9444-a239c54a1ab2/full/!1280,1280/0/default.jpg",
+      "title": "A Portrait of the Artist's Mother",
+      "artist": "Mary Cassatt",
+      "year": "c. 1889-1890",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Wall Street extends its rally on a record day for options expiries",
+     "d": "Big technology and bank shares outweighed a sharp fall in Micron, keeping a rebound going after a run of losses.",
+     "b": [
+      "U.S. stocks climbed on Friday, building on Thursday's surge. By late morning in New York the Dow Jones Industrial Average was up 865 points, or 1.8%, at 49,838.91, according to Reuters. The S&P 500 had gained 1.6% to 7,311.86 and the Nasdaq Composite 1.5% to 24,795.78, with every sector of the S&P 500 higher. The figures could still change before the close.",
+      "The gains came after a hesitant open. Early in the session the S&P 500 was slightly lower, the Associated Press reported, as investors digested Thursday's 3.2% jump, one of the index's best days of the year, which was led by an 11.9% rise in Nvidia.",
+      "The rally then broadened. Apple rose 2.9% and Microsoft 2.5%, Reuters said, while Tesla gained 4%. Financial stocks rose for a third straight day and energy shares advanced alongside oil. Brent crude was up slightly near $90 a barrel after rising more than 3.5% on each of the previous two days, as attacks on tankers in the Gulf continued.",
+      "## Micron and Nike lag",
+      "Micron, the memory-chip maker, fell about 8% even though its quarterly results beat forecasts. Its chief executive, Sanjay Mehrotra, warned that export-control licensing, data-centre regulation and weak consumer demand could weigh on sales of its storage chips. Nike slid about 4% after missing revenue estimates and reporting a steep drop in sales in China; it expects full-year revenue to fall, the AP said. Darden Restaurants rose about 6%.",
+      "Friday was also a quarterly expiry date for stock and index options and futures, which can make trading choppy. Reuters, citing Asym Research, said contracts linked to roughly $8.3 trillion of shares were due to expire, the largest such expiry on record. The VIX volatility index fell below 20 for the first time in about two weeks.",
+      "Interest rates remain a worry. The yield on the 10-year Treasury held near 4.98%. Central banks in the U.S., Europe and Japan have all raised rates in the past two weeks, and New York Fed President John Williams told CNBC that shifting causes of inflation point to the need for tighter policy. \"Equities have sold off enough to trigger a 'Santa Rally',\" said David Morrison of Trade Nation."
+     ],
+     "w": "The rebound suggests some investors see value after a recent sell-off, but rising rates and war-driven oil prices remain the main threats to the recovery.",
+     "x": "Watch the closing figures and whether the S&P 500 finishes the week higher, and next week's holiday-shortened trading for signs that the rally can hold as yields stay near 5%.",
+     "src": [
+      {
+       "n": "Reuters (via Investing.com)",
+       "u": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715"
+      },
+      {
+       "n": "Associated Press (via WCCB)",
+       "u": "https://www.wccbcharlotte.com/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/"
+      },
+      {
+       "n": "Associated Press (via WHIO)",
+       "u": "https://www.whio.com/news/business/asian-benchmarks/ZEKG6Z4NMY65ZPF3POWWICVBYU/"
+      }
+     ],
+     "art": {
+      "id": "nga-72",
+      "src": "https://api.nga.gov/iiif/7c06df7a-06da-47fc-93e4-fc35ff83fc50/full/!1280,1280/0/default.jpg",
+      "title": "Sir Brian Tuke",
+      "artist": "Hans Holbein the Younger",
+      "year": "c. 1527/1528 or c. 1532/1534",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715",
+     "m": 2
+    },
+    {
+     "k": "Health · Huntington's",
+     "h": "Huntington's gene therapy slows decline in a three-year study",
+     "d": "Peer-reviewed results show a one-time treatment slowed the inherited brain disease by 75% in a small group, and U.S. regulators will rule by May.",
+     "b": [
+      "A gene therapy for Huntington's disease slowed the illness substantially over three years, according to results published in The Lancet Neurology on December 14. Researchers at University College London and Cardiff University, who helped run the study, said it was the first clinical trial to show clear, statistically significant slowing of the disease.",
+      "Huntington's is an inherited condition in which a faulty gene gradually destroys brain cells, eroding movement, thinking and mood. It is ultimately fatal, and existing medicines only ease symptoms. The new treatment, called AMT-130 or ifezuntirgene inilparvovec and made by the Dutch-American company uniQure, is delivered once, directly into the brain, during a long neurosurgical procedure.",
+      "The paper pooled two early-stage trials. Twelve patients who received the higher dose and were followed for 36 months declined 75% more slowly on a standard combined rating of the disease than a matched group of untreated patients drawn from a long-running registry, uniQure said. A measure of patients' ability to manage daily life showed 60% slower decline. Levels of a protein that signals nerve damage stayed below where they started.",
+      "## Caveats and next steps",
+      "The study was small, and the comparison group came from outside records rather than patients randomly assigned to a placebo, a limitation uniQure itself acknowledges. Four patients on the higher dose had serious side effects linked to inflammation in the brain; all recovered fully, the company said.",
+      "Sarah Tabrizi, a UCL neurologist and the paper's lead author, said the results show the potential of \"a one-time gene therapy to slow the relentless progression\" of the disease. William Gray of Cardiff, who performed all the operations on British patients in the higher-dose group, said the findings support its potential as a treatment.",
+      "The U.S. Food and Drug Administration accepted uniQure's application in November for review under its accelerated-approval pathway, with a decision due by May 1, 2027, the company said. Britain's medicines regulator is also reviewing it. If approved this way, uniQure would still need a confirmatory study, which it says it is preparing."
+     ],
+     "w": "For families facing a disease with no treatment that changes its course, a therapy that measurably slows it would be a first, though larger studies must confirm the effect.",
+     "x": "Watch for the FDA's decision, due by May 1, 2027, the design of uniQure's confirmatory study, and the British regulator's review.",
+     "src": [
+      {
+       "n": "University College London",
+       "u": "https://www.ucl.ac.uk/news/2026/dec/potential-gene-therapy-huntingtons-disease-shows-promise"
+      },
+      {
+       "n": "Cardiff University",
+       "u": "https://www.cardiff.ac.uk/news/view/3125683-potential-gene-therapy-for-huntingtons-disease"
+      },
+      {
+       "n": "Investing.com",
+       "u": "https://www.investing.com/news/company-news/uniqure-publishes-36month-huntingtons-gene-therapy-data-in-lancet-93CH-5087232"
+      },
+      {
+       "n": "uniQure (statement)",
+       "u": "https://www.globenewswire.com/news-release/2026/12/15/3421438/0/en/uniqure-announces-publication-of-36-month-clinical-data-for-ifezuntirgene-inilparvovec-amt-130-in-the-lancet-neurology.html"
+      }
+     ],
+     "art": {
+      "id": "rembrandt-deyman",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Anatomische_les_van_Dr._Jan_Deijman_%28fragment%29%2C_objectnr_SA_7394.tif/lossy-page1-1280px-Anatomische_les_van_Dr._Jan_Deijman_%28fragment%29%2C_objectnr_SA_7394.tif.jpg",
+      "title": "The Anatomy Lesson of Dr. Jan Deijman",
+      "artist": "Rembrandt",
+      "year": "1656",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ucl.ac.uk/news/2026/dec/potential-gene-therapy-huntingtons-disease-shows-promise",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin climbs back above $45,000 as fund outflows hit six days",
+     "d": "A volatile Friday wiped out half a billion dollars in leveraged bets, while ether funds kept drawing money as bitcoin funds lost it.",
+     "b": [
+      "Bitcoin recovered on Friday after a sharp early drop. It traded above $45,600 around 11:30 a.m. in New York, roughly unchanged over 24 hours, Bitcoin.com reported, after touching a session low of $43,849. That low was 5.6% below the peak of $46,447 reached late Thursday. Early on Friday, Fortune put bitcoin at about $44,440, down 2.6% from the previous morning.",
+      "Ether was trading near $1,490 by late morning, slightly lower on the day, after an early price of about $1,426 recorded by CryptoTicker. Ether has outperformed bitcoin this week, and it has reclaimed second place among cryptocurrencies by market value, as Pax reported in the morning edition.",
+      "The swings were costly for traders who borrow to bet on prices. More than $503 million of leveraged positions were forcibly closed over 24 hours, according to Coinglass data cited by Bitcoin.com, split almost evenly between bets on rises and bets on falls.",
+      "## Funds keep leaving bitcoin",
+      "U.S. spot bitcoin exchange-traded funds recorded net withdrawals of $89.4 million on Thursday, their sixth straight day of outflows, according to Farside figures reported by The Crypto Basic and TokenPost. That pace was slower than Wednesday's $281.6 million. About $1.15 billion has left the funds since December 10, more than the $809 million that flowed in over the three days before. Grayscale's GBTC accounted for the largest single outflow. Ether funds took in a net $49.2 million, almost all of it into BlackRock's fund.",
+      "The broader backdrop is tighter money. The Bank of Japan raised its key rate to 1.5% on Friday, after increases by the Federal Reserve and the European Central Bank. Higher Japanese rates can prompt investors to unwind trades funded with cheap yen, though CryptoTicker noted bitcoin was already falling before the decision. A widely followed sentiment index stood at 8 out of 100, deep in what it calls extreme fear.",
+      "Miners are also under strain. Ki Young Ju, chief executive of the analytics firm CryptoQuant, said the average cost of producing a bitcoin, based on filings from the miner MARA, was about $62,862, well above the current price."
+     ],
+     "w": "Steady withdrawals from bitcoin funds show that large investors remain cautious as central banks tighten, even when prices bounce.",
+     "x": "Watch Friday's ETF flow figures for an end to the outflow streak, how bitcoin trades around $46,000, and the large options expiry on December 25.",
+     "src": [
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/"
+      },
+      {
+       "n": "The Crypto Basic",
+       "u": "https://thecryptobasic.com/2026/12/18/bitcoin-etfs-lose-1-15-billion-in-six-trading-days-as-ethereum-etfs-attract-49-million/"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://www.tokenpost.com/news/investing/78091"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/crypto-market-december-18-2026/"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-106596",
+      "src": "https://api.nga.gov/iiif/51c6780f-3539-4db4-8b7c-07bcf64da194/full/!1280,1280/0/default.jpg",
+      "title": "Imitation",
+      "artist": "John Haberle",
+      "year": "1887",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/",
+     "m": 2
+    }
+   ],
+   "id": "20261218-pm",
+   "label": "Friday, December 18, 2026",
+   "published": "2026-12-18T17:39:22+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-18",
@@ -2531,240 +2774,6 @@
    "id": "20261215-ev",
    "label": "Tuesday, December 15, 2026",
    "published": "2026-12-15T21:40:28+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-15",
-   "plate": {
-    "id": "nga-9941",
-    "src": "https://api.nga.gov/iiif/0a27a94e-836e-48de-823e-ab84f10fe59b/full/!1280,1280/0/default.jpg",
-    "title": "Six's Bridge",
-    "artist": "Rembrandt van Rijn",
-    "year": "1645",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · G20",
-     "h": "G20 nears a 3 p.m. deadline with its joint declaration in doubt",
-     "d": "A draft drops a U.S. push to loosen a core trade rule, but no G20 summit since 2008 has ended without a joint text, and this one still might.",
-     "b": [
-      "Leaders of the Group of 20 entered the last hours of their summit at President Trump's Doral resort near Miami on Tuesday, December 15, without a settled joint declaration. A final text was not expected until 3 p.m. Miami time, the South China Morning Post reported, and there was still no certainty that leaders would sign off on the eight-page draft.",
-      "According to the Post, which saw a copy, the draft circulated on Tuesday morning leaves out American-backed language that would have loosened a core trade rule, after China and Brazil fought to strip it. The Greek daily Proto Thema, drawing on the Post and Brazilian media, identified the rule as the World Trade Organization's most-favoured-nation principle, which requires a country to offer all its trading partners the same terms. It named China, Brazil, Russia, Indonesia and the African Union as opponents of the U.S. proposal.",
-      "Brazil signaled its resistance before leaders arrived. Two Brazilian diplomats told Reuters last week that U.S. proposals on energy abundance and on trade deregulation had failed to win agreement in preparatory meetings. The energy plan left out the shift to cleaner power, they said, and the trade plan sat awkwardly with Washington's refusal to put its own tariffs up for discussion. The Post reported that Brazil's dissent on climate now sits in a footnote to the draft.",
-      "A declaration needs the consent of every member. If talks fail, the host issues a statement in its own name summarizing the discussions. The Post noted that every G20 leaders' summit since the first, in Washington in 2008, has ended with a joint declaration or communique.",
-      "## Dinner with Xi",
-      "The summit closes with a small dinner Trump is hosting for Chinese President Xi Jinping at Doral on Tuesday night, Reuters reported, citing a White House official. It returns a lunch Xi gave Trump in Shenzhen in November and would be their fourth meeting this year.",
-      "The two are expected to discuss extending their trade truce, which expires on January 10, as well as supplies of rare earths and critical minerals, U.S. export limits on AI chips such as Nvidia's, and American complaints about Chinese industrial overcapacity."
-     ],
-     "w": "A summit with no agreed text would be a first for the G20 and a measure of how far Washington and the large emerging economies have drifted apart on trade. The Trump-Xi dinner may matter more for tariffs than any communique.",
-     "x": "Whether leaders announce an agreed declaration or the United States issues a statement of its own after the 3 p.m. deadline, and any account of the Trump-Xi dinner on Tuesday night.",
-     "src": [
-      {
-       "n": "South China Morning Post",
-       "u": "https://www.scmp.com/news/us/article/3378219/draft-g20-declaration-drops-us-trade-push-resisted-china-brazil-developing-countries"
-      },
-      {
-       "n": "Proto Thema",
-       "u": "https://en.protothema.gr/2026/12/14/g20-leaders-joint-declaration-in-miami-hangs-in-the-balance-amid-historic-deadlock-over-international-trade-with-talks-continuing-until-the-last-minute/"
-      },
-      {
-       "n": "Reuters (via ThePrint)",
-       "u": "https://theprint.in/world/brazil-leading-opposition-to-us-energy-trade-proposals-at-g20/3124149/"
-      },
-      {
-       "n": "Reuters (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/politics/articles/trump-host-xi-dinner-end-163746548.html"
-      }
-     ],
-     "art": {
-      "id": "velazquez-breda",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1280px-Velazquez-The_Surrender_of_Breda.jpg",
-      "title": "The Surrender of Breda",
-      "artist": "Diego Velázquez",
-      "year": "c. 1635",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.scmp.com/news/us/article/3378219/draft-g20-declaration-drops-us-trade-push-resisted-china-brazil-developing-countries",
-     "m": 2
-    },
-    {
-     "k": "War · Ukraine",
-     "h": "Ukraine and Russia trade 500 prisoners each as big swap begins",
-     "d": "The first day of a two-day exchange in Belarus brought home wounded and long-held soldiers, with further stages promised as holiday truces approach.",
-     "b": [
-      "Ukraine and Russia each handed over 500 prisoners of war on Tuesday, December 15, in the first stage of what both sides call the largest exchange of the war, according to President Volodymyr Zelensky and Russia's defence ministry. The Ukrainian outlet The Page, citing Russian state broadcaster RT, put the number at 501 on each side.",
-      "The handover took place in Belarus. CBS News reported that prisoners were driven by bus from the airport in Gomel to Novaya Guta, a crossing on the Belarus-Ukraine border. Belarus's state news agency said the exchange would run over Tuesday and Wednesday.",
-      "President Trump has said 1,702 people will go home from each side, 3,404 in all. Russia's human rights commissioner, Yana Lantratova, said final figures would be released only once the exchange is complete, CBS reported. The Kremlin said Vladimir Putin proposed the swap in a call with Trump. CBS said the deal was mediated by the United States and the United Arab Emirates, and the Kyiv Independent traced it to U.S.-brokered talks in Abu Dhabi on November 10 and 11, where both sides agreed to it in principle.",
-      "## Who came home",
-      "The Ukrainians released had served on fronts from Donetsk and Kharkiv to Zaporizhzhia and Kherson, the Kyiv Independent reported, and some had fought in Ukraine's 2024 incursion into Russia's Kursk region. Some had been held since 2022. Zelensky said the group includes people who are seriously ill or badly wounded. Russia said its returning soldiers would receive medical and psychological care before going home.",
-      "Zelensky said more stages should follow \"in the very near future,\" though no dates have been given. The swap comes days before the holiday truces Moscow has ordered. CBS listed them as December 24 to 26, New Year's Day and January 6 to 8 for Orthodox Christmas; other outlets gave slightly different dates.",
-      "The Abu Dhabi talks did not produce a wider settlement, and the two sides remain far apart on territory, The Page reported."
-     ],
-     "w": "Prisoner exchanges are among the few concrete results of U.S.-led diplomacy over the war, and one of this size returns thousands of people to their families while testing whether each side keeps its word.",
-     "x": "The second day of handovers on Wednesday, December 16, publication of the final numbers, any dates for later stages, and whether the first holiday truce begins on December 24.",
-     "src": [
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says"
-      },
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
-      },
-      {
-       "n": "Kyiv Independent",
-       "u": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
-      },
-      {
-       "n": "The Page",
-       "u": "https://en.thepage.ua/news/ukraine-russia-largest-prisoner-swap-1702-belarus"
-      }
-     ],
-     "art": {
-      "id": "blake-job",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Book_of_Job_Plate_20.jpg",
-      "title": "Job and His Daughters, from the Book of Job",
-      "artist": "William Blake",
-      "year": "1825",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says",
-     "m": 1
-    },
-    {
-     "k": "Economy · Inflation",
-     "h": "Wholesale prices dip in November as the core keeps climbing",
-     "d": "Cheaper gasoline pulled producer prices down for the first time in five months, but prices outside food and energy rose twice as fast as forecast.",
-     "b": [
-      "Prices paid to American producers fell 0.1% in November, according to government figures released on Tuesday, December 15. Benzinga said it was the first monthly decline in five months. Forecasts differ by source: FXStreet put the consensus at a 0.2% drop, while Charles Schwab described the decline as expected.",
-      "The core index, which strips out volatile food and energy, rose 0.4%, double the 0.2% economists had forecast and faster than October's pace, according to FXStreet and Schwab. Over twelve months, producer prices were up 5.7%, below the 5.9% expected and down from 6.5% in October. Core prices were up 4.9% from a year earlier.",
-      "Schwab attributed the headline drop to cheaper gasoline. Goods prices fell while services rose, and trade, transport and warehousing costs stayed stubborn. Schwab said the firm core reading suggests higher energy costs are working their way into other products. October's figures were revised lower, with the core showing no change at all.",
-      "\"At first glance, the data looks mixed,\" said Collin Martin, a fixed income strategist at Schwab.",
-      "## Markets steady after a rough Monday",
-      "Stocks rose at the open after Monday's slide, when the S&P 500 fell 1.15% and closed below 7,000 for the first time since November 20. By about 9:40 a.m. in New York, the Nasdaq was up 0.86%, the S&P 500 up 0.4% and the Dow up 0.12%, Benzinga reported. Schwab said stocks eased from their overnight highs after the data. Oracle shares jumped about 5% early after the company beat forecasts, with cloud revenue up 80% from a year earlier, though it only reaffirmed its outlook for fiscal 2027.",
-      "The ten-year Treasury yield was little changed near 4.87%. The dollar index held around 106, close to a 21-month high, and oil slipped about 0.8% to roughly $77 a barrel, while gold rose about 0.5%."
-     ],
-     "w": "Producer prices feed into what consumers eventually pay, and a hot core reading suggests inflation pressure is spreading even as fuel gets cheaper, which complicates the Federal Reserve's path on rates.",
-     "x": "Industrial production on Wednesday, December 16, housing starts and Micron's earnings on Thursday, December 17, and the final University of Michigan sentiment survey on Friday, December 18.",
-     "src": [
-      {
-       "n": "Charles Schwab",
-       "u": "https://www.schwab.com/learn/story/stock-market-update-open"
-      },
-      {
-       "n": "FXStreet",
-       "u": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335"
-      },
-      {
-       "n": "Benzinga",
-       "u": "https://www.benzinga.com/markets/market-summary/26/12/64159557/nasdaq-surges-200-points-us-producer-prices-decline-in-november"
-      }
-     ],
-     "art": {
-      "id": "durer-nemesis",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg/1280px-Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg",
-      "title": "Nemesis (The Great Fortune)",
-      "artist": "Albrecht Dürer",
-      "year": "c. 1502",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.schwab.com/learn/story/stock-market-update-open",
-     "m": 1
-    },
-    {
-     "k": "Health · Cancer",
-     "h": "FDA approves Galleri, the first blood test to screen for many cancers",
-     "d": "Adults 50 and older can now get a single blood draw that looks for dozens of cancers, though it misses most early tumors and does not replace standard screening.",
-     "b": [
-      "The Food and Drug Administration on Tuesday, December 15, approved Galleri, a blood test made by GRAIL that looks for signs of many kinds of cancer at once, according to HCPLive, CURE and OncoDaily. It is the first test of its kind to win FDA approval. It requires a prescription and is meant for adults 50 and older who are not already being checked for a suspected cancer.",
-      "The test reads fragments of DNA that tumors shed into the bloodstream, looking for chemical tags known as methylation patterns. A positive result also predicts where in the body the cancer started; in the FDA's review that guess was right in 94.3% of confirmed cases. The agency said Galleri must be used alongside, not instead of, existing screening for individual cancers.",
-      "The approval rests on two large studies. In PATHFINDER 2, which enrolled about 35,000 adults in the United States and Canada, the FDA's analysis of 7,766 participants found the test caught 35% of cancers, wrongly flagged 0.15% of people without cancer, and was correct 77% of the time when it raised an alarm. A British trial of more than 140,000 people, NHS-Galleri, produced similar figures.",
-      "## The limits",
-      "The test misses about two of every three cancers, and it is weakest where it would help most: it detected about 21% of stage I cancers in PATHFINDER 2, against 63% of stage IV. NHS-Galleri did not meet its main goal of reducing the number of cancers found at advanced stages, HCPLive reported, so it remains unproven whether the test saves lives. Nearly a quarter of positive results in PATHFINDER 2 turned out not to be cancer, which can lead to anxiety and invasive follow-up procedures.",
-      "An FDA advisory panel voted 6 to 4 in September that the test was effective and 7 to 2, with one abstention, that its benefits outweigh its risks. The agency is requiring a further study of about 35,000 people followed for three years.",
-      "Michelle Tarver, who heads the FDA's device center, called it \"a landmark moment for cancer screening.\""
-     ],
-     "w": "Most cancers, including pancreatic and liver cancer, have no routine screening test, so a blood test that catches even some of them earlier could change when patients are diagnosed, if longer studies show a real benefit.",
-     "x": "Results of the required follow-up study, whether insurers agree to pay for the test, and further data from NHS-Galleri on whether screening changes outcomes.",
-     "src": [
-      {
-       "n": "HCPLive",
-       "u": "https://www.hcplive.com/view/fda-approves-galleri-as-first-multi-cancer-detection-blood-test"
-      },
-      {
-       "n": "CURE",
-       "u": "https://www.curetoday.com/view/fda-approves-galleri-first-blood-test-to-screen-for-multiple-cancers"
-      },
-      {
-       "n": "OncoDaily",
-       "u": "https://oncodaily.com/fda-approvals/galleri-grail-654063"
-      }
-     ],
-     "art": {
-      "id": "vitruvian",
-      "src": "art/vitruvian.jpg",
-      "title": "Vitruvian Man",
-      "artist": "Leonardo da Vinci",
-      "year": "c. 1490",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.hcplive.com/view/fda-approves-galleri-as-first-multi-cancer-detection-blood-test",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Bitcoin climbs back above $46,000 after an overnight slide",
-     "d": "Bitcoin and ether recovered part of a sharp overnight drop driven by ETF withdrawals and a strong dollar, but both remain well below last week's highs.",
-     "b": [
-      "Bitcoin recovered above $46,000 on Tuesday morning in New York after sliding to about $44,000 overnight, its lowest level in nine days. TokenPost reported at 7:37 a.m. Eastern time that bitcoin had moved above $46,000 and ether had climbed past $1,400. Price data on The Block early on Tuesday showed bitcoin near $46,560 and ether near $1,434.",
-      "The overnight drop was steep. At 1:30 a.m. Eastern, bitcoin traded at $44,044, down 7.3% over 24 hours, and ether at $1,369, down 7.7%, according to figures from The Block cited by MLQ. A table published by The Crypto Basic put the 24-hour losses at 4.7% for bitcoin and 6.3% for ether. The gap reflects how fast prices were moving and when each reading was taken.",
-      "## Funds pull back again",
-      "U.S. spot bitcoin exchange-traded funds lost a net $289 million on Monday, December 14, their third straight day of withdrawals, and ether funds lost $46.5 million, according to Farside data cited by MLQ. That followed a week in which bitcoin funds took in $571 million, ending a six-week run of outflows that had drained about $7.8 billion. Ether funds have now posted eleven straight weeks of net withdrawals.",
-      "The turn came late last week. Bitcoin funds lost $197 million on Friday, December 11, mostly from Fidelity's and BlackRock's products, The Block reported, even though Fidelity's fund still gathered about $606 million over the week as a whole.",
-      "A rising dollar added pressure. The dollar index rose above 106 for the first time since March 2025, according to CoinDesk figures cited by MLQ. Monday's stock sell-off also weighed on crypto, and about $646 million of leveraged bets were forced closed over 24 hours, most of them wagers on rising prices.",
-      "Dominick John of Zeus Research pointed to the Fed's hawkish outlook and fading institutional demand, while Jeff Mei of the BTSE exchange cited year-end selling for tax purposes. Bitcoin had come close to $51,000 on December 9, after falling to around $41,300 the weekend before, according to The Block."
-     ],
-     "w": "The swings show how closely bitcoin now moves with the dollar, interest-rate expectations and the money flowing in and out of Wall Street funds.",
-     "x": "ETF flow data for Tuesday, U.S. jobless claims on Thursday, December 17, and central bank decisions later in the week.",
-     "src": [
-      {
-       "n": "TokenPost",
-       "u": "https://www.tokenpost.com/news/investing/75497"
-      },
-      {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
-      },
-      {
-       "n": "MLQ",
-       "u": "https://mlq.ai/news/bitcoin-falls-below-45000-as-the-dollar-climbs-and-etf-outflows-extend/"
-      },
-      {
-       "n": "The Crypto Basic",
-       "u": "https://thecryptobasic.com/2026/12/15/crypto-price-analysis-btc-eth-zec-near-and-ondo-dec-15-bitcoin-tests-45000-as-ethereum-loses-1400-and-zcash-falls-nearly-12/"
-      }
-     ],
-     "art": {
-      "id": "popova-pictorial",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/1916_Popova_Die_bildliche_Architektonik_anagoria.JPG/1280px-1916_Popova_Die_bildliche_Architektonik_anagoria.JPG",
-      "title": "Pictorial Architectonics",
-      "artist": "Lyubov Popova",
-      "year": "1916",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.tokenpost.com/news/investing/75497",
-     "m": 2
-    }
-   ],
-   "id": "20261215-pm",
-   "label": "Tuesday, December 15, 2026",
-   "published": "2026-12-15T17:40:19+00:00"
   }
  ]
 }

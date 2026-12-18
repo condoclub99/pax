@@ -1,6 +1,249 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-18",
+   "plate": {
+    "id": "nga-46473",
+    "src": "https://api.nga.gov/iiif/0fc702fd-1631-4ced-9f60-cb88f28feda2/full/!1280,1280/0/default.jpg",
+    "title": "Agrippina and Germanicus",
+    "artist": "Sir Peter Paul Rubens",
+    "year": "c. 1614",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Crimea",
+     "h": "Ukraine strikes the Kerch Bridge again days before holiday truces",
+     "d": "The attack on Russia's road and rail link to Crimea came as Kyiv pressed for one unbroken ceasefire in place of Moscow's three short pauses.",
+     "b": [
+      "Ukraine attacked the Kerch Bridge on Friday, according to Sergei Aksyonov, the Moscow-installed head of annexed Crimea. He said traffic across the span had been halted and emergency services were at the scene, but he did not describe any damage.",
+      "Russia's transport ministry said Ukrainian drones were used and that no one was hurt. It said engineers were inspecting the structure and that traffic should resume within hours, with trains expected to run again later on Friday, ABC News reported. Kyiv made no immediate comment and did not claim the strike.",
+      "The bridge, which carries both road and rail traffic from southern Russia to the peninsula, is one of the Kremlin's most prized pieces of infrastructure. It has been hit repeatedly during the war: by a truck bomb in October 2022, again in 2023 and 2025, and several times in November, when drone strikes brought down part of the road section. Kremlin spokesman Dmitry Peskov has said it will be rebuilt better than before.",
+      "Russia's defence ministry said its air defences had downed 341 Ukrainian drones overnight over Crimea and other Russian territory, Al Jazeera reported. Moscow-installed officials said Ukrainian attacks killed four people and injured 11 in the occupied parts of the Luhansk and Zaporizhzhia regions. Ukrainian police said Russian strikes on 20 settlements in the Sumy region killed one person and injured three over 24 hours.",
+      "## A fight over the shape of the truce",
+      "The strike came less than a week before the first of three holiday ceasefires that Russia announced after talks between Presidents Trump and Putin. According to Meduza, Moscow's pauses run from December 24 to 26, from December 31 to January 2, and from January 6 to 8, Moscow time.",
+      "On Friday President Zelenskiy said Ukraine wants a single, uninterrupted truce from December 24 through January 8. He said he had raised the idea with the U.S. envoy Steve Witkoff and had discussed with Mr. Trump extending it beyond January 8, but had heard no positive signal from Moscow. \"I really want the fighting to stop completely everywhere,\" he said.",
+      "He also wants the pause to cover the Black Sea, where Ukraine's grain exports sail. Reports differ on Russia's position: Peskov said the defence ministry's terms did not mention Black Sea waters, while ABC News reported that Russia said on Thursday it would extend the pauses to the sea. The two sides exchanged 1,002 prisoners each in two stages on Tuesday and Thursday."
+     ],
+     "w": "The bridge strike shows Kyiv keeping military pressure on Crimea even as both sides prepare for the holiday pauses, and the dispute over their length and reach will test how much either side wants them to hold.",
+     "x": "Watch whether the bridge reopens on schedule, whether Moscow answers Zelenskiy's call for an unbroken truce before December 24, and whether the pauses are extended to the Black Sea.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/"
+      },
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126"
+      },
+      {
+       "n": "Meduza",
+       "u": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+      }
+     ],
+     "art": {
+      "id": "nga-53188",
+      "src": "https://api.nga.gov/iiif/b362f68d-b019-4dcf-8a8f-5a849a410d5c/full/!1280,1280/0/default.jpg",
+      "title": "The Ponte Molle",
+      "artist": "Jan Both",
+      "year": "1615",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
+     "m": 2
+    },
+    {
+     "k": "Health · Ebola",
+     "h": "WHO chief presses for truces as Congo's Ebola deaths pass 6,600",
+     "d": "Tedros returned to Congo to argue that armed violence is now the main obstacle to stopping the country's deadliest Ebola outbreak on record.",
+     "b": [
+      "The head of the World Health Organization, Tedros Adhanom Ghebreyesus, arrived in the Democratic Republic of Congo on Thursday for his third visit since the outbreak was declared in May. On Friday he met officials and aid partners in Kinshasa, and he was expected to travel to Bunia and Beni in the east over the weekend, Al Jazeera reported.",
+      "His message was that the epidemic cannot be controlled while fighting continues. On social media he called for a pause in hostilities in all affected areas to protect medical teams. Last week he asked the UN Security Council to secure truces of at least six months between all parties in every affected province.",
+      "The scale of the outbreak has grown steadily since Pax last reported on it. As of December 14, the WHO counted 13,346 confirmed cases and 6,678 deaths across eight provinces, a fatality rate of about one in two. About 3,760 people have recovered. The WHO says six in ten deaths have occurred outside treatment centres, where patients are less likely to be found and cared for.",
+      "## A virus without a vaccine",
+      "The outbreak is caused by the Bundibugyo species of Ebola, for which there is no approved vaccine or treatment, the Associated Press noted. Trials are under way in the hardest-hit areas. A vaccine study launched in Bunia on October 23 had enrolled more than 530 people by December 9 and is testing two candidates designed for this virus. Separate trials of treatments and of drugs given after exposure have each enrolled more than 1,000 people, according to the WHO.",
+      "Violence keeps interrupting that work. The WHO has recorded 138 attacks on health care since May, roughly one every other day, which have killed seven people and injured 42. Doctors Without Borders said its Ebola treatment centre in Beni, which was caring for 36 patients, was hit by two arson attacks on Wednesday, the third attack there in 40 days. No one was hurt.",
+      "Fear is also keeping people away. In a survey released Friday by the International Rescue Committee, nearly 45% of 334 households in five areas around Beni said they had delayed or avoided care because of Ebola. The AP reported that some responders are on strike over late pay."
+     ],
+     "w": "With half of known patients dying and no licensed vaccine, the outbreak's course depends on whether responders can safely reach communities in Congo's conflict zones.",
+     "x": "Watch Tedros's visits to Bunia and Beni, any response from armed groups or the Security Council to his call for truces, and early results from the vaccine and treatment trials.",
+     "src": [
+      {
+       "n": "World Health Organization",
+       "u": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+      },
+      {
+       "n": "Associated Press (via WSLS)",
+       "u": "https://www.wsls.com/health/2026/12/18/who-chief-arrives-in-congo-to-push-for-truce-in-the-rebel-conflict-disrupting-ebola-response/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+      }
+     ],
+     "art": {
+      "id": "nga-33348",
+      "src": "https://api.nga.gov/iiif/d58c9873-5ed3-4205-9444-a239c54a1ab2/full/!1280,1280/0/default.jpg",
+      "title": "A Portrait of the Artist's Mother",
+      "artist": "Mary Cassatt",
+      "year": "c. 1889-1890",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Wall Street extends its rally on a record day for options expiries",
+     "d": "Big technology and bank shares outweighed a sharp fall in Micron, keeping a rebound going after a run of losses.",
+     "b": [
+      "U.S. stocks climbed on Friday, building on Thursday's surge. By late morning in New York the Dow Jones Industrial Average was up 865 points, or 1.8%, at 49,838.91, according to Reuters. The S&P 500 had gained 1.6% to 7,311.86 and the Nasdaq Composite 1.5% to 24,795.78, with every sector of the S&P 500 higher. The figures could still change before the close.",
+      "The gains came after a hesitant open. Early in the session the S&P 500 was slightly lower, the Associated Press reported, as investors digested Thursday's 3.2% jump, one of the index's best days of the year, which was led by an 11.9% rise in Nvidia.",
+      "The rally then broadened. Apple rose 2.9% and Microsoft 2.5%, Reuters said, while Tesla gained 4%. Financial stocks rose for a third straight day and energy shares advanced alongside oil. Brent crude was up slightly near $90 a barrel after rising more than 3.5% on each of the previous two days, as attacks on tankers in the Gulf continued.",
+      "## Micron and Nike lag",
+      "Micron, the memory-chip maker, fell about 8% even though its quarterly results beat forecasts. Its chief executive, Sanjay Mehrotra, warned that export-control licensing, data-centre regulation and weak consumer demand could weigh on sales of its storage chips. Nike slid about 4% after missing revenue estimates and reporting a steep drop in sales in China; it expects full-year revenue to fall, the AP said. Darden Restaurants rose about 6%.",
+      "Friday was also a quarterly expiry date for stock and index options and futures, which can make trading choppy. Reuters, citing Asym Research, said contracts linked to roughly $8.3 trillion of shares were due to expire, the largest such expiry on record. The VIX volatility index fell below 20 for the first time in about two weeks.",
+      "Interest rates remain a worry. The yield on the 10-year Treasury held near 4.98%. Central banks in the U.S., Europe and Japan have all raised rates in the past two weeks, and New York Fed President John Williams told CNBC that shifting causes of inflation point to the need for tighter policy. \"Equities have sold off enough to trigger a 'Santa Rally',\" said David Morrison of Trade Nation."
+     ],
+     "w": "The rebound suggests some investors see value after a recent sell-off, but rising rates and war-driven oil prices remain the main threats to the recovery.",
+     "x": "Watch the closing figures and whether the S&P 500 finishes the week higher, and next week's holiday-shortened trading for signs that the rally can hold as yields stay near 5%.",
+     "src": [
+      {
+       "n": "Reuters (via Investing.com)",
+       "u": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715"
+      },
+      {
+       "n": "Associated Press (via WCCB)",
+       "u": "https://www.wccbcharlotte.com/2026/12/18/us-stocks-are-drifting-in-mixed-trading-after-wall-streets-euphoria-fades/"
+      },
+      {
+       "n": "Associated Press (via WHIO)",
+       "u": "https://www.whio.com/news/business/asian-benchmarks/ZEKG6Z4NMY65ZPF3POWWICVBYU/"
+      }
+     ],
+     "art": {
+      "id": "nga-72",
+      "src": "https://api.nga.gov/iiif/7c06df7a-06da-47fc-93e4-fc35ff83fc50/full/!1280,1280/0/default.jpg",
+      "title": "Sir Brian Tuke",
+      "artist": "Hans Holbein the Younger",
+      "year": "c. 1527/1528 or c. 1532/1534",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715",
+     "m": 2
+    },
+    {
+     "k": "Health · Huntington's",
+     "h": "Huntington's gene therapy slows decline in a three-year study",
+     "d": "Peer-reviewed results show a one-time treatment slowed the inherited brain disease by 75% in a small group, and U.S. regulators will rule by May.",
+     "b": [
+      "A gene therapy for Huntington's disease slowed the illness substantially over three years, according to results published in The Lancet Neurology on December 14. Researchers at University College London and Cardiff University, who helped run the study, said it was the first clinical trial to show clear, statistically significant slowing of the disease.",
+      "Huntington's is an inherited condition in which a faulty gene gradually destroys brain cells, eroding movement, thinking and mood. It is ultimately fatal, and existing medicines only ease symptoms. The new treatment, called AMT-130 or ifezuntirgene inilparvovec and made by the Dutch-American company uniQure, is delivered once, directly into the brain, during a long neurosurgical procedure.",
+      "The paper pooled two early-stage trials. Twelve patients who received the higher dose and were followed for 36 months declined 75% more slowly on a standard combined rating of the disease than a matched group of untreated patients drawn from a long-running registry, uniQure said. A measure of patients' ability to manage daily life showed 60% slower decline. Levels of a protein that signals nerve damage stayed below where they started.",
+      "## Caveats and next steps",
+      "The study was small, and the comparison group came from outside records rather than patients randomly assigned to a placebo, a limitation uniQure itself acknowledges. Four patients on the higher dose had serious side effects linked to inflammation in the brain; all recovered fully, the company said.",
+      "Sarah Tabrizi, a UCL neurologist and the paper's lead author, said the results show the potential of \"a one-time gene therapy to slow the relentless progression\" of the disease. William Gray of Cardiff, who performed all the operations on British patients in the higher-dose group, said the findings support its potential as a treatment.",
+      "The U.S. Food and Drug Administration accepted uniQure's application in November for review under its accelerated-approval pathway, with a decision due by May 1, 2027, the company said. Britain's medicines regulator is also reviewing it. If approved this way, uniQure would still need a confirmatory study, which it says it is preparing."
+     ],
+     "w": "For families facing a disease with no treatment that changes its course, a therapy that measurably slows it would be a first, though larger studies must confirm the effect.",
+     "x": "Watch for the FDA's decision, due by May 1, 2027, the design of uniQure's confirmatory study, and the British regulator's review.",
+     "src": [
+      {
+       "n": "University College London",
+       "u": "https://www.ucl.ac.uk/news/2026/dec/potential-gene-therapy-huntingtons-disease-shows-promise"
+      },
+      {
+       "n": "Cardiff University",
+       "u": "https://www.cardiff.ac.uk/news/view/3125683-potential-gene-therapy-for-huntingtons-disease"
+      },
+      {
+       "n": "Investing.com",
+       "u": "https://www.investing.com/news/company-news/uniqure-publishes-36month-huntingtons-gene-therapy-data-in-lancet-93CH-5087232"
+      },
+      {
+       "n": "uniQure (statement)",
+       "u": "https://www.globenewswire.com/news-release/2026/12/15/3421438/0/en/uniqure-announces-publication-of-36-month-clinical-data-for-ifezuntirgene-inilparvovec-amt-130-in-the-lancet-neurology.html"
+      }
+     ],
+     "art": {
+      "id": "rembrandt-deyman",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Anatomische_les_van_Dr._Jan_Deijman_%28fragment%29%2C_objectnr_SA_7394.tif/lossy-page1-1280px-Anatomische_les_van_Dr._Jan_Deijman_%28fragment%29%2C_objectnr_SA_7394.tif.jpg",
+      "title": "The Anatomy Lesson of Dr. Jan Deijman",
+      "artist": "Rembrandt",
+      "year": "1656",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ucl.ac.uk/news/2026/dec/potential-gene-therapy-huntingtons-disease-shows-promise",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin climbs back above $45,000 as fund outflows hit six days",
+     "d": "A volatile Friday wiped out half a billion dollars in leveraged bets, while ether funds kept drawing money as bitcoin funds lost it.",
+     "b": [
+      "Bitcoin recovered on Friday after a sharp early drop. It traded above $45,600 around 11:30 a.m. in New York, roughly unchanged over 24 hours, Bitcoin.com reported, after touching a session low of $43,849. That low was 5.6% below the peak of $46,447 reached late Thursday. Early on Friday, Fortune put bitcoin at about $44,440, down 2.6% from the previous morning.",
+      "Ether was trading near $1,490 by late morning, slightly lower on the day, after an early price of about $1,426 recorded by CryptoTicker. Ether has outperformed bitcoin this week, and it has reclaimed second place among cryptocurrencies by market value, as Pax reported in the morning edition.",
+      "The swings were costly for traders who borrow to bet on prices. More than $503 million of leveraged positions were forcibly closed over 24 hours, according to Coinglass data cited by Bitcoin.com, split almost evenly between bets on rises and bets on falls.",
+      "## Funds keep leaving bitcoin",
+      "U.S. spot bitcoin exchange-traded funds recorded net withdrawals of $89.4 million on Thursday, their sixth straight day of outflows, according to Farside figures reported by The Crypto Basic and TokenPost. That pace was slower than Wednesday's $281.6 million. About $1.15 billion has left the funds since December 10, more than the $809 million that flowed in over the three days before. Grayscale's GBTC accounted for the largest single outflow. Ether funds took in a net $49.2 million, almost all of it into BlackRock's fund.",
+      "The broader backdrop is tighter money. The Bank of Japan raised its key rate to 1.5% on Friday, after increases by the Federal Reserve and the European Central Bank. Higher Japanese rates can prompt investors to unwind trades funded with cheap yen, though CryptoTicker noted bitcoin was already falling before the decision. A widely followed sentiment index stood at 8 out of 100, deep in what it calls extreme fear.",
+      "Miners are also under strain. Ki Young Ju, chief executive of the analytics firm CryptoQuant, said the average cost of producing a bitcoin, based on filings from the miner MARA, was about $62,862, well above the current price."
+     ],
+     "w": "Steady withdrawals from bitcoin funds show that large investors remain cautious as central banks tighten, even when prices bounce.",
+     "x": "Watch Friday's ETF flow figures for an end to the outflow streak, how bitcoin trades around $46,000, and the large options expiry on December 25.",
+     "src": [
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/"
+      },
+      {
+       "n": "The Crypto Basic",
+       "u": "https://thecryptobasic.com/2026/12/18/bitcoin-etfs-lose-1-15-billion-in-six-trading-days-as-ethereum-etfs-attract-49-million/"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://www.tokenpost.com/news/investing/78091"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/crypto-market-december-18-2026/"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-106596",
+      "src": "https://api.nga.gov/iiif/51c6780f-3539-4db4-8b7c-07bcf64da194/full/!1280,1280/0/default.jpg",
+      "title": "Imitation",
+      "artist": "John Haberle",
+      "year": "1887",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/",
+     "m": 2
+    }
+   ],
+   "id": "20261218-pm",
+   "label": "Friday, December 18, 2026",
+   "published": "2026-12-18T17:39:22+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-18",
    "plate": {
