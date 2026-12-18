@@ -1,6 +1,364 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-18",
+   "plate": {
+    "id": "rembrandt-nightwatch",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/1280px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+    "title": "The Night Watch",
+    "artist": "Rembrandt",
+    "year": "1642",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Iran says its mines struck tankers in Hormuz as oil climbs",
+     "d": "The Revolutionary Guards openly claimed the blasts and warned ships off unapproved routes, raising the stakes in Iran's standoff with the U.S. blockade.",
+     "b": [
+      "Iran's Revolutionary Guards said on Thursday, December 17, that four oil tankers, which they called offending vessels, were hit by explosions after striking naval mines while using what the Guards described as unauthorised routes through the Strait of Hormuz. The statement from the Guards' navy, carried by Iranian state media, said two of the ships caught fire in the eastern part of the strait, north of the Omani port of Khasab, according to Gulf News and Business Standard. It did not name the vessels, and the claims have not been independently verified.",
+      "The claim came after maritime security sources told Reuters that at least eight tankers had been struck across the region in 24 hours, the most in a single day since the war began in February. Iranian state television also broadcast what it called the first footage of Guards units laying mines in the strait, and claimed the boat involved was later targeted by an American drone, Gulf News reported. Neither claim could be confirmed.",
+      "## A warning to tankers",
+      "The Guards said the tankers had been sailing under the cover of American fighter jets and that “even the American air escort could not prevent” the blasts, according to Business Standard, which carried the statement through the Indian news agency ANI. They also warned that ships taking part in unauthorised ship-to-ship transfers of crude would face stricter intelligence surveillance. Since late February, Tehran has insisted that vessels use only routes it approves, while the United States has blockaded Iranian ports and escorts tankers along the Omani coast.",
+      "India, whose sailors crew many ships in the region, said all 15 Indian seafarers aboard the Singapore-flagged tanker Navig8 Prestige JKB were safe after the ship was hit by an unidentified projectile while crossing the strait on Thursday. Sarbananda Sonowal, India's shipping minister, said officials were tracking the vessel and were in touch with its managers. It was not clear whether that ship was among those the Guards described. Off Djibouti, four crew members from a tanker struck earlier in the week were still missing, according to the British military's maritime agency, UKMTO, and to Sonowal; Djibouti's government had earlier put the number at seven.",
+      "## Oil and diplomacy",
+      "Oil prices eased slightly on Friday but were heading for a large weekly gain. Brent crude was down 0.65 percent at $89.08 a barrel shortly after midday in the United Arab Emirates and on course for a rise of about 5.5 percent for the week, The National reported. U.S. crude stood at $81.03. Brent's highest close of the year was $118.03, on April 29. The International Energy Agency has reported that global oil supply fell by 2.3 million barrels a day in November, undoing almost all of October's recovery.",
+      "Analysts see the attacks as a way to pressure Gulf producers. Corey Ranslem, chief executive of the maritime security firm Dryad Global, said Iran was likely to keep attacking targets to push Gulf states to press Washington to lift the blockade, The Defense Post reported. Qatar's prime minister, Sheikh Mohammed bin Abdulrahman Al Thani, told the Qatar News Agency that his country's mediation between Washington and Tehran was continuing and should aim at a comprehensive agreement that protects shipping and energy supplies, Gulf News reported. No direct talks between the two sides have been announced."
+     ],
+     "w": "The Strait of Hormuz is one of the world's most important routes for oil, and Iran's open claim to be mining it raises the risk to shipping, fuel prices and inflation far beyond the Gulf.",
+     "x": "Watch for a U.S. response to the mine claims, independent confirmation of which ships were hit, and whether Qatar's mediation produces talks between Washington and Tehran.",
+     "src": [
+      {
+       "n": "Business Standard (ANI)",
+       "u": "https://www.business-standard.com/world-news/tanker-with-15-indian-seafarers-targeted-in-hormuz-attack-all-safe-126121800454_1.html"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+      },
+      {
+       "n": "The Defense Post (Reuters)",
+       "u": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/"
+      }
+     ],
+     "art": {
+      "id": "nga-164930",
+      "src": "https://api.nga.gov/iiif/ee88ca26-bf51-4585-9992-7cfbe7430f68/full/!1280,1280/0/default.jpg",
+      "title": "Looking Out",
+      "artist": "Winslow Homer",
+      "year": "1875",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.business-standard.com/world-news/tanker-with-15-indian-seafarers-targeted-in-hormuz-attack-all-safe-126121800454_1.html",
+     "m": 2
+    },
+    {
+     "k": "World · Cuba",
+     "h": "Cuba readies its forces for possible U.S. air strikes",
+     "d": "A senior general gave a rare public account of Havana's war preparations as U.S. surveillance flights increase and talks with Washington remain frozen.",
+     "b": [
+      "Cuba has revised its defence plans and stepped up military preparations in case of U.S. air strikes or other attacks, a senior general told the country's National Assembly on Thursday, December 17, according to Reuters and Al Jazeera. General Roberto Legra Sotolongo, first deputy minister of the Revolutionary Armed Forces, said U.S. reconnaissance flights around the island had increased from February through mid-December.",
+      "Legra said the flights had gathered intelligence on Cuba's air defences and on shipping around the island. Al Jazeera reported that he linked the monitoring to U.S. efforts to enforce restrictions on fuel reaching Cuba, and accused Washington of trying to stir social unrest while keeping military intervention as an option. He did not say how many flights there had been or whether any American aircraft had entered Cuban airspace, Reuters noted.",
+      "## What Havana is doing",
+      "According to Legra, the armed forces have reinforced defence zones, readied reservists and militia members, secured strategic sites and reviewed contingency plans, including plans to move civilians who live near likely military targets. Weapons have been redistributed around the country, firing drills stepped up and specialist troops trained on precision rifles, rocket launchers and machine guns. He said more than 1,700 local defence exercises had been held. Reuters described his remarks as a rare public account of how seriously Havana takes the risk of a wider confrontation.",
+      "In a separate declaration, the National Assembly warned that U.S. military action would cost many lives on both sides and pledged to respond “with all our forces,” while calling for dialogue that respects Cuba's sovereignty, Al Jazeera reported. Deputy Foreign Minister Carlos Fernández de Cossío said on Wednesday that no negotiations with Washington were under way, though Havana remained open to talks that respect its political independence.",
+      "## A year of rising pressure",
+      "Relations have worsened sharply since the United States captured Venezuela's president, Nicolás Maduro, in January, depriving Cuba of a key ally and disrupting its oil supplies, Al Jazeera reported. That month President Trump signed an executive order allowing tariffs on countries that supply oil to Cuba. The island is in a deep economic and energy crisis, with long blackouts, chronic fuel shortages and scarce basic goods.",
+      "Trump has repeatedly raised the possibility of military action, and at the G20 summit in Miami earlier in the week he described Cuba as a failed nation. In July he said Washington was examining unproven reports that Iranian drones might be stored on the island, and he has since warned that the United States would not ignore signs that Cuba was making weapons or drones. Legra said Cuba had kept maintaining and modernising its weapons this year, but did not say it had acquired or built drones.",
+      "The Pentagon declined to confirm or deny reports to Al Jazeera of a planned increase in U.S. troops at the Guantánamo Bay naval base, and the State Department did not immediately respond to a request for comment from Reuters."
+     ],
+     "w": "Havana's public preparations show how far relations have fallen since January, and any U.S. strike on Cuba would open a new front in a year already marked by war in the Gulf.",
+     "x": "Watch for any response from the Pentagon or State Department, troop movements at Guantánamo Bay, and whether either side moves toward the talks Havana says it is open to.",
+     "src": [
+      {
+       "n": "Reuters (via AOL)",
+       "u": "https://www.aol.com/articles/cuba-bolsters-defenses-us-military-223226000.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+      }
+     ],
+     "art": {
+      "id": "gleizes-balcony",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Albert_Gleizes%2C_l%27Homme_au_Balcon%2C_1912%2C_oil_on_canvas%2C_195.6_x_114.9_cm%2C_Philadelphia_Museum_of_Art.jpg",
+      "title": "Man on a Balcony",
+      "artist": "Albert Gleizes",
+      "year": "1912",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aol.com/articles/cuba-bolsters-defenses-us-military-223226000.html",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "Zelenskiy asks India's Modi to help reopen Black Sea shipping",
+     "d": "The leaders met in Brussels as the Kremlin wavered over whether its holiday ceasefire would cover the sea lanes Ukraine's grain trade depends on.",
+     "b": [
+      "Ukrainian President Volodymyr Zelenskiy met Indian Prime Minister Narendra Modi in Brussels on Thursday, December 17, after a European Union summit, and asked India to do more to secure a ceasefire and reopen Black Sea shipping, Reuters reported. Zelenskiy said Ukraine was looking for leadership from many countries in ending the war, and that India was among them.",
+      "Speaking before his flight home, Zelenskiy said he hoped India would “work even more on a ceasefire” and on unblocking the Black Sea so that Ukraine's farm sector could export again. He described that trade as income for Ukraine and help for the countries that buy its food. Reuters reported no statement from Modi or the Indian government.",
+      "According to VOI World, the two leaders discussed India's efforts to make maritime exports through the Black Sea safer, protect critical infrastructure and keep food and energy moving, and India has been talking to both Moscow and Kyiv about such ideas. Zelenskiy said Russia was blocking a proposal for safe food exports backed by India and other countries, the outlet reported. It said Modi briefed him on the G20 summit in Miami and invited him to visit India, and that this was their second meeting in person this year, after the G7 summit in France in June.",
+      "## The Kremlin's shifting line",
+      "The talks came as Moscow sent mixed signals about the sea. Russia announced on December 14 that it would pause fighting for the holidays on December 24 and 25, December 31 and January 1, and January 5 to 7, and Zelenskiy has said Ukraine is ready for a full ceasefire on those dates, The Kyiv Independent reported. On Thursday the Kremlin spokesman, Dmitry Peskov, first said the pause would not cover the Black Sea, then said hours later that it would, on condition that Ukraine carried out no strikes there. Peskov also said Russia was not holding specific talks with the United States or the EU on safe shipping.",
+      "Black Sea trade has been badly disrupted by attacks on ships by both Russian and Ukrainian forces since Russia's full-scale invasion in 2022. An accord reached in July of that year to guarantee safe passage lasted about a year before Russia pulled out, Reuters noted.",
+      "## Strikes deep inside Russia",
+      "On the battlefield, Ukraine's General Staff said on Thursday that a December 1 strike on the Morozov plant in Russia's Leningrad region, more than 900 kilometres from the Ukrainian border, had disrupted a state order for 250 Iskander ballistic missiles and for all the Yars intercontinental missiles it covered, The Kyiv Independent reported. The plant makes explosives and solid rocket propellant and is expected to stop work for about four months, the General Staff said, adding that the strike would not halt Russian ballistic attacks altogether. The claims could not be independently verified.",
+      "Ukraine also reported hitting the Ryazan oil refinery, while five rescue workers were injured in a Russian strike in Zaporizhzhia, the outlet reported."
+     ],
+     "w": "India is one of the few large powers that talks regularly with both Moscow and Kyiv, so its involvement could add weight to efforts to reopen a sea route vital to Ukraine's economy and to food importers.",
+     "x": "Watch whether Russia's holiday pause begins on December 24 and holds at sea, and whether a date is set for Zelenskiy's visit to India.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/articles/ukraines-zelenskiy-says-discussed-peace-002324162.html"
+      },
+      {
+       "n": "The Kyiv Independent",
+       "u": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"
+      },
+      {
+       "n": "VOI World",
+       "u": "https://www.voiworld.com/indias-black-sea-proposal-discussed-by-modi-zelenskyy/"
+      }
+     ],
+     "art": {
+      "id": "raphael-castiglione",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg/1280px-Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg",
+      "title": "Portrait of Baldassare Castiglione",
+      "artist": "Raphael",
+      "year": "1514–15",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/articles/ukraines-zelenskiy-says-discussed-peace-002324162.html",
+     "m": 2
+    },
+    {
+     "k": "Markets · Central banks",
+     "h": "Bank of Japan lifts rates to a 31-year high as Asian stocks rise",
+     "d": "The third increase of the year took Japan's key rate to 1.5% as inflation quickens, though two board members wanted to wait.",
+     "b": [
+      "The Bank of Japan raised its short-term interest rate by a quarter of a percentage point to 1.5 percent on Friday, December 18, its highest level since 1995, Reuters and the Associated Press reported. The widely expected move was the bank's third increase this year, after rises in June and September, and takes effect on December 21.",
+      "The board voted 7 to 2. Toichiro Asada and Ayano Sato, who have opposed earlier increases, preferred to hold rates steady, according to a Commerzbank note published by FXStreet. The bank said underlying inflation was broadly in line with its 2 percent target and that financial conditions remained loose, leaving room for further increases, Investing.com reported.",
+      "## Ueda keeps his options open",
+      "Governor Kazuo Ueda told reporters the bank would set policy “without having any preset idea in mind on the pace” of future increases, according to Reuters. He said next spring's wage negotiations would be an important input and that currency moves now carry more weight because they can feed into underlying inflation, Babypips reported. Data released the same morning showed core consumer prices, which exclude fresh food, rose 2.6 percent in November from a year earlier, up from 2.2 percent in October and the fastest pace in a year.",
+      "The yen gained little. The dollar fell to 160.92 yen from 161.52 late on Thursday, the AP reported, but it climbed back above 161 after Ueda's news conference. Volkmar Baur, an analyst at Commerzbank, noted that the two dissenters were appointed this year by Prime Minister Takaichi, and that the terms of the board's two most hawkish members end in July 2027. That would let her choose two more members and could create a sizeable bloc opposed to further increases, he wrote.",
+      "## Markets follow Wall Street",
+      "Asian shares mostly rose after Thursday's rally on Wall Street, where the S&P 500 gained 3.2 percent, its second-best day of the year, the Nasdaq composite 4.1 percent and Nvidia 11.9 percent, according to the AP. In afternoon trading, Tokyo's Nikkei 225 was up 1.1 percent at 60,414.13, Sydney's S&P/ASX 200 gained 0.7 percent and Hong Kong's Hang Seng rose 0.4 percent, while Seoul's Kospi and the Shanghai Composite each slipped about 0.2 percent.",
+      "U.S. stock futures fell after the chipmaker Micron's revenue forecast narrowly missed estimates and it projected nearly doubling its capital spending this fiscal year, Investing.com reported. The yield on the 10-year Treasury rose to 4.99 percent from 4.90 percent, the AP said.",
+      "The Japanese increase caps a busy week for central banks. The European Central Bank raised its key rate on Thursday, while the Bank of England surprised markets by holding steady."
+     ],
+     "w": "Japan's long era of ultra-low rates is ending, and higher Japanese borrowing costs can draw money back from foreign markets, affecting bonds, the yen and riskier assets worldwide.",
+     "x": "Watch the yen, still near 161 to the dollar despite the increase, and Japan's spring wage talks, which Ueda named as a key input for the bank's next move.",
+     "src": [
+      {
+       "n": "Associated Press (via ABC News)",
+       "u": "https://abcnews.com/Business/wireStory/asian-benchmarks-rise-after-ai-stock-rally-wall-139027659"
+      },
+      {
+       "n": "Reuters (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/economy/policy/articles/bank-japan-governor-uedas-comments-065804744.html"
+      },
+      {
+       "n": "Investing.com (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-tracking-wall-041215199.html"
+      },
+      {
+       "n": "FXStreet (Commerzbank)",
+       "u": "https://www.fxstreet.com/news/japanese-yen-rate-hike-offers-limited-lift-against-us-dollar-commerzbank-202612180756"
+      },
+      {
+       "n": "Babypips",
+       "u": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+      }
+     ],
+     "art": {
+      "id": "hasui-yanagibashi",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg/1280px-In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg",
+      "title": "Snow at Yanagibashi",
+      "artist": "Kawase Hasui",
+      "year": "1927",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Business/wireStory/asian-benchmarks-rise-after-ai-stock-rally-wall-139027659",
+     "m": 2
+    },
+    {
+     "k": "Politics · Immigration",
+     "h": "More people left the U.S. than arrived, a first in 72 years",
+     "d": "New census estimates show net migration turned negative and population growth slowed to 0.15%, with 17 states and the capital losing residents.",
+     "b": [
+      "More people moved out of the United States than moved in during the year to July 1, 2026, the Census Bureau said on Thursday, December 17. Net international migration was a loss of 28,344 people, according to the bureau's statement as reported by AFP. A bureau analysis rounded the figure to 28,000 and said it was the first negative reading in 72 years.",
+      "The population still grew, by just over 500,000 people, or 0.15 percent, to about 342.3 million, down from growth of 0.52 percent the year before. The bureau said that with international migration no longer contributing, growth came from natural increase, meaning births outnumbering deaths.",
+      "## A rapid reversal",
+      "The turnaround has been fast. Net international migration peaked at 2.7 million in 2024 and fell to 1.3 million in 2025, AFP reported. In the bureau's analysis, its demographer Eric Jensen wrote that the decline followed increasingly restrictive immigration policies after a surge of asylum seekers, mostly from Latin America, between 2022 and 2024. AFP said the shift followed the Trump administration's crackdown, with raids, arrests and deportations. The bureau's estimates now count removals from the country for the 2025 to 2026 period.",
+      "The effects are spread across the map. Seventeen states and the District of Columbia lost population, up from five a year earlier and the most since 1945, AFP reported, and 26 states lost more international migrants than they gained, something not seen since 2018. The bureau said declining migration had contributed to population losses in some states and slower growth in others. In March it had already reported that net international migration was down in every state and in most counties.",
+      "## Echoes of the past",
+      "The bureau has estimated net migration back to 1911 and has found negative years 10 times. Most came between 1911 and 1953, including 1918 and 1919 and the Depression years of 1932 to 1936. Two of them, 1953 and 1954, are negative only when deportations are included, and the bureau pointed to the deportation campaign of 1954 and 1955 that targeted people born in Mexico living in the Southwest. Leaving removals aside, the last negative year was 1933. The bureau keeps two versions of its historical series, one counting deportations and one leaving them out.",
+      "The pandemic also cut migration sharply, but it stayed positive: net international migration was 414,000 in 2020 and 344,000 in 2021, by the bureau's count that includes deportations.",
+      "The White House's rapid response account highlighted the decline on X but did not directly attribute it to the administration's policies, AFP reported. The figures are part of the bureau's Vintage 2026 estimates, which it published alongside a separate analysis of what is driving the country's slowdown in population growth."
+     ],
+     "w": "With migration no longer adding people, U.S. growth now rests on births outnumbering deaths, with consequences for the workforce, state finances and the balance of population among states.",
+     "x": "Watch for the bureau's county and city estimates next year, which will show where the losses are concentrated, and for how enforcement in the new year shapes the next count.",
+     "src": [
+      {
+       "n": "U.S. Census Bureau",
+       "u": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html"
+      },
+      {
+       "n": "AFP (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/world/2026/12/18/us-population-growth-slows-as-immigration-numbers-turn-negative"
+      }
+     ],
+     "art": {
+      "id": "nga-34612",
+      "src": "https://api.nga.gov/iiif/0da72f62-2e4f-4d44-8576-5105065e16f2/full/!1280,1280/0/default.jpg",
+      "title": "Man and Wife Seated by the Road with a Basket(Homme et femme assis au bord de la rou te aven un panier)",
+      "artist": "Alphonse Legros",
+      "year": "1837",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html",
+     "m": 2
+    },
+    {
+     "k": "Health · Obesity",
+     "h": "FDA approves Novo's Glemway, the first amylin-based obesity drug",
+     "d": "The weekly injection pairs semaglutide with a mimic of a second appetite hormone, giving doctors a new option in a fast-growing field.",
+     "b": [
+      "The U.S. Food and Drug Administration on Thursday, December 17, approved Glemway, a once-weekly weight-loss injection made by Novo Nordisk, Reuters reported. It is the first approval of a weight-loss drug based on amylin, a hormone whose lab-made version in the drug slows the emptying of the stomach and promotes a feeling of fullness.",
+      "Glemway, developed under the name CagriSema, combines that amylin analogue, cagrilintide, with semaglutide, the active ingredient in Novo's Wegovy. Benzinga reported that it is the only approved weight-management treatment that pairs a GLP-1 drug with an amylin analogue, and that it is cleared to reduce excess body weight and keep it off over the long term. The fixed-dose injection contains up to 2.4 milligrams of each ingredient.",
+      "## What the trials showed",
+      "The FDA based its decision on two trials, each lasting 68 weeks. In the first, people taking Glemway lost about 20 percent of their body weight on average, compared with 3 percent on a placebo, and did better than on either ingredient alone, according to Reuters. Benzinga, citing the trial's results, put the average loss at 22.7 percent and said about one in four patients lost 30 percent or more; that study enrolled 3,417 adults with obesity or overweight and at least one related health problem. Patients on the drug also reported about twice the improvement in physical functioning seen on placebo, Benzinga said. In the second trial, among adults who also had type 2 diabetes, weight fell 14 percent, against 3 percent on placebo.",
+      "Glemway carries the FDA's most serious warning, for the risk of thyroid C-cell tumours.",
+      "## Price and competition",
+      "Novo said the drug will be available in early January through its NovoCare pharmacy, telehealth providers and retail pharmacies. Patients paying cash can get a first fill of lower doses for $149 and then all doses for $299 a month, Reuters reported, compared with $349 for Wegovy and $449 for Eli Lilly's Zepbound. Evan Seigerman, an analyst at BMO Capital Markets, said amylin “gives prescribers a rationale to switch” patients who lose less weight on existing drugs, and called the price a pragmatic way to build volume.",
+      "The approval is a lift for Novo, which has lost ground to its American rival. Its shares are 73 percent below their 2024 peak and down 14 percent this year, while Lilly's are up 23 percent, according to Reuters; Novo's stock rose about 2 percent early on Friday. It had fallen sharply after CagriSema failed to beat Zepbound in a head-to-head trial.",
+      "The race is far from over. Lilly, Zealand Pharma, Roche, AbbVie, AstraZeneca and Pfizer are all developing amylin-based drugs, Reuters reported, and analysts expect annual sales of weight-loss medicines to reach about $100 billion within the next decade. Novo is also expanding sales of its Wegovy pill, launched in the United States in January."
+     ],
+     "w": "A new class of obesity medicine gives doctors another tool for patients who need more weight loss than current drugs provide, and lower cash prices could widen access.",
+     "x": "Watch the January launch, how insurers decide to cover Glemway, and results from rival amylin drugs moving through trials at Lilly and others.",
+     "src": [
+      {
+       "n": "Reuters (via Sowetan)",
+       "u": "https://www.sowetan.co.za/news/world/2026-12-18-novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly/"
+      },
+      {
+       "n": "Benzinga",
+       "u": "https://www.benzinga.com/news/fda/26/12/64284208/ozempic-maker-novo-nordisk-wins-fda-approval-for-brand-new-weight-loss-drug"
+      }
+     ],
+     "art": {
+      "id": "michelangelo-knee",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Anatomical_Study_of_a_Knee_MET_DP810666.jpg/1280px-Anatomical_Study_of_a_Knee_MET_DP810666.jpg",
+      "title": "Anatomical Study of a Knee",
+      "artist": "Michelangelo",
+      "year": "16th century",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.sowetan.co.za/news/world/2026-12-18-novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly/",
+     "m": 2
+    },
+    {
+     "k": "Science · Physics",
+     "h": "The first nuclear clocks are named physics breakthrough of the year",
+     "d": "Physics World honoured teams in Europe and China whose thorium clocks, decades in the making, could one day outdo the best atomic timekeepers.",
+     "b": [
+      "The builders of the world's first working nuclear clocks have won Physics World's Breakthrough of the Year for 2026, the magazine announced on Thursday, December 17. The award is shared by two independent teams: one from Germany, Austria and the Czech Republic, led by Ekkehard Peik of PTB, Germany's national metrology institute, and Thorsten Schumm of the Vienna University of Technology, and one in China led by Shiqian Ding of Tsinghua University.",
+      "The most precise clocks in use are atomic clocks, which keep time by locking a laser to the frequency of light absorbed and emitted when electrons in an atom change energy levels. A nuclear clock does the same with a change in the state of the nucleus itself, set by the arrangement of its protons and neutrons. Because the nucleus is about 100,000 times smaller than the atom and better shielded from outside disturbance, such clocks could in principle be more stable and more accurate, Physics World explained.",
+      "## A long road",
+      "The obstacle has been energy, since most nuclear transitions need far more than a laser can supply. Thorium-229 is the exception, with an unusually low-energy transition in the vacuum ultraviolet. Peik and his colleague Christian Tamm proposed a thorium clock in 2003, PTB said in its announcement. In 2024 the European team excited thorium nuclei with a laser, using thorium-doped calcium fluoride crystals grown by Schumm's group, and in 2026 it made a clock tick continuously with a more stable, compact laser. “You need more energy than a laser can normally provide,” Peik said of the challenge.",
+      "Ding's team in China reported its own working clock soon after, and a separate Chinese group unveiled a third in late November, Physics World reported. Because the thorium is held inside solid crystals rather than in gases or trapped ions, as in atomic clocks, the work raises the prospect of solid-state timekeepers.",
+      "## Not yet better, already useful",
+      "The new clocks do not yet outperform the best atomic clocks, ScienceAlert noted when the teams first posted their results in June. But they are already doing science. The European team compared its device against an ytterbium-ion atomic clock and used it to search for ultralight dark matter, reporting limits that it said compete with the best atomic clocks. The Chinese team found that two of its crystals gave nearly identical frequencies, a sign that nuclear clocks could become reproducible standards. Physicists also hope to use them to test whether the constants of nature are truly constant.",
+      "Physics World's editors chose the winner from a shortlist of ten. Others on it included a record-sized Schrödinger cat state, gears made of moving fluid, the strongest evidence yet for exotic particles called glueballs, and the settling of a 15-year debate over the size of the proton. The magazine said it did not count the year's AI-generated mathematics results as a significant physics advance."
+     ],
+     "w": "Precise timekeeping underlies some of physics' most sensitive experiments, and clocks that tick with the nucleus open a new path to probing dark matter and the fundamental laws of nature.",
+     "x": "Watch for direct comparisons between nuclear and atomic clocks and the first published precision figures as the teams refine their devices.",
+     "src": [
+      {
+       "n": "Physics World",
+       "u": "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/"
+      },
+      {
+       "n": "PTB (via EurekAlert!)",
+       "u": "https://www.eurekalert.org/news-releases/1156505"
+      },
+      {
+       "n": "ScienceAlert",
+       "u": "https://www.sciencealert.com/success-physicists-build-the-worlds-first-clocks-powered-by-atomic-nuclei"
+      }
+     ],
+     "art": {
+      "id": "vermeer-astronomer",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg/1280px-Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+      "title": "The Astronomer",
+      "artist": "Johannes Vermeer",
+      "year": "c. 1668",
+      "pos": "50% 35%"
+     },
+     "good": true,
+     "u": "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin slips below $45,000 as Japan raises rates and ether gains",
+     "d": "A Bank of Japan increase and six days of fund withdrawals weighed on bitcoin, while ether reclaimed second place by market value.",
+     "b": [
+      "Bitcoin fell back below $45,000 early on Friday, December 18, after the Bank of Japan raised interest rates, while ether edged higher. Bitcoin traded at $44,820 on Coinbase at 06:45 UTC, about 0.8 percent lower than 24 hours earlier according to CoinGecko data, CryptoTicker reported. It had touched $46,444 on Thursday as technology stocks rallied, and was still at $45,668 at 23:00 UTC that evening before falling as low as $44,257 overnight.",
+      "Ether was at $1,431 at 07:00 UTC, up 2.5 percent over 24 hours, according to CoinGecko data cited by The Cryptonomist. With a market value of about $175 billion, it moved back ahead of Tether's USDT stablecoin, at $171.5 billion, to retake second place among cryptocurrencies after USDT briefly overtook it on Wednesday.",
+      "## Japan and the carry trade",
+      "The main policy news came from Tokyo, where the central bank lifted its key rate to 1.5 percent, the highest since 1995, in a 7-2 vote. Higher Japanese rates make it costlier to borrow cheaply in yen to buy riskier assets elsewhere, a strategy known as the carry trade, which CryptoTicker identified as the main channel to crypto prices. The European Central Bank raised rates on Thursday, while the Bank of England held its rate at 4 percent.",
+      "Fund flows pointed in different directions for the two largest coins. U.S. spot bitcoin exchange-traded funds had net withdrawals of about $89.4 million on Thursday, their sixth straight day of outflows and more than $1.15 billion in total since December 10, according to data from Farside Investors and SoSoValue. Wednesday alone saw withdrawals of $281.6 million, and the funds held about $52.97 billion in assets, SoSoValue data showed. U.S. spot ether funds took in $49.2 million, their largest daily inflow since November 4.",
+      "## EU sanctions take effect",
+      "In Europe, a ban on transactions with the exchange KuCoin, applied through its Turks and Caicos entity, Peken Global, took effect on Friday under the EU's 22nd package of sanctions against Russia, crypto.news reported. The package, adopted on Thursday and listing 163 new targets, used the EU's anti-circumvention tool against crypto for the first time to bar dealings with all crypto platforms based in Kyrgyzstan, and also restricted the payment services Cryptomus and Heleket and the platforms Asterium and TokenSpot. KuCoin had called the proposed measures unfounded and unfair.",
+      "Sentiment remains fragile. A widely followed fear and greed index stood at 8 out of 100 on Thursday, near the bottom of its range, CryptoTicker reported. Trang Ha Nguyen, head of research at Birdeye, told Cointelegraph that the bounce was “a relief rally, not a turnaround,” The Cryptonomist reported. About $12 billion in bitcoin options are due to expire on December 25."
+     ],
+     "w": "Rising Japanese rates add a new test for crypto prices, and the EU's sanctions show regulators treating crypto platforms as channels for evading restrictions on Russia.",
+     "x": "Watch Friday's ETF flow figures for an end to bitcoin's outflow streak, the yen's moves after Japan's increase, and the large options expiry on December 25.",
+     "src": [
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/"
+      },
+      {
+       "n": "The Cryptonomist",
+       "u": "https://en.cryptonomist.ch/2026/12/18/ether-reclaims-second-spot/"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/eu-russia-crypto-sanctions-kyrgyzstan-a7/"
+      }
+     ],
+     "art": {
+      "id": "nga-195704",
+      "src": "https://api.nga.gov/iiif/fcb56b21-0973-406a-bd19-77db41646eba/full/!1280,1280/0/default.jpg",
+      "title": "Safe Money",
+      "artist": "Victor Dubreuil",
+      "year": "1898 or later",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/",
+     "m": 2
+    }
+   ],
+   "id": "20261218-am",
+   "label": "Friday, December 18, 2026",
+   "published": "2026-12-18T12:42:08+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-17",
    "plate": {

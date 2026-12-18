@@ -1,6 +1,364 @@
 {
- "updated": "2026-12-17T21:41:18+00:00",
+ "updated": "2026-12-18T12:42:08+00:00",
  "editions": [
+  {
+   "edition": "Morning",
+   "date": "2026-12-18",
+   "plate": {
+    "id": "rembrandt-nightwatch",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/1280px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+    "title": "The Night Watch",
+    "artist": "Rembrandt",
+    "year": "1642",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Iran says its mines struck tankers in Hormuz as oil climbs",
+     "d": "The Revolutionary Guards openly claimed the blasts and warned ships off unapproved routes, raising the stakes in Iran's standoff with the U.S. blockade.",
+     "b": [
+      "Iran's Revolutionary Guards said on Thursday, December 17, that four oil tankers, which they called offending vessels, were hit by explosions after striking naval mines while using what the Guards described as unauthorised routes through the Strait of Hormuz. The statement from the Guards' navy, carried by Iranian state media, said two of the ships caught fire in the eastern part of the strait, north of the Omani port of Khasab, according to Gulf News and Business Standard. It did not name the vessels, and the claims have not been independently verified.",
+      "The claim came after maritime security sources told Reuters that at least eight tankers had been struck across the region in 24 hours, the most in a single day since the war began in February. Iranian state television also broadcast what it called the first footage of Guards units laying mines in the strait, and claimed the boat involved was later targeted by an American drone, Gulf News reported. Neither claim could be confirmed.",
+      "## A warning to tankers",
+      "The Guards said the tankers had been sailing under the cover of American fighter jets and that “even the American air escort could not prevent” the blasts, according to Business Standard, which carried the statement through the Indian news agency ANI. They also warned that ships taking part in unauthorised ship-to-ship transfers of crude would face stricter intelligence surveillance. Since late February, Tehran has insisted that vessels use only routes it approves, while the United States has blockaded Iranian ports and escorts tankers along the Omani coast.",
+      "India, whose sailors crew many ships in the region, said all 15 Indian seafarers aboard the Singapore-flagged tanker Navig8 Prestige JKB were safe after the ship was hit by an unidentified projectile while crossing the strait on Thursday. Sarbananda Sonowal, India's shipping minister, said officials were tracking the vessel and were in touch with its managers. It was not clear whether that ship was among those the Guards described. Off Djibouti, four crew members from a tanker struck earlier in the week were still missing, according to the British military's maritime agency, UKMTO, and to Sonowal; Djibouti's government had earlier put the number at seven.",
+      "## Oil and diplomacy",
+      "Oil prices eased slightly on Friday but were heading for a large weekly gain. Brent crude was down 0.65 percent at $89.08 a barrel shortly after midday in the United Arab Emirates and on course for a rise of about 5.5 percent for the week, The National reported. U.S. crude stood at $81.03. Brent's highest close of the year was $118.03, on April 29. The International Energy Agency has reported that global oil supply fell by 2.3 million barrels a day in November, undoing almost all of October's recovery.",
+      "Analysts see the attacks as a way to pressure Gulf producers. Corey Ranslem, chief executive of the maritime security firm Dryad Global, said Iran was likely to keep attacking targets to push Gulf states to press Washington to lift the blockade, The Defense Post reported. Qatar's prime minister, Sheikh Mohammed bin Abdulrahman Al Thani, told the Qatar News Agency that his country's mediation between Washington and Tehran was continuing and should aim at a comprehensive agreement that protects shipping and energy supplies, Gulf News reported. No direct talks between the two sides have been announced."
+     ],
+     "w": "The Strait of Hormuz is one of the world's most important routes for oil, and Iran's open claim to be mining it raises the risk to shipping, fuel prices and inflation far beyond the Gulf.",
+     "x": "Watch for a U.S. response to the mine claims, independent confirmation of which ships were hit, and whether Qatar's mediation produces talks between Washington and Tehran.",
+     "src": [
+      {
+       "n": "Business Standard (ANI)",
+       "u": "https://www.business-standard.com/world-news/tanker-with-15-indian-seafarers-targeted-in-hormuz-attack-all-safe-126121800454_1.html"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+      },
+      {
+       "n": "The Defense Post (Reuters)",
+       "u": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/"
+      }
+     ],
+     "art": {
+      "id": "nga-164930",
+      "src": "https://api.nga.gov/iiif/ee88ca26-bf51-4585-9992-7cfbe7430f68/full/!1280,1280/0/default.jpg",
+      "title": "Looking Out",
+      "artist": "Winslow Homer",
+      "year": "1875",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.business-standard.com/world-news/tanker-with-15-indian-seafarers-targeted-in-hormuz-attack-all-safe-126121800454_1.html",
+     "m": 2
+    },
+    {
+     "k": "World · Cuba",
+     "h": "Cuba readies its forces for possible U.S. air strikes",
+     "d": "A senior general gave a rare public account of Havana's war preparations as U.S. surveillance flights increase and talks with Washington remain frozen.",
+     "b": [
+      "Cuba has revised its defence plans and stepped up military preparations in case of U.S. air strikes or other attacks, a senior general told the country's National Assembly on Thursday, December 17, according to Reuters and Al Jazeera. General Roberto Legra Sotolongo, first deputy minister of the Revolutionary Armed Forces, said U.S. reconnaissance flights around the island had increased from February through mid-December.",
+      "Legra said the flights had gathered intelligence on Cuba's air defences and on shipping around the island. Al Jazeera reported that he linked the monitoring to U.S. efforts to enforce restrictions on fuel reaching Cuba, and accused Washington of trying to stir social unrest while keeping military intervention as an option. He did not say how many flights there had been or whether any American aircraft had entered Cuban airspace, Reuters noted.",
+      "## What Havana is doing",
+      "According to Legra, the armed forces have reinforced defence zones, readied reservists and militia members, secured strategic sites and reviewed contingency plans, including plans to move civilians who live near likely military targets. Weapons have been redistributed around the country, firing drills stepped up and specialist troops trained on precision rifles, rocket launchers and machine guns. He said more than 1,700 local defence exercises had been held. Reuters described his remarks as a rare public account of how seriously Havana takes the risk of a wider confrontation.",
+      "In a separate declaration, the National Assembly warned that U.S. military action would cost many lives on both sides and pledged to respond “with all our forces,” while calling for dialogue that respects Cuba's sovereignty, Al Jazeera reported. Deputy Foreign Minister Carlos Fernández de Cossío said on Wednesday that no negotiations with Washington were under way, though Havana remained open to talks that respect its political independence.",
+      "## A year of rising pressure",
+      "Relations have worsened sharply since the United States captured Venezuela's president, Nicolás Maduro, in January, depriving Cuba of a key ally and disrupting its oil supplies, Al Jazeera reported. That month President Trump signed an executive order allowing tariffs on countries that supply oil to Cuba. The island is in a deep economic and energy crisis, with long blackouts, chronic fuel shortages and scarce basic goods.",
+      "Trump has repeatedly raised the possibility of military action, and at the G20 summit in Miami earlier in the week he described Cuba as a failed nation. In July he said Washington was examining unproven reports that Iranian drones might be stored on the island, and he has since warned that the United States would not ignore signs that Cuba was making weapons or drones. Legra said Cuba had kept maintaining and modernising its weapons this year, but did not say it had acquired or built drones.",
+      "The Pentagon declined to confirm or deny reports to Al Jazeera of a planned increase in U.S. troops at the Guantánamo Bay naval base, and the State Department did not immediately respond to a request for comment from Reuters."
+     ],
+     "w": "Havana's public preparations show how far relations have fallen since January, and any U.S. strike on Cuba would open a new front in a year already marked by war in the Gulf.",
+     "x": "Watch for any response from the Pentagon or State Department, troop movements at Guantánamo Bay, and whether either side moves toward the talks Havana says it is open to.",
+     "src": [
+      {
+       "n": "Reuters (via AOL)",
+       "u": "https://www.aol.com/articles/cuba-bolsters-defenses-us-military-223226000.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+      }
+     ],
+     "art": {
+      "id": "gleizes-balcony",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Albert_Gleizes%2C_l%27Homme_au_Balcon%2C_1912%2C_oil_on_canvas%2C_195.6_x_114.9_cm%2C_Philadelphia_Museum_of_Art.jpg",
+      "title": "Man on a Balcony",
+      "artist": "Albert Gleizes",
+      "year": "1912",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aol.com/articles/cuba-bolsters-defenses-us-military-223226000.html",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "Zelenskiy asks India's Modi to help reopen Black Sea shipping",
+     "d": "The leaders met in Brussels as the Kremlin wavered over whether its holiday ceasefire would cover the sea lanes Ukraine's grain trade depends on.",
+     "b": [
+      "Ukrainian President Volodymyr Zelenskiy met Indian Prime Minister Narendra Modi in Brussels on Thursday, December 17, after a European Union summit, and asked India to do more to secure a ceasefire and reopen Black Sea shipping, Reuters reported. Zelenskiy said Ukraine was looking for leadership from many countries in ending the war, and that India was among them.",
+      "Speaking before his flight home, Zelenskiy said he hoped India would “work even more on a ceasefire” and on unblocking the Black Sea so that Ukraine's farm sector could export again. He described that trade as income for Ukraine and help for the countries that buy its food. Reuters reported no statement from Modi or the Indian government.",
+      "According to VOI World, the two leaders discussed India's efforts to make maritime exports through the Black Sea safer, protect critical infrastructure and keep food and energy moving, and India has been talking to both Moscow and Kyiv about such ideas. Zelenskiy said Russia was blocking a proposal for safe food exports backed by India and other countries, the outlet reported. It said Modi briefed him on the G20 summit in Miami and invited him to visit India, and that this was their second meeting in person this year, after the G7 summit in France in June.",
+      "## The Kremlin's shifting line",
+      "The talks came as Moscow sent mixed signals about the sea. Russia announced on December 14 that it would pause fighting for the holidays on December 24 and 25, December 31 and January 1, and January 5 to 7, and Zelenskiy has said Ukraine is ready for a full ceasefire on those dates, The Kyiv Independent reported. On Thursday the Kremlin spokesman, Dmitry Peskov, first said the pause would not cover the Black Sea, then said hours later that it would, on condition that Ukraine carried out no strikes there. Peskov also said Russia was not holding specific talks with the United States or the EU on safe shipping.",
+      "Black Sea trade has been badly disrupted by attacks on ships by both Russian and Ukrainian forces since Russia's full-scale invasion in 2022. An accord reached in July of that year to guarantee safe passage lasted about a year before Russia pulled out, Reuters noted.",
+      "## Strikes deep inside Russia",
+      "On the battlefield, Ukraine's General Staff said on Thursday that a December 1 strike on the Morozov plant in Russia's Leningrad region, more than 900 kilometres from the Ukrainian border, had disrupted a state order for 250 Iskander ballistic missiles and for all the Yars intercontinental missiles it covered, The Kyiv Independent reported. The plant makes explosives and solid rocket propellant and is expected to stop work for about four months, the General Staff said, adding that the strike would not halt Russian ballistic attacks altogether. The claims could not be independently verified.",
+      "Ukraine also reported hitting the Ryazan oil refinery, while five rescue workers were injured in a Russian strike in Zaporizhzhia, the outlet reported."
+     ],
+     "w": "India is one of the few large powers that talks regularly with both Moscow and Kyiv, so its involvement could add weight to efforts to reopen a sea route vital to Ukraine's economy and to food importers.",
+     "x": "Watch whether Russia's holiday pause begins on December 24 and holds at sea, and whether a date is set for Zelenskiy's visit to India.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/articles/ukraines-zelenskiy-says-discussed-peace-002324162.html"
+      },
+      {
+       "n": "The Kyiv Independent",
+       "u": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/"
+      },
+      {
+       "n": "VOI World",
+       "u": "https://www.voiworld.com/indias-black-sea-proposal-discussed-by-modi-zelenskyy/"
+      }
+     ],
+     "art": {
+      "id": "raphael-castiglione",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg/1280px-Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg",
+      "title": "Portrait of Baldassare Castiglione",
+      "artist": "Raphael",
+      "year": "1514–15",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/articles/ukraines-zelenskiy-says-discussed-peace-002324162.html",
+     "m": 2
+    },
+    {
+     "k": "Markets · Central banks",
+     "h": "Bank of Japan lifts rates to a 31-year high as Asian stocks rise",
+     "d": "The third increase of the year took Japan's key rate to 1.5% as inflation quickens, though two board members wanted to wait.",
+     "b": [
+      "The Bank of Japan raised its short-term interest rate by a quarter of a percentage point to 1.5 percent on Friday, December 18, its highest level since 1995, Reuters and the Associated Press reported. The widely expected move was the bank's third increase this year, after rises in June and September, and takes effect on December 21.",
+      "The board voted 7 to 2. Toichiro Asada and Ayano Sato, who have opposed earlier increases, preferred to hold rates steady, according to a Commerzbank note published by FXStreet. The bank said underlying inflation was broadly in line with its 2 percent target and that financial conditions remained loose, leaving room for further increases, Investing.com reported.",
+      "## Ueda keeps his options open",
+      "Governor Kazuo Ueda told reporters the bank would set policy “without having any preset idea in mind on the pace” of future increases, according to Reuters. He said next spring's wage negotiations would be an important input and that currency moves now carry more weight because they can feed into underlying inflation, Babypips reported. Data released the same morning showed core consumer prices, which exclude fresh food, rose 2.6 percent in November from a year earlier, up from 2.2 percent in October and the fastest pace in a year.",
+      "The yen gained little. The dollar fell to 160.92 yen from 161.52 late on Thursday, the AP reported, but it climbed back above 161 after Ueda's news conference. Volkmar Baur, an analyst at Commerzbank, noted that the two dissenters were appointed this year by Prime Minister Takaichi, and that the terms of the board's two most hawkish members end in July 2027. That would let her choose two more members and could create a sizeable bloc opposed to further increases, he wrote.",
+      "## Markets follow Wall Street",
+      "Asian shares mostly rose after Thursday's rally on Wall Street, where the S&P 500 gained 3.2 percent, its second-best day of the year, the Nasdaq composite 4.1 percent and Nvidia 11.9 percent, according to the AP. In afternoon trading, Tokyo's Nikkei 225 was up 1.1 percent at 60,414.13, Sydney's S&P/ASX 200 gained 0.7 percent and Hong Kong's Hang Seng rose 0.4 percent, while Seoul's Kospi and the Shanghai Composite each slipped about 0.2 percent.",
+      "U.S. stock futures fell after the chipmaker Micron's revenue forecast narrowly missed estimates and it projected nearly doubling its capital spending this fiscal year, Investing.com reported. The yield on the 10-year Treasury rose to 4.99 percent from 4.90 percent, the AP said.",
+      "The Japanese increase caps a busy week for central banks. The European Central Bank raised its key rate on Thursday, while the Bank of England surprised markets by holding steady."
+     ],
+     "w": "Japan's long era of ultra-low rates is ending, and higher Japanese borrowing costs can draw money back from foreign markets, affecting bonds, the yen and riskier assets worldwide.",
+     "x": "Watch the yen, still near 161 to the dollar despite the increase, and Japan's spring wage talks, which Ueda named as a key input for the bank's next move.",
+     "src": [
+      {
+       "n": "Associated Press (via ABC News)",
+       "u": "https://abcnews.com/Business/wireStory/asian-benchmarks-rise-after-ai-stock-rally-wall-139027659"
+      },
+      {
+       "n": "Reuters (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/economy/policy/articles/bank-japan-governor-uedas-comments-065804744.html"
+      },
+      {
+       "n": "Investing.com (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-tracking-wall-041215199.html"
+      },
+      {
+       "n": "FXStreet (Commerzbank)",
+       "u": "https://www.fxstreet.com/news/japanese-yen-rate-hike-offers-limited-lift-against-us-dollar-commerzbank-202612180756"
+      },
+      {
+       "n": "Babypips",
+       "u": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+      }
+     ],
+     "art": {
+      "id": "hasui-yanagibashi",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg/1280px-In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg",
+      "title": "Snow at Yanagibashi",
+      "artist": "Kawase Hasui",
+      "year": "1927",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Business/wireStory/asian-benchmarks-rise-after-ai-stock-rally-wall-139027659",
+     "m": 2
+    },
+    {
+     "k": "Politics · Immigration",
+     "h": "More people left the U.S. than arrived, a first in 72 years",
+     "d": "New census estimates show net migration turned negative and population growth slowed to 0.15%, with 17 states and the capital losing residents.",
+     "b": [
+      "More people moved out of the United States than moved in during the year to July 1, 2026, the Census Bureau said on Thursday, December 17. Net international migration was a loss of 28,344 people, according to the bureau's statement as reported by AFP. A bureau analysis rounded the figure to 28,000 and said it was the first negative reading in 72 years.",
+      "The population still grew, by just over 500,000 people, or 0.15 percent, to about 342.3 million, down from growth of 0.52 percent the year before. The bureau said that with international migration no longer contributing, growth came from natural increase, meaning births outnumbering deaths.",
+      "## A rapid reversal",
+      "The turnaround has been fast. Net international migration peaked at 2.7 million in 2024 and fell to 1.3 million in 2025, AFP reported. In the bureau's analysis, its demographer Eric Jensen wrote that the decline followed increasingly restrictive immigration policies after a surge of asylum seekers, mostly from Latin America, between 2022 and 2024. AFP said the shift followed the Trump administration's crackdown, with raids, arrests and deportations. The bureau's estimates now count removals from the country for the 2025 to 2026 period.",
+      "The effects are spread across the map. Seventeen states and the District of Columbia lost population, up from five a year earlier and the most since 1945, AFP reported, and 26 states lost more international migrants than they gained, something not seen since 2018. The bureau said declining migration had contributed to population losses in some states and slower growth in others. In March it had already reported that net international migration was down in every state and in most counties.",
+      "## Echoes of the past",
+      "The bureau has estimated net migration back to 1911 and has found negative years 10 times. Most came between 1911 and 1953, including 1918 and 1919 and the Depression years of 1932 to 1936. Two of them, 1953 and 1954, are negative only when deportations are included, and the bureau pointed to the deportation campaign of 1954 and 1955 that targeted people born in Mexico living in the Southwest. Leaving removals aside, the last negative year was 1933. The bureau keeps two versions of its historical series, one counting deportations and one leaving them out.",
+      "The pandemic also cut migration sharply, but it stayed positive: net international migration was 414,000 in 2020 and 344,000 in 2021, by the bureau's count that includes deportations.",
+      "The White House's rapid response account highlighted the decline on X but did not directly attribute it to the administration's policies, AFP reported. The figures are part of the bureau's Vintage 2026 estimates, which it published alongside a separate analysis of what is driving the country's slowdown in population growth."
+     ],
+     "w": "With migration no longer adding people, U.S. growth now rests on births outnumbering deaths, with consequences for the workforce, state finances and the balance of population among states.",
+     "x": "Watch for the bureau's county and city estimates next year, which will show where the losses are concentrated, and for how enforcement in the new year shapes the next count.",
+     "src": [
+      {
+       "n": "U.S. Census Bureau",
+       "u": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html"
+      },
+      {
+       "n": "AFP (via Free Malaysia Today)",
+       "u": "https://www.freemalaysiatoday.com/category/world/2026/12/18/us-population-growth-slows-as-immigration-numbers-turn-negative"
+      }
+     ],
+     "art": {
+      "id": "nga-34612",
+      "src": "https://api.nga.gov/iiif/0da72f62-2e4f-4d44-8576-5105065e16f2/full/!1280,1280/0/default.jpg",
+      "title": "Man and Wife Seated by the Road with a Basket(Homme et femme assis au bord de la rou te aven un panier)",
+      "artist": "Alphonse Legros",
+      "year": "1837",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html",
+     "m": 2
+    },
+    {
+     "k": "Health · Obesity",
+     "h": "FDA approves Novo's Glemway, the first amylin-based obesity drug",
+     "d": "The weekly injection pairs semaglutide with a mimic of a second appetite hormone, giving doctors a new option in a fast-growing field.",
+     "b": [
+      "The U.S. Food and Drug Administration on Thursday, December 17, approved Glemway, a once-weekly weight-loss injection made by Novo Nordisk, Reuters reported. It is the first approval of a weight-loss drug based on amylin, a hormone whose lab-made version in the drug slows the emptying of the stomach and promotes a feeling of fullness.",
+      "Glemway, developed under the name CagriSema, combines that amylin analogue, cagrilintide, with semaglutide, the active ingredient in Novo's Wegovy. Benzinga reported that it is the only approved weight-management treatment that pairs a GLP-1 drug with an amylin analogue, and that it is cleared to reduce excess body weight and keep it off over the long term. The fixed-dose injection contains up to 2.4 milligrams of each ingredient.",
+      "## What the trials showed",
+      "The FDA based its decision on two trials, each lasting 68 weeks. In the first, people taking Glemway lost about 20 percent of their body weight on average, compared with 3 percent on a placebo, and did better than on either ingredient alone, according to Reuters. Benzinga, citing the trial's results, put the average loss at 22.7 percent and said about one in four patients lost 30 percent or more; that study enrolled 3,417 adults with obesity or overweight and at least one related health problem. Patients on the drug also reported about twice the improvement in physical functioning seen on placebo, Benzinga said. In the second trial, among adults who also had type 2 diabetes, weight fell 14 percent, against 3 percent on placebo.",
+      "Glemway carries the FDA's most serious warning, for the risk of thyroid C-cell tumours.",
+      "## Price and competition",
+      "Novo said the drug will be available in early January through its NovoCare pharmacy, telehealth providers and retail pharmacies. Patients paying cash can get a first fill of lower doses for $149 and then all doses for $299 a month, Reuters reported, compared with $349 for Wegovy and $449 for Eli Lilly's Zepbound. Evan Seigerman, an analyst at BMO Capital Markets, said amylin “gives prescribers a rationale to switch” patients who lose less weight on existing drugs, and called the price a pragmatic way to build volume.",
+      "The approval is a lift for Novo, which has lost ground to its American rival. Its shares are 73 percent below their 2024 peak and down 14 percent this year, while Lilly's are up 23 percent, according to Reuters; Novo's stock rose about 2 percent early on Friday. It had fallen sharply after CagriSema failed to beat Zepbound in a head-to-head trial.",
+      "The race is far from over. Lilly, Zealand Pharma, Roche, AbbVie, AstraZeneca and Pfizer are all developing amylin-based drugs, Reuters reported, and analysts expect annual sales of weight-loss medicines to reach about $100 billion within the next decade. Novo is also expanding sales of its Wegovy pill, launched in the United States in January."
+     ],
+     "w": "A new class of obesity medicine gives doctors another tool for patients who need more weight loss than current drugs provide, and lower cash prices could widen access.",
+     "x": "Watch the January launch, how insurers decide to cover Glemway, and results from rival amylin drugs moving through trials at Lilly and others.",
+     "src": [
+      {
+       "n": "Reuters (via Sowetan)",
+       "u": "https://www.sowetan.co.za/news/world/2026-12-18-novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly/"
+      },
+      {
+       "n": "Benzinga",
+       "u": "https://www.benzinga.com/news/fda/26/12/64284208/ozempic-maker-novo-nordisk-wins-fda-approval-for-brand-new-weight-loss-drug"
+      }
+     ],
+     "art": {
+      "id": "michelangelo-knee",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Anatomical_Study_of_a_Knee_MET_DP810666.jpg/1280px-Anatomical_Study_of_a_Knee_MET_DP810666.jpg",
+      "title": "Anatomical Study of a Knee",
+      "artist": "Michelangelo",
+      "year": "16th century",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.sowetan.co.za/news/world/2026-12-18-novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly/",
+     "m": 2
+    },
+    {
+     "k": "Science · Physics",
+     "h": "The first nuclear clocks are named physics breakthrough of the year",
+     "d": "Physics World honoured teams in Europe and China whose thorium clocks, decades in the making, could one day outdo the best atomic timekeepers.",
+     "b": [
+      "The builders of the world's first working nuclear clocks have won Physics World's Breakthrough of the Year for 2026, the magazine announced on Thursday, December 17. The award is shared by two independent teams: one from Germany, Austria and the Czech Republic, led by Ekkehard Peik of PTB, Germany's national metrology institute, and Thorsten Schumm of the Vienna University of Technology, and one in China led by Shiqian Ding of Tsinghua University.",
+      "The most precise clocks in use are atomic clocks, which keep time by locking a laser to the frequency of light absorbed and emitted when electrons in an atom change energy levels. A nuclear clock does the same with a change in the state of the nucleus itself, set by the arrangement of its protons and neutrons. Because the nucleus is about 100,000 times smaller than the atom and better shielded from outside disturbance, such clocks could in principle be more stable and more accurate, Physics World explained.",
+      "## A long road",
+      "The obstacle has been energy, since most nuclear transitions need far more than a laser can supply. Thorium-229 is the exception, with an unusually low-energy transition in the vacuum ultraviolet. Peik and his colleague Christian Tamm proposed a thorium clock in 2003, PTB said in its announcement. In 2024 the European team excited thorium nuclei with a laser, using thorium-doped calcium fluoride crystals grown by Schumm's group, and in 2026 it made a clock tick continuously with a more stable, compact laser. “You need more energy than a laser can normally provide,” Peik said of the challenge.",
+      "Ding's team in China reported its own working clock soon after, and a separate Chinese group unveiled a third in late November, Physics World reported. Because the thorium is held inside solid crystals rather than in gases or trapped ions, as in atomic clocks, the work raises the prospect of solid-state timekeepers.",
+      "## Not yet better, already useful",
+      "The new clocks do not yet outperform the best atomic clocks, ScienceAlert noted when the teams first posted their results in June. But they are already doing science. The European team compared its device against an ytterbium-ion atomic clock and used it to search for ultralight dark matter, reporting limits that it said compete with the best atomic clocks. The Chinese team found that two of its crystals gave nearly identical frequencies, a sign that nuclear clocks could become reproducible standards. Physicists also hope to use them to test whether the constants of nature are truly constant.",
+      "Physics World's editors chose the winner from a shortlist of ten. Others on it included a record-sized Schrödinger cat state, gears made of moving fluid, the strongest evidence yet for exotic particles called glueballs, and the settling of a 15-year debate over the size of the proton. The magazine said it did not count the year's AI-generated mathematics results as a significant physics advance."
+     ],
+     "w": "Precise timekeeping underlies some of physics' most sensitive experiments, and clocks that tick with the nucleus open a new path to probing dark matter and the fundamental laws of nature.",
+     "x": "Watch for direct comparisons between nuclear and atomic clocks and the first published precision figures as the teams refine their devices.",
+     "src": [
+      {
+       "n": "Physics World",
+       "u": "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/"
+      },
+      {
+       "n": "PTB (via EurekAlert!)",
+       "u": "https://www.eurekalert.org/news-releases/1156505"
+      },
+      {
+       "n": "ScienceAlert",
+       "u": "https://www.sciencealert.com/success-physicists-build-the-worlds-first-clocks-powered-by-atomic-nuclei"
+      }
+     ],
+     "art": {
+      "id": "vermeer-astronomer",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Johannes_Vermeer_-_The_Astronomer_-_1668.jpg/1280px-Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+      "title": "The Astronomer",
+      "artist": "Johannes Vermeer",
+      "year": "c. 1668",
+      "pos": "50% 35%"
+     },
+     "good": true,
+     "u": "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin slips below $45,000 as Japan raises rates and ether gains",
+     "d": "A Bank of Japan increase and six days of fund withdrawals weighed on bitcoin, while ether reclaimed second place by market value.",
+     "b": [
+      "Bitcoin fell back below $45,000 early on Friday, December 18, after the Bank of Japan raised interest rates, while ether edged higher. Bitcoin traded at $44,820 on Coinbase at 06:45 UTC, about 0.8 percent lower than 24 hours earlier according to CoinGecko data, CryptoTicker reported. It had touched $46,444 on Thursday as technology stocks rallied, and was still at $45,668 at 23:00 UTC that evening before falling as low as $44,257 overnight.",
+      "Ether was at $1,431 at 07:00 UTC, up 2.5 percent over 24 hours, according to CoinGecko data cited by The Cryptonomist. With a market value of about $175 billion, it moved back ahead of Tether's USDT stablecoin, at $171.5 billion, to retake second place among cryptocurrencies after USDT briefly overtook it on Wednesday.",
+      "## Japan and the carry trade",
+      "The main policy news came from Tokyo, where the central bank lifted its key rate to 1.5 percent, the highest since 1995, in a 7-2 vote. Higher Japanese rates make it costlier to borrow cheaply in yen to buy riskier assets elsewhere, a strategy known as the carry trade, which CryptoTicker identified as the main channel to crypto prices. The European Central Bank raised rates on Thursday, while the Bank of England held its rate at 4 percent.",
+      "Fund flows pointed in different directions for the two largest coins. U.S. spot bitcoin exchange-traded funds had net withdrawals of about $89.4 million on Thursday, their sixth straight day of outflows and more than $1.15 billion in total since December 10, according to data from Farside Investors and SoSoValue. Wednesday alone saw withdrawals of $281.6 million, and the funds held about $52.97 billion in assets, SoSoValue data showed. U.S. spot ether funds took in $49.2 million, their largest daily inflow since November 4.",
+      "## EU sanctions take effect",
+      "In Europe, a ban on transactions with the exchange KuCoin, applied through its Turks and Caicos entity, Peken Global, took effect on Friday under the EU's 22nd package of sanctions against Russia, crypto.news reported. The package, adopted on Thursday and listing 163 new targets, used the EU's anti-circumvention tool against crypto for the first time to bar dealings with all crypto platforms based in Kyrgyzstan, and also restricted the payment services Cryptomus and Heleket and the platforms Asterium and TokenSpot. KuCoin had called the proposed measures unfounded and unfair.",
+      "Sentiment remains fragile. A widely followed fear and greed index stood at 8 out of 100 on Thursday, near the bottom of its range, CryptoTicker reported. Trang Ha Nguyen, head of research at Birdeye, told Cointelegraph that the bounce was “a relief rally, not a turnaround,” The Cryptonomist reported. About $12 billion in bitcoin options are due to expire on December 25."
+     ],
+     "w": "Rising Japanese rates add a new test for crypto prices, and the EU's sanctions show regulators treating crypto platforms as channels for evading restrictions on Russia.",
+     "x": "Watch Friday's ETF flow figures for an end to bitcoin's outflow streak, the yen's moves after Japan's increase, and the large options expiry on December 25.",
+     "src": [
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/"
+      },
+      {
+       "n": "The Cryptonomist",
+       "u": "https://en.cryptonomist.ch/2026/12/18/ether-reclaims-second-spot/"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/eu-russia-crypto-sanctions-kyrgyzstan-a7/"
+      }
+     ],
+     "art": {
+      "id": "nga-195704",
+      "src": "https://api.nga.gov/iiif/fcb56b21-0973-406a-bd19-77db41646eba/full/!1280,1280/0/default.jpg",
+      "title": "Safe Money",
+      "artist": "Victor Dubreuil",
+      "year": "1898 or later",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/",
+     "m": 2
+    }
+   ],
+   "id": "20261218-am",
+   "label": "Friday, December 18, 2026",
+   "published": "2026-12-18T12:42:08+00:00"
+  },
   {
    "edition": "Evening",
    "date": "2026-12-17",
@@ -2407,394 +2765,6 @@
    "id": "20261215-pm",
    "label": "Tuesday, December 15, 2026",
    "published": "2026-12-15T17:40:19+00:00"
-  },
-  {
-   "edition": "Morning",
-   "date": "2026-12-15",
-   "plate": {
-    "id": "nga-102631",
-    "src": "https://api.nga.gov/iiif/7b291c7b-c0ab-4e88-af6c-31a821a3f8cc/full/!1280,1280/0/default.jpg",
-    "title": "Estuary at Day's End",
-    "artist": "Simon de Vlieger",
-    "year": "c. 1640/1645",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · G20",
-     "h": "Trump closes the G20 with an energy push and a dinner for Xi",
-     "d": "The summit's last day puts oil, coal and AI on the agenda, while a quiet dinner with Xi Jinping comes weeks before their tariff truce runs out.",
-     "b": [
-      "President Donald Trump hosts the closing day of the Group of 20 summit at his Doral golf resort outside Miami on Tuesday, December 15, using the morning session to press fellow leaders for a shared commitment to produce more energy, the Associated Press reported. He is also leading a discussion on artificial intelligence, which the AP said he plans to present in a hopeful light.",
-      "The day ends with the meeting many governments are watching most closely. After a closing press conference at Doral, Trump plans a social dinner for China's president, Xi Jinping, their fourth meeting this year. U.S. officials told the AP the evening is meant to be friendly and to return the hospitality Xi showed Trump at a dinner in Shenzhen last month, and they played down hopes of any concrete result.",
-      "## A truce with a deadline",
-      "The stakes are nonetheless real. Late last year the two leaders agreed to pause a cycle of rising tariffs and Chinese limits on exports of critical minerals. According to Reuters, that pause is due to expire on January 10. Trump has predicted it will be extended, but analysts warn that a return to the peak tariffs of the trade war would rattle markets. Josh Lipsky of the Atlantic Council told Reuters that the uncertainty alone could shock investors.",
-      "Several disputes hang over the table. Reuters listed U.S. export controls on advanced chips, a growing scandal over Nvidia processors reaching China, and a $14 billion arms package for Taiwan that Trump has held up for months. A U.S. official said the chip rules were a domestic matter and would not be discussed by the two leaders. Trump arrives somewhat weakened at home: his Republicans lost their majorities in Congress in last month's midterm elections, Reuters noted.",
-      "On Monday, Xi used the opening plenary to argue against trade barriers. Protectionism, he told the leaders, “cannot protect or nurture new industries or new jobs,” according to Al Jazeera, which drew on AP and Reuters reporting. Trump spent the same day signing trade agreements. Reuters reported pacts with India and Vietnam, and Turkey's Anadolu Agency said Trump described the India deal as worth at least $500 billion, a figure that has not been independently detailed.",
-      "## Energy, a new trade route and an open question",
-      "Before the energy session, the White House said Trump would host the leaders of Azerbaijan, Armenia, Kazakhstan and Uzbekistan, none of them G20 members, for a signing ceremony on a planned transit corridor linking Azerbaijan and Armenia. The administration calls it the Trump Route for International Peace and Prosperity.",
-      "On energy, the AP said Trump will urge more oil drilling and coal production, a message that sits uneasily with many European allies who are building up renewable power. Norway's prime minister, Jonas Gahr Støre, attending as Trump's guest, told the AP that the world needs more energy to support growth.",
-      "Deep divisions remain over Russia's war in Ukraine. Several European leaders condemned Vladimir Putin on Monday after he addressed the summit by video, as Pax reported in its evening edition. It is still unclear whether the leaders can agree on a joint communiqué. The AP noted that a meeting of G20 foreign ministers in Atlanta in October ended without one."
-     ],
-     "w": "A U.S.-China tariff truce shields much of world trade, and any sign from the Trump-Xi dinner about extending it past January 10 will be read closely by governments and markets.",
-     "x": "Whether the summit ends with a joint statement or only a chair's summary, any word from either side after the Trump-Xi dinner, and the January 10 expiry of the tariff truce.",
-     "src": [
-      {
-       "n": "Associated Press (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/politics/articles/trump-press-g20-leaders-more-050153001.html"
-      },
-      {
-       "n": "Reuters (via The Jerusalem Post)",
-       "u": "https://www.jpost.com/international/article-918242"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
-      },
-      {
-       "n": "Anadolu Agency",
-       "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
-      }
-     ],
-     "art": {
-      "id": "nga-32587",
-      "src": "https://api.nga.gov/iiif/baa196ea-c6c8-4fcc-b320-5ebb2f49c8cb/full/!1280,1280/0/default.jpg",
-      "title": "Procession of Gondolas in the Bacino di San Marco, Venice",
-      "artist": "Antonio Joli",
-      "year": "1742 or after",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.yahoo.com/news/politics/articles/trump-press-g20-leaders-more-050153001.html",
-     "m": 2
-    },
-    {
-     "k": "War · Ukraine",
-     "h": "Russia and Ukraine begin the war's largest prisoner exchange",
-     "d": "More than 3,400 prisoners of war are due to go home over two days in Belarus, the clearest result yet of U.S.-led peace talks.",
-     "b": [
-      "Russia and Ukraine began the largest prisoner exchange of the war on Tuesday, December 15, with 1,702 prisoners of war from each side due to be released over two days, according to Reuters and Bloomberg. President Donald Trump announced the figures on Friday, putting the total at 3,404.",
-      "The handovers are taking place in Belarus. Belta, the Belarusian state news agency, said prisoners would cross through a checkpoint on the Belarus-Ukraine border, and Bloomberg reported that flights were also running through the airport in Gomel, in southern Belarus. Belta showed footage of a plane carrying the Russian delegation. Russian state broadcaster RT said 501 prisoners from each side would be exchanged on the first day, Reuters reported.",
-      "## The one concrete result of the talks",
-      "The swap was agreed at U.S.-mediated talks in Abu Dhabi last month. Reuters described it as the only apparent concrete outcome of those negotiations, in which the two sides remain far apart on territory. Moscow still demands full control of the eastern Donbas region before it will discuss peace terms or Western security guarantees for Ukraine, Bloomberg noted.",
-      "Belarus has become a regular go-between. Belta said about 80 exchanges of prisoners and of soldiers' bodies have now passed through the country. Its leader, Alexander Lukashenko, is a close ally of Vladimir Putin but has not sent troops into the war.",
-      "According to official figures from both governments, more than 18,000 Russians and Ukrainians have come home from captivity since February 2022. Neither side says how many prisoners it still holds. United Nations monitors have documented widespread and systematic torture and ill-treatment of Ukrainians held by Russia, and smaller-scale abuses of Russians held by Ukraine. Russia denies mistreating prisoners, and Ukraine says its treatment of Russian captives follows international humanitarian law.",
-      "## Truces over the holidays",
-      "The exchange comes alongside a short run of planned ceasefires, which Pax reported on Monday. Russia's defence ministry has said it will halt artillery fire and air attacks across Ukraine from just after midnight on December 24 until just after midnight on December 26, again from December 31 to January 2, and over Orthodox Christmas from January 6 to January 8. The ministry warned that its forces would answer any violation.",
-      "In his nightly address on Monday, President Volodymyr Zelensky said the two sides were preparing several stages of exchanges and welcomed the U.S.-brokered truces, which he said would cover the front line as well as drone and missile strikes. “Ukraine is prepared to ensure this on its part,” he said, according to Anadolu Agency. Kyiv and Washington are expected to settle the military details of the pauses in the coming days.",
-      "Away from the holiday plans, the fighting has settled into a grinding stalemate. Ukraine has focused its long-range strikes on Russian oil refineries, while Russia continues to hit cities and the power grid across Ukraine, Reuters reported."
-     ],
-     "w": "For thousands of families the exchange ends long waits, and a swap of this size shows the two governments can still carry out agreements reached through U.S. mediation.",
-     "x": "The second day of handovers on Wednesday, December 16, any further stages Zelensky described, and whether the first truce begins on December 24 as ordered.",
-     "src": [
-      {
-       "n": "Reuters (via WTVB)",
-       "u": "https://wtvbam.com/2026/12/15/ukraine-russia-to-hold-largest-ever-prisoner-swap-over-next-two-days/"
-      },
-      {
-       "n": "The Irish Times (Bloomberg)",
-       "u": "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/"
-      },
-      {
-       "n": "Anadolu Agency",
-       "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
-      }
-     ],
-     "art": {
-      "id": "leyden-joachim",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Lucas_van_Leyden_055.jpg",
-      "title": "Joachim Embracing Anna",
-      "artist": "Lucas van Leyden",
-      "year": "1520",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://wtvbam.com/2026/12/15/ukraine-russia-to-hold-largest-ever-prisoner-swap-over-next-two-days/",
-     "m": 2
-    },
-    {
-     "k": "War · Gulf",
-     "h": "Qatari gas carrier damaged in Hormuz as Gulf attacks spread",
-     "d": "A strike on a liquefied natural gas tanker and new drone and missile fire at Kuwait and Riyadh show the war's reach over Gulf shipping and cities.",
-     "b": [
-      "A liquefied natural gas carrier linked to Qatar was damaged while passing through the Strait of Hormuz on Monday, December 14, its owner said, the latest in a series of attacks on shipping in the narrow waterway that carries much of the Gulf's oil and gas.",
-      "Nakilat, Qatar's gas shipping company, said its jointly owned vessel Al Kharsaah had been hit by an unidentified object. None of the crew were hurt, the company said, but the ship was damaged and checks on the full extent of the damage, and on any pollution, were continuing. Nakilat did not say who was responsible. It called “any action that jeopardizes the safety of seafarers and commercial shipping unacceptable.”",
-      "Separately, the British military's maritime agency, UKMTO, reported that a tanker leaving the strait was struck on its starboard side about 20 kilometres northeast of Limah, in Oman, setting off a fire, according to Reuters. No casualties were reported, and the agency did not name the ship or say what hit it. It was not clear whether the two reports describe the same incident.",
-      "## Claims of mines, and missing sailors",
-      "Iran's Revolutionary Guards have claimed over several days that tankers using what they call unauthorized routes have exploded after striking mines, and Turkey's Anadolu Agency reported a new Guards claim that eight tankers had caught fire in the eastern part of the strait. None of these claims has been independently confirmed, and Washington has previously called similar Iranian claims false.",
-      "On Sunday, UKMTO reported an attack on a small motor vessel in the strait. Three crew members were injured and two were still missing, ABC News reported. India's foreign ministry said the boat had 11 Indian crew aboard.",
-      "## Kuwait and Riyadh under fire",
-      "The attacks at sea came as Gulf states faced fire from the air. On Monday, Kuwait's army said its air defences were intercepting hostile drones. Iranian state media said the Guards had targeted Ali Al Salem air base, describing a centre there that guides U.S. drones, Arab News reported. No casualties were reported. Kuwait's foreign ministry called the attack a dangerous escalation, and Saudi Arabia, the United Arab Emirates, Jordan and the Gulf Cooperation Council condemned it.",
-      "It was at least the third attack on Kuwait in a month, according to EA WorldView, which tracks the conflict. A drone strike on November 26 killed two Italian nationals at a defence site; Iran denied responsibility.",
-      "In Saudi Arabia, the Saudi-led coalition fighting in Yemen said it had intercepted a ballistic missile fired by the Houthi movement towards Riyadh, Anadolu reported. The Houthis have repeatedly targeted Saudi military, oil and transport sites since the wider war began.",
-      "## A war in its tenth month",
-      "The conflict began on February 28 with U.S. and Israeli strikes on Iran. The United States says it is enforcing a naval blockade of Iran's ports, while Iran claims control of the strait. A memorandum of understanding signed in June has not produced a settlement, and U.S.-Iran talks remain stalled, ABC News reported. Oil prices were little changed in Asian trading on Tuesday, with Brent crude near $85 a barrel, according to the AP."
-     ],
-     "w": "Qatar is one of the world's largest gas exporters, and each strike in Hormuz raises the cost and risk of moving the Gulf's energy to Asia and Europe.",
-     "x": "Nakilat's damage assessment of Al Kharsaah, any word on the two missing sailors, and whether Washington responds to the drone attack on Kuwait.",
-     "src": [
-      {
-       "n": "Nakilat",
-       "u": "https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/"
-      },
-      {
-       "n": "Arab News (Reuters, AFP)",
-       "u": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381"
-      },
-      {
-       "n": "ABC News",
-       "u": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
-      },
-      {
-       "n": "Anadolu Agency",
-       "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
-      },
-      {
-       "n": "EA WorldView",
-       "u": "https://eaworldview.com/2026/12/us-war-on-iran-drones-kuwait/"
-      }
-     ],
-     "art": {
-      "id": "rembrandt-storm",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Rembrandt_van_Rijn_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_P21s24_-_private_collection.jpg/1280px-Rembrandt_van_Rijn_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_P21s24_-_private_collection.jpg",
-      "title": "The Storm on the Sea of Galilee",
-      "artist": "Rembrandt",
-      "year": "1633",
-      "pos": "50% 35%"
-     },
-     "good": false,
-     "u": "https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/",
-     "m": 2
-    },
-    {
-     "k": "Politics · Congress",
-     "h": "House retries defense and spy bills after a conservative revolt",
-     "d": "With days left before Democrats take control, Republican leaders are reworking a renewal of a major surveillance law to win back their own hardliners.",
-     "b": [
-      "House Republican leaders are preparing a second attempt this week to pass the annual defense policy bill and renew a contested surveillance power, after conservatives in their own party blocked both on Thursday, December 10.",
-      "That day, a pair of procedural votes failed after an almost four-hour series of votes, halting the defense bill, the renewal of Section 702 of the Foreign Intelligence Surveillance Act and a college sports bill that the White House badly wants, Axios reported. Hardline members of the House Freedom Caucus sank the rule needed to bring the bills to the floor, according to Punchbowl News, partly out of frustration with party leaders and partly from long-standing objections to the surveillance law.",
-      "## A shorter renewal",
-      "On Monday, the House Rules Committee advanced the defense bill and the surveillance renewal again over Democratic objections. The only change was to shorten the renewal of Section 702 from three years to two, Representative Mary Gay Scanlon, a Pennsylvania Democrat, said, according to CyberScoop. Punchbowl News said leaders expected that to be the only change, though it could shift if conservatives pushed for more.",
-      "Section 702 lets U.S. agencies collect the communications of foreigners abroad without a warrant, but Americans' messages are swept up when they are in contact with those targets. Critics in both parties want a warrant before officials search that data for information about Americans. A Democratic amendment from Representative Jim McGovern to require one failed in committee by a single vote, six to five. Republican Representative Austin Scott said the leadership version instead bars information obtained without a warrant from being used to prosecute a U.S. citizen.",
-      "## A defense bill caught up in the Iran war",
-      "The defense bill carries a topline of about $1.14 trillion in both the House and Senate versions, according to Breaking Defense. The House version contains no limits on military operations against Iran, though it asks for a report on the war's costs. Adam Smith of Washington, the top Democrat on the Armed Services Committee, has said he will not vote for it without language to end what he calls a war of choice. President Donald Trump said on Sunday he could veto the bill if it restricts his war powers in Iran, Punchbowl News and ABC News reported.",
-      "Congress has passed a defense policy bill every year for more than six decades, a streak now at risk. Leaders also want to pass the college sports bill, one of Trump's priorities, which the Senate approved 77 to 22 in September. Leaders were weighing changes to that bill to win over holdouts, Punchbowl reported.",
-      "## The clock",
-      "The threat of a government shutdown has passed for now: the Senate on Friday approved a three-month stopgap that funds most of the government until mid-March, Punchbowl reported. But time is short. Democrats won control of Congress in last month's midterm elections and take over in January, according to Reuters and Breaking Defense. Sherrod Brown, the Ohio Democrat elected to the Senate, is due to be sworn in on Tuesday, narrowing the Republican majority there to 52 to 48, Punchbowl reported.",
-      "Asked when senators would leave for Christmas, Majority Leader John Thune said, “I wish I knew the answer to that.”"
-     ],
-     "w": "The outcome decides how much the Pentagon may spend, whether Congress limits the Iran war, and how the government may search Americans' communications.",
-     "x": "A new House floor vote on the rule this week, whether Freedom Caucus members drop their opposition, and whether the Senate can act before leaving for the holidays.",
-     "src": [
-      {
-       "n": "Punchbowl News",
-       "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/"
-      },
-      {
-       "n": "CyberScoop",
-       "u": "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/"
-      },
-      {
-       "n": "Axios",
-       "u": "https://www.axios.com/2026/12/10/mike-johnson-house-republicans-revolt-college-sports-fisa"
-      },
-      {
-       "n": "Breaking Defense",
-       "u": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
-      }
-     ],
-     "art": {
-      "id": "redon-eyeballoon",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg/1280px-Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg",
-      "title": "The Eye, Like a Strange Balloon",
-      "artist": "Odilon Redon",
-      "year": "1878",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://punchbowl.news/article/washington/what-now-congress-last-week/",
-     "m": 2
-    },
-    {
-     "k": "Markets · Stocks",
-     "h": "AI jitters drag Asian stocks lower as Seoul's Kospi falls 4%",
-     "d": "Chipmakers led a broad retreat across Asia after Wall Street's late slide, as investors question how long the AI spending boom can last.",
-     "b": [
-      "Stocks fell across Asia on Tuesday, December 15, led by South Korea, as worries about the artificial intelligence boom spread from Wall Street to the region's big chipmakers.",
-      "Seoul's Kospi index dropped 4.3% to 4,911.69, the Associated Press reported. Samsung Electronics lost 4.5% and SK Hynix 2.4%. Taiwan's Taiex fell 2.5%. In Tokyo, the Nikkei 225 slipped 1.1% to 58,061.26, with chip-testing firm Advantest down 3.9% and SoftBank Group down 2%. Hong Kong's Hang Seng fell 1.2% to 22,058.13, the Shanghai Composite eased 0.2% and Australia's S&P/ASX 200 lost 0.3%. Earlier in the session, Reuters said MSCI's broadest index of Asia-Pacific shares outside Japan had fallen 1.4% to its lowest since November 25.",
-      "## Doubts about the AI trade",
-      "The selling followed a shaky Monday in New York. The S&P 500 and the Nasdaq composite each fell 1.2% and the Dow Jones Industrial Average lost 1%, according to the AP. Nvidia dropped 3.1%, Reuters reported, as investors worried about the chipmaker's exposure to a widening inquiry into AI chips reaching China, ahead of Commerce Secretary Howard Lutnick's Senate testimony on Thursday.",
-      "Oracle's quarterly results, released after the bell, beat revenue forecasts and lifted its shares about 1.7% in late trading. But the cloud company's contracted backlog fell after new U.S. rules on remote access to advanced AI chips, Reuters reported, and the results did little to settle concerns about the boom. “Oracle results beat but AI-trade bearishness may be hard to shake,” said Kyle Rodda, a senior analyst at Capital.com.",
-      "Other moves on Monday reflected company news. JPMorgan Chase fell 2.9%, and Bristol Myers Squibb dropped 8.4% after its experimental blood thinner failed to prevent repeat strokes in a large trial. Shares of Anthropic, the AI developer, swung from a loss to a 1.3% gain. The AP said some longtime investors may sell up to 303 million Anthropic shares from Tuesday, and the stock is due to join the Nasdaq 100 index on December 21.",
-      "## Rates, the dollar and oil",
-      "Behind the caution is the outlook for interest rates. Investors expect the Federal Reserve to raise rates at least a couple more times in 2027, the AP said, and central banks in Europe, Britain and Japan are expected to raise rates later this week, according to Reuters. The dollar has been strong: it traded at 161.82 yen, near a four-month high, and the euro was at $1.0737.",
-      "Treasury yields eased. The yield on the 10-year note fell to 4.85% from 4.88% late Friday, down from 5.08% earlier this month, the AP said, and the gap between two-year and 10-year yields was the narrowest since December 2024, according to Reuters. Gold held near $3,682 an ounce.",
-      "Oil was steady near four-month lows on forecasts of a supply surplus. Brent crude edged up 0.1% to $84.85 a barrel and U.S. crude rose 0.3% to $77.72. U.S. stock futures were higher in Asian hours. The AP also noted a trade deal the United States signed with Vietnam on Monday at the G20 summit."
-     ],
-     "w": "Chipmakers now carry great weight in global stock indexes, so doubts about AI spending ripple quickly through markets and retirement savings far beyond Silicon Valley.",
-     "x": "U.S. producer prices for November on Tuesday, retail sales on Wednesday, Lutnick's Senate testimony on Thursday, December 17, and rate decisions in Europe and Japan later in the week.",
-     "src": [
-      {
-       "n": "Associated Press (via WSLS)",
-       "u": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
-      },
-      {
-       "n": "Reuters (via Yahoo Finance)",
-       "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html"
-      }
-     ],
-     "art": {
-      "id": "babel",
-      "src": "art/babel.jpg",
-      "title": "The Tower of Babel",
-      "artist": "Pieter Bruegel the Elder",
-      "year": "1563",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
-     "m": 2
-    },
-    {
-     "k": "Technology · Chips",
-     "h": "Senators press Lutnick to halt Nvidia chip licenses for China",
-     "d": "A bipartisan letter raises pressure on the commerce secretary days before he testifies about how American AI chips keep reaching China.",
-     "b": [
-      "Four senators from both parties asked Commerce Secretary Howard Lutnick on Monday, December 14, to revoke or suspend every export license for Nvidia's AI chips and server systems bound for China and for go-between countries in Southeast Asia, The Hill reported.",
-      "The letter was signed by Democrats Elizabeth Warren of Massachusetts, the top Democrat on the Senate Banking Committee, and Andy Kim of New Jersey, and by Republicans Jim Banks of Indiana and John Kennedy of Louisiana. It said reported delays at the Commerce Department in acting on the diversion of Nvidia chips raised serious concerns. It also asked the department to close loopholes and to determine whether statements Nvidia made to federal officials were materially false or misleading. The senators noted that an earlier request, in March, to pause such licenses had not been followed. The Commerce Department did not respond to The Hill.",
-      "## A hearing on Thursday",
-      "Lutnick is due to testify publicly before the Senate Banking Committee on Thursday, December 17, according to The Hill and Fortune. Earlier this month he withdrew from a public hearing set for December 10 in favour of a closed-door interview, and the committee voted to authorize a subpoena if he did not appear voluntarily, according to reports at the time. The White House denied blocking his appearance.",
-      "The inquiry centres on Megaspeed, a Singapore-based company that Fortune said is suspected of funneling at least $7.5 billion worth of Nvidia chips. Nvidia sold billions of dollars of chips to the firm, which is under investigation for smuggling. The Hill said several reports allege that Lutnick took a softer line on Nvidia and delayed adding Megaspeed to a trade blacklist; those are allegations he has not answered in public. Pax reported on December 10 that Nvidia had acknowledged failures in its internal controls.",
-      "## The remote-access question",
-      "A second issue is how Chinese companies use American chips without owning them. A Commerce Department rule published on November 19 restricts data centers abroad from renting computing power to customers in countries including China, Fortune reported. It does not cover data centers inside the United States. A report from the Center for Technology and Statecraft, cited by Fortune, estimated that about 13% of China's remote access to such chips comes from U.S. data centers, and that ByteDance alone may rent the equivalent of about 60,000 of Nvidia's Blackwell chips from American cloud providers by the end of 2026.",
-      "Nvidia's chief executive, Jensen Huang, defended the practice before the same committee on December 3. “Remote access is not a loophole of the last policy,” he said, according to Fortune.",
-      "The pressure is reaching markets. Nvidia shares fell 3.1% on Monday on worries about possible export violations ahead of Lutnick's testimony, and Oracle said its contracted backlog shrank after the new remote-access rules took effect, Reuters reported."
-     ],
-     "w": "Control of the most advanced AI chips has become a central tool in U.S.-China rivalry, and the hearing will test whether Washington's rules work as intended.",
-     "x": "Lutnick's testimony on Thursday, December 17, any Commerce move on Nvidia's licenses or on Megaspeed, and whether the issue surfaces in Trump's talks with Xi.",
-     "src": [
-      {
-       "n": "The Hill (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/politics/articles/bipartisan-senators-press-lutnick-crack-220640635.html"
-      },
-      {
-       "n": "Fortune",
-       "u": "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/"
-      },
-      {
-       "n": "Reuters (via Yahoo Finance)",
-       "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html"
-      }
-     ],
-     "art": {
-      "id": "melencolia",
-      "src": "art/melencolia.jpg",
-      "title": "Melencolia I",
-      "artist": "Albrecht Dürer",
-      "year": "1514",
-      "pos": "50% 34%"
-     },
-     "good": false,
-     "u": "https://www.yahoo.com/news/politics/articles/bipartisan-senators-press-lutnick-crack-220640635.html",
-     "m": 2
-    },
-    {
-     "k": "Health · Sickle cell",
-     "h": "Base-edited sickle cell therapy halts severe pain crises in trial",
-     "d": "A one-time treatment that rewrites a single letter of DNA has so far spared 49 patients the crises that define the disease, ahead of a planned FDA filing.",
-     "b": [
-      "An experimental gene-editing treatment for sickle cell disease has so far prevented the severe pain crises that dominate patients' lives, according to updated results presented at the American Society of Hematology meeting in New Orleans on Saturday, December 12.",
-      "The therapy, called risto-cel and made by Beam Therapeutics, was given to 49 patients: 39 young adults aged 18 to 35 and 10 adolescents aged 12 to 17, treated at 18 U.S. centres. Each had suffered at least four severe pain episodes, known as vaso-occlusive crises, in the two years before joining the study. About 90% were Black, HCPLive reported.",
-      "As of an August 4 data cutoff, with a median follow-up of 13.6 months and some patients followed for more than two years, investigators reported no severe crises in any patient once the edited cells had taken hold, according to the company and HCPLive.",
-      "## How it works",
-      "Sickle cell disease is inherited. A single change in the gene for adult hemoglobin makes red blood cells stiff and curved, so they block small blood vessels and cause pain, organ damage and anemia. Risto-cel takes a patient's own blood stem cells and uses base editing, which changes one DNA letter without cutting both strands of the DNA, to switch back on fetal hemoglobin, a form the body normally stops making after birth.",
-      "In the trial, fetal hemoglobin rose to an average of more than 60% of patients' hemoglobin, while the sickle form fell below 40%, Beam said. Fetal hemoglobin appeared in more than 98% of red blood cells, and anemia was corrected quickly. HCPLive reported that all patients kept healthy levels of normal hemoglobin at six months.",
-      "## The costs of treatment",
-      "The approach still requires busulfan, a strong chemotherapy that clears the bone marrow to make room for the edited cells. HCPLive reported that one patient died of complications from busulfan. Beam said most side effects were linked to the chemotherapy and eased after about three months. Blood counts recovered relatively fast: the edited cells began producing white cells after a median of 17 days, and about a third of patients needed no platelet transfusions. Ashish Gupta of the University of Minnesota, who presented the data, told MedCity News that result was unusual for this kind of transplant. “That is quite remarkable,” he said.",
-      "Most patients needed only one round of stem-cell collection, MedCity News reported, which could shorten the process compared with Vertex's Casgevy, an approved CRISPR-based therapy. Both risto-cel and the two approved gene therapies still require the same intensive chemotherapy.",
-      "An earlier analysis of 31 patients was published in the New England Journal of Medicine in April. Beam said it expects to ask the Food and Drug Administration for approval as early as the end of 2026, with fuller pivotal results due at a medical meeting in 2027. The treatment is not yet approved."
-     ],
-     "w": "If the results hold, base editing could give people with sickle cell disease another one-time option that ends pain crises, with a more precise edit than earlier gene therapies.",
-     "x": "Beam's planned FDA submission, expected as early as the end of 2026, and longer follow-up showing whether the benefit lasts.",
-     "src": [
-      {
-       "n": "MedCity News",
-       "u": "https://medcitynews.com/2026/12/beam-therapeutics-sickle-cell-disease-risto-cel-base-editing-stem-cell-scd-ash/"
-      },
-      {
-       "n": "HCPLive",
-       "u": "https://www.hcplive.com/view/no-severe-vocs-after-risto-cel-base-editing-in-sickle-cell-disease-beacon"
-      },
-      {
-       "n": "Beam Therapeutics (press release)",
-       "u": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-updated-data-from-beacon-phase-1-2-trial-1l0ij74lynfh.html"
-      }
-     ],
-     "art": {
-      "id": "hooke-micrographia",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HookeFlea01.jpg/1280px-HookeFlea01.jpg",
-      "title": "Micrographia",
-      "artist": "Robert Hooke",
-      "year": "1665",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://medcitynews.com/2026/12/beam-therapeutics-sickle-cell-disease-risto-cel-base-editing-stem-cell-scd-ash/",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Bitcoin falls toward $44,000 as a rising dollar drains demand",
-     "d": "A strong dollar, steady ETF withdrawals and forced selling of leveraged bets pushed bitcoin and ether to their lowest levels in more than a week.",
-     "b": [
-      "Bitcoin fell sharply overnight into Tuesday, December 15, as a strengthening dollar, a sell-off in technology stocks and a third straight day of withdrawals from bitcoin funds weighed on the market.",
-      "Bitcoin traded at $44,044 at 1:30 a.m. Eastern time, down 7.3% over 24 hours and its lowest level since December 5, The Block reported. Ether, the second-largest cryptocurrency, was down 7.7% at $1,369. CoinDesk said bitcoin briefly touched $43,670 before recovering to about $45,000; by early morning in New York it was down about 3.3% on the day at around $45,300, with ether down about 4.7% near $1,385. Bitcoin had been near $51,000 as recently as December 9, according to CoinDesk. On December 5, bitcoin had dropped to about $41,000, The Block noted, so Tuesday's fall wiped out much of the recovery since then.",
-      "## The dollar and the rate outlook",
-      "The main pressure came from currency and rate markets. The U.S. dollar index, which tracks the dollar against major currencies, rose above 106 for the first time since March 2025 and was on course for an eighth straight weekly gain, CoinDesk reported. A stronger dollar tightens financial conditions around the world and tends to weigh on assets such as bitcoin. The index has gained about 4.4% so far this quarter, its best quarterly run since the end of 2024, according to CoinDesk.",
-      "Expectations of further interest rate rises added to the strain. Investors expect the Federal Reserve to keep raising rates into 2027, and central banks in Europe, Britain and Japan are expected to raise rates this week. Reuters reported that bitcoin traded around $45,635 in Asian hours as stocks in the region fell on doubts about artificial intelligence spending.",
-      "## Funds and forced selling",
-      "Institutional demand, which drove much of bitcoin's rise in earlier years, is fading for now. U.S. spot bitcoin exchange-traded funds had net withdrawals of $289 million on Monday, the third day in a row, and spot ether funds lost $46.5 million, The Block reported, citing data from Farside Investors. Jeff Mei, chief operating officer of the exchange BTSE, told The Block that investors selling at a loss for year-end tax purposes were adding to the pressure.",
-      "Leverage amplified the fall. About $742 million in leveraged crypto futures positions were forcibly closed over 24 hours, CoinDesk reported. “The sell-off is being driven by macro uncertainty, leveraged liquidations and fading institutional demand,” Dominick John, an analyst at Zeus Research, told The Block.",
-      "## Policy in the background",
-      "Regulation continues to move even as prices fall. As Pax reported on Monday, U.S. bank regulators have begun taking applications for stablecoin licenses under the GENIUS Act, the federal law that sets rules for dollar-backed digital tokens. Those tokens tie crypto markets closely to the dollar, which is one reason the currency's rally is felt so directly in digital assets.",
-      "Pax does not give investment advice. Crypto prices are volatile and can move sharply in either direction within hours."
-     ],
-     "w": "Bitcoin now trades in step with global rates and the dollar, so its slide is another sign of how tight financial conditions have become heading into 2027.",
-     "x": "U.S. producer prices on Tuesday, retail sales on Wednesday, central bank decisions later in the week, and whether ETF withdrawals continue.",
-     "src": [
-      {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
-      },
-      {
-       "n": "Reuters (via Yahoo Finance)",
-       "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html"
-      }
-     ],
-     "art": {
-      "id": "hogarth-southsea",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/William_Hogarth%2C_The_South_Sea_Scheme%2C_1721%2C_NGA_30435.jpg/1280px-William_Hogarth%2C_The_South_Sea_Scheme%2C_1721%2C_NGA_30435.jpg",
-      "title": "The South Sea Scheme",
-      "artist": "William Hogarth",
-      "year": "1721",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
-     "m": 2
-    }
-   ],
-   "id": "20261215-am",
-   "label": "Tuesday, December 15, 2026",
-   "published": "2026-12-15T12:40:26+00:00"
   }
  ]
 }
