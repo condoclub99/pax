@@ -1,6 +1,328 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-18",
+   "plate": {
+    "id": "rigaud-louis",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Louis_XIV_Rigaud_Cond%C3%A9_Chantilly.jpg/1280px-Louis_XIV_Rigaud_Cond%C3%A9_Chantilly.jpg",
+    "title": "Louis XIV, King of France",
+    "artist": "Hyacinthe Rigaud",
+    "year": "1701",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "World · Cuba",
+     "h": "Pentagon readies troops for Guantánamo as pressure on Cuba builds",
+     "d": "Hundreds of U.S. troops are expected at the naval base for training within weeks, as reports describe advanced planning for possible action against Havana.",
+     "b": [
+      "The Pentagon is preparing to send potentially hundreds of troops to the U.S. naval base at Guantánamo Bay over the next few weeks for training exercises, two U.S. officials told CBS News. NBC News, which first reported the plan citing three officials, said the forces would include special operations troops and National Guard members, according to Military.com.",
+      "Planners and logisticians would arrive first to set up support for the exercises, and some equipment could stay at the base afterwards for future missions, Military.com reported. The base already houses about 3,000 U.S. personnel. A Defense Department official described the movement as a routine part of keeping forces ready and said no operation had been ordered. Al Jazeera reported that the Pentagon declined on Wednesday to confirm or deny a planned increase.",
+      "## Planning and pressure",
+      "The deployment follows reports of deeper planning in Washington. The Atlantic reported on December 11 that proposals to remove Cuba's leadership were awaiting approval from President Donald Trump and Secretary of State Marco Rubio, Military.com said. The New York Times reported the same week that the administration had offered several senior Cuban officials exile in Turkey, a claim Cuban authorities dismissed.",
+      "Mr. Trump said at a news conference on December 15 that something would happen with Cuba over the next two years that would be very good for its people. Mr. Rubio has said any change would be a process rather than a single event. The pressure campaign has tightened since U.S. forces captured Venezuela's Nicolás Maduro in January and Mr. Trump authorised tariffs on countries that supply Cuba with oil. Blackouts and shortages are widespread; a U.N. official in Havana said on December 15 that 76% of essential medicines were unavailable.",
+      "As Pax reported on Friday morning, a senior Cuban general told the National Assembly on Thursday that the military had revised its plans for possible U.S. air strikes and held more than 1,700 local defence drills. Lawmakers warned that an intervention would cost many lives on both sides but also called for dialogue. Deputy Foreign Minister Carlos Fernández de Cossío said no negotiations were under way.",
+      "Some former officers urge caution. Retired Admiral James Stavridis, a former NATO commander, wrote on Friday that the case had not been made to the American public, adding: “Starting a second war would be a strategic mistake.” U.S. forces are already heavily committed to the war with Iran."
+     ],
+     "w": "A U.S. military move against Cuba would open a second front while the war with Iran continues, on an island already deep in economic crisis.",
+     "x": "Watch for the first troop arrivals at Guantánamo in the coming weeks and for any decision by Mr. Trump on the plans reportedly before him, which people familiar with the planning told The Atlantic could come before the end of December.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/"
+      },
+      {
+       "n": "Military.com",
+       "u": "https://www.military.com/pentagon-plans-to-send-troops-to-guantanamo-bay-to-conduct-training-exercises-report"
+      },
+      {
+       "n": "Military.com",
+       "u": "https://www.military.com/us-military-plans-to-remove-cuba-leadership-draw-scrutiny-threats-new-war-escalate"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+      }
+     ],
+     "art": {
+      "id": "nga-72164",
+      "src": "https://api.nga.gov/iiif/16d05854-8396-4363-b93f-850af672801a/full/!1280,1280/0/default.jpg",
+      "title": "Rear Admiral George W. Melville",
+      "artist": "Thomas Eakins",
+      "year": "1905",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
+     "m": 2
+    },
+    {
+     "k": "World · Japan",
+     "h": "Japan approves a ¥66 trillion defence plan and weighs nuclear subs",
+     "d": "Tokyo's new security strategy calls China its greatest strategic challenge and lifts military spending to about 3% of economic output by 2031.",
+     "b": [
+      "Japan's cabinet approved a new national security strategy on Friday, December 18, together with a national defence strategy and a five-year buildup programme, the first revision of the three documents since 2022, Kyodo News and AFP reported. Prime Minister Sanae Takaichi, seen as a hawk on China, had promised to bring the review forward by a year.",
+      "The buildup plan sets defence spending at about ¥66.3 trillion, roughly $411 billion, for the five years starting in April 2027, up from ¥43 trillion under the current plan. Counting related spending, the total reaches about ¥90 trillion, and annual outlays are expected to reach about 3% of gross domestic product in fiscal 2031, according to Kyodo and The Defense Post.",
+      "The strategy says the 2022 version could “no longer safeguard Japan's national interests” in a fast-changing world, AFP reported. It describes China as the greatest strategic challenge Japan has faced, calls North Korea's weapons programmes a grave and imminent threat, and voices strong concern about Russia's cooperation with both.",
+      "## Submarines and the nuclear question",
+      "The documents commit the government to study nuclear-powered submarines and to reach a conclusion in fiscal 2027, which runs to March 2028. Kyodo-based reports said the deadline was added at the request of the Japan Innovation Party, the governing Liberal Democrats' partner. The study will weigh the issue against Japan's law limiting nuclear energy to peaceful uses, as well as cost and technical feasibility. Critics say such submarines would be too expensive.",
+      "Japan keeps its three non-nuclear principles, which since 1967 have barred possessing, producing or admitting nuclear weapons, without the emergency exception the government had considered. It also pledges to look for ways to strengthen the deterrence the United States extends to Japan, including its nuclear umbrella.",
+      "The plans stress artificial intelligence and large numbers of drones, drawing on lessons from the war in Ukraine, and aim to let Japan sustain a long conflict. They also set a goal of transferring about ¥1 trillion of defence equipment to like-minded countries by fiscal 2035, Kyodo said. Officially, Japan remains committed to a strictly defence-oriented posture."
+     ],
+     "w": "The plan marks a further step away from Japan's postwar restraint and will shape the military balance in East Asia, where tensions with China, North Korea and Russia have risen.",
+     "x": "The spending must still pass through annual budgets in the Diet, and the decision on nuclear-powered submarines is due by the end of fiscal 2027.",
+     "src": [
+      {
+       "n": "The Korea Times (AFP)",
+       "u": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis"
+      },
+      {
+       "n": "Bernama (Kyodo)",
+       "u": "https://www.bernama.com/en/world/news.php?id=2649739"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/17/japan-security-overhaul/"
+      }
+     ],
+     "art": {
+      "id": "hokusai-redfuji",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Katsushika_Hokusai%2C_published_by_Nishimuraya_Yohachi_%28Eijud%C5%8D%29_-_Fine_Wind%2C_Clear_Weather_%28Gaif%C5%AB_kaisei%29%2C_also_known_as_Red_Fuji%2C_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg/1280px-thumbnail.jpg",
+      "title": "Fine Wind, Clear Weather (Red Fuji)",
+      "artist": "Katsushika Hokusai",
+      "year": "c. 1830",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · Lebanon",
+     "h": "UN Security Council sets a year-long exit for Lebanon's peacekeepers",
+     "d": "The vote ends nearly five decades of UN monitoring in southern Lebanon on a timetable meant to avoid a sudden security vacuum.",
+     "b": [
+      "The UN Security Council voted on Friday, December 18, to wind down its peacekeeping force in Lebanon over the course of 2027. Resolution 2844, drafted by France, passed with 13 votes in favour and none against; China and Russia abstained, according to Arab News and Anadolu Agency.",
+      "The force, known as UNIFIL, was created in 1978 and expanded in 2006 to watch over the ceasefire between Israel and Hezbollah. In August 2025, under pressure from Washington, the council agreed to renew its mandate one last time. That mandate still ends on December 31, but the new text gives the roughly 7,500 peacekeepers until the end of 2027 to leave.",
+      "During the drawdown, the troops will help Lebanon's army with mine clearance, disposal of unexploded munitions and engineering south of the Litani River, support the Lebanese navy against smuggling and escort humanitarian convoys. Their monitoring role shrinks to telling the council about major developments. Arab News reported that the United States, closely aligned with Israel, pushed to remove the force's wider duty to report on the ceasefire.",
+      "## Mixed reactions",
+      "Lebanon's president, Joseph Aoun, welcomed the resolution and asked that it be turned into practical steps, including an end to Israeli attacks and Israel's withdrawal from Lebanese territory, DPA reported. Israeli troops have held positions inside southern Lebanon since fighting resumed in March. Hezbollah called the text an “extremely dangerous turning point” and said it would treat any foreign force deployed without national consent as an occupier.",
+      "Israel's UN ambassador, Danny Danon, welcomed the end of the mission and said responsibility for disarming Hezbollah now lay with Lebanon's government and army. France's foreign minister, Jean-Noël Barrot, said the plan allowed an orderly withdrawal without leaving a security vacuum. France's UN envoy said a European mission to train Lebanese forces was expected in early 2027.",
+      "The council intends to decide by March 31, 2027, what international support Lebanon should receive afterwards, including any UN role, Al Jazeera reported. That decision will take account of a framework agreed by Israel, Lebanon and the United States in June."
+     ],
+     "w": "UNIFIL's departure removes one of the last international buffers on the Israel–Lebanon border, leaving Lebanon's army to fill the gap while Israeli forces remain in the south.",
+     "x": "The mandate formally expires on December 31; watch for a European training mission in early 2027 and the council's decision on follow-on support by March 31.",
+     "src": [
+      {
+       "n": "Arab News",
+       "u": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"
+      },
+      {
+       "n": "Anadolu Agency",
+       "u": "https://www.aa.com.tr/en/world/un-security-council-adopts-resolution-on-gradual-unifil-withdrawal-from-lebanon/4164140"
+      },
+      {
+       "n": "Yahoo News (DPA)",
+       "u": "https://www.yahoo.com/news/world/articles/hezbollah-rejects-un-resolution-unifil-190322840.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon"
+      }
+     ],
+     "art": {
+      "id": "homer-sleeve",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg/1280px-Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg",
+      "title": "The Empty Sleeve at Newport",
+      "artist": "Winslow Homer",
+      "year": "1865",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962",
+     "m": 1
+    },
+    {
+     "k": "Markets · Oil",
+     "h": "Oil posts a weekly gain of more than 5% after a record tanker toll",
+     "d": "Iran's widening attacks on Gulf shipping lifted crude prices this week, even though the region's exports are still flowing at high levels.",
+     "b": [
+      "Oil prices ended the week sharply higher on Friday, December 18, as markets weighed Iran's widening campaign against tankers. Brent crude for February delivery settled at $90.01 a barrel, up 35 cents on the day, while U.S. West Texas Intermediate fell 26 cents to $81.25, EnergyNow reported, citing figures checked against Reuters. Over the week, Brent gained about 6% and WTI about 5%, after Brent touched a four-month low of $82.61 earlier in the week, according to Reuters.",
+      "The rally followed Thursday's attacks, which Pax reported on Friday morning. Iran struck at least eight oil tankers across the region that day, the most in a single day since the war began in February, maritime security sources told Reuters. Six were carrying crude. Drones hit two tankers loading near Iraq's port of Basra, and a third was struck more than 100 nautical miles away. The National reported another attack about 178 kilometres east of Ras Al Khafji in Saudi Arabia.",
+      "## Supply still flowing",
+      "Analysts noted that the damage to actual supply has so far been limited. In a note on Friday, JPMorgan estimated that Middle Eastern crude exports were running at about 110% of their prewar level even with Iran's own seaborne exports near zero, Reuters reported. Norbert Rücker of Julius Baer told The National that a broader look at oil trade showed no meaningful disruption, though the risk of renewed escalation kept traders uneasy.",
+      "Other factors helped prices. U.S. government data on Wednesday showed commercial crude stocks fell by about 2.1 million barrels. The International Energy Agency has said global supply dropped by 2.3 million barrels a day in November as attacks hit the region's biggest producers. Reuters also reported that Chinese and Indian refiners are delaying their 2027 supply contracts, seeking more freedom to turn down cargoes because of uncertainty in the Middle East.",
+      "Prices remain well below their peak. Brent's highest close of 2026 was $118.03 on April 29, The National said, and many forecasters still expect a supply surplus next year."
+     ],
+     "w": "Energy prices feed directly into inflation and central-bank decisions worldwide, and the Gulf attacks show how quickly the war can push them higher.",
+     "x": "Watch whether Iran carries out threats against ships using unapproved routes, and how thin holiday trading next week amplifies price swings.",
+     "src": [
+      {
+       "n": "Reuters (via Lufkin Daily News)",
+       "u": "https://lufkindailynews.com/news_reuters/business/oil-set-for-weekly-gain-on-middle-east-tanker-attacks/article_45ec7c55-7dbf-5e1a-89c8-97c9ae562b0f.html"
+      },
+      {
+       "n": "EnergyNow",
+       "u": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+      }
+     ],
+     "art": {
+      "id": "nga-210450",
+      "src": "https://api.nga.gov/iiif/d6050269-32e1-49c6-981d-4aaaaa8a9f82/full/!1280,1280/0/default.jpg",
+      "title": "Two Merchant-Men: the \"Geele Fortuÿn,\" Trading in the Baltic, and the \"Liefde,\" Trading in Norway",
+      "artist": "Reinier Nooms, called Zeeman",
+      "year": "c. 1652 /1654",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://lufkindailynews.com/news_reuters/business/oil-set-for-weekly-gain-on-middle-east-tanker-attacks/article_45ec7c55-7dbf-5e1a-89c8-97c9ae562b0f.html",
+     "m": 1
+    },
+    {
+     "k": "Politics · Congress",
+     "h": "Congress passes its first full farm bill in eight years",
+     "d": "The bipartisan law steadies support for farmers and postpones a costly shift of food-aid spending onto the states.",
+     "b": [
+      "The Senate passed a five-year farm bill by 88 votes to 9 on Friday, December 18, sending it to President Donald Trump, who said in a social media post that he would sign it, the Associated Press reported. All nine votes against came from Republicans, Reuters said. The House had approved the bill by a wide margin a week earlier.",
+      "It is the first full farm bill to clear Congress since 2018. The previous law expired in 2023, and farm and food programmes have since run on temporary extensions. Senator John Boozman of Arkansas, the Republican who chairs the Agriculture Committee, noted that more than eight years had passed since such a bill reached the Senate floor.",
+      "## Food aid and fuel",
+      "The bill delays for two years a requirement, created by the 2025 tax and spending law, that states pay part of the cost of SNAP food benefits if their payment error rates are 6% or higher. AP said the delay was critical to winning Democratic votes. Reuters reported that more than 5.5 million people have already lost food stamps because of that law's changes. Senator Amy Klobuchar said the delay would save Minnesota about $260 million.",
+      "The law also permanently allows year-round sales of E15, a petrol blend with more ethanol, expands disaster aid for crop farmers and ranchers, adds money for conservation and research, widens federal farm loans and restores country-of-origin labels for beef, which were dropped in 2015 after rulings at the World Trade Organization. It funds rural water, broadband and childcare programmes.",
+      "Not everyone was satisfied. Senator Ron Johnson of Wisconsin objected to a five-year delay in a food-safety study of a widely used herbicide. Senate Whip John Barrasso of Wyoming warned that the ethanol rules could force small refiners to close. Some critics say beef labels raise prices, and deficit hawks worry about the cost.",
+      "Supporters, including governors, county officials and children's charities, had pressed for the food-aid delay. “What our farmers need right now is stability,” Senator Klobuchar said."
+     ],
+     "w": "Farm bills set the rules for crop insurance, conservation and food assistance for tens of millions of Americans, and this one ends years of short-term patches.",
+     "x": "Watch for Mr. Trump's signature and for how states prepare for SNAP cost-sharing when the two-year delay ends.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo)",
+       "u": "https://www.yahoo.com/news/politics/articles/us-senate-passes-farm-bill-155743843.html"
+      },
+      {
+       "n": "Associated Press (via ABC30)",
+       "u": "https://abc30.com/story/senate-passes-5-year-farm-bill-shore-food-agriculture-support-trump-says-hell-sign/20175636/"
+      },
+      {
+       "n": "USA Today (via Yahoo)",
+       "u": "https://www.yahoo.com/news/politics/articles/congress-passes-farm-bill-first-154802137.html"
+      }
+     ],
+     "art": {
+      "id": "millet-gleaners",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/1280px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+      "title": "The Gleaners",
+      "artist": "Jean-François Millet",
+      "year": "1857",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.yahoo.com/news/politics/articles/us-senate-passes-farm-bill-155743843.html",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin nears year-end down about half as global rates keep rising",
+     "d": "Tighter money from Tokyo to Washington and a strong dollar have left bitcoin trading as a fragile macro asset rather than a haven.",
+     "b": [
+      "Bitcoin swung widely on Friday, December 18, falling below $44,000 early in the day before climbing to almost $46,000 by late morning in New York, CoinDesk reported. CoinDesk's market data later in the day showed it near $45,570, down about 0.8% over 24 hours. Ether held up better: Fortune put it at $1,440 at 6:30 a.m. Eastern time, up 0.8% on the day, and CoinDesk's data later showed it near $1,500.",
+      "The bigger picture is grim. Bitcoin is down roughly 50% for 2026, according to CoinDesk, and ether is about 49% below its level a year ago, Fortune's figures show. A report by the research firms OAK Research, Four Pillars and Castle Labs, cited by CoinDesk, found that bitcoin shared none of the Nasdaq's gains this year while “absorbing 98% of its losses.”",
+      "## A world of tighter money",
+      "The main reason is policy. The Bank of Japan raised its key rate to 1.5% on Friday, its highest since 1995, and Yahoo Finance noted that 14 of 20 major central banks have raised rates this year. Federal Reserve Chair Kevin Warsh, after last week's U.S. increase, described an era of synchronised tightening. The 10-year Treasury yield stood near 5%, and the dollar index traded above 106, close to its strongest since early 2025.",
+      "Higher yields and a firm dollar make assets that pay no interest less attractive. Investors in U.S. spot bitcoin funds pulled money for a sixth straight session on Thursday, bringing outflows since December 10 to about $1.15 billion, while ether funds drew new money. Short interest in BlackRock's bitcoin fund reached a record of about 4.2% of its shares, CoinDesk reported, citing JPMorgan data.",
+      "There are some signs of patient buying. CoinDesk said on-chain data from Glassnode show wallets of every size have been accumulating bitcoin since early December. Crypto shares were weaker on Friday, with shares of Strategy down about 4% in early trading, according to Yahoo Finance."
+     ],
+     "w": "Bitcoin's slide shows how closely it now tracks global interest rates and technology shares, undercutting claims that it shields investors from monetary tightening.",
+     "x": "Watch Friday's ETF flow figures for an end to the outflow streak, the dollar's next move, and thin holiday trading into the year's end.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-ethereum-12-18-2026"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+      }
+     ],
+     "art": {
+      "id": "agricola-mining",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/De_re_metallica_-_mining_equipment_%28125711378%29.jpg/1280px-De_re_metallica_-_mining_equipment_%28125711378%29.jpg",
+      "title": "Mining Equipment, from De re metallica",
+      "artist": "Georgius Agricola",
+      "year": "1556",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Peace",
+    "h": "What keeps the peace when the keepers go home",
+    "d": "On one December day, a peacekeeping force was given its exit, Japan armed itself further and Cuba braced, raising an old question about where peace really comes from.",
+    "b": [
+     "On Friday in New York, thirteen hands went up at the Security Council to set the terms for ending a peacekeeping mission that has stood in southern Lebanon since 1978. By the close of 2027, its roughly 7,500 soldiers are to be gone, leaving Lebanon's own army to hold a border where Israeli troops remain. On the same day in Tokyo, Japan's cabinet approved a plan to spend about ¥66.3 trillion on defence over five years. And a day earlier in Havana, a Cuban general told lawmakers that the island had redrawn its plans for possible American air strikes.",
+     "These are three different places with three different histories. Yet each is an answer to one of the oldest questions in politics: what actually keeps the peace? An outside guardian who stands between rivals? One's own strength, made large enough that no one dares test it? Or the restraint of those who could strike and choose not to?",
+     "## The tranquillity of order",
+     "Augustine, writing The City of God as Rome's world came apart, observed that every creature longs for peace, even those who make war. Soldiers, he noted, fight in order to win a peace more to their liking. His definition has outlasted the empire: “The peace of all things is the tranquillity of order.” Peace, in this view, is not merely the absence of fighting. It is an arrangement in which each part rests where it belongs, and it can be just or unjust, generous or cruel.",
+     "Immanuel Kant, in his 1795 essay Toward Perpetual Peace, was suspicious of arrangements that only look calm. A treaty that quietly keeps grounds for a future war, he argued, is a truce, not a peace. He also warned that standing armies, by being always ready, unsettle neighbours and push them into races to outdo one another. Yet Kant did not imagine that nations could simply disarm. He placed his hopes in law between states and in governments answerable to their own citizens, who would bear the cost of any war.",
+     "Against Kant stands the old Roman counsel, set down by Vegetius, that whoever wants peace should prepare for war. Japan's new documents speak something like that language, while also insisting that the country remains committed to a strictly defensive posture. Cuba's parliament, even as it drilled its militias, called for dialogue. Every government this week claimed to be acting for peace, and each meant something a little different by it.",
+     "## A garden of small squares",
+     "Paul Klee's Oriental Pleasure Garden, painted in 1925, offers another picture of what peace might look like. It is built from small patches of colour set side by side in a loose grid, with simple marks that suggest trees and rooftops among them. No single block commands the scene. The calm comes from how each piece sits against its neighbours, and in black and white what remains is the structure itself, a lattice of light and dark in which one misplaced block would be felt across the whole.",
+     "That is Augustine's order made visible. A garden like this is not kept by a single sentinel at the gate. It holds because many parts keep their places, and because someone tends it. A peacekeeping force is one block in such a pattern. Khaled Khiari, a senior UN official, has remarked that its role was never to resolve the conflict. When it leaves, the question is whether the neighbouring pieces can carry the weight it bore.",
+     "None of this week's decisions settles that question, and none can be judged yet. The test of a peace is not the day it is declared but the ordinary days that follow. Lebanon's president welcomed the resolution, while Hezbollah called it dangerous. Japan's planners see deterrence where its neighbours may see threat. In Havana and Washington, officials speak of dialogue and of readiness in the same breath. Peace, if it comes, will not arrive by vote or by budget alone. It will be built the way Klee built his garden, one small square at a time, by people who must decide each day what they are willing to leave in place."
+    ],
+    "q": "When a guardian steps away, what in our own conduct must take its place?",
+    "art": {
+     "id": "klee-garden",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Orientalischer_Lustgarten%2C_1925_-_Paul_Klee_%28anagoria%29.jpg/1280px-Orientalischer_Lustgarten%2C_1925_-_Paul_Klee_%28anagoria%29.jpg",
+     "title": "Oriental Pleasure Garden",
+     "artist": "Paul Klee",
+     "year": "1925",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Arab News",
+      "u": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"
+     },
+     {
+      "n": "The Korea Times (AFP)",
+      "u": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261218-ev",
+   "label": "Friday, December 18, 2026",
+   "published": "2026-12-18T21:40:56+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-18",
    "plate": {

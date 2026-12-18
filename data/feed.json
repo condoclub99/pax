@@ -1,6 +1,328 @@
 {
- "updated": "2026-12-18T17:39:22+00:00",
+ "updated": "2026-12-18T21:40:56+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2026-12-18",
+   "plate": {
+    "id": "rigaud-louis",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Louis_XIV_Rigaud_Cond%C3%A9_Chantilly.jpg/1280px-Louis_XIV_Rigaud_Cond%C3%A9_Chantilly.jpg",
+    "title": "Louis XIV, King of France",
+    "artist": "Hyacinthe Rigaud",
+    "year": "1701",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "World · Cuba",
+     "h": "Pentagon readies troops for Guantánamo as pressure on Cuba builds",
+     "d": "Hundreds of U.S. troops are expected at the naval base for training within weeks, as reports describe advanced planning for possible action against Havana.",
+     "b": [
+      "The Pentagon is preparing to send potentially hundreds of troops to the U.S. naval base at Guantánamo Bay over the next few weeks for training exercises, two U.S. officials told CBS News. NBC News, which first reported the plan citing three officials, said the forces would include special operations troops and National Guard members, according to Military.com.",
+      "Planners and logisticians would arrive first to set up support for the exercises, and some equipment could stay at the base afterwards for future missions, Military.com reported. The base already houses about 3,000 U.S. personnel. A Defense Department official described the movement as a routine part of keeping forces ready and said no operation had been ordered. Al Jazeera reported that the Pentagon declined on Wednesday to confirm or deny a planned increase.",
+      "## Planning and pressure",
+      "The deployment follows reports of deeper planning in Washington. The Atlantic reported on December 11 that proposals to remove Cuba's leadership were awaiting approval from President Donald Trump and Secretary of State Marco Rubio, Military.com said. The New York Times reported the same week that the administration had offered several senior Cuban officials exile in Turkey, a claim Cuban authorities dismissed.",
+      "Mr. Trump said at a news conference on December 15 that something would happen with Cuba over the next two years that would be very good for its people. Mr. Rubio has said any change would be a process rather than a single event. The pressure campaign has tightened since U.S. forces captured Venezuela's Nicolás Maduro in January and Mr. Trump authorised tariffs on countries that supply Cuba with oil. Blackouts and shortages are widespread; a U.N. official in Havana said on December 15 that 76% of essential medicines were unavailable.",
+      "As Pax reported on Friday morning, a senior Cuban general told the National Assembly on Thursday that the military had revised its plans for possible U.S. air strikes and held more than 1,700 local defence drills. Lawmakers warned that an intervention would cost many lives on both sides but also called for dialogue. Deputy Foreign Minister Carlos Fernández de Cossío said no negotiations were under way.",
+      "Some former officers urge caution. Retired Admiral James Stavridis, a former NATO commander, wrote on Friday that the case had not been made to the American public, adding: “Starting a second war would be a strategic mistake.” U.S. forces are already heavily committed to the war with Iran."
+     ],
+     "w": "A U.S. military move against Cuba would open a second front while the war with Iran continues, on an island already deep in economic crisis.",
+     "x": "Watch for the first troop arrivals at Guantánamo in the coming weeks and for any decision by Mr. Trump on the plans reportedly before him, which people familiar with the planning told The Atlantic could come before the end of December.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/"
+      },
+      {
+       "n": "Military.com",
+       "u": "https://www.military.com/pentagon-plans-to-send-troops-to-guantanamo-bay-to-conduct-training-exercises-report"
+      },
+      {
+       "n": "Military.com",
+       "u": "https://www.military.com/us-military-plans-to-remove-cuba-leadership-draw-scrutiny-threats-new-war-escalate"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+      }
+     ],
+     "art": {
+      "id": "nga-72164",
+      "src": "https://api.nga.gov/iiif/16d05854-8396-4363-b93f-850af672801a/full/!1280,1280/0/default.jpg",
+      "title": "Rear Admiral George W. Melville",
+      "artist": "Thomas Eakins",
+      "year": "1905",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
+     "m": 2
+    },
+    {
+     "k": "World · Japan",
+     "h": "Japan approves a ¥66 trillion defence plan and weighs nuclear subs",
+     "d": "Tokyo's new security strategy calls China its greatest strategic challenge and lifts military spending to about 3% of economic output by 2031.",
+     "b": [
+      "Japan's cabinet approved a new national security strategy on Friday, December 18, together with a national defence strategy and a five-year buildup programme, the first revision of the three documents since 2022, Kyodo News and AFP reported. Prime Minister Sanae Takaichi, seen as a hawk on China, had promised to bring the review forward by a year.",
+      "The buildup plan sets defence spending at about ¥66.3 trillion, roughly $411 billion, for the five years starting in April 2027, up from ¥43 trillion under the current plan. Counting related spending, the total reaches about ¥90 trillion, and annual outlays are expected to reach about 3% of gross domestic product in fiscal 2031, according to Kyodo and The Defense Post.",
+      "The strategy says the 2022 version could “no longer safeguard Japan's national interests” in a fast-changing world, AFP reported. It describes China as the greatest strategic challenge Japan has faced, calls North Korea's weapons programmes a grave and imminent threat, and voices strong concern about Russia's cooperation with both.",
+      "## Submarines and the nuclear question",
+      "The documents commit the government to study nuclear-powered submarines and to reach a conclusion in fiscal 2027, which runs to March 2028. Kyodo-based reports said the deadline was added at the request of the Japan Innovation Party, the governing Liberal Democrats' partner. The study will weigh the issue against Japan's law limiting nuclear energy to peaceful uses, as well as cost and technical feasibility. Critics say such submarines would be too expensive.",
+      "Japan keeps its three non-nuclear principles, which since 1967 have barred possessing, producing or admitting nuclear weapons, without the emergency exception the government had considered. It also pledges to look for ways to strengthen the deterrence the United States extends to Japan, including its nuclear umbrella.",
+      "The plans stress artificial intelligence and large numbers of drones, drawing on lessons from the war in Ukraine, and aim to let Japan sustain a long conflict. They also set a goal of transferring about ¥1 trillion of defence equipment to like-minded countries by fiscal 2035, Kyodo said. Officially, Japan remains committed to a strictly defence-oriented posture."
+     ],
+     "w": "The plan marks a further step away from Japan's postwar restraint and will shape the military balance in East Asia, where tensions with China, North Korea and Russia have risen.",
+     "x": "The spending must still pass through annual budgets in the Diet, and the decision on nuclear-powered submarines is due by the end of fiscal 2027.",
+     "src": [
+      {
+       "n": "The Korea Times (AFP)",
+       "u": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis"
+      },
+      {
+       "n": "Bernama (Kyodo)",
+       "u": "https://www.bernama.com/en/world/news.php?id=2649739"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/17/japan-security-overhaul/"
+      }
+     ],
+     "art": {
+      "id": "hokusai-redfuji",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Katsushika_Hokusai%2C_published_by_Nishimuraya_Yohachi_%28Eijud%C5%8D%29_-_Fine_Wind%2C_Clear_Weather_%28Gaif%C5%AB_kaisei%29%2C_also_known_as_Red_Fuji%2C_from_the_series_Thirty-six_Views_o..._-_Google_Art_Project_-_Cropped.jpg/1280px-thumbnail.jpg",
+      "title": "Fine Wind, Clear Weather (Red Fuji)",
+      "artist": "Katsushika Hokusai",
+      "year": "c. 1830",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · Lebanon",
+     "h": "UN Security Council sets a year-long exit for Lebanon's peacekeepers",
+     "d": "The vote ends nearly five decades of UN monitoring in southern Lebanon on a timetable meant to avoid a sudden security vacuum.",
+     "b": [
+      "The UN Security Council voted on Friday, December 18, to wind down its peacekeeping force in Lebanon over the course of 2027. Resolution 2844, drafted by France, passed with 13 votes in favour and none against; China and Russia abstained, according to Arab News and Anadolu Agency.",
+      "The force, known as UNIFIL, was created in 1978 and expanded in 2006 to watch over the ceasefire between Israel and Hezbollah. In August 2025, under pressure from Washington, the council agreed to renew its mandate one last time. That mandate still ends on December 31, but the new text gives the roughly 7,500 peacekeepers until the end of 2027 to leave.",
+      "During the drawdown, the troops will help Lebanon's army with mine clearance, disposal of unexploded munitions and engineering south of the Litani River, support the Lebanese navy against smuggling and escort humanitarian convoys. Their monitoring role shrinks to telling the council about major developments. Arab News reported that the United States, closely aligned with Israel, pushed to remove the force's wider duty to report on the ceasefire.",
+      "## Mixed reactions",
+      "Lebanon's president, Joseph Aoun, welcomed the resolution and asked that it be turned into practical steps, including an end to Israeli attacks and Israel's withdrawal from Lebanese territory, DPA reported. Israeli troops have held positions inside southern Lebanon since fighting resumed in March. Hezbollah called the text an “extremely dangerous turning point” and said it would treat any foreign force deployed without national consent as an occupier.",
+      "Israel's UN ambassador, Danny Danon, welcomed the end of the mission and said responsibility for disarming Hezbollah now lay with Lebanon's government and army. France's foreign minister, Jean-Noël Barrot, said the plan allowed an orderly withdrawal without leaving a security vacuum. France's UN envoy said a European mission to train Lebanese forces was expected in early 2027.",
+      "The council intends to decide by March 31, 2027, what international support Lebanon should receive afterwards, including any UN role, Al Jazeera reported. That decision will take account of a framework agreed by Israel, Lebanon and the United States in June."
+     ],
+     "w": "UNIFIL's departure removes one of the last international buffers on the Israel–Lebanon border, leaving Lebanon's army to fill the gap while Israeli forces remain in the south.",
+     "x": "The mandate formally expires on December 31; watch for a European training mission in early 2027 and the council's decision on follow-on support by March 31.",
+     "src": [
+      {
+       "n": "Arab News",
+       "u": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"
+      },
+      {
+       "n": "Anadolu Agency",
+       "u": "https://www.aa.com.tr/en/world/un-security-council-adopts-resolution-on-gradual-unifil-withdrawal-from-lebanon/4164140"
+      },
+      {
+       "n": "Yahoo News (DPA)",
+       "u": "https://www.yahoo.com/news/world/articles/hezbollah-rejects-un-resolution-unifil-190322840.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon"
+      }
+     ],
+     "art": {
+      "id": "homer-sleeve",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg/1280px-Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg",
+      "title": "The Empty Sleeve at Newport",
+      "artist": "Winslow Homer",
+      "year": "1865",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962",
+     "m": 1
+    },
+    {
+     "k": "Markets · Oil",
+     "h": "Oil posts a weekly gain of more than 5% after a record tanker toll",
+     "d": "Iran's widening attacks on Gulf shipping lifted crude prices this week, even though the region's exports are still flowing at high levels.",
+     "b": [
+      "Oil prices ended the week sharply higher on Friday, December 18, as markets weighed Iran's widening campaign against tankers. Brent crude for February delivery settled at $90.01 a barrel, up 35 cents on the day, while U.S. West Texas Intermediate fell 26 cents to $81.25, EnergyNow reported, citing figures checked against Reuters. Over the week, Brent gained about 6% and WTI about 5%, after Brent touched a four-month low of $82.61 earlier in the week, according to Reuters.",
+      "The rally followed Thursday's attacks, which Pax reported on Friday morning. Iran struck at least eight oil tankers across the region that day, the most in a single day since the war began in February, maritime security sources told Reuters. Six were carrying crude. Drones hit two tankers loading near Iraq's port of Basra, and a third was struck more than 100 nautical miles away. The National reported another attack about 178 kilometres east of Ras Al Khafji in Saudi Arabia.",
+      "## Supply still flowing",
+      "Analysts noted that the damage to actual supply has so far been limited. In a note on Friday, JPMorgan estimated that Middle Eastern crude exports were running at about 110% of their prewar level even with Iran's own seaborne exports near zero, Reuters reported. Norbert Rücker of Julius Baer told The National that a broader look at oil trade showed no meaningful disruption, though the risk of renewed escalation kept traders uneasy.",
+      "Other factors helped prices. U.S. government data on Wednesday showed commercial crude stocks fell by about 2.1 million barrels. The International Energy Agency has said global supply dropped by 2.3 million barrels a day in November as attacks hit the region's biggest producers. Reuters also reported that Chinese and Indian refiners are delaying their 2027 supply contracts, seeking more freedom to turn down cargoes because of uncertainty in the Middle East.",
+      "Prices remain well below their peak. Brent's highest close of 2026 was $118.03 on April 29, The National said, and many forecasters still expect a supply surplus next year."
+     ],
+     "w": "Energy prices feed directly into inflation and central-bank decisions worldwide, and the Gulf attacks show how quickly the war can push them higher.",
+     "x": "Watch whether Iran carries out threats against ships using unapproved routes, and how thin holiday trading next week amplifies price swings.",
+     "src": [
+      {
+       "n": "Reuters (via Lufkin Daily News)",
+       "u": "https://lufkindailynews.com/news_reuters/business/oil-set-for-weekly-gain-on-middle-east-tanker-attacks/article_45ec7c55-7dbf-5e1a-89c8-97c9ae562b0f.html"
+      },
+      {
+       "n": "EnergyNow",
+       "u": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+      }
+     ],
+     "art": {
+      "id": "nga-210450",
+      "src": "https://api.nga.gov/iiif/d6050269-32e1-49c6-981d-4aaaaa8a9f82/full/!1280,1280/0/default.jpg",
+      "title": "Two Merchant-Men: the \"Geele Fortuÿn,\" Trading in the Baltic, and the \"Liefde,\" Trading in Norway",
+      "artist": "Reinier Nooms, called Zeeman",
+      "year": "c. 1652 /1654",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://lufkindailynews.com/news_reuters/business/oil-set-for-weekly-gain-on-middle-east-tanker-attacks/article_45ec7c55-7dbf-5e1a-89c8-97c9ae562b0f.html",
+     "m": 1
+    },
+    {
+     "k": "Politics · Congress",
+     "h": "Congress passes its first full farm bill in eight years",
+     "d": "The bipartisan law steadies support for farmers and postpones a costly shift of food-aid spending onto the states.",
+     "b": [
+      "The Senate passed a five-year farm bill by 88 votes to 9 on Friday, December 18, sending it to President Donald Trump, who said in a social media post that he would sign it, the Associated Press reported. All nine votes against came from Republicans, Reuters said. The House had approved the bill by a wide margin a week earlier.",
+      "It is the first full farm bill to clear Congress since 2018. The previous law expired in 2023, and farm and food programmes have since run on temporary extensions. Senator John Boozman of Arkansas, the Republican who chairs the Agriculture Committee, noted that more than eight years had passed since such a bill reached the Senate floor.",
+      "## Food aid and fuel",
+      "The bill delays for two years a requirement, created by the 2025 tax and spending law, that states pay part of the cost of SNAP food benefits if their payment error rates are 6% or higher. AP said the delay was critical to winning Democratic votes. Reuters reported that more than 5.5 million people have already lost food stamps because of that law's changes. Senator Amy Klobuchar said the delay would save Minnesota about $260 million.",
+      "The law also permanently allows year-round sales of E15, a petrol blend with more ethanol, expands disaster aid for crop farmers and ranchers, adds money for conservation and research, widens federal farm loans and restores country-of-origin labels for beef, which were dropped in 2015 after rulings at the World Trade Organization. It funds rural water, broadband and childcare programmes.",
+      "Not everyone was satisfied. Senator Ron Johnson of Wisconsin objected to a five-year delay in a food-safety study of a widely used herbicide. Senate Whip John Barrasso of Wyoming warned that the ethanol rules could force small refiners to close. Some critics say beef labels raise prices, and deficit hawks worry about the cost.",
+      "Supporters, including governors, county officials and children's charities, had pressed for the food-aid delay. “What our farmers need right now is stability,” Senator Klobuchar said."
+     ],
+     "w": "Farm bills set the rules for crop insurance, conservation and food assistance for tens of millions of Americans, and this one ends years of short-term patches.",
+     "x": "Watch for Mr. Trump's signature and for how states prepare for SNAP cost-sharing when the two-year delay ends.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo)",
+       "u": "https://www.yahoo.com/news/politics/articles/us-senate-passes-farm-bill-155743843.html"
+      },
+      {
+       "n": "Associated Press (via ABC30)",
+       "u": "https://abc30.com/story/senate-passes-5-year-farm-bill-shore-food-agriculture-support-trump-says-hell-sign/20175636/"
+      },
+      {
+       "n": "USA Today (via Yahoo)",
+       "u": "https://www.yahoo.com/news/politics/articles/congress-passes-farm-bill-first-154802137.html"
+      }
+     ],
+     "art": {
+      "id": "millet-gleaners",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/1280px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+      "title": "The Gleaners",
+      "artist": "Jean-François Millet",
+      "year": "1857",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.yahoo.com/news/politics/articles/us-senate-passes-farm-bill-155743843.html",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin nears year-end down about half as global rates keep rising",
+     "d": "Tighter money from Tokyo to Washington and a strong dollar have left bitcoin trading as a fragile macro asset rather than a haven.",
+     "b": [
+      "Bitcoin swung widely on Friday, December 18, falling below $44,000 early in the day before climbing to almost $46,000 by late morning in New York, CoinDesk reported. CoinDesk's market data later in the day showed it near $45,570, down about 0.8% over 24 hours. Ether held up better: Fortune put it at $1,440 at 6:30 a.m. Eastern time, up 0.8% on the day, and CoinDesk's data later showed it near $1,500.",
+      "The bigger picture is grim. Bitcoin is down roughly 50% for 2026, according to CoinDesk, and ether is about 49% below its level a year ago, Fortune's figures show. A report by the research firms OAK Research, Four Pillars and Castle Labs, cited by CoinDesk, found that bitcoin shared none of the Nasdaq's gains this year while “absorbing 98% of its losses.”",
+      "## A world of tighter money",
+      "The main reason is policy. The Bank of Japan raised its key rate to 1.5% on Friday, its highest since 1995, and Yahoo Finance noted that 14 of 20 major central banks have raised rates this year. Federal Reserve Chair Kevin Warsh, after last week's U.S. increase, described an era of synchronised tightening. The 10-year Treasury yield stood near 5%, and the dollar index traded above 106, close to its strongest since early 2025.",
+      "Higher yields and a firm dollar make assets that pay no interest less attractive. Investors in U.S. spot bitcoin funds pulled money for a sixth straight session on Thursday, bringing outflows since December 10 to about $1.15 billion, while ether funds drew new money. Short interest in BlackRock's bitcoin fund reached a record of about 4.2% of its shares, CoinDesk reported, citing JPMorgan data.",
+      "There are some signs of patient buying. CoinDesk said on-chain data from Glassnode show wallets of every size have been accumulating bitcoin since early December. Crypto shares were weaker on Friday, with shares of Strategy down about 4% in early trading, according to Yahoo Finance."
+     ],
+     "w": "Bitcoin's slide shows how closely it now tracks global interest rates and technology shares, undercutting claims that it shields investors from monetary tightening.",
+     "x": "Watch Friday's ETF flow figures for an end to the outflow streak, the dollar's next move, and thin holiday trading into the year's end.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-ethereum-12-18-2026"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+      }
+     ],
+     "art": {
+      "id": "agricola-mining",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/De_re_metallica_-_mining_equipment_%28125711378%29.jpg/1280px-De_re_metallica_-_mining_equipment_%28125711378%29.jpg",
+      "title": "Mining Equipment, from De re metallica",
+      "artist": "Georgius Agricola",
+      "year": "1556",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Peace",
+    "h": "What keeps the peace when the keepers go home",
+    "d": "On one December day, a peacekeeping force was given its exit, Japan armed itself further and Cuba braced, raising an old question about where peace really comes from.",
+    "b": [
+     "On Friday in New York, thirteen hands went up at the Security Council to set the terms for ending a peacekeeping mission that has stood in southern Lebanon since 1978. By the close of 2027, its roughly 7,500 soldiers are to be gone, leaving Lebanon's own army to hold a border where Israeli troops remain. On the same day in Tokyo, Japan's cabinet approved a plan to spend about ¥66.3 trillion on defence over five years. And a day earlier in Havana, a Cuban general told lawmakers that the island had redrawn its plans for possible American air strikes.",
+     "These are three different places with three different histories. Yet each is an answer to one of the oldest questions in politics: what actually keeps the peace? An outside guardian who stands between rivals? One's own strength, made large enough that no one dares test it? Or the restraint of those who could strike and choose not to?",
+     "## The tranquillity of order",
+     "Augustine, writing The City of God as Rome's world came apart, observed that every creature longs for peace, even those who make war. Soldiers, he noted, fight in order to win a peace more to their liking. His definition has outlasted the empire: “The peace of all things is the tranquillity of order.” Peace, in this view, is not merely the absence of fighting. It is an arrangement in which each part rests where it belongs, and it can be just or unjust, generous or cruel.",
+     "Immanuel Kant, in his 1795 essay Toward Perpetual Peace, was suspicious of arrangements that only look calm. A treaty that quietly keeps grounds for a future war, he argued, is a truce, not a peace. He also warned that standing armies, by being always ready, unsettle neighbours and push them into races to outdo one another. Yet Kant did not imagine that nations could simply disarm. He placed his hopes in law between states and in governments answerable to their own citizens, who would bear the cost of any war.",
+     "Against Kant stands the old Roman counsel, set down by Vegetius, that whoever wants peace should prepare for war. Japan's new documents speak something like that language, while also insisting that the country remains committed to a strictly defensive posture. Cuba's parliament, even as it drilled its militias, called for dialogue. Every government this week claimed to be acting for peace, and each meant something a little different by it.",
+     "## A garden of small squares",
+     "Paul Klee's Oriental Pleasure Garden, painted in 1925, offers another picture of what peace might look like. It is built from small patches of colour set side by side in a loose grid, with simple marks that suggest trees and rooftops among them. No single block commands the scene. The calm comes from how each piece sits against its neighbours, and in black and white what remains is the structure itself, a lattice of light and dark in which one misplaced block would be felt across the whole.",
+     "That is Augustine's order made visible. A garden like this is not kept by a single sentinel at the gate. It holds because many parts keep their places, and because someone tends it. A peacekeeping force is one block in such a pattern. Khaled Khiari, a senior UN official, has remarked that its role was never to resolve the conflict. When it leaves, the question is whether the neighbouring pieces can carry the weight it bore.",
+     "None of this week's decisions settles that question, and none can be judged yet. The test of a peace is not the day it is declared but the ordinary days that follow. Lebanon's president welcomed the resolution, while Hezbollah called it dangerous. Japan's planners see deterrence where its neighbours may see threat. In Havana and Washington, officials speak of dialogue and of readiness in the same breath. Peace, if it comes, will not arrive by vote or by budget alone. It will be built the way Klee built his garden, one small square at a time, by people who must decide each day what they are willing to leave in place."
+    ],
+    "q": "When a guardian steps away, what in our own conduct must take its place?",
+    "art": {
+     "id": "klee-garden",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Orientalischer_Lustgarten%2C_1925_-_Paul_Klee_%28anagoria%29.jpg/1280px-Orientalischer_Lustgarten%2C_1925_-_Paul_Klee_%28anagoria%29.jpg",
+     "title": "Oriental Pleasure Garden",
+     "artist": "Paul Klee",
+     "year": "1925",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Arab News",
+      "u": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"
+     },
+     {
+      "n": "The Korea Times (AFP)",
+      "u": "https://www.koreatimes.co.kr/world/20261218/japan-overhauls-defence-strategy-due-to-strong-sense-of-crisis"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261218-ev",
+   "label": "Friday, December 18, 2026",
+   "published": "2026-12-18T21:40:56+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2026-12-18",
@@ -2452,328 +2774,6 @@
    "id": "20261216-am",
    "label": "Wednesday, December 16, 2026",
    "published": "2026-12-16T12:47:46+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-15",
-   "plate": {
-    "id": "nga-158587",
-    "src": "https://api.nga.gov/iiif/6340c60b-570f-4872-b3be-16858dccafd0/full/!1280,1280/0/default.jpg",
-    "title": "Sunset at Scheveningen:  A Fleet of Fishing Vessels at Anchor",
-    "artist": "Hendrik Willem Mesdag",
-    "year": "1894",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · G20",
-     "h": "G20 ends with a Doral Declaration silent on climate and Ukraine",
-     "d": "The closing text backs energy, deregulation and open sea lanes, but Brazil's refusal kept it from standing as an official joint G20 declaration.",
-     "b": [
-      "The Group of 20 summit at President Trump's Doral resort near Miami ended on Tuesday, December 15, with a statement the White House calls the Doral Declaration. Trump announced it at the closing session at about 2:30 p.m. Eastern time, JBizNews reported, describing it as an affirmation of the private sector's role, of cutting excessive regulation and of pro-growth policy, according to The Hill.",
-      "Its standing is disputed. Daily Sabah, citing the German news agency dpa, reported that 19 G20 members, among them China, Russia, Turkey and the European Union, backed the text along with invited guest countries, but that Brazil refused to endorse it. That refusal, the paper said, kept the document from being adopted as an official joint G20 declaration. Other outlets, including India's Tribune, described it simply as adopted. According to the South China Morning Post, as cited by EconoTimes, every G20 leaders' summit since 2008 had closed with a joint declaration or communique.",
-      "## What it says and what it leaves out",
-      "The text affirms each member's sovereign right to choose its own mix of energy sources and gives conventional fuels a place alongside low-emission technology, Daily Sabah reported, quoting the document. It calls for free and safe passage through the Strait of Hormuz, the Bab el-Mandeb Strait and the Black Sea, three waterways disrupted by war, and urges governments to avoid unnecessary export restrictions. On artificial intelligence, JBizNews said, it leaves the rules to each country and encourages voluntary cooperation. It does not change any tariffs.",
-      "Two subjects are missing. According to Daily Sabah, the declaration does not mention climate change, a first in the group's history, and makes no explicit reference to the war in Ukraine, a first since Russia's full-scale invasion in February 2022.",
-      "Trump then handed the G20 presidency to Britain's prime minister, Andy Burnham. The Tribune, carrying a report from the ANI news agency, said Burnham set out a year focused on trustworthy AI, universal health care and what he called good growth, and said the next leaders' summit would be held in Manchester next November. He also rebuked the Russian delegation, calling its remarks at the closing session \"a wildly inaccurate and highly insulting piece of propaganda.\"",
-      "After the summit, Trump was scheduled to hold a news conference and then host China's president, Xi Jinping, at a private dinner, their fourth in-person meeting this year, CBS News reported. No outcome had been reported by early evening."
-     ],
-     "w": "The G20 accounts for most of the world's output and trade. A closing text without climate or Ukraine, and without Brazil's backing, shows how far the U.S. presidency has moved the group's agenda and how thin its consensus has become.",
-     "x": "Britain now leads the G20, with leaders due in Manchester next November. Watch for any word on trade from Trump and Xi after their dinner.",
-     "src": [
-      {
-       "n": "Daily Sabah",
-       "u": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news"
-      },
-      {
-       "n": "The Tribune (ANI)",
-       "u": "https://www.tribuneindia.com/news/usa-news/trump-passes-g20-presidency-to-uk-as-burnham-unveils-ai-health-good-growth-agenda-for-2027"
-      },
-      {
-       "n": "The Hill (via Yahoo)",
-       "u": "https://www.yahoo.com/news/politics/articles/live-updates-trump-takes-shots-172152209.html"
-      },
-      {
-       "n": "JBizNews",
-       "u": "https://jbiznews.com/g20-leaders-agree-doral-declaration-energy-shipping-ai-safety/"
-      },
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
-      }
-     ],
-     "art": {
-      "id": "nga-32724",
-      "src": "https://api.nga.gov/iiif/a6afb513-d3ef-44b7-a1eb-6b5d04bd41d9/full/!1280,1280/0/default.jpg",
-      "title": "La Piera del Bando. V.",
-      "artist": "Canaletto",
-      "year": "c. 1735/1746",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news",
-     "m": 2
-    },
-    {
-     "k": "Diplomacy · Turkey",
-     "h": "Trump says Turkey will get F-35s after giving up Russian missiles",
-     "d": "The deal would end a seven-year rift that pushed a NATO ally out of America's most advanced fighter program over its purchase of Russia's S-400 system.",
-     "b": [
-      "President Trump said at the G20 summit near Miami that the United States will sell F-35 fighter jets to Turkey, reversing a ban his first administration imposed in 2019, CBS News reported. Speaking to President Recep Tayyip Erdogan on Tuesday, December 15, Trump said he had talked with Secretary of State Marco Rubio and told him, \"your F-35s are all set to go.\" He said Turkey's F-16s were cleared as well.",
-      "The condition was Turkey's Russian-made S-400 air defense system. On Monday, Trump said Turkey had to get rid of the S-400s and had agreed to do so, according to CBS. Meduza, citing Bloomberg, reported that he went further and said Turkey had in fact already done it. Turkey's Defense Ministry declined to comment, Meduza said, and no Turkish confirmation had been reported.",
-      "## A long dispute",
-      "Turkey bought the S-400s in 2019. Washington responded by removing it from the F-35 program, arguing that the Russian system posed a security risk and could not work with NATO equipment, and by sanctioning Turkey's defense procurement agency under a U.S. law aimed at purchases of Russian weapons, Türkiye Today reported. Congress later passed legislation barring F-35 transfers to Turkey, CBS said, though the ban can be waived if the S-400s are moved to another country.",
-      "Turkey had planned to buy 100 F-35s and paid about $1.4 billion, according to Meduza's account of Bloomberg's reporting. Six jets were built for it, but their delivery was blocked. If the transfer goes ahead, delivery could take more than a year because of upgrades and pilot training.",
-      "Where the Russian missiles will go is unclear. Trump said he knew but would not say, Türkiye Today reported. Bloomberg, cited by Meduza, and Middle East Eye, cited by Türkiye Today, reported that Turkey would pass them to Indonesia. Indonesia's Defense Ministry said it had neither a decision nor a plan to buy them, and Russia's ambassador in Jakarta said Turkey had no right to transfer the systems without Moscow's consent. Trump separately said Iraq was looking at the S-400."
-     ],
-     "w": "Returning Turkey to the F-35 program would close one of the deepest rifts inside NATO and strengthen U.S. ties on the alliance's southeastern flank, while testing how much say Russia keeps over weapons it has sold.",
-     "x": "Watch for confirmation from Ankara, for whether Congress accepts a waiver, and for where the S-400s finally go.",
-     "src": [
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/"
-      },
-      {
-       "n": "Meduza",
-       "u": "https://meduza.io/en/news/2026/12/15/trump-says-turkey-agreed-to-give-up-russian-s-400s-in-exchange-for-delivery-of-american-f-35-fighter-jets"
-      },
-      {
-       "n": "Türkiye Today",
-       "u": "https://www.turkiyetoday.com/world/trump-says-turkiye-and-us-struck-f-35-deal-in-talks-with-erdogan-at-g20-3234541"
-      }
-     ],
-     "art": {
-      "id": "veranzio-homovolans",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fausto_Veranzio_homo_volans.jpg/1280px-Fausto_Veranzio_homo_volans.jpg",
-      "title": "Homo Volans, from Machinae Novae",
-      "artist": "Fausto Veranzio",
-      "year": "1616",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
-     "m": 1
-    },
-    {
-     "k": "War · Gulf",
-     "h": "Iran orders its forces to challenge the U.S. naval blockade",
-     "d": "A senior security official says Iranian commanders may fire on American warships that come too close to Iranian vessels, raising the risk of direct clashes at sea.",
-     "b": [
-      "Iran has ordered its armed forces to begin lifting the American naval blockade of its ports by force, according to Mohsen Rezaei, secretary of the Supreme National Security Council. Speaking in a state television interview on Monday, December 14, he said the General Staff had issued the first such order and that further phases would follow, Al Arabiya, citing Reuters, and The New Arab reported.",
-      "Rezaei said Iranian forces would strike U.S. Navy ships that came within a certain distance of Iranian vessels, without saying what that distance was. \"We will strike their vessels without a doubt,\" he said, according to both outlets. Gulf News reported that no attack on American ships had been reported by Tuesday, and The Defense Post said the order could not be independently verified.",
-      "## A blockade in its second phase",
-      "The United States first blockaded Iran's ports from April 13 to June 18, according to a timeline Gulf News compiled from U.S. Central Command statements, and reimposed the blockade in July after an interim arrangement broke down. By December 3, CENTCOM said, U.S. forces had turned back 163 vessels in the current phase. Iran's visible crude exports have fallen to near zero in recent months, Al Arabiya and The New Arab reported.",
-      "Rezaei also said he had not answered a letter from Vice President JD Vance seeking to revive talks, The Defense Post reported, and that if Washington wanted to deal directly, Iran's conditions would have to be accepted clearly and in writing. Iran has not published the full list.",
-      "There was no immediate American response to Rezaei's remarks, Gulf News said. CENTCOM has said its aircraft patrol the Strait of Hormuz around the clock both to protect commercial shipping and to enforce the blockade. Iran's Revolutionary Guards have claimed in recent days that tankers struck mines in the strait, claims CENTCOM has disputed, according to The Defense Post.",
-      "The war's other front stayed active. Early on Tuesday, the Saudi-led coalition said its air defenses had intercepted a Houthi ballistic missile fired toward Riyadh, Gulf News reported, and Khaleej Times later reported that six Houthi drones were intercepted around the capital and in the west of the kingdom. No casualties were reported."
-     ],
-     "w": "Iran has now set out a trigger for direct naval clashes with the United States in waters that carry much of the world's oil and liquefied gas, at a time when attacks on shipping are already rising.",
-     "x": "Watch for any U.S. response and for incidents near Iranian vessels in the Gulf. Vance's letter and Iran's written conditions are the only visible channel for talks.",
-     "src": [
-      {
-       "n": "Al Arabiya",
-       "u": "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says"
-      },
-      {
-       "n": "The New Arab",
-       "u": "https://www.newarab.com/news/iran-issues-orders-aimed-breaking-us-naval-blockade"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/mena/iranian-forces-ordered-to-break-us-blockade-in-first-step-rezaei-1.500784120"
-      },
-      {
-       "n": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/"
-      },
-      {
-       "n": "Khaleej Times",
-       "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-15-2026"
-      }
-     ],
-     "art": {
-      "id": "vandevelde-fleet",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg/1280px-A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg",
-      "title": "A Large Dutch Ship with a Fleet at Sea",
-      "artist": "Willem van de Velde the Elder",
-      "year": "c. 1672",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says",
-     "m": 2
-    },
-    {
-     "k": "Markets · Stocks",
-     "h": "Dow erases its 2026 gains as rate fears and AI doubts deepen",
-     "d": "A second straight day of heavy selling left the blue-chip index lower for the year and more than 10% below its August record.",
-     "b": [
-      "U.S. stocks fell sharply for a second day on Tuesday, December 15, and the Dow Jones Industrial Average gave up all of its gains for the year. The Dow lost 786.04 points, or 1.62%, to close at 47,713.51, the Associated Press reported. The S&P 500 fell 1.30% to 6,893.46, the Nasdaq composite dropped 0.87% to 23,106.43, and the Russell 2000 index of smaller companies slid 1.34%.",
-      "By the AP's figures, the Dow is now down 0.7% for 2026 and the Nasdaq down 0.6%, while the S&P 500 is clinging to a 0.7% gain. Yahoo Finance noted that the Dow is in correction territory, more than 10% below its record close of 54,349 on August 5.",
-      "## Rates and the AI trade",
-      "Large technology companies did much of the damage. The AP named Nvidia, Apple and Microsoft among the heaviest weights. Nvidia fell 3.56% to $119.22, its lowest close since May 2025, according to Yahoo Finance, which linked the slide in part to congressional concern over its chips reaching China. Oracle went the other way, jumping about 9.7% after quarterly results beat forecasts and cloud revenue rose 80%.",
-      "Interest rates hung over the session. Treasury yields slipped after the November producer-price report showed wholesale inflation cooling slightly while remaining high, the AP said. Yahoo Finance reported that the figures strengthened the case for the Federal Reserve to raise rates again in January, and that Goldman Sachs had raised its estimate of the chance of a U.S. recession within a year to 20% from 15%.",
-      "Elsewhere, U.S. crude oil fell about 2% to $75.93 a barrel, gold rose about 1%, and the VIX, a gauge of expected stock swings, climbed to 25.3, according to Yahoo Finance's market data."
-     ],
-     "w": "When selling spreads from AI stocks to the broad market while the Fed is still expected to raise rates, it threatens household savings and corporate investment heading into 2027.",
-     "x": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on Thursday about Nvidia chips reaching China; the Fed's next decision comes in January.",
-     "src": [
-      {
-       "n": "Associated Press (via Yahoo Finance)",
-       "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
-      },
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
-      }
-     ],
-     "art": {
-      "id": "brueghel-birdtrap",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg",
-      "title": "Winter Landscape with a Bird Trap",
-      "artist": "Pieter Brueghel the Younger",
-      "year": "1630s",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-     "m": 1
-    },
-    {
-     "k": "Health · Sjögren's",
-     "h": "FDA approves first targeted drug for severe Sjögren's disease",
-     "d": "Novartis's ianalumab gives adults with the most serious form of the autoimmune disease an approved therapy aimed at its cause, though its trial gains were modest.",
-     "b": [
-      "The Food and Drug Administration has approved ianalumab, which Novartis will sell as Khondaya, for adults with severe Sjögren's disease, the company announced on Tuesday, December 15, according to AJMC and BioPharm International. Novartis calls it the first targeted treatment for the disease in the United States.",
-      "Sjögren's is the second most common rheumatic autoimmune disease. More than half a million Americans have been diagnosed, and up to a quarter are estimated to have severe disease, according to Novartis. In severe cases, overactive immune cells called B cells invade glands and tissues throughout the body, driving inflammation that causes dryness, fatigue, joint pain and sometimes serious complications in other organs, both outlets reported.",
-      "Ianalumab is an antibody that works in two ways: it removes B cells and blocks a receptor, known as BAFF-R, that the cells need to stay active and survive. It is injected under the skin.",
-      "## What the trials showed",
-      "The approval rests on two year-long trials, NEPTUNUS-1 with 275 patients and NEPTUNUS-2 with 504. In both, a monthly dose reduced disease activity, measured on a standard scale, more than a placebo did after 48 weeks: by 6.4 points against 5.1 in the first trial and 6.5 against 5.5 in the second, AJMC reported. A dose given every three months did not differ significantly from placebo. BioPharm International noted that the gaps were small and that patients' own reports of their symptoms did not differ significantly from placebo. The results were published in the New England Journal of Medicine.",
-      "Side effects were broadly similar to placebo. The most common were reactions at or after the injection and a drop in a type of white blood cell. The label warns about infections, the reactivation of hepatitis B and a possible higher risk of some cancers.",
-      "\"For the first time, certain people living with Sjögren's have an FDA-approved disease-modifying therapy,\" said Janet Church, chief executive of the Sjögren's Foundation, according to AJMC."
-     ],
-     "w": "Patients with severe Sjögren's have had no approved treatment aimed at the disease itself. A therapy that targets its immune machinery is a first, even if the measured benefit is modest.",
-     "x": "Watch for the price, insurance coverage, and how doctors weigh the drug's modest gains against its infection risks.",
-     "src": [
-      {
-       "n": "AJMC",
-       "u": "https://www.ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease"
-      },
-      {
-       "n": "BioPharm International",
-       "u": "https://www.biopharminternational.com/view/fda-approves-novartis-khondaya-as-first-targeted-therapy-for-severe-sj-gren-s-disease"
-      }
-     ],
-     "art": {
-      "id": "nga-57022",
-      "src": "https://api.nga.gov/iiif/ad49efa3-2daf-4b3e-a673-7ee17e29789c/full/!1280,1280/0/default.jpg",
-      "title": "The Young Doctor",
-      "artist": "Eastman Johnson",
-      "year": "probably c. 1848",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Bitcoin slips back toward $45,000 as rate-rise talk hits risk assets",
-     "d": "Bitcoin gave back part of its recovery as a senior Fed official signaled more rate increases, and a central bank's gold sale raised questions about reserve demand.",
-     "b": [
-      "Bitcoin fell back toward $45,000 on Tuesday afternoon, December 15, giving back part of its recovery from an overnight low near $43,670, according to CoinDesk. CoinDesk put it at $44,800 at 12:24 p.m. Eastern time, down 4% over 24 hours, and at about $45,500 an hour later. Around the stock market's close, Yahoo Finance's market data showed it near $45,234, down about 2.4% over 24 hours. Ether traded near $1,405 later in the day, down about 1.3%, according to CoinDesk's price data, with a 24-hour low of about $1,354, crypto.news reported.",
-      "The pressure came mostly from rates. John Williams, president of the New York Federal Reserve, said further rate increases will be needed next year and described the AI boom as a persistent source of inflation, CoinDesk reported. The dollar index held near its highest level since March 2025, and the Dow turned negative for the year. Liquidations of leveraged bets over the past day were estimated at between $646 million and $742 million, depending on the data provider, according to MLQ and CoinDesk.",
-      "## A central bank's verdict on gold",
-      "A separate decision in Australia drew attention from crypto investors. The Reserve Bank of Australia said it had sold about 36 tonnes of gold, close to half its holdings, beginning in late September, its first gold sale since 1997, according to European Business Magazine and Nacionale. The sales raised about 7.2 billion Australian dollars, kept as foreign-currency reserves.",
-      "Assistant Governor Christopher Kent said in a speech in Sydney that gold's rally had made the reserves more volatile and less liquid, and the bank now caps gold at 10% of its unhedged reserve portfolio. He said the sale was not a bet on the gold price. Asked about digital assets, Kent said the bank had not given them \"the time of day,\" CoinDesk reported.",
-      "CoinDesk argued that if gold struggles to pass a central bank's tests for liquidity and stability, bitcoin, with a market value of about $900 billion against gold's roughly $26 trillion and with far wider price swings, faces a much longer road to becoming a reserve asset."
-     ],
-     "w": "Bitcoin is trading as a high-risk asset tied to interest rates, and a major central bank's retreat from even part of its gold shows how far reserve managers remain from holding cryptocurrency.",
-     "x": "Watch the Fed's January meeting, the dollar, and daily flows into U.S. spot bitcoin and ether funds.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
-      },
-      {
-       "n": "European Business Magazine",
-       "u": "https://europeanbusinessmagazine.com/australia-sold-nearly-half-its-gold"
-      },
-      {
-       "n": "crypto.news",
-       "u": "https://crypto.news/ethereum-price-prediction-high-leverage-1300-support/"
-      }
-     ],
-     "art": {
-      "id": "kandinsky-raster",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Kandinsky_-_Albertina_23493%2C_Raster%2C_1923.jpg",
-      "title": "Grid",
-      "artist": "Wassily Kandinsky",
-      "year": "1923",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
-     "m": 2
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Concord",
-    "h": "What an agreement leaves unsaid",
-    "d": "The G20 found words it could share by setting aside the hardest subjects; the old question is when silence serves peace and when it only postpones it.",
-    "b": [
-     "On Tuesday afternoon near Miami, the leaders of the Group of 20 closed their summit with a document the host called the Doral Declaration. It spoke of energy, regulation, small businesses and safe passage through three troubled waterways. According to reporting by Daily Sabah, it did not mention climate change, for the first time in the group's history, and made no explicit reference to the war in Ukraine. Brazil still declined to endorse it, which kept the text from standing as an official joint declaration of the whole group.",
-     "It is easy to read a document like this as a failure, and easy to read it as a success. Both readings miss something. Every agreement among rivals is made partly of what it says and partly of what it agrees not to say. The question is never whether to leave things out. It is what is left out, and at what cost.",
-     "## The arithmetic of give and take",
-     "Edmund Burke understood this as well as anyone. In his Speech on Conciliation with America, delivered to Parliament in March 1775 as the quarrel with the colonies hardened, he argued that all government, and indeed every human benefit and every prudent act, rests on compromise and exchange. We give up some claims, he said, so that we may enjoy others. Burke was not counseling weakness. He was warning that insisting on every point of principle can lose the very thing the principles were meant to protect. Parliament did not take his advice, and the colonies were lost.",
-     "The writer of Ecclesiastes, listing the seasons of human life, set speech and silence side by side as equals: \"a time to keep silence, and a time to speak.\" The line does not tell us which time is which. That judgment is left to us, and it is the hardest one in diplomacy.",
-     "Pascal, in his Pensées, was more unsettling. He observed that if everyone knew what others said about them in their absence, there would hardly be four friends left in the world. His point was not that friendship is false, but that social peace depends on a measure of tact, on things known and not pronounced. Nations are not so different. Leaders who sat at one table this week, some of them on opposite sides of active wars, could share a text only by leaving their deepest disagreements off the page.",
-     "## A table seen from every side",
-     "The image beside this essay is Juan Gris's Still Life with Checked Tablecloth, painted in 1915, while much of Europe was at war. Gris sets ordinary objects on a table and shows them from more than one angle at once. Edges are cut and refitted; a surface seen from above meets another seen from the side. Nothing is presented whole, and yet the picture holds together. Beneath it all runs the steady grid of the checked cloth, the one pattern every fragment shares. In black and white, the checks become a quiet structure of light and dark that keeps the competing views from flying apart.",
-     "That is a fair picture of what a summit text can be at its best: a common surface on which very different perspectives can rest without pretending to be one. The danger is that the shared grid becomes the whole picture, and the objects that would not fit are simply painted out.",
-     "Marcus Aurelius, writing his Meditations in army camps along the Danube, reminded himself each morning that he would meet people who were difficult, ungrateful and hostile, and that he was made to work with them anyway, as the hands work with the feet and the upper teeth with the lower. Cooperation, for him, did not require agreement about everything. It required refusing to treat the other as an enemy by nature.",
-     "Britain's prime minister, Andy Burnham, now inherits the G20 and its unfinished business, with a summit planned for Manchester next November. The subjects left off this year's page have not gone away. The war in Ukraine continues, and the climate does not read communiqués. Silence can make room for agreement. It cannot do the work that only speech, at the right time, can do."
-    ],
-    "q": "In your own disagreements, how do you tell a silence that keeps the peace from one that only delays a reckoning?",
-    "art": {
-     "id": "gris-tablecloth",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg/1280px-Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg",
-     "title": "Still Life with Checked Tablecloth",
-     "artist": "Juan Gris",
-     "year": "1915",
-     "pos": "50% 40%"
-    },
-    "src": [
-     {
-      "n": "Daily Sabah",
-      "u": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news"
-     },
-     {
-      "n": "The Tribune (ANI)",
-      "u": "https://www.tribuneindia.com/news/usa-news/trump-passes-g20-presidency-to-uk-as-burnham-unveils-ai-health-good-growth-agenda-for-2027"
-     },
-     {
-      "n": "JBizNews",
-      "u": "https://jbiznews.com/g20-leaders-agree-doral-declaration-energy-shipping-ai-safety/"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261215-ev",
-   "label": "Tuesday, December 15, 2026",
-   "published": "2026-12-15T21:40:28+00:00"
   }
  ]
 }
