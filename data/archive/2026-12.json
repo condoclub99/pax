@@ -1,6 +1,247 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-19",
+   "plate": {
+    "id": "leonardo-selfportrait",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Leonardo_da_Vinci_-_presumed_self-portrait_-_lossless.png/1280px-Leonardo_da_Vinci_-_presumed_self-portrait_-_lossless.png",
+    "title": "Presumed Self-Portrait",
+    "artist": "Leonardo da Vinci",
+    "year": "c. 1512",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Shipping",
+     "h": "Eight nations in Berlin demand an end to attacks on shipping",
+     "d": "European and Middle Eastern powers jointly pressed for safe passage through Hormuz and the Red Sea after the heaviest day of tanker strikes since February.",
+     "b": [
+      "Foreign ministers from Germany, France, Britain, Italy, Saudi Arabia, Turkey, Egypt and Pakistan met in Berlin on Friday, December 18, and called for an immediate halt to attacks on commercial ships and civilian infrastructure in the Gulf and the Red Sea. Germany's foreign minister, Johann Wadephul, hosted the closed-door talks, Reuters reported.",
+      "In a joint statement, the eight governments demanded free and safe navigation through the Strait of Hormuz and the Bab al-Mandab strait under international law. They said the attacks were choking supply chains and flows of energy, fertiliser and food, with the heaviest burden falling on vulnerable people in the region and beyond. They welcomed the defensive naval missions already at sea: the European Union's Aspides operation, a Saudi-led maritime defence coalition and a multinational mission in Hormuz, according to the Saudi Gazette and The Defense Post.",
+      "After the talks Mr. Wadephul was blunter than the communiqué. \"Iran is holding global trade hostage in the Strait of Hormuz,\" he said, according to Reuters. Accounts of the text itself differ on whether it named Iran: Arab News reported that it did, while the versions published by the Saudi Gazette and The Defense Post call for an end to attacks without naming a culprit.",
+      "The meeting came a day after maritime security sources told Reuters that Iran had struck at least eight oil tankers within 24 hours, the most in a single day since the United States and Israel attacked Iran in February. Strikes were reported near Iraq's port of Basra, off the Emirati port of Fujairah and inside Hormuz itself, according to IranWire's summary of the reports. Pax reported Iran's own claim on Friday morning that its mines had hit ships in the strait.",
+      "Iran's foreign minister, Abbas Araqchi, criticised the gathering before it began, describing its framing on social media as provocative and escalatory, Reuters reported.",
+      "## Beyond the Gulf",
+      "The ministers also called for a ceasefire in the Black Sea so that grain exports can move, condemned Houthi attacks on Yemen and Saudi Arabia and the siege of the Yemeni city of Taiz, and urged Israel's new government to release tax revenues it holds on behalf of the Palestinian Authority, the Saudi Gazette reported. It was the group's second meeting, after one in Istanbul on October 23."
+     ],
+     "w": "The group joins Europe's four largest powers with Saudi Arabia, Turkey, Egypt and Pakistan, so its demand for open sea lanes carries weight well beyond a Western statement.",
+     "x": "The ministers agreed to meet again in Egypt in early 2027. The immediate test is whether attacks on tankers in Hormuz slow in the coming days.",
+     "src": [
+      {
+       "n": "Business Recorder (Reuters)",
+       "u": "https://www.brecorder.com/news/40454276/eight-nations-including-pakistan-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin"
+      },
+      {
+       "n": "Saudi Gazette",
+       "u": "https://saudigazette.com.sa/article/667074/saudi-arabia/r4-and-e4-foreign-ministers-call-for-urgent-regional-de-escalation-stronger-maritime-security"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/eight-nations-urge-end-to-attacks-on-ships-in-hormuz-bab-al-mandab/"
+      },
+      {
+       "n": "Eurasia Review (Arab News)",
+       "u": "https://www.eurasiareview.com/19122026-eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb/"
+      },
+      {
+       "n": "IranWire",
+       "u": "https://iranwire.com/en/news/161750-eight-tankers-attacked-in-a-single-day-across-the-middle-east"
+      }
+     ],
+     "art": {
+      "id": "nga-38382",
+      "src": "https://api.nga.gov/iiif/428ddafe-15f5-493c-8e00-f709b6c1d47b/full/!1280,1280/0/default.jpg",
+      "title": "Equestrian Portrait of Don Juan de Austria",
+      "artist": "Jusepe de Ribera",
+      "year": "1648",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.brecorder.com/news/40454276/eight-nations-including-pakistan-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin",
+     "m": 2
+    },
+    {
+     "k": "World · Cuba",
+     "h": "China protests as new U.S. sanctions hit Cuba's solar panel trade",
+     "d": "Washington's latest designations reached a Chinese-Cuban solar venture and a London bank, as Havana said its economy will shrink 12% this year.",
+     "b": [
+      "China's embassy in Havana condemned a new round of American sanctions on Saturday, December 19, after Washington blacklisted a Chinese-Cuban company that sells solar panels on the island. \"The Chinese side strongly condemns and firmly opposes this action,\" the embassy said, adding that Beijing would take all necessary measures to protect Chinese firms, according to CiberCuba. It did not say what those measures might be.",
+      "The U.S. State Department announced on Friday that it was designating 11 entities and five individuals, Al Jazeera reported. They include Havin Bank, a London lender majority-owned by Cuba's central bank, along with its chairman, two board members and a British non-executive director; four Cuban financial firms and a Panamanian subsidiary; two manufacturers; a wholesale trader; and a unit of Cuba's largest state oil company, which Washington tied to Russian involvement in the island's energy sector.",
+      "The solar business is SUMAI S.A., founded in January 2025 by Cuba's Albus S.A. and Hangzhou Iunke Industrial Development, a Chinese company, according to CiberCuba. It runs shops in Havana, Holguín and Camagüey. Secretary of State Marco Rubio said the United States would not tolerate an illegitimate regime less than 100 miles from its shores, Al Jazeera reported.",
+      "In its statement, the embassy cited United Nations figures showing that more than 2.3 million Cubans had gone without running water for over two weeks and that surgeries had been postponed for nearly 100,000 patients, including 12,000 children. It demanded that Washington lift its unilateral sanctions.",
+      "## An economy in freefall",
+      "Cuba's government said on Friday that the economy will contract by 12% this year. Economy Minister Joaquín Alonso Vázquez said that only 30% of expected tourists had arrived, 73% of hotels had closed and seven international hotel chains had pulled out, while nickel and cobalt mining had stopped and sugar output had nearly ceased, Al Jazeera reported. He called the pressure the most severe since 1993, but also blamed structural imbalances at home. Foreign Minister Bruno Rodríguez accused Washington of deliberately seeking hunger and suffering.",
+      "A former U.S. official told Al Jazeera the new sanctions would have limited effect because they are reaching the point of diminishing returns. As Pax reported on Friday evening, the Pentagon is also preparing to send troops to Guantánamo Bay for exercises."
+     ],
+     "w": "Targeting a Chinese-backed venture draws Beijing more directly into Washington's pressure campaign, while Cuba's collapse deepens a humanitarian crisis close to American shores.",
+     "x": "Beijing has not said how it will respond. Washington says any relief depends on deep and lasting reforms in Havana, and a former U.S. official expects more companies to be targeted.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know"
+      },
+      {
+       "n": "CiberCuba",
+       "u": "https://en.cibercuba.com/noticias/2026-12-19-u1-e129488-s27061-nid348649-embajada-china-emite-comunicado-sancion-impuesta"
+      },
+      {
+       "n": "CubaHeadlines",
+       "u": "https://www.cubaheadlines.com/articles/348649"
+      }
+     ],
+     "art": {
+      "id": "nga-166501",
+      "src": "https://api.nga.gov/iiif/45bad99c-e7c3-49bc-be81-dc1baccaef48/full/!1280,1280/0/default.jpg",
+      "title": "A Light on the Sea",
+      "artist": "Winslow Homer",
+      "year": "1897",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Ukraine charges a Russian-born pensioner over Kyiv car bomb",
+     "d": "Investigators say Russian intelligence lured senior officers to a booby-trapped car with a fake defence forum, killing a brigadier general and three others.",
+     "b": [
+      "Ukraine's security service, the SBU, on Saturday, December 19, charged a suspect in absentia over the car bombing in central Kyiv on December 11 that killed Brigadier General Serhii Sirchenko, Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Romaniuk and a fourth man, according to the Kyiv Post, NV and LBC.",
+      "The SBU described the suspect as a 66-year-old pensioner born in Russia's Tomsk region who had lived in Myrnohrad, in the Donetsk region, and worked for Russian intelligence. It said he brought a crossover vehicle into Ukraine, registered it in his own name and, on instructions from a handler in Russia, drove it to Kyiv with explosives in the boot, Euronews and the Kyiv Post reported.",
+      "The car carried a GSM module and a listening device, which let Russian operatives track it and set off the bomb remotely, the SBU said. To draw the officers to the vehicle, investigators say, Russian intelligence invented an international defence-industry forum and sent forged invitations, offering a shuttle ride. The SBU said the main targets were members of Ukraine's senior military leadership.",
+      "According to the SBU, the man crossed into Poland before the blast on Velyka Zhytomyrska Street and later travelled to Belarus. He is charged with a terrorist act resulting in deaths, which NV said carries a possible life sentence.",
+      "Reports differ on the fourth victim. The Kyiv Post describes him as a driver who did not know what the car held, while NV and LBC name him as Serhii Ohii, a former National Guard member. NV also noted that an investigative outlet had published a name for the suspect; the SBU has not confirmed it.",
+      "## A war behind the lines",
+      "Earlier this month the SBU said its counterintelligence officers had foiled 152 acts of sabotage and terrorism and broken up 23 Russian agent networks during 2026, the Kyiv Post reported. The charges come days before the holiday truces Pax reported on Saturday morning, which LBC said will run in three 48-hour windows between December 24 and January 8."
+     ],
+     "w": "The case shows Russia reaching Ukraine's command structure far from the front through agents and deception, not only missiles and drones.",
+     "x": "The investigation continues under Kyiv's city prosecutors with the National Police. The holiday truces are due to fall between December 24 and January 8.",
+     "src": [
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/93441"
+      },
+      {
+       "n": "NV",
+       "u": "https://english.nv.ua/russian-war/kyiv-car-bombing-suspect-charged-police-release-video-of-dec-11-blast-50669492.html"
+      },
+      {
+       "n": "LBC",
+       "u": "https://www.lbc.co.uk/article/pensioner-charged-kyiv-car-bomb-5HjdphC_2/"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"
+      }
+     ],
+     "art": {
+      "id": "malevich-blacksquare",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png",
+      "title": "Black Square",
+      "artist": "Kazimir Malevich",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.kyivpost.com/post/93441",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · EU",
+     "h": "EU opens final clusters of membership talks for Ukraine and Moldova",
+     "d": "Hungary's prime minister dropped a four-year veto, letting both countries begin full negotiations on the reforms that could one day bring them into the union.",
+     "b": [
+      "All 27 European Union governments agreed in Brussels on Friday, December 18, to open the last two of the six negotiating clusters in Ukraine's membership talks, Ukraine's envoy to the EU, Taras Kachka, said, according to Interfax-Ukraine. Moldova, whose bid has moved in step with Ukraine's, reached the same point, Euronews reported.",
+      "The EU groups the dozens of policy chapters a candidate must satisfy into six clusters. Opening one lets detailed talks begin; closing it requires the candidate to show it has adopted and applied the bloc's rules. The two newly opened clusters cover the green agenda and transport and energy links, and agriculture, resources and regional funding.",
+      "Mr. Kachka said Ukraine had opened all six within a single year. \"Now it is time for Ukraine to demonstrate that it meets the conditions,\" he wrote, Interfax-Ukraine reported.",
+      "The step became possible when Hungary's prime minister, Péter Magyar, lifted his country's veto overnight from December 16 to 17, ending a blockade that had lasted four years, according to Euronews and European Pravda. Mr. Magyar said he acted after receiving confirmation that the EU will transfer €10 billion of frozen funds to Hungary on December 23, with the remaining €6.4 billion due in 2027, and after progress on protections for the Hungarian minority in western Ukraine. He insisted the move in no way meant faster accession and said he expects the process to take more than a decade, as Serbia's has.",
+      "## A long road still",
+      "The hard part lies ahead. A European Commission letter leaked to Ukrainian media earlier this month said Kyiv had carried out only 15% of the reforms required, Euronews reported, and an EU diplomat told the outlet that accession could take ten years. President Zelensky hopes to begin closing chapters in the first half of 2027. Moldova's deputy prime minister for European integration, Cristina Gherasimov, said her country aims to be ready for membership by 2030."
+     ],
+     "w": "For two countries living in Russia's shadow, full membership talks are a political anchor to the West, and they end one of the EU's longest internal standoffs over Ukraine.",
+     "x": "Hungary's €10 billion transfer is due on December 23. EU governments must still formally approve the Commission's positive interim assessment for Moldova.",
+     "src": [
+      {
+       "n": "Interfax-Ukraine",
+       "u": "https://en.interfax.com.ua/news/general/1254557.html"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova"
+      },
+      {
+       "n": "European Pravda",
+       "u": "https://www.eurointegration.com.ua/eng/news/2026/12/17/7252343/"
+      },
+      {
+       "n": "Interfax-Ukraine",
+       "u": "https://en.interfax.com.ua/news/general/1254224.html"
+      }
+     ],
+     "art": {
+      "id": "nga-30848",
+      "src": "https://api.nga.gov/iiif/e4c66bb3-5c88-4780-9daa-ce2a17086ded/full/!1280,1280/0/default.jpg",
+      "title": "Europa and the Bull (L'enlèvement d'Europe)",
+      "artist": "Claude Lorrain",
+      "year": "1634",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://en.interfax.com.ua/news/general/1254557.html",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin tops $47,000 as short sellers are forced out",
+     "d": "A weekend rally wiped out more than $300 million in bets against bitcoin and ether, but thin holiday trading and rising global rates leave it fragile.",
+     "b": [
+      "Bitcoin extended its rebound on Saturday, December 19, trading at $47,266 on Coinbase at 8:45 a.m. in New York after touching $47,437 earlier in the morning, Bitcoin.com News reported. That left it about 7% higher than 24 hours earlier. TokenPost recorded a price of $47,006 at about 4 a.m. Eastern time, up 5.2% on the day.",
+      "The rebound has lifted bitcoin about 11% from its low of roughly $42,500 on Wednesday, December 16, according to CoinGlass data cited by Cryptonews. On-chain trackers also flagged large holders moving coins off exchanges: Lookonchain said about 4,986 bitcoin, worth some $223 million, left Binance for three new wallets on Friday, though Cryptonews cautioned that the move cannot be shown to have caused the rise.",
+      "Ether has cooled since its early jump. CoinDesk data put it at $1,536.68 at 12:32 p.m. Eastern time, up 2.8% over 24 hours, below the roughly $1,558 Pax cited in the morning edition.",
+      "The rise owed much to forced buying. Data from Coinglass cited by Bitcoin.com showed $171.6 million of bets against bitcoin and $141.8 million against ether were liquidated over 24 hours, as traders who had borrowed to wager on falling prices were made to close out. Trading volume stayed below its 30-day average, Cryptonews reported, which means relatively small orders can move prices sharply.",
+      "Fund flows have steadied. U.S. spot bitcoin exchange-traded funds took in a net $12.55 million on Friday, ending six straight sessions of withdrawals that totalled about $1.15 billion, according to SoSoValue data cited by Bitcoin.com. Fidelity's fund drew $29.73 million and BlackRock's $18.57 million, offsetting outflows elsewhere.",
+      "## Rates still set the tone",
+      "The wider backdrop is tighter money. The Bank of Japan raised its policy rate to 1.5% on Friday, its highest in 31 years, and the Federal Reserve lifted its target range to 4% to 4.25% nine days earlier, Bitcoin.com noted, with the ten-year Treasury yield near 5%. Higher returns on safe assets tend to pull money away from speculative ones. Some analysts remain wary: the research firm Ecoinometrics said there was \"very little confidence in the strength of support at $40K.\""
+     ],
+     "w": "A rally driven by short sellers being squeezed rather than by fresh buying can fade quickly, especially while central banks in Japan and the United States keep raising rates.",
+     "x": "Watch whether ETF inflows continue when U.S. markets reopen on Monday, December 21, and how thin holiday trading affects prices into year-end.",
+     "src": [
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/price/ethereum"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://www.tokenpost.com/news/investing/78773"
+      },
+      {
+       "n": "Cryptonews",
+       "u": "https://cryptonews.net/news/bitcoin/33922722/"
+      }
+     ],
+     "art": {
+      "id": "hogarth-rake",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_Rake%27s_Progress%2C_Plate_1_MET_DP827003.jpg/1280px-A_Rake%27s_Progress%2C_Plate_1_MET_DP827003.jpg",
+      "title": "A Rake’s Progress, Plate 1",
+      "artist": "William Hogarth",
+      "year": "1735",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/",
+     "m": 2
+    }
+   ],
+   "id": "20261219-pm",
+   "label": "Saturday, December 19, 2026",
+   "published": "2026-12-19T17:43:38+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-19",
    "plate": {

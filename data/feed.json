@@ -1,6 +1,247 @@
 {
- "updated": "2026-12-19T12:43:19+00:00",
+ "updated": "2026-12-19T17:43:38+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-19",
+   "plate": {
+    "id": "leonardo-selfportrait",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Leonardo_da_Vinci_-_presumed_self-portrait_-_lossless.png/1280px-Leonardo_da_Vinci_-_presumed_self-portrait_-_lossless.png",
+    "title": "Presumed Self-Portrait",
+    "artist": "Leonardo da Vinci",
+    "year": "c. 1512",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Shipping",
+     "h": "Eight nations in Berlin demand an end to attacks on shipping",
+     "d": "European and Middle Eastern powers jointly pressed for safe passage through Hormuz and the Red Sea after the heaviest day of tanker strikes since February.",
+     "b": [
+      "Foreign ministers from Germany, France, Britain, Italy, Saudi Arabia, Turkey, Egypt and Pakistan met in Berlin on Friday, December 18, and called for an immediate halt to attacks on commercial ships and civilian infrastructure in the Gulf and the Red Sea. Germany's foreign minister, Johann Wadephul, hosted the closed-door talks, Reuters reported.",
+      "In a joint statement, the eight governments demanded free and safe navigation through the Strait of Hormuz and the Bab al-Mandab strait under international law. They said the attacks were choking supply chains and flows of energy, fertiliser and food, with the heaviest burden falling on vulnerable people in the region and beyond. They welcomed the defensive naval missions already at sea: the European Union's Aspides operation, a Saudi-led maritime defence coalition and a multinational mission in Hormuz, according to the Saudi Gazette and The Defense Post.",
+      "After the talks Mr. Wadephul was blunter than the communiqué. \"Iran is holding global trade hostage in the Strait of Hormuz,\" he said, according to Reuters. Accounts of the text itself differ on whether it named Iran: Arab News reported that it did, while the versions published by the Saudi Gazette and The Defense Post call for an end to attacks without naming a culprit.",
+      "The meeting came a day after maritime security sources told Reuters that Iran had struck at least eight oil tankers within 24 hours, the most in a single day since the United States and Israel attacked Iran in February. Strikes were reported near Iraq's port of Basra, off the Emirati port of Fujairah and inside Hormuz itself, according to IranWire's summary of the reports. Pax reported Iran's own claim on Friday morning that its mines had hit ships in the strait.",
+      "Iran's foreign minister, Abbas Araqchi, criticised the gathering before it began, describing its framing on social media as provocative and escalatory, Reuters reported.",
+      "## Beyond the Gulf",
+      "The ministers also called for a ceasefire in the Black Sea so that grain exports can move, condemned Houthi attacks on Yemen and Saudi Arabia and the siege of the Yemeni city of Taiz, and urged Israel's new government to release tax revenues it holds on behalf of the Palestinian Authority, the Saudi Gazette reported. It was the group's second meeting, after one in Istanbul on October 23."
+     ],
+     "w": "The group joins Europe's four largest powers with Saudi Arabia, Turkey, Egypt and Pakistan, so its demand for open sea lanes carries weight well beyond a Western statement.",
+     "x": "The ministers agreed to meet again in Egypt in early 2027. The immediate test is whether attacks on tankers in Hormuz slow in the coming days.",
+     "src": [
+      {
+       "n": "Business Recorder (Reuters)",
+       "u": "https://www.brecorder.com/news/40454276/eight-nations-including-pakistan-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin"
+      },
+      {
+       "n": "Saudi Gazette",
+       "u": "https://saudigazette.com.sa/article/667074/saudi-arabia/r4-and-e4-foreign-ministers-call-for-urgent-regional-de-escalation-stronger-maritime-security"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/19/eight-nations-urge-end-to-attacks-on-ships-in-hormuz-bab-al-mandab/"
+      },
+      {
+       "n": "Eurasia Review (Arab News)",
+       "u": "https://www.eurasiareview.com/19122026-eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb/"
+      },
+      {
+       "n": "IranWire",
+       "u": "https://iranwire.com/en/news/161750-eight-tankers-attacked-in-a-single-day-across-the-middle-east"
+      }
+     ],
+     "art": {
+      "id": "nga-38382",
+      "src": "https://api.nga.gov/iiif/428ddafe-15f5-493c-8e00-f709b6c1d47b/full/!1280,1280/0/default.jpg",
+      "title": "Equestrian Portrait of Don Juan de Austria",
+      "artist": "Jusepe de Ribera",
+      "year": "1648",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.brecorder.com/news/40454276/eight-nations-including-pakistan-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin",
+     "m": 2
+    },
+    {
+     "k": "World · Cuba",
+     "h": "China protests as new U.S. sanctions hit Cuba's solar panel trade",
+     "d": "Washington's latest designations reached a Chinese-Cuban solar venture and a London bank, as Havana said its economy will shrink 12% this year.",
+     "b": [
+      "China's embassy in Havana condemned a new round of American sanctions on Saturday, December 19, after Washington blacklisted a Chinese-Cuban company that sells solar panels on the island. \"The Chinese side strongly condemns and firmly opposes this action,\" the embassy said, adding that Beijing would take all necessary measures to protect Chinese firms, according to CiberCuba. It did not say what those measures might be.",
+      "The U.S. State Department announced on Friday that it was designating 11 entities and five individuals, Al Jazeera reported. They include Havin Bank, a London lender majority-owned by Cuba's central bank, along with its chairman, two board members and a British non-executive director; four Cuban financial firms and a Panamanian subsidiary; two manufacturers; a wholesale trader; and a unit of Cuba's largest state oil company, which Washington tied to Russian involvement in the island's energy sector.",
+      "The solar business is SUMAI S.A., founded in January 2025 by Cuba's Albus S.A. and Hangzhou Iunke Industrial Development, a Chinese company, according to CiberCuba. It runs shops in Havana, Holguín and Camagüey. Secretary of State Marco Rubio said the United States would not tolerate an illegitimate regime less than 100 miles from its shores, Al Jazeera reported.",
+      "In its statement, the embassy cited United Nations figures showing that more than 2.3 million Cubans had gone without running water for over two weeks and that surgeries had been postponed for nearly 100,000 patients, including 12,000 children. It demanded that Washington lift its unilateral sanctions.",
+      "## An economy in freefall",
+      "Cuba's government said on Friday that the economy will contract by 12% this year. Economy Minister Joaquín Alonso Vázquez said that only 30% of expected tourists had arrived, 73% of hotels had closed and seven international hotel chains had pulled out, while nickel and cobalt mining had stopped and sugar output had nearly ceased, Al Jazeera reported. He called the pressure the most severe since 1993, but also blamed structural imbalances at home. Foreign Minister Bruno Rodríguez accused Washington of deliberately seeking hunger and suffering.",
+      "A former U.S. official told Al Jazeera the new sanctions would have limited effect because they are reaching the point of diminishing returns. As Pax reported on Friday evening, the Pentagon is also preparing to send troops to Guantánamo Bay for exercises."
+     ],
+     "w": "Targeting a Chinese-backed venture draws Beijing more directly into Washington's pressure campaign, while Cuba's collapse deepens a humanitarian crisis close to American shores.",
+     "x": "Beijing has not said how it will respond. Washington says any relief depends on deep and lasting reforms in Havana, and a former U.S. official expects more companies to be targeted.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know"
+      },
+      {
+       "n": "CiberCuba",
+       "u": "https://en.cibercuba.com/noticias/2026-12-19-u1-e129488-s27061-nid348649-embajada-china-emite-comunicado-sancion-impuesta"
+      },
+      {
+       "n": "CubaHeadlines",
+       "u": "https://www.cubaheadlines.com/articles/348649"
+      }
+     ],
+     "art": {
+      "id": "nga-166501",
+      "src": "https://api.nga.gov/iiif/45bad99c-e7c3-49bc-be81-dc1baccaef48/full/!1280,1280/0/default.jpg",
+      "title": "A Light on the Sea",
+      "artist": "Winslow Homer",
+      "year": "1897",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Ukraine charges a Russian-born pensioner over Kyiv car bomb",
+     "d": "Investigators say Russian intelligence lured senior officers to a booby-trapped car with a fake defence forum, killing a brigadier general and three others.",
+     "b": [
+      "Ukraine's security service, the SBU, on Saturday, December 19, charged a suspect in absentia over the car bombing in central Kyiv on December 11 that killed Brigadier General Serhii Sirchenko, Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Romaniuk and a fourth man, according to the Kyiv Post, NV and LBC.",
+      "The SBU described the suspect as a 66-year-old pensioner born in Russia's Tomsk region who had lived in Myrnohrad, in the Donetsk region, and worked for Russian intelligence. It said he brought a crossover vehicle into Ukraine, registered it in his own name and, on instructions from a handler in Russia, drove it to Kyiv with explosives in the boot, Euronews and the Kyiv Post reported.",
+      "The car carried a GSM module and a listening device, which let Russian operatives track it and set off the bomb remotely, the SBU said. To draw the officers to the vehicle, investigators say, Russian intelligence invented an international defence-industry forum and sent forged invitations, offering a shuttle ride. The SBU said the main targets were members of Ukraine's senior military leadership.",
+      "According to the SBU, the man crossed into Poland before the blast on Velyka Zhytomyrska Street and later travelled to Belarus. He is charged with a terrorist act resulting in deaths, which NV said carries a possible life sentence.",
+      "Reports differ on the fourth victim. The Kyiv Post describes him as a driver who did not know what the car held, while NV and LBC name him as Serhii Ohii, a former National Guard member. NV also noted that an investigative outlet had published a name for the suspect; the SBU has not confirmed it.",
+      "## A war behind the lines",
+      "Earlier this month the SBU said its counterintelligence officers had foiled 152 acts of sabotage and terrorism and broken up 23 Russian agent networks during 2026, the Kyiv Post reported. The charges come days before the holiday truces Pax reported on Saturday morning, which LBC said will run in three 48-hour windows between December 24 and January 8."
+     ],
+     "w": "The case shows Russia reaching Ukraine's command structure far from the front through agents and deception, not only missiles and drones.",
+     "x": "The investigation continues under Kyiv's city prosecutors with the National Police. The holiday truces are due to fall between December 24 and January 8.",
+     "src": [
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/93441"
+      },
+      {
+       "n": "NV",
+       "u": "https://english.nv.ua/russian-war/kyiv-car-bombing-suspect-charged-police-release-video-of-dec-11-blast-50669492.html"
+      },
+      {
+       "n": "LBC",
+       "u": "https://www.lbc.co.uk/article/pensioner-charged-kyiv-car-bomb-5HjdphC_2/"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"
+      }
+     ],
+     "art": {
+      "id": "malevich-blacksquare",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png",
+      "title": "Black Square",
+      "artist": "Kazimir Malevich",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.kyivpost.com/post/93441",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · EU",
+     "h": "EU opens final clusters of membership talks for Ukraine and Moldova",
+     "d": "Hungary's prime minister dropped a four-year veto, letting both countries begin full negotiations on the reforms that could one day bring them into the union.",
+     "b": [
+      "All 27 European Union governments agreed in Brussels on Friday, December 18, to open the last two of the six negotiating clusters in Ukraine's membership talks, Ukraine's envoy to the EU, Taras Kachka, said, according to Interfax-Ukraine. Moldova, whose bid has moved in step with Ukraine's, reached the same point, Euronews reported.",
+      "The EU groups the dozens of policy chapters a candidate must satisfy into six clusters. Opening one lets detailed talks begin; closing it requires the candidate to show it has adopted and applied the bloc's rules. The two newly opened clusters cover the green agenda and transport and energy links, and agriculture, resources and regional funding.",
+      "Mr. Kachka said Ukraine had opened all six within a single year. \"Now it is time for Ukraine to demonstrate that it meets the conditions,\" he wrote, Interfax-Ukraine reported.",
+      "The step became possible when Hungary's prime minister, Péter Magyar, lifted his country's veto overnight from December 16 to 17, ending a blockade that had lasted four years, according to Euronews and European Pravda. Mr. Magyar said he acted after receiving confirmation that the EU will transfer €10 billion of frozen funds to Hungary on December 23, with the remaining €6.4 billion due in 2027, and after progress on protections for the Hungarian minority in western Ukraine. He insisted the move in no way meant faster accession and said he expects the process to take more than a decade, as Serbia's has.",
+      "## A long road still",
+      "The hard part lies ahead. A European Commission letter leaked to Ukrainian media earlier this month said Kyiv had carried out only 15% of the reforms required, Euronews reported, and an EU diplomat told the outlet that accession could take ten years. President Zelensky hopes to begin closing chapters in the first half of 2027. Moldova's deputy prime minister for European integration, Cristina Gherasimov, said her country aims to be ready for membership by 2030."
+     ],
+     "w": "For two countries living in Russia's shadow, full membership talks are a political anchor to the West, and they end one of the EU's longest internal standoffs over Ukraine.",
+     "x": "Hungary's €10 billion transfer is due on December 23. EU governments must still formally approve the Commission's positive interim assessment for Moldova.",
+     "src": [
+      {
+       "n": "Interfax-Ukraine",
+       "u": "https://en.interfax.com.ua/news/general/1254557.html"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova"
+      },
+      {
+       "n": "European Pravda",
+       "u": "https://www.eurointegration.com.ua/eng/news/2026/12/17/7252343/"
+      },
+      {
+       "n": "Interfax-Ukraine",
+       "u": "https://en.interfax.com.ua/news/general/1254224.html"
+      }
+     ],
+     "art": {
+      "id": "nga-30848",
+      "src": "https://api.nga.gov/iiif/e4c66bb3-5c88-4780-9daa-ce2a17086ded/full/!1280,1280/0/default.jpg",
+      "title": "Europa and the Bull (L'enlèvement d'Europe)",
+      "artist": "Claude Lorrain",
+      "year": "1634",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://en.interfax.com.ua/news/general/1254557.html",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin tops $47,000 as short sellers are forced out",
+     "d": "A weekend rally wiped out more than $300 million in bets against bitcoin and ether, but thin holiday trading and rising global rates leave it fragile.",
+     "b": [
+      "Bitcoin extended its rebound on Saturday, December 19, trading at $47,266 on Coinbase at 8:45 a.m. in New York after touching $47,437 earlier in the morning, Bitcoin.com News reported. That left it about 7% higher than 24 hours earlier. TokenPost recorded a price of $47,006 at about 4 a.m. Eastern time, up 5.2% on the day.",
+      "The rebound has lifted bitcoin about 11% from its low of roughly $42,500 on Wednesday, December 16, according to CoinGlass data cited by Cryptonews. On-chain trackers also flagged large holders moving coins off exchanges: Lookonchain said about 4,986 bitcoin, worth some $223 million, left Binance for three new wallets on Friday, though Cryptonews cautioned that the move cannot be shown to have caused the rise.",
+      "Ether has cooled since its early jump. CoinDesk data put it at $1,536.68 at 12:32 p.m. Eastern time, up 2.8% over 24 hours, below the roughly $1,558 Pax cited in the morning edition.",
+      "The rise owed much to forced buying. Data from Coinglass cited by Bitcoin.com showed $171.6 million of bets against bitcoin and $141.8 million against ether were liquidated over 24 hours, as traders who had borrowed to wager on falling prices were made to close out. Trading volume stayed below its 30-day average, Cryptonews reported, which means relatively small orders can move prices sharply.",
+      "Fund flows have steadied. U.S. spot bitcoin exchange-traded funds took in a net $12.55 million on Friday, ending six straight sessions of withdrawals that totalled about $1.15 billion, according to SoSoValue data cited by Bitcoin.com. Fidelity's fund drew $29.73 million and BlackRock's $18.57 million, offsetting outflows elsewhere.",
+      "## Rates still set the tone",
+      "The wider backdrop is tighter money. The Bank of Japan raised its policy rate to 1.5% on Friday, its highest in 31 years, and the Federal Reserve lifted its target range to 4% to 4.25% nine days earlier, Bitcoin.com noted, with the ten-year Treasury yield near 5%. Higher returns on safe assets tend to pull money away from speculative ones. Some analysts remain wary: the research firm Ecoinometrics said there was \"very little confidence in the strength of support at $40K.\""
+     ],
+     "w": "A rally driven by short sellers being squeezed rather than by fresh buying can fade quickly, especially while central banks in Japan and the United States keep raising rates.",
+     "x": "Watch whether ETF inflows continue when U.S. markets reopen on Monday, December 21, and how thin holiday trading affects prices into year-end.",
+     "src": [
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/price/ethereum"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://www.tokenpost.com/news/investing/78773"
+      },
+      {
+       "n": "Cryptonews",
+       "u": "https://cryptonews.net/news/bitcoin/33922722/"
+      }
+     ],
+     "art": {
+      "id": "hogarth-rake",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_Rake%27s_Progress%2C_Plate_1_MET_DP827003.jpg/1280px-A_Rake%27s_Progress%2C_Plate_1_MET_DP827003.jpg",
+      "title": "A Rake’s Progress, Plate 1",
+      "artist": "William Hogarth",
+      "year": "1735",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/",
+     "m": 2
+    }
+   ],
+   "id": "20261219-pm",
+   "label": "Saturday, December 19, 2026",
+   "published": "2026-12-19T17:43:38+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-19",
@@ -2548,240 +2789,6 @@
    "id": "20261216-ev",
    "label": "Wednesday, December 16, 2026",
    "published": "2026-12-16T21:39:17+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-16",
-   "plate": {
-    "id": "nga-79933",
-    "src": "https://api.nga.gov/iiif/1155a052-5f8d-4168-80dc-750ca9c5e497/full/!1280,1280/0/default.jpg",
-    "title": "Home, Sweet Home",
-    "artist": "Winslow Homer",
-    "year": "c. 1863",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "War · Ukraine",
-     "h": "U.S. envoys hail prisoner swap as Zelensky presses for air defence",
-     "d": "The war's largest exchange of captives moved into its second day, but Kyiv warns that missile defences are running short as Russian strikes continue.",
-     "b": [
-      "The second day of the largest prisoner exchange of the war got under way on Wednesday, December 16, with the U.S. envoys Steve Witkoff and Jared Kushner on hand in Belarus to watch it. They flew into Gomel airport, close to the Ukrainian border, according to The Moscow Times, citing Reuters, and the German agency dpa.",
-      "Under the deal, first agreed in Abu Dhabi in November, each side is to hand back 1,702 prisoners of war, or 3,404 in all, dpa reported. Five hundred went each way on Tuesday at the Nova Huta border crossing. Kushner wrote on X on Wednesday that all 3,404 were coming home, though neither government had published a separate count for the second day in the reports Pax reviewed. Some of those transferred were seen on crutches and in wheelchairs. Both sides say more than 18,000 people have been returned since February 2022.",
-      "Kushner called the exchange a \"great breakthrough\" in talks led by Washington, and pointed to three holiday ceasefires, covering Western and Orthodox Christmas and New Year, that both sides have accepted. Dpa said it is the first time three truces have been agreed together, six days in all. The envoys held closed-door meetings with both delegations in a building near the border; no outcome had been reported by Wednesday afternoon. Russia has signalled that it intends to keep fighting, dpa noted.",
-      "## Zelensky's other message",
-      "In an interview with Reuters published on Tuesday night, President Volodymyr Zelensky repeated that he would leave office and not run again if that would end the war, and said Ukraine could accept freezing the fighting along the current front line. He said he had turned down a request from President Trump, made in a phone call on Friday, to travel to Moscow, but would meet Vladimir Putin in a neutral country or by video.",
-      "He also said the United States has delivered no Patriot interceptors since September. They are the only weapons Ukraine has that can stop Russian ballistic missiles, and he said deliveries of another system, NASAMS, have also slipped. Asked about the interview, Trump said that if Zelensky truly wanted to step aside, he should do so, ABC News reported. Russian strikes since late Tuesday have killed 11 people, Ukraine's prime minister, Sergii Koretskyi, said, according to dpa."
-     ],
-     "w": "Prisoner exchanges and holiday truces are the first concrete results of the U.S.-led talks, but they leave the core disputes over territory and security untouched.",
-     "x": "Watch for a final count of the exchange, any readout from the envoys' meetings near the border, and the first of the holiday ceasefires at Western Christmas on December 25.",
-     "src": [
-      {
-       "n": "The Moscow Times",
-       "u": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538"
-      },
-      {
-       "n": "Yahoo News (dpa)",
-       "u": "https://www.yahoo.com/news/world/articles/witkoff-kushner-observe-largest-ukraine-140324308.html"
-      },
-      {
-       "n": "Defense News (Reuters)",
-       "u": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/"
-      },
-      {
-       "n": "ABC News (Australia)",
-       "u": "https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300"
-      }
-     ],
-     "art": {
-      "id": "vangogh-zouave",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG/1280px-The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG",
-      "title": "The Zouave (drawing)",
-      "artist": "Vincent van Gogh",
-      "year": "1888",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
-     "m": 2
-    },
-    {
-     "k": "War · Gulf",
-     "h": "Iran says it has taken first steps to break the U.S. blockade",
-     "d": "Iranian commanders now talk of preemptive action against American warships, raising the risk that a months-long standoff at sea turns into direct combat.",
-     "b": [
-      "A senior Iranian army officer said on Wednesday, December 16, that the armed forces had taken initial steps to break the U.S. naval blockade of Iran, and that preemptive operations against American vessels could follow soon. Brigadier General Ahmadreza Pourdastan, who heads the army's centre for strategic studies, made the remarks to the Student News Network in Tehran, according to Arab News, citing Reuters.",
-      "His comments built on statements earlier in the week by Mohsen Rezaei, secretary of Iran's Supreme National Security Council. Rezaei told state television on Monday that Iran regards the blockade as a full act of war and warned: \"We will strike their vessels without a doubt,\" Al Jazeera reported. On Tuesday he wrote that the military had received a first directive allowing action against U.S. ships under certain conditions, while adding that Iran would not act hastily, according to the Associated Press as cited by Arab News.",
-      "## How the standoff began",
-      "The United States and Israel went to war with Iran in late February. Washington first imposed the blockade in April, lifted it in June under an interim understanding, and reimposed it on July 14 when that arrangement collapsed, Al Jazeera reported. U.S. Central Command said on Monday that it had turned back 170 commercial ships trying to reach or leave Iranian ports since July. Citing the International Monetary Fund, Al Jazeera said Iran's oil exports fell from about 1.8 million barrels a day before the war to roughly 300,000 between May and August; U.S. officials say Iran will have no crude income by the end of the year, Arab News reported.",
-      "The squeeze shows inside Iran. Inflation has run above 80 percent for seven straight months and the rial has lost about 60 percent of its value against the dollar in a year, Al Jazeera said. Shipping in the region remains dangerous: Gulf News reported, citing the UK maritime agency UKMTO, that two tankers were hit in the Strait of Hormuz this week, one linked to Qatar.",
-      "Analysts quoted by Al Jazeera doubt Iran can break the blockade by force. Mehran Kamrava of Georgetown University in Qatar said Tehran lacks the firepower and may hope Washington shoots first. Rob Geist Pinfold of King's College London expects lower-level attacks meant to make the blockade too costly, though he warned they could bring renewed U.S. strikes. At the G20 on Tuesday, President Trump called higher oil prices a small price to pay, Gulf News reported."
-     ],
-     "w": "Any Iranian attack on a U.S. warship would mark a sharp escalation in a war centred on the Strait of Hormuz, a main route for Gulf oil and gas.",
-     "x": "Watch for any confrontation at sea, statements from U.S. Central Command, and whether oil prices, now near four-month lows, react.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
-      },
-      {
-       "n": "Arab News",
-       "u": "https://www.arabnews.com/middle-east/iranian-army-official-warns-of-attacks-on-us-ships-enforcing-blockade-3016708"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
-      }
-     ],
-     "art": {
-      "id": "dore-albatross",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg/1280px-Rime_of_the_Ancient_Mariner-Albatross-Dore.jpg",
-      "title": "The Albatross, from The Rime of the Ancient Mariner",
-      "artist": "Gustave Doré",
-      "year": "1876",
-      "pos": "50% 45%"
-     },
-     "good": false,
-     "u": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
-     "m": 2
-    },
-    {
-     "k": "World · Iraq",
-     "h": "Iraq orders Iran-backed Kataib Hezbollah brigades to disband",
-     "d": "Baghdad's most direct move yet against a powerful Tehran-aligned militia tests whether the state can bring armed factions under its control during a regional war.",
-     "b": [
-      "Iraq's prime minister, Ali al-Zaidi, has ordered three brigades linked to Kataib Hezbollah, one of the strongest Iran-backed militias in the country, to disband and hand their weapons, vehicles and buildings to the state. The order was announced on Tuesday, December 15, by military spokesman Sabah al-Numan, according to Reuters and Al Jazeera. Al Jazeera identified the units as the 45th, 46th and 47th brigades and a body called the Peninsula Operations Command.",
-      "Fighters are to report to designated camps within 72 hours, although reports differ on whether that deadline applies to the fighters themselves or to the Popular Mobilisation Forces, the state-funded umbrella of mostly Shia armed groups, which must set up the camps. Reuters said anyone who keeps carrying weapons outside that structure will be treated as an outlaw and face arrest warrants.",
-      "## A standoff south of Baghdad",
-      "The move followed Kataib Hezbollah's refusal to leave its stronghold at Jurf al-Sakhar, south of Baghdad, by a Tuesday deadline, security officials told Reuters. At least 2,000 of its fighters still held four positions there. Last month the government accused the group of oil smuggling in the area, and a settlement to avoid a clash was brokered with help from Esmail Qaani, the commander of Iran's Quds Force, AFP reported via Arab News. The New Arab said allies of the group had asked for more time before Zaidi, who took office in May, moved to dissolve the units.",
-      "A Kataib Hezbollah spokesman, Jaafar al-Hussaini, called the decision \"impulsive\" and said it broke agreements with the ruling Shia coalition, but urged members to show restraint. Iraq's interior and defence ministries warned that anyone who takes up arms against the state will face firm legal action, Al Jazeera reported.",
-      "Founded in 2003, the group has been designated a terrorist organisation by the United States since 2009. Groups in its alliance claimed hundreds of attacks on U.S. targets during the regional war that began in February, and U.S. strikes killed several of its leaders, AFP reported. Iraqi political sources told AFP that Tehran would not accept the disarming of its allies, while Washington has pressed Zaidi to curb Iranian influence. Zaidi has also threatened to send forces to take over oilfields run by Iraq's Kurdish authorities, Al Jazeera said."
-     ],
-     "w": "Iraq sits between Washington and Tehran, and a showdown with Iran's closest Iraqi ally could either strengthen the state or set off fighting inside the country.",
-     "x": "The 72-hour window set on Tuesday runs out late this week; watch whether Kataib Hezbollah's fighters report to the camps or dig in at Jurf al-Sakhar.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
-      },
-      {
-       "n": "Yahoo News (Reuters)",
-       "u": "https://www.yahoo.com/news/articles/iraq-pm-orders-disbandment-three-185858696.html"
-      },
-      {
-       "n": "Arab News (AFP)",
-       "u": "https://www.arabnews.com/middle-east/who-are-kataeb-hezbollah-the-group-iraqs-prime-minister-ordered-disbanded-3016741"
-      },
-      {
-       "n": "The New Arab",
-       "u": "https://www.newarab.com/news/iraq-pm-escalates-push-disarm-kataib-hezbollah-militia"
-      }
-     ],
-     "art": {
-      "id": "titian-venier",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Titian_-_Portrait_of_the_Doge_Francesco_Venier_-_WGA22975.jpg",
-      "title": "Portrait of Doge Francesco Venier",
-      "artist": "Titian",
-      "year": "1554–56",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
-     "m": 2
-    },
-    {
-     "k": "Economy · Consumers",
-     "h": "Retail sales flat in November as cheaper gas hides solid spending",
-     "d": "Shoppers kept buying clothes, electronics and gifts despite high inflation and rising interest rates, a sign that consumer demand is holding up into the holidays.",
-     "b": [
-      "U.S. retail sales were unchanged in November from October, the Commerce Department reported on Wednesday, December 16, a result in line with economists' expectations, according to Reuters. October's figure was revised up to a 0.3 percent gain. The numbers are not adjusted for inflation.",
-      "The flat headline mostly reflects cheaper fuel. Sales at gas stations fell 5.3 percent after jumping 19.5 percent in October, the Associated Press reported, as the national average price of gasoline dropped about 11 percent during the month. AAA says pump prices are still about 50 cents a gallon higher than a year ago. Leaving out gas stations, sales rose 0.5 percent.",
-      "## Shoppers pick their spots",
-      "Spending elsewhere was firm. Clothing stores posted a 1.8 percent rise, electronics and appliance stores 1.1 percent, online sellers 0.9 percent and restaurants 0.8 percent, the AP said. Building-material and garden stores were the weak spot. A measure of core sales that strips out autos, gasoline, building materials and food services climbed 0.7 percent, Reuters reported, well above the 0.4 percent economists had forecast, though October's core gain was revised down to 0.4 percent.",
-      "\"Don't mistake flat retail sales for a flat consumer,\" Chris Osmond of Fifth Third Wealth Advisors told the AP. Others were more cautious. Brian LeBlanc of PNC Financial told Reuters that the trend over the past year has been one of slow erosion, as inflation eats into pay. Consumer prices were 3.7 percent higher in November than a year earlier, and the Federal Reserve raised its benchmark rate last week for the second time this year.",
-      "The National Retail Federation expects holiday spending in November and December to reach $1.01 trillion, up 4.2 percent from last year, though the AP noted that about half of that growth comes from higher prices.",
-      "Stocks opened higher after the report as technology shares bounced back from Tuesday's losses. In early trading the S&P 500 rose 0.5 percent and the Nasdaq composite about 1 percent, while the Dow edged up 0.1 percent, Reuters reported."
-     ],
-     "w": "Consumer spending drives most of the U.S. economy, and resilient demand makes it more likely the Fed keeps raising rates to bring inflation down.",
-     "x": "The European Central Bank announces its rate decision on Thursday, December 17, and the Federal Reserve next meets on January 26–27.",
-     "src": [
-      {
-       "n": "AP via WSLS",
-       "u": "https://www.wsls.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/"
-      },
-      {
-       "n": "Reuters via WHBL",
-       "u": "https://whbl.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/"
-      },
-      {
-       "n": "Reuters via Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-higher-open-144228859.html"
-      }
-     ],
-     "art": {
-      "id": "bruegel-carnival",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Fight_Between_Carnival_and_Lent.jpg/1280px-The_Fight_Between_Carnival_and_Lent.jpg",
-      "title": "The Fight Between Carnival and Lent",
-      "artist": "Pieter Bruegel the Elder",
-      "year": "1559",
-      "pos": "50% 45%"
-     },
-     "good": false,
-     "u": "https://www.wsls.com/business/2026/12/16/retail-sales-flatten-in-november-from-october-but-lower-gas-prices-masked-strong-spending-elsewhere/",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Bitcoin slides toward $43,000 as ETF withdrawals reach a fourth day",
-     "d": "Four days of withdrawals from U.S. bitcoin funds and a firm dollar have pushed the coin toward $43,000, while ether has held up slightly better.",
-     "b": [
-      "Bitcoin fell again early on Wednesday, December 16, touching about $43,360 on Coinbase, the bottom of its 24-hour range, according to market data compiled by CryptoTicker. It traded near $43,800 before U.S. markets opened, about 2.4 percent below its level 24 hours earlier. Fortune put bitcoin at $43,957 at 6:45 a.m. Eastern time, down about $1,330, or 2.9 percent, from a day earlier. Ether was steadier, near $1,368 on Coinbase, about 0.4 percent lower over 24 hours.",
-      "By mid-morning in New York, bitcoin was drifting toward $43,000 and was down about 8 percent for the week, FXStreet reported. That leaves it below where it stood when the morning edition of Pax went out, and far from its record of about $126,000 in October 2025.",
-      "## Money keeps leaving the funds",
-      "The clearest new signal is in the exchange-traded funds that hold bitcoin. U.S. spot bitcoin ETFs saw net withdrawals of $250.8 million on Tuesday, December 15, led by BlackRock's IBIT and Fidelity's FBTC, according to Farside Investors data cited by The Crypto Basic. That makes four straight days of outflows totalling $777.8 million, wiping out most of the $809 million that came in during the three sessions before. Ether funds went the other way, taking in about $14 million on Tuesday.",
-      "The wider backdrop has not changed. FXStreet pointed to a strong dollar, doubts about the value of AI stocks, and the Federal Reserve's signal of further rate rises after last week's increase. Higher rates make assets that pay no interest, like bitcoin, less appealing. Wednesday's flat U.S. retail sales report did little to change that view.",
-      "There is also a slower-moving worry about security. Coinbase is speeding up work on a vault designed to resist future quantum computers, The Block reported, after the U.S. National Security Agency urged organisations earlier this month to move faster to new cryptography. Yehuda Lindell, Coinbase's head of cryptography, said the firm had gone \"all hands on deck\", and that he believes bitcoin could adopt a quantum-safe upgrade as early as March. No such upgrade has been approved."
-     ],
-     "w": "Fund flows show whether large investors are still buying, and four days of withdrawals suggest institutional demand is fading as interest rates rise.",
-     "x": "Watch Wednesday's ETF flow data after the U.S. close, the European Central Bank decision on Thursday, December 17, and whether bitcoin can find a floor above $43,000.",
-     "src": [
-      {
-       "n": "Fortune",
-       "u": "https://fortune.com/article/price-of-bitcoin-12-16-2026/"
-      },
-      {
-       "n": "CryptoTicker",
-       "u": "https://cryptoticker.io/en/crypto-market-december-16-2026/"
-      },
-      {
-       "n": "FXStreet",
-       "u": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-drifts-in-the-red-as-it-searches-for-a-floor-202612161501"
-      },
-      {
-       "n": "The Crypto Basic",
-       "u": "https://thecryptobasic.com/2026/12/16/bitcoin-etfs-lose-777-8-million-in-four-trading-days-as-ethereum-etfs-return-to-positive-inflows/"
-      },
-      {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
-      }
-     ],
-     "art": {
-      "id": "nga-54946",
-      "src": "https://api.nga.gov/iiif/e53de9e6-93b7-4992-bc12-d51def477309/full/!1280,1280/0/default.jpg",
-      "title": "A Grain Merchant",
-      "artist": "Guercino",
-      "year": "c. 1620",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://fortune.com/article/price-of-bitcoin-12-16-2026/",
-     "m": 2
-    }
-   ],
-   "id": "20261216-pm",
-   "label": "Wednesday, December 16, 2026",
-   "published": "2026-12-16T17:42:58+00:00"
   }
  ]
 }
