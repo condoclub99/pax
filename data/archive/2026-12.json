@@ -1,6 +1,323 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-19",
+   "plate": {
+    "id": "nga-1121",
+    "src": "https://api.nga.gov/iiif/26a07dd0-941a-4d1c-8381-d8125547ff24/full/!1280,1280/0/default.jpg",
+    "title": "George Washington (Vaughan portrait)",
+    "artist": "Gilbert Stuart",
+    "year": "1795",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Iran says two more tankers are burning after striking its mines",
+     "d": "The Revolutionary Guards' latest claim extends a campaign against oil transfers off Oman that has cut Hormuz traffic to a fraction of its prewar level.",
+     "b": [
+      "Iran's Revolutionary Guards said on Saturday, December 19, that two oil tankers had caught fire after hitting naval mines in the early hours. One was north of Oman's Umm al-Ghanam island and the other in the eastern part of the Strait of Hormuz, near Oman's Musandam Peninsula, according to statements carried by Iranian state media and reported by Middle East Monitor and Middle East Eye. Both ships were still burning, the Guards said.",
+      "The Guards said the vessels had broken Iran's navigation restrictions by using routes it had not authorised. They did not name the tankers or say which flags they flew, who owned them, or whether any crew were hurt. None of the claims had been independently confirmed, Al Jazeera noted.",
+      "## A widening campaign",
+      "The announcement follows similar statements on Wednesday and Thursday, when Iran said tankers carrying out unauthorised ship-to-ship transfers of crude had caught fire after striking mines. Iranian accounts quoted by Al Jazeera said the ships had switched off their tracking transponders and sailed under the cover of U.S. fighter jets. Sources told Reuters that at least eight tankers were hit within 24 hours on those two days, and Iranian military figures put the number struck since the start of December at about 30, Al Jazeera reported.",
+      "Ship-to-ship transfers in the Gulf of Oman have become one of the main ways crude still leaves the region. The United States and Israel went to war with Iran on February 28, and Washington imposed a naval blockade on Iranian ports in April. The strait briefly reopened in June under a U.S.-Iran understanding, then closed again on July 8 when U.S. attacks resumed, according to Middle East Monitor.",
+      "Traffic has fallen sharply. The UK Maritime Trade Operations centre verified 174 transits in the seven days to December 16, about 80% below prewar levels, Al Jazeera said. The U.S. has said it does not provide point defence for individual ships, and at a meeting in London last week its officials urged more transits without offering extra military protection, Reuters reported.",
+      "Brent crude has traded between $80 and $90 a barrel for most of the war after peaking near $120, Gulf News reported. In Yemen, the Houthis declared all Saudi Red Sea ports to be targets after the Saudi-led coalition struck vessels and supplies at the port of Ras Isa, Al Jazeera's live coverage reported."
+     ],
+     "w": "Mines in the transfer zones off Oman threaten one of the last working outlets for Gulf crude, and the crews of every nationality who sail through them.",
+     "x": "Watch for shipowners or maritime agencies to identify the damaged tankers, and for any progress in Qatar's continuing mediation between Washington and Tehran.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+      },
+      {
+       "n": "Middle East Monitor",
+       "u": "https://www.middleeastmonitor.com/20261219-iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-2/"
+      },
+      {
+       "n": "Middle East Eye",
+       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+      },
+      {
+       "n": "Al Jazeera (live)",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+      }
+     ],
+     "art": {
+      "id": "nga-50303",
+      "src": "https://api.nga.gov/iiif/966daf66-223c-4e5c-9b7a-64b0de6bc83c/full/!1280,1280/0/default.jpg",
+      "title": "Connecticut Sea Captain",
+      "artist": "Isaac Sheffield",
+      "year": "1833",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · UN",
+     "h": "UN turns to a caretaker chief after 11 failed votes on a successor",
+     "d": "With António Guterres's term ending on December 31, the world body is preparing a stopgap it has needed only once before, in 1961.",
+     "b": [
+      "The United Nations is preparing to install a temporary leader on January 1 after the Security Council failed, in 11 rounds of informal voting since July, to agree on a successor to Secretary-General António Guterres. His term ends on December 31, according to Reuters and the Associated Press.",
+      "Al Jazeera, citing diplomats who spoke to AP and Reuters, reported that the council had settled on naming a caretaker and that the leading choice was Catherine Pollard, 66, a Guyanese official who serves as the UN's under-secretary-general for management strategy, policy and compliance and joined the organisation in 1989. Panama's UN ambassador, Eloy Alfaro de Alba, said the council's 15 members would consult their governments over the weekend and meet again on Monday. The council recommends a name and the 193-member General Assembly decides. He said the interim term would run for two months at first and could be extended.",
+      "A caretaker would keep the bureaucracy running but would not make senior appointments or launch diplomatic initiatives, the AP reported. Guterres said this week he hoped the interim period would be \"as short as possible.\"",
+      "## Vetoes and a regional claim",
+      "Seven candidates remain, among them Rebeca Grynspan of Costa Rica, who leads the UN's trade and development agency; Lana Nusseibeh of the United Arab Emirates; and Rafael Grossi of Argentina, head of the International Atomic Energy Agency. In the latest poll on Wednesday, December 16, Grynspan drew 10 votes of encouragement but two discouraging votes from permanent members, the AP reported. Diplomats told Reuters they believe the United States and Russia oppose her. Britain has withheld support for Nusseibeh over allegations, denied by the UAE, that her government backed fighters in Sudan's civil war, according to Reuters.",
+      "By custom the post rotates among regions, and many governments say it is Latin America's turn. There is also pressure to choose the first woman to hold the job in the UN's 81-year history.",
+      "The organisation has been without a chosen leader only once before. When Dag Hammarskjöld was killed in a plane crash in 1961, the General Assembly named U Thant of Burma, now Myanmar, acting secretary-general and later gave him the post. Five new elected members, including Portugal and Austria, join the council in January, which the AP said could shift the arithmetic."
+     ],
+     "w": "The deadlock shows how rivalry among the five veto-holding powers now reaches even the routine choice of who runs the UN, at a time of overlapping wars.",
+     "x": "The council is due to meet on Monday, December 21, to formalise a caretaker, with the General Assembly to confirm before the January 1 handover.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+      },
+      {
+       "n": "Al-Monitor (Reuters)",
+       "u": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief"
+      },
+      {
+       "n": "The Korea Times (AP)",
+       "u": "https://koreatimes.co.kr/world/20261217/with-time-running-out-un-fails-to-agree-on-successor-to-guterres-for-11th-time"
+      }
+     ],
+     "art": {
+      "id": "nga-46144",
+      "src": "https://api.nga.gov/iiif/63988a66-b4cb-44b5-9c07-4a28dfe9f426/full/!1280,1280/0/default.jpg",
+      "title": "Doge Andrea Gritti",
+      "artist": "Titian",
+      "year": "c. 1546/1550",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+     "m": 2
+    },
+    {
+     "k": "Politics · Arms sales",
+     "h": "U.S. clears $6 billion in Israel arms sales over Democrats' holds",
+     "d": "The State Department pushed the weapons packages past informal objections in Congress, reigniting a fight over oversight of arms sent to Israel.",
+     "b": [
+      "The State Department said on Friday, December 18, that it had approved 13 arms sales to four countries worth a combined $7.75 billion, according to Agence France-Presse. Senator Jeanne Shaheen of New Hampshire, the senior Democrat on the Senate Foreign Relations Committee, said about $6 billion of that was for Israel.",
+      "Shaheen said the administration had moved \"to blow through the longstanding holds\" she had placed on the sales. Under a long-standing informal practice, the senior members of the House and Senate foreign affairs committees review major sales before Congress is formally notified and can delay them by placing holds. The administration skipped that step and formally notified Congress on Friday, Al Jazeera reported.",
+      "## What is in the packages",
+      "The New York Times, citing government documents, reported that the sales include heavy bombs, bunker-penetrating warheads, guided munitions and interceptor missiles, Al Jazeera said. The State Department said Israel needed to replenish stockpiles after years of defending itself against Hamas, Hezbollah and other Iran-backed groups, and described America's commitment to Israel's security as unwavering. A spokesperson told Reuters the sales had been fully discussed with Congress.",
+      "Representative Gregory Meeks of New York, whom Al Jazeera described as the incoming chairman of the House Foreign Affairs Committee, said he was outraged and warned the weapons could be used in violation of U.S. and international law in Lebanon and Gaza. Congress is not due back until January, leaving little time for review.",
+      "A ceasefire brokered by President Trump has been in place in Gaza since October 2025, but Israel has killed at least 1,735 Palestinians since it began, and the Israeli military says seven of its soldiers have died, AFP reported. Shaheen urged Israel to respect the truce and to avoid a new escalation with Iran. AFP said spending on the war with Iran had become a prominent issue in U.S. politics and contributed to Republican losses in the midterm elections.",
+      "The approvals come shortly before Israel's prime minister, Gadi Eisenkot, is due to visit Mr. Trump at Mar-a-Lago, AFP reported."
+     ],
+     "w": "The move tests how much practical say Congress keeps over weapons sales to close allies, and sharpens a partisan divide over U.S. support for Israel.",
+     "x": "Watch whether Democrats try to block the sales by resolution when Congress returns in January, and what Mr. Trump and Mr. Eisenkot announce at their meeting.",
+     "src": [
+      {
+       "n": "Gulf News (AFP)",
+       "u": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.yahoo.com/news/politics/articles/white-house-accused-bypassing-congress-074957438.html"
+      },
+      {
+       "n": "Dawn (AFP)",
+       "u": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel"
+      }
+     ],
+     "art": {
+      "id": "holbein-southwell",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Sir_Richard_Southwell%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
+      "title": "Sir Richard Southwell",
+      "artist": "Hans Holbein the Younger",
+      "year": "1536",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356",
+     "m": 1
+    },
+    {
+     "k": "Justice · Immigration",
+     "h": "Judge rules the U.S. cannot hold immigrants at Guantánamo Bay",
+     "d": "A federal court found that immigration law does not let the government detain people awaiting deportation at an offshore military base.",
+     "b": [
+      "A federal judge in Washington ruled on Friday, December 18, that the Department of Homeland Security has no legal power to use Guantánamo Bay, or any other site abroad, to detain immigrants awaiting deportation, the Associated Press reported.",
+      "In an 80-page opinion, U.S. District Judge Sparkle Sooknanan rejected the government's argument that the Immigration and Nationality Act gives it broad authority to hold people with removal orders anywhere outside the country. \"Congress conferred authority that stops at the US border,\" she wrote, according to the AP. She said the court must declare the policy unlawful and set it aside.",
+      "## Who sued, and how many were held",
+      "The case was brought by two Nicaraguan nationals who were sent to the base after being ordered deported, with help from the American Civil Liberties Union. The judge certified it as a class action covering detainees first held in the United States who are or will be moved to Guantánamo. An ACLU lawyer, My Khanh Ngo, called the ruling a major win for immigrants' rights.",
+      "The judge found that 227 people were sent to the base between June 4, 2025, and February 2, 2026, according to the AP. An earlier ruling in the case, in December 2025, said about 500 had been held there between February and June 2025, Al Jazeera reported. Anadolu Agency, cited by TRT World, gave a figure from court records of 797 transfers between January 2025 and March 2026, with an average stay of 31 days.",
+      "TRT World also reported that the judge found the policy arbitrary and capricious under the Administrative Procedure Act, and noted that the government had spent $21.9 million on 31 military flights over six months without weighing cheaper options inside the country. Roughly 40% of those sent to the base were later flown back to the mainland before deportation, it said.",
+      "James Percival, the homeland security department's general counsel, accused the judge of judicial activism in a post on X. It was not immediately clear whether the administration would appeal, the AP said. The ruling comes as the Pentagon prepares to send more troops to the base for training, a plan Pax reported on Friday."
+     ],
+     "w": "The decision removes, for now, one of the administration's most visible tools of deterrence and sets up a test of how far U.S. immigration powers reach beyond its borders.",
+     "x": "Watch for a government appeal and any request to pause the ruling while higher courts review it.",
+     "src": [
+      {
+       "n": "Dayton Daily News (AP)",
+       "u": "https://www.daytondailynews.com/nation-world/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/article_02a487fa-aa7a-52a7-8882-08e7761cafa3.html"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+      },
+      {
+       "n": "TRT World",
+       "u": "https://www.trtworld.com/article/fa6f16a6ae86"
+      }
+     ],
+     "art": {
+      "id": "nga-168817",
+      "src": "https://api.nga.gov/iiif/543c6df3-90c8-45d9-9705-d91b968d4f4a/full/!1280,1280/0/default.jpg",
+      "title": "Le Défenseur (Counsel for the Defense)",
+      "artist": "Honoré Daumier",
+      "year": "c. 1862/1865",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.daytondailynews.com/nation-world/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/article_02a487fa-aa7a-52a7-8882-08e7761cafa3.html",
+     "m": 2
+    },
+    {
+     "k": "Economy · Trade",
+     "h": "Smaller importers win a path to up to $30 billion in tariff refunds",
+     "d": "Businesses that paid tariffs the Supreme Court struck down, but were left out of earlier repayments, can now seek their money back.",
+     "b": [
+      "The Trump administration agreed on Friday, December 18, to extend refunds of illegal tariffs to smaller importers who had been shut out of earlier repayments, Reuters reported. Judge Richard Eaton, who oversees all litigation over the refunds, ordered the government to update its electronic refund system within 60 days so that more importers can use it.",
+      "Up to $30 billion could be returned to those businesses, according to Reuters. Attorneys for the importers said in a joint statement that the order clears the way for \"potentially tens of thousands of importers\" to be repaid.",
+      "## How the refunds began",
+      "The Supreme Court ruled in February that tariffs imposed under the International Emergency Economic Powers Act, which the president used to justify sweeping import duties, were illegal because he had exceeded his authority. Judge Eaton began ordering refunds in March.",
+      "By November 24, customs officials said, about $138 billion of an estimated $166 billion collected under those tariffs had been paid back, Reuters reported. But lawyers who sued on behalf of smaller firms in February argued that the government's system favoured large companies with the staff and resources to file refund applications. Smaller businesses make up the great majority of those that paid the duties, Reuters said.",
+      "The government had argued that some importers would need to file their own lawsuits to recover their money. Judge Eaton rejected that position in October, when he certified a class covering importers who paid the emergency tariffs.",
+      "The administration is still weighing whether to appeal Judge Eaton's earlier ruling that importers who did not sue may claim refunds, and it had first sought to delay the extra payments while it decided, Al Jazeera reported. The judge said he was not inclined to hold up the refunds even if the government appeals, according to Reuters.",
+      "Separately, new tariffs on 14 major trading partners, imposed under different legal authorities, are due to take effect in January, Al Jazeera said."
+     ],
+     "w": "For many small manufacturers and retailers, a refund of duties already paid can mean real relief, and the order extends to them a remedy that large firms have largely already received.",
+     "x": "The government has 60 days to open its refund system to the new class of importers, which points to mid-February; watch for any appeal.",
+     "src": [
+      {
+       "n": "Reuters (via Investing.com)",
+       "u": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers"
+      }
+     ],
+     "art": {
+      "id": "piranesi-ripa",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Porto_di_Ripa_Grande_te_Rome_Veduta_del_Porto_di_Ripa_Grande_%28titel_op_object%29_Gezichten_op_Rome_%28serietitel%29_Vedute_di_Roma_disegnate_ed_incise_da_Giambattista_Piranesi_architetto_Ve%28nez%29iano_%28serietitel%29%2C_RP-P-1941-606.jpg/1280px-thumbnail.jpg",
+      "title": "The Port of Ripa Grande, Rome",
+      "artist": "Giovanni Battista Piranesi",
+      "year": "c. 1750",
+      "pos": "50% 50%"
+     },
+     "good": true,
+     "u": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Binance cuts off KuCoin under EU sanctions as bitcoin holds $47,000",
+     "d": "The world's largest exchange moved quickly to apply Europe's newest Russia sanctions, as a weekend rally lifted bitcoin and ether.",
+     "b": [
+      "Binance said it had begun restricting transfers on Friday, December 18, involving 16 crypto platforms, payment firms and banks named in the European Union's 22nd package of sanctions against Russia, which was adopted on Thursday. The list includes Peken Global, the operator of the KuCoin Global exchange, along with the payment services Cryptomus and Heleket, the exchanges Rosveksel and Netex24, and three banks: API Bank of Belgrade, OJSC MBANK and the Vietnam-Russia Joint Venture Bank, according to Bitcoin.com News, Crypto Times and CoinCentral.",
+      "Binance said users may not send funds to or receive funds from the listed entities, directly or indirectly, and that it may hold transactions for review and limit affected wallets. An exception for winding down existing business runs until January 7. Binance did not say whether the curbs apply worldwide or only in certain jurisdictions, CoinCentral reported.",
+      "## Europe's widening crypto net",
+      "The new package goes further than earlier rounds. For the first time it bans transactions with an entire country's crypto sector, Kyrgyzstan's, which the EU describes as a growing hub for evading sanctions, CoinDesk reported. It also targets platforms in Canada, Kazakhstan, Uzbekistan and the United Arab Emirates, many tied to the sanctioned Russian payment network A7.",
+      "KuCoin rejects the accusations and says it will ask EU governments to review the decision. \"We have never knowingly helped anyone to circumvent EU sanctions,\" its chief executive, BC Wong, told CoinDesk. The company says its Austrian unit is not covered by the ban, although Austria's financial regulator separately barred that unit from doing business earlier this month.",
+      "Bitcoin traded a little above $47,000 on Saturday, up more than 6% over 24 hours, and ether rose about 8.5% to roughly $1,565, according to CoinDesk. Bitcoin.com News put bitcoin at $47,266 on Coinbase at 8:45 a.m. Eastern time. About $313 million in bets against the two coins were forced closed, CoinGlass data showed.",
+      "U.S. spot bitcoin funds took in $12.6 million on Friday, ending six sessions of withdrawals totalling about $1.15 billion, CoinDesk reported. Analysts at Glassnode warned that borrowing in bitcoin futures remains high for a market of its size, leaving the rebound vulnerable."
+     ],
+     "w": "How fast large exchanges comply shows whether Europe's sanctions can actually close the crypto channels Russia uses to move money abroad.",
+     "x": "Watch KuCoin's challenge before the Council of the EU and the January 7 deadline for winding down existing ties with the listed firms.",
+     "src": [
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/exchanges/binance-restricts-transfers-with-16-providers-under-new-eu-sanctions/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      },
+      {
+       "n": "CoinCentral",
+       "u": "https://coincentral.com/binance-restricts-transfers-involving-kucoin-global-and-15-other-providers-under-eu-sanctions/"
+      },
+      {
+       "n": "Crypto Times",
+       "u": "https://www.cryptotimes.io/2026/12/18/binance-blocks-transactions-with-16-entities-under-eu-russia-sanctions/"
+      }
+     ],
+     "art": {
+      "id": "gris-checkerboard",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Juan_Gris_-_Damier_et_cartes_%C3%A0_jouer_%28Checkerboard_and_Playing_Cards%29_%281916%29.jpg",
+      "title": "Checkerboard and Playing Cards",
+      "artist": "Juan Gris",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.bitcoin.com/exchanges/binance-restricts-transfers-with-16-providers-under-new-eu-sanctions/",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Limits",
+    "h": "Where authority stops",
+    "d": "A court, a Senate hold and a deadlocked council each asked the same old question this week: what keeps power within its bounds?",
+    "b": [
+     "On Friday in Washington, a federal judge wrote that the power Congress gave the government to detain people awaiting deportation ends at the edge of the country, and so does not reach a naval base in Cuba. The same day, a senator complained that the administration had brushed aside her holds on billions of dollars in weapons sales. And in New York, fifteen governments, after eleven rounds of voting, admitted they could not agree on who should lead the United Nations, and began arranging for a caretaker to keep the lights on.",
+     "These are different stories with different stakes, and each will be argued on its merits. But they share a shape. In each, someone tried to act, and something stood in the way: a statute, a custom of consultation, a veto. Whether that resistance looks like wisdom or obstruction depends a great deal on who is pushing and who is pushed. The harder question is older than any of them. What actually keeps power inside its lines?",
+     "## Ambition against ambition",
+     "The American founders answered with machinery. In Federalist No. 51, James Madison argued that no one should rely on rulers being good, since if men were angels no government would be needed. Instead, the constitution should set the branches against one another, so that each has the motive and the means to resist the others' overreach. \"Ambition must be made to counteract ambition,\" he wrote in 1788.",
+     "Augustine, writing The City of God centuries earlier, was less confident that any arrangement could do the work alone. He told the story of a pirate brought before Alexander the Great and asked what he meant by seizing the seas. The pirate replied that he did the same as the emperor, only with a small ship rather than a fleet. Take away justice, Augustine concluded, and a kingdom is little more than a large band of robbers. Rules could restrain power, but only if people still cared what the rules were for.",
+     "Montaigne, in his essay Of Experience, offered a gentler correction. However high the seat, he observed, the person on it is still only sitting down. The limits on authority are not just written in law; they are written in the body and in time. Every office passes, and every holder will someday be a caretaker for someone else. George Washington, whose portrait by Gilbert Stuart stands at the top of this edition, is remembered as much for leaving the presidency after two terms as for anything he did in it.",
+     "## A pier into the sea",
+     "Piet Mondrian's Composition No. X, painted in 1915 and also called Pier and Ocean, is made of almost nothing: short black bars, some vertical and some horizontal, scattered across a pale field and gathered into a rough oval. Mondrian built it from studies of the sea along the Dutch coast. At first the marks look like restless water, a field of small crossings without a centre. Then, near the bottom, a narrow column of upright strokes reads as a pier reaching out into the waves, the one firm line in a moving world.",
+     "The pier is useful precisely because it ends. It gives people a place to stand above the water and a point beyond which they cannot walk. A pier that ran on forever would not be a stronger pier; it would be no pier at all, only a bridge to nowhere. Mondrian's painting holds those two forces in balance, the made thing and the open sea, without letting either swallow the other.",
+     "The week's news suggests that balance is never settled for long. Where institutions still function, the limits are argued over in courts, committees and council chambers, sometimes clumsily and often slowly. In the Strait of Hormuz, where Iran says two more tankers were set ablaze by its mines on Saturday, the only limit that seems to remain is the one force can impose, and the ships that test it pay the price. Between those two worlds lies most of the history of politics, and the quiet daily work of keeping the pier from washing away."
+    ],
+    "q": "Which limits on your own authority, at work or at home, have you come to be grateful for?",
+    "art": {
+     "id": "mondrian-x",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Piet_Mondriaan_-_Composition_no._X_%28authentic%29_-_B25_-_Piet_Mondrian%2C_catalogue_raisonn%C3%A9.jpg",
+     "title": "Composition No. X (Pier and Ocean)",
+     "artist": "Piet Mondrian",
+     "year": "1915",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Dayton Daily News (AP)",
+      "u": "https://www.daytondailynews.com/nation-world/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/article_02a487fa-aa7a-52a7-8882-08e7761cafa3.html"
+     },
+     {
+      "n": "Gulf News (AFP)",
+      "u": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261219-ev",
+   "label": "Saturday, December 19, 2026",
+   "published": "2026-12-19T21:47:27+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-19",
    "plate": {
