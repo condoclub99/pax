@@ -1,6 +1,391 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-19",
+   "plate": {
+    "id": "nga-79",
+    "src": "https://api.nga.gov/iiif/5dc133fb-5304-4ccb-b715-9361f638f281/full/!1280,1280/0/default.jpg",
+    "title": "Self-Portrait",
+    "artist": "Rembrandt van Rijn",
+    "year": "1659",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Black Sea",
+     "h": "Drones hit three ships off Romania days before holiday truces begin",
+     "d": "The strikes near the mouth of the Danube, partly inside a NATO member's waters, test a Christmas ceasefire meant to cover the Black Sea.",
+     "b": [
+      "Drones struck three merchant ships in the Black Sea off Romania's coast on Friday, December 18, setting at least two of them on fire and leaving one captain missing. The attacks came near Sulina, the town where the Danube's main shipping channel meets the sea, and at least one of the vessels was hit inside Romanian territorial waters.",
+      "Raed Arafat, the Romanian official who leads the country's emergency response, said all three ships had been hit by aerial drones, according to Reuters reporting carried by Ukrinform. No government formally said where the drones were launched from.",
+      "## Three ships, one missing captain",
+      "The first vessel hit was the Oris Sofi, a Panama-flagged tanker with 14 crew aboard, which caught fire after being struck earlier in the day. Its captain, a Turkish national according to Marine Insight, is missing. Thirteen crew members were brought ashore and one was injured, according to Ukrinform and Marine Insight. Euronews reported that the ship had been sailing from Turkey to the Ukrainian Danube port of Izmail. Accounts of its cargo differ: Ukrinform said it was carrying oil and chemicals, while Marine Insight reported that it was empty and that the fire began in the crew quarters.",
+      "Two more ships were struck in the evening. The GMA Sultan, a Togo-flagged cargo vessel with 16 crew, lost radio contact after being hit a few nautical miles off the entrance to the Sulina Canal, in Romanian waters; rescuers later reported its fire was out. The Queen B II, a Cyprus-flagged container ship bound for the Romanian port of Galati, was also hit, but its 13 crew were reported safe. Marine Insight said a drone also fell into the sea and exploded near a rescue vessel taking part in the response.",
+      "Romania's foreign ministry strongly condemned the attacks, calling them \"yet another irresponsible escalation\" and tying them to Russia's war against Ukraine, Euronews reported. Bucharest briefed its NATO allies and European Union partners, and the defence ministry sent fighter jets aloft to watch for drones, according to Marine Insight. Moscow has repeatedly denied targeting Ukraine's neighbours.",
+      "## A truce that is meant to reach the sea",
+      "The strikes land just days before a series of holiday ceasefires announced by Russia's Defence Ministry: December 24 to 26, December 31 to January 2, and January 6 to 8, the Orthodox Christmas. On Thursday, Kremlin spokesman Dmitry Peskov first said the terms did not mention the Black Sea, then corrected himself to say the pause would cover its waters as long as Ukraine carried out no strikes there, according to The Moscow Times and Ukrinform.",
+      "President Volodymyr Zelensky said on Friday that Kyiv had agreed to the three pauses and that they amounted to a complete ceasefire at sea as well as on land. He said Ukraine had proposed going further, with one unbroken truce from December 24 through January 8, but added that he had heard no positive signal from Moscow, Ukrinform reported.",
+      "The Danube ports are among Ukraine's few remaining routes for exports and fuel imports, and ships bound for them pass close to Romania's shore. Attacks there put NATO territory and neutral seafarers in the line of fire."
+     ],
+     "w": "Strikes on merchant ships in a NATO member's waters raise the risk of the war spilling over, and they cast doubt on how much a holiday truce at sea will hold.",
+     "x": "Watch whether Romania or its allies attribute the drones, whether the search finds the Oris Sofi's captain, and whether the first truce period begins on December 24 as planned.",
+     "src": [
+      {
+       "n": "Euronews (via Yahoo News)",
+       "u": "https://ca.news.yahoo.com/captain-missing-drones-strike-three-085102870.html"
+      },
+      {
+       "n": "Ukrinform",
+       "u": "https://ukrinform.net/rubric-ato/4196973-drones-strike-three-ships-in-black-sea-off-romanian-coast.html"
+      },
+      {
+       "n": "Marine Insight",
+       "u": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
+      },
+      {
+       "n": "The Moscow Times",
+       "u": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
+      },
+      {
+       "n": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html"
+      }
+     ],
+     "art": {
+      "id": "nga-11342",
+      "src": "https://api.nga.gov/iiif/39081ece-e3b2-4492-a02c-214ada70b498/full/!1280,1280/0/default.jpg",
+      "title": "Fisherman at Saint Ives",
+      "artist": "Anders Zorn",
+      "year": "1891",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://ca.news.yahoo.com/captain-missing-drones-strike-three-085102870.html",
+     "m": 2
+    },
+    {
+     "k": "World · Gaza",
+     "h": "Israel reportedly gives Hamas four months to disarm or face assault",
+     "d": "Israel's new government is signalling that the Gaza truce could collapse in the spring, even as strikes and winter cold keep claiming lives.",
+     "b": [
+      "Israel's government is prepared to give Hamas four months to hand over its weapons under the Board of Peace disarmament plan before the military launches another offensive in Gaza, Israel's Channel 12 news reported, according to The National. Defence Minister Avigdor Liberman has reportedly ordered the army to draw up operational plans, including for a reoccupation of Gaza City.",
+      "In a recording that Channel 12 said it obtained, Prime Minister Gadi Eisenkot told mayors of towns near the Gaza border that he did not expect Hamas to disarm willingly, and that targeted killings and strikes would continue. He argued that the group was growing stronger on the aid entering the territory, which he put at 600 trucks a day.",
+      "Aid agencies describe a very different picture. A UNICEF spokesperson, Lilly Carlisle, said only 290 aid trucks entered Gaza in the past week out of 4,200 expected, Al Jazeera reported, and six UN and aid groups told Reuters that restrictions had not eased since Israel's change of government.",
+      "## Strikes and cold",
+      "Before dawn on Saturday, an Israeli air strike hit a home in the Maghazi refugee camp in central Gaza. The Associated Press, citing health officials, reported that a woman and a 15-year-old girl were killed. Al Jazeera, citing the Palestinian news agency Wafa, named them as Suha Abu Shawarib, 43, and her 14-year-old daughter, Alma Ismail. The National's account also listed a man among the dead. The Israeli military said it had targeted a Hamas militant and was reviewing the results.",
+      "Gaza's Health Ministry says about 39 Palestinians have been killed since Mr. Eisenkot's government took office on December 10, and at least 1,788 since the US-brokered ceasefire began in October 2025, according to the AP. Many of the dead were civilians.",
+      "The ministry also reported that a 33-day-old girl, Raja Abu Hatab, died of cold in Khan Younis on Friday, the third infant to die of exposure this winter. About 1.4 million people in Gaza are living in tents, Al Jazeera reported.",
+      "Mr. Eisenkot said on Friday that he remains committed to President Trump's 20-point Gaza plan, and the two leaders are expected to meet in Washington next week, the AP reported. He has also said Israeli troops will stay in Gaza for a very long time.",
+      "In the occupied West Bank, the army said it had raised its readiness and reinforced its forces after an intelligence warning of a planned attack on Israeli civilians, and it closed off several Palestinian cities and villages, according to the AP.",
+      "The new government inherited a plan that depends on outsiders. Benjamin Netanyahu's government approved the entry of an international stabilisation force only in its final days, and approval for vetted recruits to a new Gaza police force to train in Egypt came after the change of power, The National reported."
+     ],
+     "w": "A four-month clock would make Hamas's disarmament, the hardest part of the ceasefire plan, the trigger for a possible return to full-scale war.",
+     "x": "Watch Mr. Eisenkot's expected meeting with Mr. Trump in Washington next week, and whether aid deliveries rise as winter deepens.",
+     "src": [
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/19/gaza-faces-new-assault-if-hamas-does-not-disarm-in-four-months-say-israeli-media/"
+      },
+      {
+       "n": "Associated Press (via WSLS)",
+       "u": "https://www.wsls.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+      }
+     ],
+     "art": {
+      "id": "nga-10515",
+      "src": "https://api.nga.gov/iiif/26ad819a-ec8d-4569-9042-d106a0e09849/full/!1280,1280/0/default.jpg",
+      "title": "In the Rain: Mother and Children (Sous la pluie: La mere et les enfants)",
+      "artist": "Théophile Alexandre Steinlen",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.thenationalnews.com/news/mena/2026/12/19/gaza-faces-new-assault-if-hamas-does-not-disarm-in-four-months-say-israeli-media/",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Taiwan",
+     "h": "Washington says Beijing misquoted Trump on Taiwan's leader",
+     "d": "The dispute over a dinner remark shows how closely Taipei and Beijing parse every word of Mr. Trump's warming ties with Xi Jinping.",
+     "b": [
+      "The U.S. State Department said on Friday that China had misquoted President Trump on Taiwan, rejecting Beijing's account of what he told Chinese leader Xi Jinping over dinner earlier in the week.",
+      "The two men dined on Tuesday, December 15, at Mr. Trump's golf resort in Doral, Florida, as the Group of 20 summit there drew to a close. Afterward, China's foreign ministry said Mr. Trump had told Mr. Xi that the United States did not support the views and actions of Taiwan's leader, according to Reuters and the Associated Press.",
+      "That would have been an unusual step. Washington takes no position on Taiwan's sovereignty, sells the island weapons under U.S. law and is its most important informal backer. China claims Taiwan as its own territory and has not ruled out force to take it.",
+      "An unnamed State Department official called the Chinese version \"an inaccurate quote\" and said U.S. policy toward Taiwan had not changed, Reuters reported. The department reaffirmed its one-China policy and its long-standing commitments, the AP said. Mr. Trump told Reuters on Wednesday that Taiwan had not come up much in his talks with Mr. Xi. The White House has issued no formal readout of the dinner.",
+      "Asked on Friday whether the disputed words came from Mr. Trump directly or were Beijing's summary, Chinese foreign ministry spokesperson Guo Jiakun referred reporters to the earlier statement, according to the AP.",
+      "## Taipei pushes back, and strikes a small deal",
+      "Taiwan's foreign ministry accused Beijing on Wednesday of deliberately distorting the facts to mislead the world about U.S. policy, the AP reported. Shen Yu-chung, a deputy head of Taiwan's Mainland Affairs Council, said China had used imprecise or loosely translated remarks before, according to Reuters. Taiwan is still awaiting Mr. Trump's decision on a $14 billion arms package, and Mr. Trump has not spoken with Taiwan's president, Lai Ching-te.",
+      "The quarrel comes as the wider relationship eases. Mr. Trump said after the summit that the United States would export more computer chips to China and expressed willingness to extend a trade truce tied to a January 10 deadline, according to an analysis by the American Enterprise Institute and the Institute for the Study of War. A White House official said on Thursday that neither chip-export policy nor the U.S. stance on Taiwan had changed.",
+      "Across the strait, there was a rare moment of practical cooperation. Taiwan said on Thursday that it had reached agreement with China on flight safety around Xiamen's new Xiang'an airport, which opens on January 21 and lies about 3 kilometres from Taiwan's Kinmen islands at the closest point, Reuters reported. Ho Shu-ping, head of Taiwan's civil aviation agency, said the arrangement sets strict altitude separation and fixed flight paths to protect Kinmen's airport."
+     ],
+     "w": "Any hint that Washington is distancing itself from Taiwan's elected leader would shift the balance across the strait, which is why both capitals moved quickly to contest the wording.",
+     "x": "Watch for a decision on the $14 billion arms sale, the January 10 deadline on the U.S.-China trade truce, and the Xiamen airport's opening on January 21.",
+     "src": [
+      {
+       "n": "Associated Press (via PBS NewsHour)",
+       "u": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi"
+      },
+      {
+       "n": "Reuters (via TimesLIVE)",
+       "u": "https://www.timeslive.co.za/news/world/2026-12-18-us-says-china-inaccurately-quoted-trump-on-taiwan/"
+      },
+      {
+       "n": "American Enterprise Institute",
+       "u": "https://www.aei.org/commentary/china-taiwan-update-december-18-2026/"
+      },
+      {
+       "n": "Reuters (via TimesLIVE)",
+       "u": "https://www.timeslive.co.za/news/world/2026-12-17-taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety/"
+      }
+     ],
+     "art": {
+      "id": "nga-46437",
+      "src": "https://api.nga.gov/iiif/ea55879e-57f1-494d-9043-6dedb384bdc8/full/!1280,1280/0/default.jpg",
+      "title": "A Lady Writing",
+      "artist": "Johannes Vermeer",
+      "year": "c. 1665",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Korea",
+     "h": "Trump says he expects to meet Kim Jong Un in 2027",
+     "d": "Hosting South Korea's president in Florida, Mr. Trump revived hopes of summit diplomacy with North Korea while pressing Seoul hard on trade.",
+     "b": [
+      "President Trump said on Friday that he expects to meet North Korea's leader, Kim Jong Un, sometime next year, in what would be their first face-to-face meeting in more than seven years. He made the remark at Mar-a-Lago, his club in Palm Beach, Florida, as he welcomed South Korea's president, Lee Jae Myung, for talks.",
+      "Mr. Trump said he had a very good relationship with Mr. Kim and that a meeting would be scheduled in 2027, though he did not know where, according to the Associated Press and The Korea Times. He said his ties with Mr. Kim and with China's Xi Jinping were good for South Korea, and that he had briefly discussed North Korea with Mr. Xi at their summit earlier in the week. He also said he hoped Mr. Lee and Mr. Kim would talk. Asked by Mr. Trump whether the two Koreas had any dialogue, Mr. Lee replied: \"Not at all.\"",
+      "The two leaders met three times during Mr. Trump's first term, most recently at the demilitarised zone in June 2019, when he became the first sitting U.S. president to step onto North Korean soil. Those meetings produced little progress on the North's nuclear weapons. Mr. Kim has since said talks can resume only if Washington accepts North Korea as a nuclear state and drops what he calls its hostile policy, the AP reported. Mr. Kim made a state visit to Beijing about two weeks before the Florida summit, according to The Korea Times.",
+      "## Submarines, ships and a trade deficit",
+      "South Korea's national security adviser, Wi Sung-lac, briefed reporters on the talks late on Friday. He said Mr. Lee asked Mr. Trump to speed up negotiations on South Korea's plans for nuclear-powered submarines and civilian nuclear energy, which stalled after one round in June, according to The Korea Herald. Washington approved Seoul's submarine plans in a November 2025 agreement but left open how they would be fuelled.",
+      "The two leaders agreed that shipbuilding, including the construction of naval vessels, is a strategic area of cooperation, and pledged to build on Korean companies' investments in the United States, Mr. Wi said, according to The Korea Herald and Aju Press. No new investment figures or warship orders were announced.",
+      "Trade weighed on the meeting. Before the talks, Mr. Trump complained about a $90 billion trade deficit with South Korea on top of the cost of defending it, and said that if no solution was found, U.S. forces would have to leave, The Korea Herald reported. Mr. Wi said the U.S. side placed particular emphasis on the deficit and that both sides agreed to keep consulting on it. Mr. Trump also called for reviving a $3 billion-a-year defence cost-sharing deal from his first term; no such agreement was reached.",
+      "On North Korea, Mr. Wi said Mr. Lee sought continued U.S. support for dialogue to build a lasting peace, and that Mr. Trump reaffirmed his willingness to engage with Pyongyang."
+     ],
+     "w": "A new Trump-Kim summit could reopen talks with a nuclear-armed state, while the trade-and-troops pressure on Seoul tests one of America's central alliances in Asia.",
+     "x": "Watch for any response from Pyongyang, and for working-level U.S.-South Korean talks on submarines and trade early in 2027.",
+     "src": [
+      {
+       "n": "Associated Press (via CBS12)",
+       "u": "https://cbs12.com/news/florida/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un-florida-news-national-news-trump-kim-jong-un"
+      },
+      {
+       "n": "The Korea Times",
+       "u": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-says-he-may-meet-kim-jong-un-next-year"
+      },
+      {
+       "n": "The Korea Herald",
+       "u": "https://www.koreaherald.com/article/10974699"
+      },
+      {
+       "n": "Aju Press",
+       "u": "https://www.ajupress.com/view/20261219135527286"
+      }
+     ],
+     "art": {
+      "id": "nga-1206",
+      "src": "https://api.nga.gov/iiif/4ea98624-ae65-408f-8322-745527f6c352/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Gentleman with a Tall Hat and Gloves",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1656/1658",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://cbs12.com/news/florida/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un-florida-news-national-news-trump-kim-jong-un",
+     "m": 2
+    },
+    {
+     "k": "Health · Ebola",
+     "h": "WHO chief reaches Congo's Ebola zone as the IMF frees $755 million",
+     "d": "New money and a personal push for truces aim at the fastest-growing Ebola outbreak on record, where violence keeps health workers from patients.",
+     "b": [
+      "The head of the World Health Organization, Tedros Adhanom Ghebreyesus, arrived on Saturday in Bunia, in Congo's violence-torn Ituri province, to press for truces that would let health workers reach communities hit by Ebola, the Associated Press reported. It is his third visit to Congo since the outbreak was declared in May. On Friday he met the prime minister and foreign minister in Kinshasa, and he is expected to travel on to Beni.",
+      "Pax reported on Friday afternoon that Dr. Tedros was calling for pauses in the fighting. His trip now takes that appeal to the provinces where the outbreak is worst.",
+      "## A record outbreak",
+      "The epidemic is the deadliest Congo has recorded. More than 6,600 people have died and more than 13,300 have been infected, according to figures from the International Rescue Committee released on Friday and reported by Al Jazeera. The AP, citing Congolese government data, said more than 13,000 people have been infected and about half have died. Dr. Tedros has called it the fastest-growing Ebola outbreak on record.",
+      "The outbreak is caused by the Bundibugyo virus, a rare form of Ebola for which there is no approved vaccine or treatment, though trials of both are under way in the hardest-hit areas. It has spread to eight provinces, four of which are engulfed in violence by armed groups.",
+      "Insecurity is the biggest obstacle, Dr. Tedros has said. More than 130 attacks on health facilities have been reported since May, and last week he urged the UN Security Council to secure ceasefires of at least six months. Doctors Without Borders said its Ebola treatment centre in Beni was hit by two arson attacks on Wednesday; no one was hurt. \"It's a vicious circle,\" said Erik Engel, the group's project coordinator in Beni.",
+      "Fear is keeping people from care. An IRC survey of 334 households in five areas of Beni found that nearly 45% had postponed or avoided treatment. At least 34,000 people were displaced in November by violence attributed to the ADF rebel group, more than 1,000 of them at high risk of Ebola, Al Jazeera reported. Some responders have also gone on strike over late pay, according to the AP.",
+      "## Money for the response",
+      "The International Monetary Fund said on Friday that it had unlocked about $755 million for Congo after completing reviews of two lending programmes, Reuters reported. It also raised the country's access to financing by 399.75 million Special Drawing Rights, its reserve asset, to fight Ebola and prepare for future health emergencies. Kenji Okamura, an IMF deputy managing director, said the outbreak was weighing on Congo with a high human toll and disruption to economic activity. The fund also urged the government to restrain spending and raise more revenue."
+     ],
+     "w": "Ebola cannot be contained where health teams cannot work safely, so the success of new funding depends on whether armed groups and governments agree to pause the fighting.",
+     "x": "Watch Dr. Tedros's visits to Bunia and Beni this weekend and any response from armed groups or the Security Council to his call for six-month truces.",
+     "src": [
+      {
+       "n": "Associated Press (via News4JAX)",
+       "u": "https://www.news4jax.com/news/world/2026/12/19/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+      },
+      {
+       "n": "Reuters (via Report.az)",
+       "u": "https://report.az/en/other-countries/imf-unlocks-755m-for-congo-as-ebola-outbreak-spreads"
+      }
+     ],
+     "art": {
+      "id": "nga-41649",
+      "src": "https://api.nga.gov/iiif/38ce8cb8-3214-44b3-ae67-966cba664008/full/!1280,1280/0/default.jpg",
+      "title": "The Attentive Nurse",
+      "artist": "Jean Siméon Chardin",
+      "year": "1747",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.news4jax.com/news/world/2026/12/19/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response/",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Wall Street ends its sharpest three-day rally since April 2025",
+     "d": "Stocks climbed out of a correction to post a solid weekly gain, even as central banks around the world keep raising interest rates.",
+     "b": [
+      "U.S. stocks rose for a third straight day on Friday, December 18, capping a week that began with a slide into correction and ended with broad gains. The S&P 500 rose 1.46% to 7,301.33, the Dow Jones Industrial Average added 1.23% to 49,574.63, and the Nasdaq Composite climbed 1.92% to 24,888.18, Reuters reported.",
+      "For the week, the S&P 500 gained 3.33%, the Nasdaq 5.51% and the Dow 1.19%, the first weekly rise for the Dow and the S&P 500 in three weeks. Over the three sessions from Wednesday, the S&P 500 rose 5.9% and the Nasdaq 7.7%, their biggest three-day gains since late April 2025, according to Reuters. The S&P 500 had closed at 6,893.46 on Tuesday, its low point of the week, according to a tally by Wall Street Feed.",
+      "## A broad rally on a record expiry day",
+      "All 11 sectors of the S&P 500 rose on Friday, led by consumer stocks, which gained 2.1%. Trading was unusually heavy, at nearly 27 billion shares against a recent average of about 20 billion, as a record volume of options expired on the quarterly event traders call triple witching. Estimates of its size differ: Reuters cited Asym Research's figure of options tied to roughly $8.3 trillion in stocks, while Bloomberg, citing Citigroup data, put it at about $7.6 trillion.",
+      "Stephen Massocca of Wedbush told Reuters the rally reflected a rebound in beaten-down shares outside the artificial-intelligence trade and a slowdown in year-end selling for tax purposes. The Cboe Volatility Index, Wall Street's fear gauge, fell to 17.39, its lowest close since November 4.",
+      "Not everything rose. Micron fell 6.2% even after reporting earnings above expectations, because it warned about U.S. export controls, weak demand in China and data-centre regulation. That held the Philadelphia semiconductor index to a 0.1% gain after a two-day surge of 15.2%, its largest since November 2002. Nike dropped 6.7% after missing revenue estimates and reporting a steep fall in sales in China. Carnival rose 6.5% after its quarterly results.",
+      "## Rates still climbing",
+      "The backdrop remains tight money. The Federal Reserve raised its benchmark rate by a quarter point to a range of 4.00% to 4.25% on December 9 and signalled more increases in 2027, according to Wall Street Feed. On Friday, New York Fed President John Williams told CNBC that shifting sources of inflation point to the need for tighter policy, Reuters reported, and traders still expect more increases next year.",
+      "Abroad, the Bank of Japan raised its rate to 1.5% on Friday, its highest since 1995, a day after the European Central Bank lifted its deposit rate to 2.75%. A University of Michigan survey showed U.S. consumer sentiment improving in December.",
+      "U.S. markets close early on Thursday, December 24, and are shut on Christmas Day, so trading is expected to thin out next week."
+     ],
+     "w": "The rebound shows investors are still willing to buy after a sharp drop, even as rate increases from Washington to Tokyo raise the cost of money.",
+     "x": "Watch holiday-thinned trading next week and any further signals from Fed officials about the pace of rate increases in early 2027.",
+     "src": [
+      {
+       "n": "Reuters (via Investing.com)",
+       "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+      },
+      {
+       "n": "Wall Street Feed",
+       "u": "https://wallstfeed.com/week-in-review-correction-to-weekly-gain-chip-stocks-rebound-central-banks-raise-rates/"
+      },
+      {
+       "n": "Investing.com (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/options/articles/wall-street-faces-record-7-144200154.html"
+      }
+     ],
+     "art": {
+      "id": "nga-50683",
+      "src": "https://api.nga.gov/iiif/fd0cf5e3-b684-4efd-99b2-3b33cbf10a3c/full/!1280,1280/0/default.jpg",
+      "title": "Vegetable Market at Pontoise (Marché aux légumes á Pontoise)",
+      "artist": "Camille Pissarro",
+      "year": "1891",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+     "m": 2
+    },
+    {
+     "k": "Science · Astronomy",
+     "h": "Astronomers find the most chemically pristine galaxy ever seen",
+     "d": "A tiny, almost untouched galaxy from the young universe offers a rare look at the raw material left by the Big Bang.",
+     "b": [
+      "Astronomers have found a galaxy so chemically pure that it is almost made of the original gas left over from the Big Bang. The galaxy, called UMP-DLA-1, is seen as it was about 1.1 billion years after the universe began, about 12.6 billion light-years from Earth, according to Popular Science. The findings were published in the journal Nature on December 16.",
+      "Its carbon is about 11,000 times rarer than in our solar system, according to a release from NSF NOIRLab, which operates the telescope used. That makes it the galaxy with the smallest amount of heavy elements ever measured. It is also tiny, likely holding fewer than 10,000 stars, compared with 100 billion to 400 billion in the Milky Way.",
+      "## Why purity matters",
+      "The Big Bang produced almost nothing but hydrogen and helium. Nearly every heavier element, from the carbon in living things to the iron in blood, was forged later inside stars and scattered when they died. Astronomers call all of these heavier elements metals, and they use a galaxy's metal content as a clock of how many generations of stars it has hosted.",
+      "A galaxy this clean has barely begun that process. The researchers say it is the first known member of a new category, in which carbon and oxygen are too scarce for small, long-lived stars like the Sun to form efficiently. They also found an unusually high ratio of oxygen to carbon, a chemical fingerprint that can hint at what kinds of stars, if any, came before.",
+      "The study, titled A nearly pristine galaxy with ultra-low elemental abundances and written by a team of more than two dozen researchers, was co-led by Sarah Bosman of Heidelberg University and the Max Planck Institute for Astronomy, and Frederick Davies of the Max Planck Institute. \"Such a pristine galaxy was not expected to exist at this epoch,\" Dr. Bosman said in the release. Its survival suggests that untouched gas lingered far longer than models predicted.",
+      "## Found by chance",
+      "The team was not looking for it. They were using the GHOST spectrograph on the Gemini South telescope in Chile to study the cosmic web, the vast filaments of gas between galaxies, by observing distant, brilliant quasars. Gas lying between a quasar and Earth absorbs some of its light at telltale wavelengths, and one line of sight happened to pass straight through UMP-DLA-1, revealing its chemistry.",
+      "The discovery gives astronomers a real test case for theories of how stars form in nearly metal-free gas, conditions that until now could only be modelled. It may also change where they search for the first generation of stars, which has never been directly observed. Martin Still of the U.S. National Science Foundation said the galaxy offers one of the clearest views yet of the universe before it was enriched."
+     ],
+     "w": "The galaxy lets scientists test, with real data, how the first stars and galaxies formed from the Big Bang's simple ingredients.",
+     "x": "Watch for follow-up observations with larger telescopes, and for searches along other quasar sightlines for more galaxies of this new type.",
+     "src": [
+      {
+       "n": "NSF NOIRLab (via EurekAlert!)",
+       "u": "https://www.eurekalert.org/news-releases/1156074"
+      },
+      {
+       "n": "Popular Science",
+       "u": "https://www.popsci.com/science/new-pristine-galaxy-big-bang/"
+      }
+     ],
+     "art": {
+      "id": "wright-orrery",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wright_of_Derby%2C_The_Orrery.jpg/1280px-Wright_of_Derby%2C_The_Orrery.jpg",
+      "title": "A Philosopher Lecturing on the Orrery",
+      "artist": "Joseph Wright of Derby",
+      "year": "c. 1766",
+      "pos": "50% 45%"
+     },
+     "good": true,
+     "u": "https://www.eurekalert.org/news-releases/1156074",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin nears $47,000 as fund outflows pause and ether jumps",
+     "d": "A late-week rebound gave crypto some relief, but bitcoin remains roughly half its value at the start of the year as global rates rise.",
+     "b": [
+      "Bitcoin climbed to about $46,900 early on Saturday, up nearly 5% over 24 hours, while ether rose about 9% to roughly $1,558, according to price data compiled by The Crypto Basic. The rebound followed a volatile Friday in which bitcoin dipped below $44,000 in the morning before climbing back to almost $46,000 as U.S. stocks rallied, CoinDesk reported.",
+      "Even after the bounce, bitcoin is down roughly 50% for the year, according to CoinDesk. A report it cited from OAK Research, Four Pillars and Castle Labs found that bitcoin captured none of the Nasdaq's gains in 2026 while absorbing 98% of its losses.",
+      "Its record during the war with Iran shows the limits of the haven idea. CoinDesk noted that bitcoin rose about 10% in the two weeks after the U.S.-Iran war broke out in late February, but the gain did not last. Since then, CoinDesk wrote, it has traded like a macro asset that is sensitive to interest rates and the supply of money.",
+      "## ETF withdrawals pause",
+      "Spot ETFs, which hold bitcoin directly and trade like shares, have become the main channel for big investors, so their daily flows are watched as a gauge of institutional demand.",
+      "U.S. spot bitcoin exchange-traded funds took in a net $12.6 million on Friday, ending a run of daily withdrawals, according to Farside Investors data reported by crypto.news. The week as a whole still saw net outflows of $902.4 million, reversing the previous week's inflow of $571.3 million. BlackRock's iShares Bitcoin Trust lost $433.2 million over the week and Fidelity's fund $394.7 million. Ether funds went the other way, adding $47.7 million for the week, including $43 million on Friday.",
+      "Bearish bets remain heavy. Short interest in BlackRock's bitcoin fund reached a record of about 4.2% of its shares, up from about 1.3%, according to JPMorgan data cited by CoinDesk.",
+      "## Rules and rates",
+      "Ether's stronger week followed a regulatory signal that matters for the Ethereum network, where most decentralised lending takes place. On Wednesday, December 16, staff at the Securities and Exchange Commission's Division of Corporation Finance said certain permissionless crypto lending pools do not involve the offer and sale of securities, Unchained reported. The view applies when a pool's administrators lack five specific powers, including setting interest rates, adding or removing assets, and changing loan-to-value limits. It is staff guidance with no legal force, and the commission has neither approved nor disapproved it.",
+      "\"Different facts can change the result,\" cautioned Johanna Collins-Wood of Bitwise, according to Unchained.",
+      "The larger force on crypto remains tightening money. The Bank of Japan raised its benchmark rate to 1.5% on Friday, its highest since 1995, and 14 of 20 major central banks have raised rates this year, CoinDesk reported. The U.S. dollar index has risen about 4.5% this quarter. A stronger dollar and higher rates make assets that pay no interest, such as bitcoin, less attractive to many investors."
+     ],
+     "w": "Bitcoin is trading as a fragile, rate-sensitive asset rather than a haven, so its path into 2027 depends heavily on central banks and on whether fund investors return.",
+     "x": "Watch Monday's ETF flow figures to see whether Friday's inflow holds, and whether thin holiday trading amplifies price swings next week.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026/"
+      },
+      {
+       "n": "Unchained (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/crypto/articles/sec-staff-ties-defi-lending-110048905.html"
+      },
+      {
+       "n": "The Crypto Basic",
+       "u": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/"
+      }
+     ],
+     "art": {
+      "id": "mondrian-iii",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Composition_No._III.jpg/1280px-Composition_No._III.jpg",
+      "title": "Composition No. III",
+      "artist": "Piet Mondrian",
+      "year": "1921",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+     "m": 2
+    }
+   ],
+   "id": "20261219-am",
+   "label": "Saturday, December 19, 2026",
+   "published": "2026-12-19T12:43:19+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-18",
    "plate": {
