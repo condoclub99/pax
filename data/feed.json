@@ -1,6 +1,237 @@
 {
- "updated": "2026-12-20T12:50:32+00:00",
+ "updated": "2026-12-20T17:43:28+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-20",
+   "plate": {
+    "id": "nga-7502",
+    "src": "https://api.nga.gov/iiif/f44b3d3d-d3a5-4cd2-b7f2-30b4479c6741/full/!1280,1280/0/default.jpg",
+    "title": "El sueño de la razon produce monstruos (The Sleep of Reason Produces Monsters)",
+    "artist": "Francisco Goya",
+    "year": "published 1799",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Yemen",
+     "h": "Houthi drone hits a Jeddah gas company, Saudi-led coalition says",
+     "d": "The strike on Saudi Arabia's main Red Sea city came a day after the Houthis named its ports as targets, carrying their campaign closer to civilian fuel and power.",
+     "b": [
+      "A drone launched by Yemen's Houthi movement struck the Khazeen Gas Company in Jeddah on Sunday, December 20, according to the Saudi-led coalition fighting the group. Coalition spokesman Maj. Gen. Turki al-Maliki said the authorities were inspecting the site, Reuters and Arab News reported. He gave no details of damage or casualties, and the Houthis had not claimed the attack when Reuters published its report.",
+      "Khazeen, a subsidiary of the National Gas and Industrialization Company, stores and bottles liquefied petroleum gas across the kingdom, Reuters reported. Mr. al-Maliki said attacks on civilians and civilian sites would meet \"a firm response,\" according to Arab News.",
+      "The strike followed a warning on Saturday. Houthi military spokesman Yahya Saree declared Jeddah and every other Saudi port on the Red Sea to be targets, told shipping companies to withdraw their vessels and urged port workers and nearby residents to leave, Reuters and Al Jazeera reported. The group said it was answering a Saudi attack on Ras Isa, the main entry point for fuel into Houthi-held Yemen. The coalition said it had acted against three ships it accused of smuggling supplies to that port in breach of a UN inspection system.",
+      "## From refineries to the grid",
+      "The Houthis have also turned on Saudi electricity. The Saudi Energy Ministry said a projectile hit a power station in the southern province of Jazan on December 16, and that another set a transformer on fire at a distribution station in Al Madaya two days later, briefly cutting power to a small number of customers, The National and Al Jazeera reported. The Houthis say they struck three Jazan stations on Saturday; Riyadh has confirmed only the Al Madaya attack.",
+      "Saudi air strikes are hitting Yemen in turn. The Houthi-run Saba agency said strikes near Sanaa on Saturday killed seven people, Al Jazeera reported, while a later count from Houthi health officials cited by The Defense Post put the toll at 10. Neither figure can be independently checked.",
+      "Fighting between Saudi Arabia and the Houthis resumed in July, ending the relative calm that followed a UN-brokered truce in 2022, and has since become part of the wider regional war set off by U.S. and Israeli attacks on Iran, Reuters reported. Analysts quoted by The National say the group is shifting from refineries and shipping toward the utilities Saudi households rely on."
+     ],
+     "w": "With the Strait of Hormuz already disrupted, attacks on Saudi Arabia's Red Sea coast threaten the routes and services the kingdom has leaned on through the Iran war.",
+     "x": "Watch whether the coalition answers with new strikes around Hodeidah, and whether shipping lines heed the Houthi call to leave Saudi Red Sea ports.",
+     "src": [
+      {
+       "n": "Reuters via Business Recorder",
+       "u": "https://www.brecorder.com/news/40454488/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
+      },
+      {
+       "n": "Arab News",
+       "u": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/saudi-led-coalition-says-houthi-drone-hit-jeddah-gas-facility/"
+      }
+     ],
+     "art": {
+      "id": "nga-224453",
+      "src": "https://api.nga.gov/iiif/205b0055-67ee-4045-83db-bf0522a01cea/full/!1280,1280/0/default.jpg",
+      "title": "Harbor with a Large Tower (Le Port de mer à la grosse tour)",
+      "artist": "Claude Lorrain",
+      "year": "c. 1641",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.brecorder.com/news/40454488/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah",
+     "m": 2
+    },
+    {
+     "k": "War · Iran",
+     "h": "Car blast west of Tehran kills a tech expert and his driver",
+     "d": "Iranian media called Sunday's explosion a targeted assassination, recalling past killings of the country's scientists, though no one has claimed it and the victims are unnamed.",
+     "b": [
+      "An explosion in Safadasht, west of Tehran, killed a specialist at a state-backed technology company and his driver on the morning of Sunday, December 20, Iranian news agencies reported. Tasnim said a vehicle blew up at about 8:30 a.m. local time, AFP reported, and the Fars agency described the incident as a \"targeted assassination.\"",
+      "Iranian officials have not named the dead. Tasnim described the man as a senior expert at a \"knowledge-based\" company, Iran's term for state-supported technology firms. The broadcaster Al Arabiya, citing unnamed sources, said the company works in nuclear technology, according to the Times of Israel and i24NEWS, but that link has not been confirmed. Unverified reports have offered two different names for the victim.",
+      "Accounts of the blast differ in detail. Fars said fire spread from the first vehicle to a car parked nearby, while Israel Hayom reported that local fire services had not yet identified the dead. Mizan, the judiciary's news agency, said an investigation had been ordered, the Times of Israel reported.",
+      "No one has claimed responsibility. The Israeli military did not immediately respond to AFP's request for comment. Raja News, a conservative Iranian outlet, wrote that if Israel was behind the attack it would be the first such act by the government of Prime Minister Gadi Eisenkot, which took office on December 10, Israel Hayom reported.",
+      "## A familiar pattern",
+      "Iran has long accused Israel of killing its nuclear scientists and sabotaging its programme, AFP noted. An Israeli military official has said about 11 senior Iranian nuclear scientists were killed during the brief war of June 2025, according to the Times of Israel. The current U.S.-Israeli war with Iran began on February 28.",
+      "The blast comes as Washington weighs whether to resume major combat operations in the new year, and two days before Mr. Eisenkot is due to meet President Trump in Florida, Axios has reported."
+     ],
+     "w": "If confirmed as a targeted killing, the bombing would show that covert pressure on Iran's technical experts continues while the next phase of the open war is still undecided.",
+     "x": "Watch for Iran to name the victims and assign blame, and for any Iranian response before the Trump–Eisenkot meeting on Tuesday, December 22.",
+     "src": [
+      {
+       "n": "Times of Israel",
+       "u": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/"
+      },
+      {
+       "n": "AFP via Business Recorder",
+       "u": "https://www.brecorder.com/news/40454503/iran-local-media-label-explosion-near-tehran-as-assassination"
+      },
+      {
+       "n": "Israel Hayom",
+       "u": "https://www.israelhayom.com/2026/12/20/iran-two-vehicles-explode-safadasht-west-tehran"
+      },
+      {
+       "n": "i24NEWS",
+       "u": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-expert-reportedly-tied-to-iranian-nuclear-tech-firm-and-his-driver-killed-in-car-bombing-near-tehran"
+      }
+     ],
+     "art": {
+      "id": "nga-52561",
+      "src": "https://api.nga.gov/iiif/20a7829b-bd06-4a5f-8c01-2db19d600ccb/full/!1280,1280/0/default.jpg",
+      "title": "Philosopher Seated, with Globe, Book, and Compass",
+      "artist": "Giovanni Battista Tiepolo",
+      "year": "1696",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · Israel",
+     "h": "Iran, Gaza and the Saudis top Eisenkot's first talks with Trump",
+     "d": "Israel's new prime minister flies to Mar-a-Lago on Tuesday for a meeting Washington hopes will produce a shared plan for the region's wars and possible deals.",
+     "b": [
+      "Israeli Prime Minister Gadi Eisenkot will meet President Trump at Mar-a-Lago in Florida on Tuesday, December 22, less than two weeks after he was sworn in. He will fly in on the state jet and return the same day, the Times of Israel reported. According to Axios, Mr. Eisenkot's team had hoped for a January meeting, but Mr. Trump wanted it sooner, aiming to agree a joint \"playbook\" for the coming months.",
+      "Iran is the first item. Mr. Trump has said he wants to defer any decision on a new major offensive until after the new year, the Times of Israel reported, and Axios said options include a strike on an alleged fortified nuclear site. Axios reported that Mr. Eisenkot is focused on eliminating Iran's stockpile of highly enriched uranium rather than seeking regime change, while Israel Hayom wrote that he would support a joint strike.",
+      "On Gaza, Mr. Eisenkot has said he will give Mr. Trump's 20-point peace plan a chance but will use force if Hamas does not disarm. Touring border communities on Friday, he said Israeli troops would not withdraw from the so-called Yellow Line, Al Jazeera reported. Gaza's health ministry says Israeli attacks have killed at least 47 people since he took office. He is also likely to be asked to let thousands of vetted Palestinian police recruits leave Gaza to train in Egypt, according to the Times of Israel.",
+      "## The Saudi question",
+      "Washington wants progress toward normal relations between Israel and Saudi Arabia. A U.S. official told Axios that Mr. Trump will ask Mr. Eisenkot what Israel would give in return. The Saudis want steps on Gaza, the West Bank, Lebanon and Syria and a path toward a Palestinian state, Axios reported. A Gulf source told Israel Hayom that a deal would come only once Iran can no longer directly threaten Gulf states.",
+      "Lebanon and Syria are on the agenda too. Israeli forces hold buffer zones in both countries, which have slowed U.S.-led security talks, and pressure to pull back grew after an errant Israeli shell killed UN peacekeepers on the Golan Heights, the Times of Israel reported. U.S. Ambassador Mike Huckabee said he expects the meeting to be \"very positive, warm, friendly and productive.\""
+     ],
+     "w": "The meeting is the first real test of whether Israel's change of government changes its course on Iran, Gaza and Saudi normalization, choices that will shape the region in 2027.",
+     "x": "The leaders meet at 4 p.m. local time on Tuesday, December 22. Watch for any joint line on Iran and for Israel's answer on the Gaza police training plan.",
+     "src": [
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
+      },
+      {
+       "n": "Israel Hayom",
+       "u": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/"
+      },
+      {
+       "n": "Times of Israel",
+       "u": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+      }
+     ],
+     "art": {
+      "id": "nga-1208",
+      "src": "https://api.nga.gov/iiif/83fa68e7-ed75-449d-935d-deeaefb7a0dc/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Man in a Tall Hat",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1663",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin drifts near $46,500 as a large Christmas options expiry looms",
+     "d": "Prices barely moved on Sunday after a volatile week, as traders looked ahead to U.S. inflation data and billions of dollars in expiring contracts.",
+     "b": [
+      "Bitcoin traded between about $46,500 and $46,800 on Sunday, December 20, little changed from the morning. Over 24 hours it was flat to about 1% lower depending on the data source, according to CoinDesk and crypto.news. Ether held near $1,550; CoinDesk showed it up 0.4%, while crypto.news showed it down about 1%.",
+      "The calm follows a rally that briefly lifted bitcoin above $47,000 on Saturday, when a 6% jump forced traders out of more than $300 million in bets against bitcoin and ether, CoinDesk reported. Fund flows remain weak. U.S. spot bitcoin ETFs lost $902.4 million in the week through Friday, December 18, according to Farside Investors data cited by crypto.news, although Friday's small inflow of about $12.6 million ended six straight days of withdrawals.",
+      "## Rates and the Christmas expiry",
+      "The bigger pressure is interest rates. The Federal Reserve raised its target range to 4% to 4.25% on December 9, the European Central Bank raised rates on December 17 and the Bank of Japan lifted its rate to a 31-year high on December 18, CoinDesk and crypto.news reported. CoinDesk said markets see a better than 80% chance of another Fed increase in January, and observers it quoted called global tightening a serious headwind for crypto.",
+      "Traders are also watching options. Contracts covering about 209,900 bitcoin on the Deribit exchange expire on Friday, December 25, CryptoTicker reported, with the largest bets on a fall clustered at $40,000 and $35,000. Big expiries in thin holiday trading can amplify price swings. U.S. data on the PCE price index, the Fed's preferred inflation gauge, is due on Wednesday, December 23.",
+      "Sentiment is poor. The Crypto Fear and Greed Index stood at 13, deep in \"extreme fear,\" CryptoTicker reported, and bitcoin was down about 3.4% over seven days, according to crypto.news. Jeff Ko, chief analyst at the mining pool ViaBTC, told crypto.news he expects bitcoin to stay between $40,000 and $50,000 through the end of the year."
+     ],
+     "w": "With central banks in the U.S., Europe and Japan all tightening, crypto is trading as a rate-sensitive risk asset, and fund flows are steering prices more than any single headline.",
+     "x": "U.S. PCE inflation data arrives on Wednesday, December 23, and the Deribit options expire on Friday, December 25. ETF flow figures resume on Monday.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/bitcoin-price-50000-breakout-etf-outflows"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/bitcoin-price-christmas-options-expiry-46000/"
+      }
+     ],
+     "art": {
+      "id": "moneylender",
+      "src": "art/moneylender.jpg",
+      "title": "The Moneylender and His Wife",
+      "artist": "Quentin Matsys",
+      "year": "1514",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets",
+     "m": 1
+    },
+    {
+     "k": "Culture · Film",
+     "h": "Avengers and Dune give cinemas the biggest weekend on record",
+     "d": "Early estimates show an all-time opening for Avengers: Doomsday and a combined haul larger than any weekend North American theatres have seen.",
+     "b": [
+      "Avengers: Doomsday opened to an estimated $365 million in North America over the weekend of December 18 to 20, the largest debut on record, Variety and TheWrap reported. The Marvel Studios film, released by Disney in 4,020 theatres, took about $610 million abroad for a global opening of $975 million, according to Variety.",
+      "Together with Dune: Part Three, which took an estimated $78 million domestically, the two releases produced the biggest combined weekend in box office history. TheWrap put the domestic total at $465 million and Variety at more than $460 million. Both said it beat the record set in the summer, when Spider-Man: Brand New Day opened alongside The Odyssey, although they gave that earlier mark as $434 million and $437 million respectively.",
+      "The figures are estimates. TheWrap noted that Doomsday's record will be settled by Monday's actual numbers, because Brand New Day's opening, put at $357 million by TheWrap and $360 million by Variety, is close behind. Doomsday also set an opening-day record of $180 million, Variety reported, and earned $120.9 million in China, according to TheWrap.",
+      "Dune: Part Three, from Warner Bros. and Legendary, earned $181 million worldwide. It opened a little below Dune: Part Two's $82.5 million start and plays exclusively on IMAX screens for three weeks. Audiences gave Dune an A-minus CinemaScore grade, compared with a B for Doomsday, Variety reported. Critics were cooler still on the Marvel film: its 41% score on Rotten Tomatoes is the lowest of any Marvel Cinematic Universe release, against 77% for Dune, according to Variety.",
+      "The rest of the market was quiet. Every other film in the top 10 fell by 55% or more, Variety reported, with Hunger Games: Sunrise on the Reaping a distant third at about $6 million.",
+      "For cinema owners, the result is a strong end to the year. \"This weekend is monumental,\" box office analyst Paul Dergarabedian told Variety. Not everyone was impressed: TD Cowen analyst Doug Creutz told Variety that a film with Doomsday's budget, about $400 million to make, should have done better with critics and audiences."
+     ],
+     "w": "A record weekend at the start of the holiday season shows that big shared events can still fill theatres, a welcome lift for an industry that depends on them.",
+     "x": "Final weekend figures are due on Monday, December 21, and the Christmas week will show how well both films hold their audiences.",
+     "src": [
+      {
+       "n": "Variety (via Yahoo)",
+       "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html"
+      },
+      {
+       "n": "TheWrap",
+       "u": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+      }
+     ],
+     "art": {
+      "id": "nga-45878",
+      "src": "https://api.nga.gov/iiif/cd58282b-1b91-47f3-8434-03f91efb6f9d/full/!1280,1280/0/default.jpg",
+      "title": "The Tragic Actor (Rouvière as Hamlet)",
+      "artist": "Edouard Manet",
+      "year": "1866",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html",
+     "m": 2
+    }
+   ],
+   "id": "20261220-pm",
+   "label": "Sunday, December 20, 2026",
+   "published": "2026-12-20T17:43:28+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-20",
@@ -2563,228 +2794,6 @@
    "id": "20261217-ev",
    "label": "Thursday, December 17, 2026",
    "published": "2026-12-17T21:41:18+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-17",
-   "plate": {
-    "id": "matejko-stanczyk",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jan_Matejko%2C_Sta%C5%84czyk.jpg/1280px-Jan_Matejko%2C_Sta%C5%84czyk.jpg",
-    "title": "Stańczyk",
-    "artist": "Jan Matejko",
-    "year": "1862",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "War · Gulf",
-     "h": "Iran hits at least eight tankers in a day as Gulf attacks widen",
-     "d": "The biggest one-day toll since the war began lifted oil and showed Tehran targeting the routes Gulf producers use to skirt the U.S. blockade.",
-     "b": [
-      "At least eight oil tankers were struck across the Middle East in the 24 hours to Thursday morning, Reuters reported, citing maritime security sources. It was the largest number of ships hit in one day since the war with Iran began in February, and six of the eight were carrying crude.",
-      "The strikes were spread across the region. Drones hit two tankers near Iraq’s southern oil port of Basra on Wednesday, setting one ablaze; Iraqi officials said both crews were evacuated. At least two more were damaged off Fujairah in the United Arab Emirates, where cargoes are passed between ships in the Gulf of Oman. Early on Thursday another tanker was hit by an unidentified projectile while trying to cross the Strait of Hormuz, according to the British military’s UKMTO maritime agency. A tanker about 96 nautical miles off Saudi Arabia’s coast also reported an engine-room fire after being struck, The National reported.",
-      "The Lilac, a Dominica-flagged, Saudi-linked tanker that caught fire more than 30 nautical miles off Djibouti on Wednesday evening, had 26 people aboard. Djibouti’s government said 19 were rescued and seven were missing, according to Reuters, while The National, citing the security firm Vanguard Tech, put the number missing at four.",
-      "## Who is behind the strikes",
-      "Iran’s Revolutionary Guards navy said on Wednesday that four tankers were burning in the Strait of Hormuz and declared a “new phase of management” of the waterway. That claim could not be independently verified, and Iranian officials did not answer Reuters’ questions on Thursday. Maritime security sources told Reuters the Lilac may have been hit by Yemen’s Houthis, though the group has not claimed it. No one has claimed the attacks near Basra, Fujairah or the Saudi coast.",
-      "Security analysts see a pattern. The attacks have increasingly targeted the Omani side of the Hormuz shipping lanes and the ship-to-ship transfer hubs that Gulf producers have relied on to move oil around the U.S. naval blockade of Iran’s ports. Corey Ranslem, chief executive of Dryad Global, told Reuters he expects Iran to keep striking maritime and oil targets to push Gulf governments into pressing Washington to lift the blockade.",
-      "Iraq condemned the strikes near Basra as a serious violation of its sovereignty. Oil prices rose for a second day: Brent crude was up about 2% at roughly $88 a barrel on Thursday morning, a gain of about 5.5% over two sessions after it touched a four-month low earlier in the week, The National reported."
-     ],
-     "w": "The strikes target the workaround that has kept Gulf oil moving during the blockade; if those routes become too dangerous, energy prices and inflation could climb again far beyond the region.",
-     "x": "Watch whether Iran acts on hints of pre-emptive operations against the U.S. ships enforcing the blockade, and whether traffic through the Fujairah transfer zone thins in the coming days.",
-     "src": [
-      {
-       "n": "Reuters (via Al-Monitor)",
-       "u": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say"
-      },
-      {
-       "n": "The National",
-       "u": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/"
-      },
-      {
-       "n": "ABC News",
-       "u": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
-      }
-     ],
-     "art": {
-      "id": "nga-119963",
-      "src": "https://api.nga.gov/iiif/e392684c-7393-4692-9dde-fc2fb403d618/full/!1280,1280/0/default.jpg",
-      "title": "Fishing Boats Tossed before a Storm",
-      "artist": "Eugène Isabey",
-      "year": "c. 1840",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say",
-     "m": 2
-    },
-    {
-     "k": "Politics · Congress",
-     "h": "House votes 415-5 to override Trump’s veto of the Epstein files bill",
-     "d": "More than 200 Republicans broke with the president, putting the first override of his second term within reach if the Senate follows.",
-     "b": [
-      "The House voted 415 to 5 on Thursday to override President Trump’s veto of a bill meant to force the Justice Department to release more of its records on Jeffrey Epstein, according to CBS News and Axios. All five votes against came from Republicans, and more than 200 members of the president’s party joined Democrats to clear the two-thirds threshold.",
-      "Trump vetoed the measure late on Wednesday, less than an hour before it would have become law without his signature, CBS reported. In a long statement he called the bill a disaster and a Democratic diversion, argued that the department had already released everything the law allows, and warned that it could expose survivors’ identities. The Justice Department called the bill deeply flawed.",
-      "The measure builds on a 2025 law led by Representatives Thomas Massie, a Kentucky Republican, and Ro Khanna, a California Democrat. That law required the department to publish its unclassified files on Epstein and Ghislaine Maxwell, with some redactions allowed to protect victims. Trump was at first skeptical, then endorsed and signed it once it had enough Republican support to pass. The department began releasing records in December 2025 and says its search turned up about 6 million pages, roughly half of which it withheld as duplicates, privileged or irrelevant.",
-      "Lawmakers accused the administration of holding back and over-redacting files, which led to the new bill. It would let survivors, members of Congress and state attorneys general sue the department if it fails to comply. It passed the House 419 to 4 on December 1 and the Senate unanimously the next day.",
-      "## A rare rebuke",
-      "Massie told reporters the veto was the worst thing the president could have done for his own party. Even allies objected: Oversight Committee Chairman James Comer told Axios he would not have vetoed it, and Senator Tom Cotton of Arkansas wrote that he strongly disagreed with the decision. Trump had said on social media that he would veto the bill again if it were resubmitted.",
-      "Congress has overridden presidential vetoes 112 times in the nation’s history, according to CBS. The most recent came in January 2021, when both chambers reversed Trump’s veto of a defense policy bill. Once both chambers override, a bill becomes law without the president’s approval."
-     ],
-     "w": "A Senate override would be the first of Trump’s second term and would turn a long fight over the Epstein records into an enforceable legal duty for the Justice Department.",
-     "x": "The Senate, which passed the bill unanimously, has only a few days to hold its own override vote before lawmakers leave Washington for the holidays.",
-     "src": [
-      {
-       "n": "CBS News",
-       "u": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
-      },
-      {
-       "n": "Axios",
-       "u": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
-      }
-     ],
-     "art": {
-      "id": "holbein-moredrawing",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Thomas_More%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
-      "title": "Thomas More (drawing)",
-      "artist": "Hans Holbein the Younger",
-      "year": "1526–27",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
-     "m": 2
-    },
-    {
-     "k": "Economy · Central banks",
-     "h": "ECB raises rates to 2.75% as war-driven energy costs linger",
-     "d": "Europe’s central bank followed the Federal Reserve with a quarter-point increase, aiming to stop expensive energy from feeding a broader rise in prices.",
-     "b": [
-      "The European Central Bank raised its three key interest rates by a quarter of a percentage point on Thursday. The deposit rate, its main policy tool, rises to 2.75% from 2.5%, while the main refinancing rate goes to 2.9% and the marginal lending rate to 3.15%. The changes take effect on December 23, the bank said.",
-      "The bank said the energy shock that began in March has lasted longer than expected and is likely to keep inflation elevated in the near term, although it has so far done little to push up wages or underlying prices. The Associated Press tied the jump in energy costs to the war in Iran. Inflation in the euro area was 3.7% in November, well above the bank’s 2% goal.",
-      "New staff forecasts show inflation averaging 3.1% in both 2026 and 2027 before easing to 2.3% in 2028, and EU Perspectives reported that the bank does not see a return to its target until 2029. Growth is projected at 1.1% this year and 1.4% in each of the next two. The bank said investment in artificial intelligence, along with public spending on infrastructure and defence, was keeping the economy expanding, if more slowly.",
-      "## An uncertain path",
-      "President Christine Lagarde would not say whether more increases will follow. “We are really under a cloud of uncertainty,” she said, adding that decisions would be made one meeting at a time. She warned that the longer energy stays expensive, the more likely it is to seep into wider prices.",
-      "The move came a week after the Federal Reserve raised its own rates and signalled two or three more increases in 2027, the AP reported. The Bank of England went the other way on Thursday, surprising markets by holding its rate at 4%, CoinDesk reported. Some analysts told the AP that this may be the last increase in the ECB’s current series. The euro traded near $1.07, down from more than $1.16 at the start of the year.",
-      "Thursday’s meeting was Lagarde’s next-to-last. Pablo Hernández de Cos has been chosen to succeed her."
-     ],
-     "w": "Higher borrowing costs will reach mortgages and business loans across the euro area at a time when unemployment is already rising, a sign of how far the Iran war’s energy shock has spread.",
-     "x": "The next decision is due on February 4, 2027, Lagarde’s final meeting; oil prices, now climbing again on the Gulf tanker attacks, will weigh heavily on it.",
-     "src": [
-      {
-       "n": "European Central Bank",
-       "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
-      },
-      {
-       "n": "AP (via ABC News)",
-       "u": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251"
-      },
-      {
-       "n": "EU Perspectives",
-       "u": "https://euperspectives.eu/2026/12/higher-prices-dearer-loans-ecb-raises-key-rate-to-2-75-per-cent/"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-      }
-     ],
-     "art": {
-      "id": "titian-gritti",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Titian_-_Portrait_of_Doge_Andrea_Gritti_%28detail%29_-_WGA22957.jpg",
-      "title": "Doge Andrea Gritti",
-      "artist": "Titian",
-      "year": "c. 1546",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-     "m": 2
-    },
-    {
-     "k": "Health · Cancer",
-     "h": "Moderna-Merck cancer vaccine clears an early test in bladder cancer",
-     "d": "An interim look suggests a personalised mRNA vaccine can help a second kind of cancer, though the companies have not released the numbers.",
-     "b": [
-      "A personalised cancer vaccine from Moderna and Merck showed encouraging early results against bladder cancer, the companies said on Thursday. The same vaccine succeeded in a large melanoma trial earlier this year, which Reuters described as the first late-stage success for a therapeutic cancer vaccine after more than a century of failed attempts.",
-      "The trial, called INTerpath-005, enrolled 210 patients with high-risk, muscle-invasive bladder cancer who had already had surgery to remove the bladder. Half received the vaccine, intismeran autogene, together with Merck’s immunotherapy drug Keytruda; the other half received Keytruda and a placebo. A planned interim analysis found the vaccine group cleared a preset bar for disease-free survival, the time until the cancer returns or the patient dies, and the companies said the result met their criteria for expanding the program. No new safety problems appeared.",
-      "Each dose is made for one patient. Scientists sequence DNA from the tumour and from healthy tissue, and the vaccine carries mRNA instructions for up to 34 mutations found only in that patient’s cancer, training the immune system’s T cells to hunt cells that carry them. Keytruda removes a brake that tumours use to hide from those same cells.",
-      "## A harder target",
-      "Bladder tumours carry fewer mutations than melanoma or lung cancer, giving the immune system fewer targets, Reuters noted, so the result is an early sign that the approach may work beyond the most mutation-heavy cancers. About half of patients with this form of the disease relapse within five years of standard treatment, according to BioPharm International.",
-      "There are important caveats. The companies released no figures, the interim analysis did not involve formal statistical testing, and the data have not been peer reviewed or presented at a medical meeting. Results can change by the final analysis. Analysts at RBC said it remains unclear how well the vaccine will work in tumours with even fewer mutations, and Scotiabank’s Louise Chen said more detailed data are needed.",
-      "Moderna shares jumped about 22% before the opening bell and Merck rose about 4%. The partners now have nine mid- and late-stage trials under way in melanoma, lung, bladder and kidney cancer."
-     ],
-     "w": "If the benefit holds up, personalised mRNA vaccines could become a standard partner to immunotherapy across several common cancers rather than a treatment for melanoma alone.",
-     "x": "Watch for the full results at a medical meeting and for the trial’s final analysis, which will formally test whether the vaccine delays relapse; no date has been given.",
-     "src": [
-      {
-       "n": "Reuters (via CP24)",
-       "u": "https://www.cp24.com/news/money/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/"
-      },
-      {
-       "n": "BioPharm International",
-       "u": "https://biopharminternational.com/view/intismeran-pembrolizumab-bladder-cancer-merck-moderna"
-      }
-     ],
-     "art": {
-      "id": "wright-alchemist",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Joseph_Wright_of_Derby_The_Alchemist.jpg/1280px-Joseph_Wright_of_Derby_The_Alchemist.jpg",
-      "title": "The Alchemist Discovering Phosphorus",
-      "artist": "Joseph Wright of Derby",
-      "year": "1771",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.cp24.com/news/money/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Ether jumps 10% and bitcoin tops $46,000 as technology stocks surge",
-     "d": "Crypto extended its overnight rebound as Wall Street rallied and short sellers were forced out, but steady fund withdrawals show investors remain wary.",
-     "b": [
-      "Bitcoin climbed back above $46,000 on Thursday morning in New York, up about 6% over 24 hours, CoinDesk reported shortly after 10 a.m. Eastern time. Ether did better, rising about 10.5%. At 15:30 UTC, CoinGecko figures cited by The Crypto Times put ether near $1,461, up 10.7%, and bitcoin near $45,330, up 5.3%; prices varied by the minute and by exchange. Bitcoin had been just above $45,000 earlier in the morning.",
-      "The lift came from a broad rush back into risk. The Nasdaq rose nearly 3% in its first hour of trading and the S&P 500 more than 2%, with Nvidia up 8%, according to CoinDesk, which also pointed to a softer dollar.",
-      "Much of the jump appears to have been forced buying. About $503 million in crypto trading positions were liquidated over 24 hours, roughly three-quarters of them bets on falling prices, according to CoinGlass data cited by The Crypto Times. When prices rise quickly, exchanges close out such short positions, which adds to the buying.",
-      "## Central banks and fund flows",
-      "The policy backdrop remains tight. The European Central Bank raised its deposit rate to 2.75% on Thursday, a week after the Federal Reserve raised its own rates, while the Bank of England unexpectedly held steady. Higher rates usually weigh on speculative assets, but markets looked past them on Thursday.",
-      "Fund investors kept pulling out. U.S. spot bitcoin exchange-traded funds lost a net $282 million on Wednesday, led by Fidelity’s and BlackRock’s funds, according to SoSoValue data, and TechBullion, citing Farside, counted five straight days of withdrawals. Ether funds lost about $12 million. Bitcoin remains roughly 30% below its level of a month ago, and a widely watched sentiment index still reads extreme fear.",
-      "One gauge suggests the panic is easing. CoinDesk reported that a measure of expected bitcoin volatility, which hit a record on December 4, has fallen back sharply, though it cautioned that its history offers only a small sample."
-     ],
-     "w": "Thursday’s gains came largely from traders being forced out of bearish bets while fund investors kept withdrawing, so it is not yet clear the rebound has lasting buyers behind it.",
-     "x": "Watch daily ETF flows for an end to the withdrawals, and Micron’s results after Thursday’s close, which could set the tone for technology shares and crypto into Friday.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history"
-      },
-      {
-       "n": "The Crypto Times",
-       "u": "https://www.cryptotimes.io/2026/12/17/crypto-market-gains-4-2-as-bitcoin-climbs-5-and-ethereum-jumps-10/"
-      },
-      {
-       "n": "TechBullion",
-       "u": "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
-      }
-     ],
-     "art": {
-      "id": "nga-48579",
-      "src": "https://api.nga.gov/iiif/e4ebe7a4-1966-4eed-8813-3194da4c072d/full/!1280,1280/0/default.jpg",
-      "title": "Clement de Jonghe",
-      "artist": "Rembrandt van Rijn",
-      "year": "1651",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-     "m": 1
-    }
-   ],
-   "id": "20261217-pm",
-   "label": "Thursday, December 17, 2026",
-   "published": "2026-12-17T17:37:34+00:00"
   }
  ]
 }

@@ -1,6 +1,237 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-20",
+   "plate": {
+    "id": "nga-7502",
+    "src": "https://api.nga.gov/iiif/f44b3d3d-d3a5-4cd2-b7f2-30b4479c6741/full/!1280,1280/0/default.jpg",
+    "title": "El sueño de la razon produce monstruos (The Sleep of Reason Produces Monsters)",
+    "artist": "Francisco Goya",
+    "year": "published 1799",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Yemen",
+     "h": "Houthi drone hits a Jeddah gas company, Saudi-led coalition says",
+     "d": "The strike on Saudi Arabia's main Red Sea city came a day after the Houthis named its ports as targets, carrying their campaign closer to civilian fuel and power.",
+     "b": [
+      "A drone launched by Yemen's Houthi movement struck the Khazeen Gas Company in Jeddah on Sunday, December 20, according to the Saudi-led coalition fighting the group. Coalition spokesman Maj. Gen. Turki al-Maliki said the authorities were inspecting the site, Reuters and Arab News reported. He gave no details of damage or casualties, and the Houthis had not claimed the attack when Reuters published its report.",
+      "Khazeen, a subsidiary of the National Gas and Industrialization Company, stores and bottles liquefied petroleum gas across the kingdom, Reuters reported. Mr. al-Maliki said attacks on civilians and civilian sites would meet \"a firm response,\" according to Arab News.",
+      "The strike followed a warning on Saturday. Houthi military spokesman Yahya Saree declared Jeddah and every other Saudi port on the Red Sea to be targets, told shipping companies to withdraw their vessels and urged port workers and nearby residents to leave, Reuters and Al Jazeera reported. The group said it was answering a Saudi attack on Ras Isa, the main entry point for fuel into Houthi-held Yemen. The coalition said it had acted against three ships it accused of smuggling supplies to that port in breach of a UN inspection system.",
+      "## From refineries to the grid",
+      "The Houthis have also turned on Saudi electricity. The Saudi Energy Ministry said a projectile hit a power station in the southern province of Jazan on December 16, and that another set a transformer on fire at a distribution station in Al Madaya two days later, briefly cutting power to a small number of customers, The National and Al Jazeera reported. The Houthis say they struck three Jazan stations on Saturday; Riyadh has confirmed only the Al Madaya attack.",
+      "Saudi air strikes are hitting Yemen in turn. The Houthi-run Saba agency said strikes near Sanaa on Saturday killed seven people, Al Jazeera reported, while a later count from Houthi health officials cited by The Defense Post put the toll at 10. Neither figure can be independently checked.",
+      "Fighting between Saudi Arabia and the Houthis resumed in July, ending the relative calm that followed a UN-brokered truce in 2022, and has since become part of the wider regional war set off by U.S. and Israeli attacks on Iran, Reuters reported. Analysts quoted by The National say the group is shifting from refineries and shipping toward the utilities Saudi households rely on."
+     ],
+     "w": "With the Strait of Hormuz already disrupted, attacks on Saudi Arabia's Red Sea coast threaten the routes and services the kingdom has leaned on through the Iran war.",
+     "x": "Watch whether the coalition answers with new strikes around Hodeidah, and whether shipping lines heed the Houthi call to leave Saudi Red Sea ports.",
+     "src": [
+      {
+       "n": "Reuters via Business Recorder",
+       "u": "https://www.brecorder.com/news/40454488/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
+      },
+      {
+       "n": "Arab News",
+       "u": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/20/saudi-led-coalition-says-houthi-drone-hit-jeddah-gas-facility/"
+      }
+     ],
+     "art": {
+      "id": "nga-224453",
+      "src": "https://api.nga.gov/iiif/205b0055-67ee-4045-83db-bf0522a01cea/full/!1280,1280/0/default.jpg",
+      "title": "Harbor with a Large Tower (Le Port de mer à la grosse tour)",
+      "artist": "Claude Lorrain",
+      "year": "c. 1641",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.brecorder.com/news/40454488/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah",
+     "m": 2
+    },
+    {
+     "k": "War · Iran",
+     "h": "Car blast west of Tehran kills a tech expert and his driver",
+     "d": "Iranian media called Sunday's explosion a targeted assassination, recalling past killings of the country's scientists, though no one has claimed it and the victims are unnamed.",
+     "b": [
+      "An explosion in Safadasht, west of Tehran, killed a specialist at a state-backed technology company and his driver on the morning of Sunday, December 20, Iranian news agencies reported. Tasnim said a vehicle blew up at about 8:30 a.m. local time, AFP reported, and the Fars agency described the incident as a \"targeted assassination.\"",
+      "Iranian officials have not named the dead. Tasnim described the man as a senior expert at a \"knowledge-based\" company, Iran's term for state-supported technology firms. The broadcaster Al Arabiya, citing unnamed sources, said the company works in nuclear technology, according to the Times of Israel and i24NEWS, but that link has not been confirmed. Unverified reports have offered two different names for the victim.",
+      "Accounts of the blast differ in detail. Fars said fire spread from the first vehicle to a car parked nearby, while Israel Hayom reported that local fire services had not yet identified the dead. Mizan, the judiciary's news agency, said an investigation had been ordered, the Times of Israel reported.",
+      "No one has claimed responsibility. The Israeli military did not immediately respond to AFP's request for comment. Raja News, a conservative Iranian outlet, wrote that if Israel was behind the attack it would be the first such act by the government of Prime Minister Gadi Eisenkot, which took office on December 10, Israel Hayom reported.",
+      "## A familiar pattern",
+      "Iran has long accused Israel of killing its nuclear scientists and sabotaging its programme, AFP noted. An Israeli military official has said about 11 senior Iranian nuclear scientists were killed during the brief war of June 2025, according to the Times of Israel. The current U.S.-Israeli war with Iran began on February 28.",
+      "The blast comes as Washington weighs whether to resume major combat operations in the new year, and two days before Mr. Eisenkot is due to meet President Trump in Florida, Axios has reported."
+     ],
+     "w": "If confirmed as a targeted killing, the bombing would show that covert pressure on Iran's technical experts continues while the next phase of the open war is still undecided.",
+     "x": "Watch for Iran to name the victims and assign blame, and for any Iranian response before the Trump–Eisenkot meeting on Tuesday, December 22.",
+     "src": [
+      {
+       "n": "Times of Israel",
+       "u": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/"
+      },
+      {
+       "n": "AFP via Business Recorder",
+       "u": "https://www.brecorder.com/news/40454503/iran-local-media-label-explosion-near-tehran-as-assassination"
+      },
+      {
+       "n": "Israel Hayom",
+       "u": "https://www.israelhayom.com/2026/12/20/iran-two-vehicles-explode-safadasht-west-tehran"
+      },
+      {
+       "n": "i24NEWS",
+       "u": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-expert-reportedly-tied-to-iranian-nuclear-tech-firm-and-his-driver-killed-in-car-bombing-near-tehran"
+      }
+     ],
+     "art": {
+      "id": "nga-52561",
+      "src": "https://api.nga.gov/iiif/20a7829b-bd06-4a5f-8c01-2db19d600ccb/full/!1280,1280/0/default.jpg",
+      "title": "Philosopher Seated, with Globe, Book, and Compass",
+      "artist": "Giovanni Battista Tiepolo",
+      "year": "1696",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · Israel",
+     "h": "Iran, Gaza and the Saudis top Eisenkot's first talks with Trump",
+     "d": "Israel's new prime minister flies to Mar-a-Lago on Tuesday for a meeting Washington hopes will produce a shared plan for the region's wars and possible deals.",
+     "b": [
+      "Israeli Prime Minister Gadi Eisenkot will meet President Trump at Mar-a-Lago in Florida on Tuesday, December 22, less than two weeks after he was sworn in. He will fly in on the state jet and return the same day, the Times of Israel reported. According to Axios, Mr. Eisenkot's team had hoped for a January meeting, but Mr. Trump wanted it sooner, aiming to agree a joint \"playbook\" for the coming months.",
+      "Iran is the first item. Mr. Trump has said he wants to defer any decision on a new major offensive until after the new year, the Times of Israel reported, and Axios said options include a strike on an alleged fortified nuclear site. Axios reported that Mr. Eisenkot is focused on eliminating Iran's stockpile of highly enriched uranium rather than seeking regime change, while Israel Hayom wrote that he would support a joint strike.",
+      "On Gaza, Mr. Eisenkot has said he will give Mr. Trump's 20-point peace plan a chance but will use force if Hamas does not disarm. Touring border communities on Friday, he said Israeli troops would not withdraw from the so-called Yellow Line, Al Jazeera reported. Gaza's health ministry says Israeli attacks have killed at least 47 people since he took office. He is also likely to be asked to let thousands of vetted Palestinian police recruits leave Gaza to train in Egypt, according to the Times of Israel.",
+      "## The Saudi question",
+      "Washington wants progress toward normal relations between Israel and Saudi Arabia. A U.S. official told Axios that Mr. Trump will ask Mr. Eisenkot what Israel would give in return. The Saudis want steps on Gaza, the West Bank, Lebanon and Syria and a path toward a Palestinian state, Axios reported. A Gulf source told Israel Hayom that a deal would come only once Iran can no longer directly threaten Gulf states.",
+      "Lebanon and Syria are on the agenda too. Israeli forces hold buffer zones in both countries, which have slowed U.S.-led security talks, and pressure to pull back grew after an errant Israeli shell killed UN peacekeepers on the Golan Heights, the Times of Israel reported. U.S. Ambassador Mike Huckabee said he expects the meeting to be \"very positive, warm, friendly and productive.\""
+     ],
+     "w": "The meeting is the first real test of whether Israel's change of government changes its course on Iran, Gaza and Saudi normalization, choices that will shape the region in 2027.",
+     "x": "The leaders meet at 4 p.m. local time on Tuesday, December 22. Watch for any joint line on Iran and for Israel's answer on the Gaza police training plan.",
+     "src": [
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
+      },
+      {
+       "n": "Israel Hayom",
+       "u": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/"
+      },
+      {
+       "n": "Times of Israel",
+       "u": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+      }
+     ],
+     "art": {
+      "id": "nga-1208",
+      "src": "https://api.nga.gov/iiif/83fa68e7-ed75-449d-935d-deeaefb7a0dc/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Man in a Tall Hat",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1663",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin drifts near $46,500 as a large Christmas options expiry looms",
+     "d": "Prices barely moved on Sunday after a volatile week, as traders looked ahead to U.S. inflation data and billions of dollars in expiring contracts.",
+     "b": [
+      "Bitcoin traded between about $46,500 and $46,800 on Sunday, December 20, little changed from the morning. Over 24 hours it was flat to about 1% lower depending on the data source, according to CoinDesk and crypto.news. Ether held near $1,550; CoinDesk showed it up 0.4%, while crypto.news showed it down about 1%.",
+      "The calm follows a rally that briefly lifted bitcoin above $47,000 on Saturday, when a 6% jump forced traders out of more than $300 million in bets against bitcoin and ether, CoinDesk reported. Fund flows remain weak. U.S. spot bitcoin ETFs lost $902.4 million in the week through Friday, December 18, according to Farside Investors data cited by crypto.news, although Friday's small inflow of about $12.6 million ended six straight days of withdrawals.",
+      "## Rates and the Christmas expiry",
+      "The bigger pressure is interest rates. The Federal Reserve raised its target range to 4% to 4.25% on December 9, the European Central Bank raised rates on December 17 and the Bank of Japan lifted its rate to a 31-year high on December 18, CoinDesk and crypto.news reported. CoinDesk said markets see a better than 80% chance of another Fed increase in January, and observers it quoted called global tightening a serious headwind for crypto.",
+      "Traders are also watching options. Contracts covering about 209,900 bitcoin on the Deribit exchange expire on Friday, December 25, CryptoTicker reported, with the largest bets on a fall clustered at $40,000 and $35,000. Big expiries in thin holiday trading can amplify price swings. U.S. data on the PCE price index, the Fed's preferred inflation gauge, is due on Wednesday, December 23.",
+      "Sentiment is poor. The Crypto Fear and Greed Index stood at 13, deep in \"extreme fear,\" CryptoTicker reported, and bitcoin was down about 3.4% over seven days, according to crypto.news. Jeff Ko, chief analyst at the mining pool ViaBTC, told crypto.news he expects bitcoin to stay between $40,000 and $50,000 through the end of the year."
+     ],
+     "w": "With central banks in the U.S., Europe and Japan all tightening, crypto is trading as a rate-sensitive risk asset, and fund flows are steering prices more than any single headline.",
+     "x": "U.S. PCE inflation data arrives on Wednesday, December 23, and the Deribit options expire on Friday, December 25. ETF flow figures resume on Monday.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/bitcoin-price-50000-breakout-etf-outflows"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/bitcoin-price-christmas-options-expiry-46000/"
+      }
+     ],
+     "art": {
+      "id": "moneylender",
+      "src": "art/moneylender.jpg",
+      "title": "The Moneylender and His Wife",
+      "artist": "Quentin Matsys",
+      "year": "1514",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets",
+     "m": 1
+    },
+    {
+     "k": "Culture · Film",
+     "h": "Avengers and Dune give cinemas the biggest weekend on record",
+     "d": "Early estimates show an all-time opening for Avengers: Doomsday and a combined haul larger than any weekend North American theatres have seen.",
+     "b": [
+      "Avengers: Doomsday opened to an estimated $365 million in North America over the weekend of December 18 to 20, the largest debut on record, Variety and TheWrap reported. The Marvel Studios film, released by Disney in 4,020 theatres, took about $610 million abroad for a global opening of $975 million, according to Variety.",
+      "Together with Dune: Part Three, which took an estimated $78 million domestically, the two releases produced the biggest combined weekend in box office history. TheWrap put the domestic total at $465 million and Variety at more than $460 million. Both said it beat the record set in the summer, when Spider-Man: Brand New Day opened alongside The Odyssey, although they gave that earlier mark as $434 million and $437 million respectively.",
+      "The figures are estimates. TheWrap noted that Doomsday's record will be settled by Monday's actual numbers, because Brand New Day's opening, put at $357 million by TheWrap and $360 million by Variety, is close behind. Doomsday also set an opening-day record of $180 million, Variety reported, and earned $120.9 million in China, according to TheWrap.",
+      "Dune: Part Three, from Warner Bros. and Legendary, earned $181 million worldwide. It opened a little below Dune: Part Two's $82.5 million start and plays exclusively on IMAX screens for three weeks. Audiences gave Dune an A-minus CinemaScore grade, compared with a B for Doomsday, Variety reported. Critics were cooler still on the Marvel film: its 41% score on Rotten Tomatoes is the lowest of any Marvel Cinematic Universe release, against 77% for Dune, according to Variety.",
+      "The rest of the market was quiet. Every other film in the top 10 fell by 55% or more, Variety reported, with Hunger Games: Sunrise on the Reaping a distant third at about $6 million.",
+      "For cinema owners, the result is a strong end to the year. \"This weekend is monumental,\" box office analyst Paul Dergarabedian told Variety. Not everyone was impressed: TD Cowen analyst Doug Creutz told Variety that a film with Doomsday's budget, about $400 million to make, should have done better with critics and audiences."
+     ],
+     "w": "A record weekend at the start of the holiday season shows that big shared events can still fill theatres, a welcome lift for an industry that depends on them.",
+     "x": "Final weekend figures are due on Monday, December 21, and the Christmas week will show how well both films hold their audiences.",
+     "src": [
+      {
+       "n": "Variety (via Yahoo)",
+       "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html"
+      },
+      {
+       "n": "TheWrap",
+       "u": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
+      }
+     ],
+     "art": {
+      "id": "nga-45878",
+      "src": "https://api.nga.gov/iiif/cd58282b-1b91-47f3-8434-03f91efb6f9d/full/!1280,1280/0/default.jpg",
+      "title": "The Tragic Actor (Rouvière as Hamlet)",
+      "artist": "Edouard Manet",
+      "year": "1866",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html",
+     "m": 2
+    }
+   ],
+   "id": "20261220-pm",
+   "label": "Sunday, December 20, 2026",
+   "published": "2026-12-20T17:43:28+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-20",
    "plate": {
