@@ -1,6 +1,367 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-20",
+   "plate": {
+    "id": "munch-shore",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Girl%27s_Head_against_the_Shore_by_Edvard_Munch%2C_1899%2C_color_woodcut.jpg",
+    "title": "Girl’s Head against the Shore",
+    "artist": "Edvard Munch",
+    "year": "1899",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Rubio says Hormuz oil flows again but sees no end to the Iran war",
+     "d": "Washington says most energy traffic has returned to the strait, even as Iran reports more burning tankers and warns U.S. forces of greater danger.",
+     "b": [
+      "Secretary of State Marco Rubio said the United States is no closer to ending its war with Iran, even though oil shipments through the Strait of Hormuz have largely recovered. Speaking to Fox News in an interview reported on Sunday, December 20, he put energy flows through the waterway at roughly 80 percent of normal, according to Reuters, Business Today and Kurdistan24, which cited a State Department readout.",
+      "Mr. Rubio said the oil still trapped is Iran's own, because of the U.S. blockade of Iranian exports. \"They're not getting any oil out. Everybody else's oil is getting out,\" he said, according to Business Today. He said 20 to 30 vessels carrying oil and other energy cargoes now pass through the strait each night, but that Iranian forces fire on passing ships every night or every few nights. Natural gas exports, he added, remain harder to move.",
+      "## More tankers ablaze",
+      "The interview came hours after Iran's Revolutionary Guards said four tankers had caught fire after explosions in the strait since Saturday morning. Iranian state media, quoted by Reuters and Middle East Eye, said the ships were hit while transferring oil to other vessels at sea and had broken Iran's rules for the waterway. An Al Jazeera summary instead described the tankers as having struck mines. The Guards did not name the vessels or their flags, and Reuters said it could not independently verify the claims.",
+      "The state news agency IRNA said four tankers had now been hit since Saturday morning, which suggests the tally includes ships Iran reported earlier in the day. It follows a similar Iranian claim on Wednesday, December 16, of four tankers burning in the eastern and western parts of the strait, which Reuters also could not confirm. Middle East Eye reported that the Guards warned ships carrying out such transfers that they would face stepped-up surveillance and firm action without limits.",
+      "Iran's senior military commander, Ali Abdollahi, warned that U.S. troops would face greater risk if full-scale fighting resumed, Al Jazeera reported. In Tehran on Sunday, parliament approved Hamid Bovard as oil minister, and President Masoud Pezeshkian told lawmakers the country was looking for other routes to export and refine its oil, according to state media quoted in the Reuters report.",
+      "Mr. Rubio also said President Trump had spoken twice by phone with Israel's new prime minister, Gadi Eisenkot, ahead of an in-person meeting expected in the coming days. He said those talks concern Lebanon, Syria, Gaza and the Board of Peace, rather than Iran, according to Kurdistan24 and Business Today."
+     ],
+     "w": "Hormuz carries a large share of the world's seaborne oil, so whether ships can pass safely shapes fuel prices and inflation far beyond the Gulf, and Washington is signalling it can live with a long standoff.",
+     "x": "Watch for shipowners or maritime agencies to identify the damaged tankers, for oil prices when markets reopen on Monday, and for any shift in Iran's tactics against ship-to-ship transfers.",
+     "src": [
+      {
+       "n": "Reuters via The Express Tribune",
+       "u": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+      },
+      {
+       "n": "Business Today",
+       "u": "https://www.businesstoday.in/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20"
+      },
+      {
+       "n": "Middle East Eye",
+       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+      },
+      {
+       "n": "Kurdistan24",
+       "u": "https://www.kurdistan24.net/en/story/961462"
+      }
+     ],
+     "art": {
+      "id": "nga-34153",
+      "src": "https://api.nga.gov/iiif/9b0ad3d1-99f6-4a85-8184-8815d7a2c240/full/!1280,1280/0/default.jpg",
+      "title": "Unidentified British Navy Officer",
+      "artist": "John Wollaston",
+      "year": "c. 1745",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russia sends 311 drones at Ukraine four days before a holiday truce",
+     "d": "A heavy overnight barrage killed and wounded civilians across several regions as Kyiv pressed for one long ceasefire instead of three short ones.",
+     "b": [
+      "Russia launched 311 attack drones at Ukraine overnight into Sunday, December 20, Ukraine's air force said, about twice the 155 drones it launched the night before, according to the Kyiv Independent. About 125 of them were jet-powered, and the rest included Shahed-type drones and decoys meant to exhaust air defences. By 07:30 local time, Ukrainian forces had shot down or jammed 230, while up to 60 were still in the air, the air force said, according to LB.ua and the Ukrainian news agency UNN. Hits were recorded at 12 locations.",
+      "Across the country, Russian attacks over the previous day killed seven people and injured at least 88, including four children, the Kyiv Independent reported, citing regional officials. Zaporizhzhia region bore the brunt, with four dead and 65 wounded, according to its governor, Ivan Fedorov. In Kharkiv region, 14 people were hurt and homes, cars and rail lines were damaged. Officials reported two deaths in Donetsk region and one in Kherson region, and in Kyiv a drone fell onto a road and injured one person, Mayor Vitalii Klitschko said.",
+      "## A fight over the truce calendar",
+      "The strikes come days before the first of several short holiday ceasefires that Russia and Ukraine have agreed to, starting on December 24 and covering Christmas, New Year and Orthodox Christmas. Reports differ on the exact hours of each pause. President Volodymyr Zelensky has proposed instead a single, unbroken ceasefire from December 24 to January 8, covering all Ukrainian territory and the Black Sea, according to Meduza, citing Interfax-Ukraine. He said he had discussed the idea with the U.S. envoy Steve Witkoff and raised an extension beyond January 8 with Mr. Trump.",
+      "\"In my opinion, it would simply be the right thing to do,\" Mr. Zelensky said, the Kyiv Independent reported. The Kremlin spokesman, Dmitry Peskov, noted that Russia's defence ministry had not included Black Sea waters in its terms, and Moscow has rejected full ceasefire proposals in the past.",
+      "## A rival steps down in London",
+      "Separately, Valerii Zaluzhnyi, Ukraine's former army chief and now ambassador to Britain, has submitted his resignation, his spokeswoman, Oksana Torop, confirmed on Friday, December 18, according to the Kyiv Independent. Reuters, citing a senior Ukrainian official, also reported the resignation. Mr. Zaluzhnyi led the armed forces from July 2021 until he was dismissed in February 2024 after a rift with Mr. Zelensky, and was then sent to London.",
+      "A Zelensky adviser, Dmytro Lytvyn, said the president had not yet received the letter, and Mr. Zelensky must approve the move before it takes effect. Mr. Zaluzhnyi is widely seen as a possible presidential challenger: a late-November poll by Rating Group gave Mr. Zelensky 31 percent and Mr. Zaluzhnyi 18.6 percent in a first round, Reuters and the Kyiv Independent reported."
+     ],
+     "w": "Whether the holiday pauses hold, and whether Russia accepts a longer one, is the nearest test of any path to ending the war, while Mr. Zaluzhnyi's exit hints at the politics that would follow.",
+     "x": "The first truce is due to begin on December 24; Mr. Zelensky is expected to reshuffle Ukraine's diplomatic corps on December 22, according to the Kyiv Independent.",
+     "src": [
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/"
+      },
+      {
+       "n": "LB.ua",
+       "u": "https://en.lb.ua/news/2026/12/20/55402_russia_attacks_ukraine_311.html"
+      },
+      {
+       "n": "Meduza",
+       "u": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/"
+      },
+      {
+       "n": "Reuters via Internazionale",
+       "u": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/former-ukrainian-commander-zaluzhnyi-resigns-as-ambassador-to-britain"
+      }
+     ],
+     "art": {
+      "id": "marc-winter",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg/1280px-Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg",
+      "title": "Woman in a Winter Landscape",
+      "artist": "Franz Marc",
+      "year": "1906",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/",
+     "m": 2
+    },
+    {
+     "k": "World · Israel",
+     "h": "Israel's largest protest yet against Eisenkot turns violent",
+     "d": "Netanyahu's supporters clashed with police as the new prime minister prepares to meet Mr. Trump and Israeli strikes in Gaza continue.",
+     "b": [
+      "Thousands of Israelis rallied in Tel Aviv on Saturday night, December 19, in the largest protest so far against Prime Minister Gadi Eisenkot, whose government took office earlier this month. The news agency AFP estimated 7,000 to 8,000 people as the gathering began, Al Jazeera reported. Benjamin Netanyahu, now the opposition leader, had urged supporters to fill Kaplan Street and addressed them by video link from nearby, calling for another rally the following Saturday. He has vowed to keep protesting until what he calls a government of deception falls.",
+      "Police said hundreds of people threw stones, set off fireworks and lit fires on the city's main highway, which had been closed, and officers used water cannon, according to the Associated Press. Al Jazeera, citing police, said 29 officers were hurt and more than 20 people were arrested; an earlier AP report put the injured officers at six. Some protesters were heard chanting \"Death to Arabs,\" both outlets reported, and a crowd surrounded the home of the Knesset speaker, Matan Kahana, an Eisenkot ally, for several hours.",
+      "## A government that depends on Arab votes",
+      "The anger centres on how Mr. Eisenkot came to power. Arab citizens turned out in historic numbers in the October 27 election that ended Mr. Netanyahu's long rule, and Arab parties backed the new government in a confidence vote, although they are not formally part of the coalition, the AP reported. Mr. Netanyahu has claimed without evidence that Arab-led parties stole the vote, and protesters' slogans branded the government's Arab partners as terrorists. Mr. Netanyahu's Likud party accused police of shutting train lines to keep people away.",
+      "Mr. Eisenkot said on Friday that his government would not stand idle during what he called a violent witch hunt against Israel's Arab citizens, and warned that efforts to set the streets ablaze could cost lives, according to the AP. Al Jazeera reported that he appealed for calm.",
+      "## Gaza and the West Bank",
+      "In Gaza, Israeli strikes killed eight people, including a woman and a 15-year-old girl in the Maghazi refugee camp, the AP reported on Saturday, citing hospital officials. Israel's military said it was targeting militants. Gaza's Health Ministry says at least 39 Palestinians have been killed since Mr. Eisenkot took office and at least 1,788 since the ceasefire of October 2025.",
+      "In the occupied West Bank, the army sealed off several Palestinian towns and villages after what an official called an intelligence warning of a planned attack on Israeli civilians. AP reporters saw a helicopter circling over the Nablus area and barriers blocking cars. Mr. Eisenkot has said he is committed to Mr. Trump's 20-point plan for Gaza, and the two leaders are due to meet in Florida on Tuesday, December 22."
+     ],
+     "w": "Mr. Eisenkot's thin majority, which rests on Arab parties' support, faces its first real test on the street just as he tries to reset relations with Washington and Europe.",
+     "x": "Watch the Florida meeting with Mr. Trump on Tuesday, December 22, and whether next Saturday's promised rally brings more violence.",
+     "src": [
+      {
+       "n": "AP via PBS NewsHour",
+       "u": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+      },
+      {
+       "n": "AP via KSAT",
+       "u": "https://www.ksat.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/"
+      }
+     ],
+     "art": {
+      "id": "boccioni-riot",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Study_for_%22The_Riot%22_MET_DP-1563-001.jpg/1280px-Study_for_%22The_Riot%22_MET_DP-1563-001.jpg",
+      "title": "Study for The Riot",
+      "artist": "Umberto Boccioni",
+      "year": "1910",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+     "m": 2
+    },
+    {
+     "k": "Politics · Courts",
+     "h": "Judge orders U.S. to restore energy grants cut from Democratic states",
+     "d": "A federal court found the Energy Department cancelled research funding because of how states voted, after the agency's own lawyer said as much.",
+     "b": [
+      "A federal judge in San Francisco on Friday, December 18, ordered the Trump administration to reinstate Energy Department grants that were cancelled in states that voted Democratic, ruling that the cuts violated the constitutional promise of equal protection. Reports put the cancelled awards at more than $7 billion, according to Quartz and The San Joaquin Valley Sun, both citing NBC News, though it was not immediately clear exactly how much the order restores.",
+      "Judge Rita Lin's 32-page order came in a class action brought by University of California researchers whose projects, many aimed at cleaner energy, were cut. She wrote that playing politics was not, on its own, a legitimate government interest, according to Quartz and Just the News.",
+      "## A lawyer's admission",
+      "The case turned largely on the government's own account. In a court filing, Jeff Novak, a senior Energy Department lawyer, wrote that the grants were cancelled \"based solely on the political identity of the grant recipient's state,\" Quartz reported. He said the department flagged 624 grants for possible termination and that the White House budget office chose 284 of them in October 2025, during the government shutdown. The other 340 were in states that voted for Mr. Trump or had at least one Republican senator.",
+      "Just the News listed 15 affected states, all of which voted for Kamala Harris in 2024, including California, New York, Illinois and Washington. Government lawyers had argued that pressuring Democrats to end the shutdown was a valid reason, an argument the judge rejected. She also found that the cancellations had damaged researchers' careers and put energy projects at risk, and that leaving them in place would waste money already spent, The San Joaquin Valley Sun reported. The budget director, Russ Vought, had publicly celebrated cancelling nearly $8 billion in green-energy funding, The San Joaquin Valley Sun reported.",
+      "## The government's response",
+      "An Energy Department spokesperson said the ruling was wrong on both the facts and the law, that the department had carried out an individual review of each award, and that it was weighing an appeal, according to Quartz. Energy Secretary Chris Wright had told a House committee in June that the decisions were not political.",
+      "The ruling follows a narrower one in January, when Judge Amit Mehta in Washington found that the department violated the Fifth Amendment's equal-protection guarantee by cancelling seven awards worth about $28 million, E&E News reported. Judge Mehta wrote at the time that political considerations do not automatically make an agency's action invalid, but that it must still be rationally tied to a legitimate goal. He noted that the department had spared nearly identical projects in states Mr. Trump won. The plaintiffs in that case included the city of Saint Paul, Minnesota, and the Environmental Defense Fund."
+     ],
+     "w": "The decision tests how far a president can use federal spending to reward or punish states by their politics, a question likely to reach the higher courts.",
+     "x": "Watch whether the administration appeals to the Ninth Circuit and asks for the order to be paused while it does.",
+     "src": [
+      {
+       "n": "Quartz",
+       "u": "https://qz.com/judge-orders-trump-administration-reinstate-energy-grants-121826"
+      },
+      {
+       "n": "The San Joaquin Valley Sun",
+       "u": "https://sjvsun.com/u-s/judge-orders-trump-administration-to-restore-7-billion-plus-in-energy-grants/"
+      },
+      {
+       "n": "Just the News",
+       "u": "https://justthenews.com/government/courts-law/federal-judge-directs-trump-admin-restore-over-7-billion-energy-grants-blue"
+      },
+      {
+       "n": "E&E News",
+       "u": "https://www.eenews.net/articles/judge-rejects-trump-doe-grant-cancellations-in-blue-states/"
+      }
+     ],
+     "art": {
+      "id": "nga-33650",
+      "src": "https://api.nga.gov/iiif/2a133873-6b6b-47e1-bd8d-8f14f60b92c6/full/!1280,1280/0/default.jpg",
+      "title": "Lawyer Wade",
+      "artist": "Anders Zorn",
+      "year": "1890",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://qz.com/judge-orders-trump-administration-reinstate-energy-grants-121826",
+     "m": 2
+    },
+    {
+     "k": "Health · Measles",
+     "h": "U.S. measles deaths reach 22 as the worst outbreak in decades spreads",
+     "d": "Federal health officials raised the year's toll by five in a week, with more than 9,000 cases now recorded across 47 jurisdictions.",
+     "b": [
+      "The Centers for Disease Control and Prevention raised the number of measles-related deaths in the United States this year to 22 on Friday, December 18, up from 17 a week earlier, Reuters reported. The agency's latest count shows 9,210 confirmed cases as of December 17, in 47 jurisdictions plus 19 cases among international visitors.",
+      "Pennsylvania has reported 11 deaths, Wisconsin four, Indiana three, New York two, and Virginia and Ohio one each, according to Reuters, which cited state reports. Reuters described 2026 as the country's worst measles outbreak in three and a half decades.",
+      "## How far the numbers have climbed",
+      "The CDC's own figures show the scale of the change. The United States recorded 59 cases in 2023, 285 in 2024 and 2,289 in 2025. This year's total is more than seven times the 2019 figure of 1,274. The agency counts 44 new outbreaks this year, and 96 percent of all cases are linked to outbreaks: 7,483 from outbreaks that began in 2026 and 1,385 from ones that started in 2025. Measles spreads through the air and can lead to pneumonia and brain swelling, and two doses of the vaccine give strong, lasting protection. The CDC says infections in vaccinated people make up roughly 10 percent of cases, in line with earlier years.",
+      "Most of those infected were not protected. About 97 percent of cases were in people who were unvaccinated or whose vaccination status was unknown, Reuters reported, citing agency data. The CDC says coverage with the measles, mumps and rubella vaccine among kindergartners fell from 95.2 percent in the 2019 to 2020 school year to 92.4 percent in 2025 to 2026, leaving about 280,000 children of that age at risk.",
+      "Last month, the Pan American Health Organization withdrew the country's measles-elimination status, which it had held for nearly three decades, Reuters said. The CDC says spread lasting at least 12 months led to the loss.",
+      "## A disputed count",
+      "The death toll itself has been contested. Health Secretary Robert F. Kennedy Jr. cast doubt on some of the deaths, Reuters reported, and the CDC is now updating its tally to match state reports after months of controversy. The Department of Health and Human Services did not provide further details when asked.",
+      "Experts say the true scale is larger. \"We know that we are undercounting the number of cases,\" said Kathryn Jacobsen, an epidemiologist at the University of Richmond, according to Reuters."
+     ],
+     "w": "Measles is among the most contagious diseases known, and the rising death toll shows how quickly falling vaccination rates can undo decades of progress.",
+     "x": "The CDC plans to update its death count on December 22 and resume regular case reporting on December 29, after the holidays.",
+     "src": [
+      {
+       "n": "Reuters via SRN News",
+       "u": "https://srnnews.com/us-cdc-reports-22-measles-deaths-in-2026/"
+      },
+      {
+       "n": "Centers for Disease Control and Prevention",
+       "u": "https://www.cdc.gov/measles/data-research/"
+      }
+     ],
+     "art": {
+      "id": "schiele-mother",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Schiele_-_Mutter_mit_Kind_am_Arm_-_1912.jpg",
+      "title": "Mother with Child",
+      "artist": "Egon Schiele",
+      "year": "1912",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://srnnews.com/us-cdc-reports-22-measles-deaths-in-2026/",
+     "m": 2
+    },
+    {
+     "k": "Science · Physics",
+     "h": "Three teams push superconductivity near water's freezing point",
+     "d": "A new hydrogen-rich compound carries electricity without resistance at about minus 3 degrees Celsius, the first gain for this class of materials since 2019.",
+     "b": [
+      "Three research teams, two in China and one in Germany, report that a compound of lanthanum, scandium and hydrogen becomes a superconductor at about 270 kelvins, or roughly minus 3 degrees Celsius. The findings appeared in three papers in the journal Nature on December 16, according to Science News and TechSpot.",
+      "A superconductor carries electric current with no resistance at all, so no energy is lost as heat. The materials already power hospital MRI scanners and particle accelerators, but they must usually be chilled to extremely low temperatures. A material that worked in ordinary conditions could transform power grids, electronics and transport, which is why the temperature record matters.",
+      "## A record broken after seven years",
+      "The previous record for these hydrogen-rich materials, about 250 kelvins or minus 23 degrees Celsius, was set in 2019 by a lanthanum hydride, TechSpot reported. Theorists predicted in 2024 that adding scandium would raise that limit. Two teams at Jilin University in Changchun and one at Max Planck institutes in Hamburg and Mainz then made the material. In the German team's work, eight of nine samples became superconducting, according to TechSpot. Science News reported that one Jilin group saw signs of superconductivity as high as about 287 kelvins, around 14 degrees Celsius.",
+      "The researchers also ran checks meant to rule out errors. Science News reported that the teams showed a magnetic field lowers the temperature at which the effect appears, a hallmark of superconductivity, and that one Jilin group swapped hydrogen for its heavier form, deuterium, which lowered that temperature as theory predicts. TechSpot said the German samples stayed superconducting for more than 280 days. Outside scientists were impressed. \"That was a 'wow' for me,\" said Eva Zurek, a chemist at the University at Buffalo, according to Science News.",
+      "## The catch",
+      "There are important limits. The samples must be squeezed between diamonds to more than two million times the pressure of Earth's atmosphere, and the compound falls apart when the pressure is released, TechSpot reported. That rules out practical use for now.",
+      "The teams also reported somewhat different crystal structures, and TechSpot noted that the German group used starting material supplied by one of the Chinese labs, so the results are not wholly independent. The field is cautious for a reason: several earlier claims of room-temperature superconductivity were later retracted. A physicist on the German team told Science News that repeating one another's results under such pressures is one of the field's biggest challenges."
+     ],
+     "w": "Three groups reaching the same result at once makes this one of the strongest advances in years toward superconductors that work without deep cooling.",
+     "x": "Watch for other laboratories to reproduce the result, and for efforts to find related compounds that stay superconducting at lower pressures.",
+     "src": [
+      {
+       "n": "Science News",
+       "u": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+      },
+      {
+       "n": "TechSpot",
+       "u": "https://www.techspot.com/news/115038-superconductors-inch-closer-room-temperature-three-labs-hit.html"
+      }
+     ],
+     "art": {
+      "id": "wright-airpump",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby%2C_1768.jpg/1280px-An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby%2C_1768.jpg",
+      "title": "An Experiment on a Bird in the Air Pump",
+      "artist": "Joseph Wright of Derby",
+      "year": "1768",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin slips back to about $46,400 after a short squeeze",
+     "d": "Crypto prices gave up part of Saturday's jump as traders weighed returning fund inflows against a world of rising interest rates.",
+     "b": [
+      "Bitcoin traded at about $46,400 on Sunday morning, December 20, down 1.4 percent over 24 hours, and ether was near $1,545, down 0.8 percent, according to price data from The Block. The dip took back part of a sharp rally on Saturday, when bitcoin rose more than 6 percent to trade above $47,000 and ether climbed 8.5 percent to about $1,565, CoinDesk reported. Solana and dogecoin each gained more than 9 percent, and the broad CoinDesk 20 index rose 6.6 percent.",
+      "As Pax reported on Saturday, that rally was driven mainly by traders who had bet on falling prices being forced to buy back in. About $313 million of such short positions in bitcoin and ether were wiped out, according to CoinDesk, citing data from CoinGlass. Open interest in bitcoin futures fell even as the price rose, a sign that closing positions, rather than new buyers, did much of the work. Bitcoin futures open interest stood at about $36.8 billion and ether's at about $21.2 billion, CoinDesk said.",
+      "## Funds stop selling",
+      "Investment funds offered some support. U.S. spot bitcoin exchange-traded funds took in $12.6 million on Friday, December 18, ending a six-session run of withdrawals that had totalled about $1.15 billion, CoinDesk reported, citing SoSoValue. Spot ether funds added $43 million on Friday after $49.2 million on Thursday, turning their weekly flows positive after 11 weeks of outflows.",
+      "The amounts are small against the losses of recent weeks, and the analytics firm Glassnode noted on Friday that open interest in bitcoin futures had reached about 3 percent of the coin's total market value, a gauge of how much borrowed money is in play, according to CoinDesk.",
+      "## The rate backdrop",
+      "The larger force on crypto remains global monetary policy. On Friday, the Bank of Japan raised its main interest rate by a quarter point to 1.5 percent, its highest since 1995, after Japanese inflation picked up in November, CoinDesk reported. Bitcoin barely moved on the news, trading near $44,800 at the time, but the decision added to a wave of tightening by central banks, and higher rates tend to weigh on assets that pay no interest, such as bitcoin.",
+      "Bitcoin and ether are the two largest cryptocurrencies by market value. Their prices often move with other risky assets such as technology shares, and they are increasingly shaped by how much money flows into or out of regulated funds that hold them."
+     ],
+     "w": "Weekend trading is thin, so a few forced trades can move prices sharply; fund flows and central-bank decisions are a better guide to where crypto is heading.",
+     "x": "Watch U.S. fund flows when markets reopen on Monday, December 21, and any fresh moves by central banks in the final weeks of the year.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+      },
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/"
+      }
+     ],
+     "art": {
+      "id": "nga-210456",
+      "src": "https://api.nga.gov/iiif/95f3ab78-58f2-4423-b1eb-9acdbd3dc77f/full/!1280,1280/0/default.jpg",
+      "title": "The \"Salemander,\" an East-Indian Merchantman",
+      "artist": "Reinier Nooms, called Zeeman",
+      "year": "c. 1652 /1654",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+     "m": 2
+    },
+    {
+     "k": "Culture · Film",
+     "h": "Avengers and Dune head for the biggest weekend in box office history",
+     "d": "Two blockbusters opening together are on course to fill North American cinemas as never before, a welcome lift for theatres.",
+     "b": [
+      "Cinemas in the United States and Canada are heading for the busiest weekend they have ever had, as Marvel's Avengers: Doomsday and Warner Bros.' Dune: Part Three opened on the same days. The ten biggest films were projected to take in about $488 million from Friday to Sunday, December 18 to 20, according to the box office tracker The Numbers, which called it the biggest weekend the domestic box office has recorded.",
+      "Avengers: Doomsday, from Marvel Studios and Disney, earned about $180 million on its first day, including $75 million from Thursday evening previews, The Numbers reported. That is the largest single day in box office history, ahead of the $169.8 million that Spider-Man: Brand New Day took on its opening day in July. The film was projected to finish its first three days with about $388 million, which would beat Brand New Day's record opening of about $360 million, according to The Numbers and Dark Horizons.",
+      "Abroad, the film had taken $353 million from 52 markets by Friday, including $70.5 million in China and $35.6 million in Britain, for a worldwide total of $533 million before most countries' first Saturday, The Numbers said.",
+      "## Dune's best start yet",
+      "Dune: Part Three took about $40 million on Friday, including previews and earlier special screenings, and was projected at about $84 million for the weekend, according to both trackers. That would edge past the $82.5 million opening of Dune: Part Two, making it the best start in the series.",
+      "Audiences liked the science-fiction sequel more: it earned an A-minus grade from the polling firm CinemaScore, while Avengers: Doomsday received a B, which Dark Horizons said ties for the lowest score of any Marvel film. Such grades often hint at how well a film will hold up in later weeks.",
+      "## Why it matters for cinemas",
+      "The surge stands out against recent weekends. The same weekend last year brought in $175.6 million, and the previous weekend this month just $56 million, according to The Numbers. Older films lost screens to the newcomers and were expected to fall by 55 percent or more. The Hunger Games: Sunrise on the Reaping was projected at about $6.6 million, and an 80th-anniversary revival of It's a Wonderful Life was playing in 985 theatres. Previews made up 42 percent of the Avengers film's first-day total, The Numbers said, a sign of how eager fans were to see it early. Studios are due to release their own estimates later on Sunday."
+     ],
+     "w": "A record weekend shows that big shared events can still draw crowds to theatres, which have struggled to win back audiences in the streaming era.",
+     "x": "Studio estimates are due later on Sunday, December 20, and the holiday weeks ahead will show whether audiences keep coming.",
+     "src": [
+      {
+       "n": "The Numbers",
+       "u": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+      },
+      {
+       "n": "Dark Horizons",
+       "u": "https://www.darkhorizons.com/avengers-dune-box-office-estimates-are-in/"
+      }
+     ],
+     "art": {
+      "id": "degas-dancers",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Dancers-%281900%29-Degas.jpg/1280px-Dancers-%281900%29-Degas.jpg",
+      "title": "Dancers",
+      "artist": "Edgar Degas",
+      "year": "1900",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus",
+     "m": 2
+    }
+   ],
+   "id": "20261220-am",
+   "label": "Sunday, December 20, 2026",
+   "published": "2026-12-20T12:50:32+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-19",
    "plate": {
