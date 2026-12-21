@@ -1,6 +1,371 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-21",
+   "plate": {
+    "id": "vandyck-charles",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Anthonis_van_Dyck_-_Equestrian_Portrait_of_Charles_I_-_National_Gallery%2C_London.jpg/1280px-Anthonis_van_Dyck_-_Equestrian_Portrait_of_Charles_I_-_National_Gallery%2C_London.jpg",
+    "title": "Equestrian Portrait of Charles I",
+    "artist": "Anthony van Dyck",
+    "year": "c. 1637",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Two more ships hit in Hormuz as Iran vows not to bend to the blockade",
+     "d": "Iran is stepping up attacks on vessels that ignore its routes while the U.S. Navy keeps its ports sealed, leaving the world's key oil strait contested.",
+     "b": [
+      "Two more merchant ships caught fire in the Strait of Hormuz on Sunday, December 20, after being struck by projectiles in separate incidents, the United Kingdom Maritime Trade Operations agency reported on Monday. A tanker was hit in the bow and a bulk carrier in its starboard quarter. The tanker's fire has since been put out, and the agency said there were no reported casualties and no environmental damage, according to Al Jazeera and The Times of Israel.",
+      "Neither ship was publicly identified, and no group immediately claimed the strikes. But they fit a pattern of recent weeks. Iran has been firing on vessels that do not follow the routes it has authorised through the narrow waterway, a way of asserting control over the strait and of hitting back at the American blockade of Iranian ports, Al Jazeera reported.",
+      "## A rising tempo",
+      "Iran's Revolutionary Guards said they struck four vessels on Saturday and at least eight on Thursday, the largest number in a single day since the war began, according to Al Jazeera. Shipping through Hormuz has been disrupted since Iran moved to close the strait after American and Israeli strikes on Iran began on February 28.",
+      "The United States has answered with a naval blockade of its own. U.S. Central Command said on Sunday that its forces had redirected 174 commercial vessels so far and disabled seven that tried to break what it called an ironclad blockade. Secretary of State Marco Rubio said Washington was no closer to a settlement with Tehran, adding that Iranian oil was now the only Middle Eastern oil not reaching market.",
+      "Tehran's tone remained defiant. Foreign Minister Abbas Araghchi said in a speech on Sunday that the blockade and sanctions had hurt ordinary Iranians but had not achieved American aims. \"No one in Iran will kneel before the enemy because of this pressure,\" he said, as quoted by Al Jazeera. On Monday, Foreign Ministry spokesman Esmail Baghaei said the situation in the strait was likely to escalate and promised a firm response to any further American attack, the Associated Press reported.",
+      "## Strain at home",
+      "The pressure is visible inside Iran. The government has announced gas rationing and shorter office hours to cope with energy shortages, Al Jazeera said. Military chief of staff Ali Abdollahi nonetheless told local media that Iran had replaced almost all the weapons it has fired since February, and an army spokesman, Brigadier General Mohammad Akraminia, warned that Iran could strike American interests beyond the Middle East if attacked again.",
+      "In Washington, the war's politics hardened over the weekend. The Senate failed on Sunday to advance the annual defence bill, largely because most Democrats wanted language restricting offensive operations against Iran that the bill did not contain, Al Jazeera reported."
+     ],
+     "w": "Hormuz carries a large share of the world's seaborne oil, and a contest between Iranian attacks and an American blockade keeps energy markets, shipping insurers and Gulf economies on edge.",
+     "x": "Watch for further UKMTO incident reports and any response from U.S. Central Command; Israel's new prime minister, Gadi Eisenkot, meets President Trump in Florida on Tuesday, with Iran high on the agenda.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog-december-21-2026/"
+      },
+      {
+       "n": "Associated Press (via WSLS)",
+       "u": "https://www.wsls.com/news/world/2026/12/21/frances-foreign-minister-visits-gaza-crossing-as-israeli-strikes-kill-7-and-other-mideast-news/"
+      }
+     ],
+     "art": {
+      "id": "nga-47190",
+      "src": "https://api.nga.gov/iiif/ef362d40-9b11-4c5c-98c0-ef06f4746574/full/!1280,1280/0/default.jpg",
+      "title": "Eight Bells",
+      "artist": "Winslow Homer",
+      "year": "1887",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+     "m": 2
+    },
+    {
+     "k": "Politics · Congress",
+     "h": "Senate sinks the defence bill over Iran, ending a 65-year streak",
+     "d": "For the first time in more than six decades, Congress looks set to finish a year without its annual defence policy law, after a fight over limits on the Iran war.",
+     "b": [
+      "The Senate failed early on Sunday, December 20, to advance the National Defense Authorization Act, the annual bill that sets Pentagon policy and spending priorities. The vote was 56 to 42, short of the 60 needed to overcome a filibuster, according to The National Desk. CBS News reported that Democrats blocked the bill from moving forward.",
+      "The impasse was over the war with Iran. Democrats wanted language restricting funding for offensive military operations there; Republicans, backed by the White House, refused, CBS reported. Five Democrats voted to proceed, including Jack Reed of Rhode Island, the senior Democrat on the Armed Services Committee, who had sought a vote on an amendment to halt offensive operations in Iran, according to The National Desk.",
+      "## What the bill would have done",
+      "The measure would have authorised roughly $1 trillion to $1.15 trillion for defence, including a pay raise for service members and money for munitions, according to The National Desk and Al Jazeera. An authorisation bill sets policy and spending limits; the money itself is provided separately through appropriations.",
+      "Congress had passed a defence authorisation every year for more than six decades, which made the bill one of the few reliably bipartisan acts in Washington. The National Desk said Sunday's failure ends that 65-year run. The House has also failed to advance its version in recent weeks.",
+      "Republicans voiced frustration. Senator John Kennedy of Louisiana told CBS's Face the Nation that President Trump objected to the Democratic language on Iran. \"It's a deep disappointment,\" he said, while predicting that a deal would come eventually. Senator Bernie Sanders, who caucuses with Democrats, objected to voting in the middle of the night on a 3,000-page bill that he said would raise military spending sharply.",
+      "## What passed instead",
+      "The same overnight session was not empty. The Senate approved a House-passed reauthorisation of Section 702 of the Foreign Intelligence Surveillance Act by 73 to 25, CBS reported. The program lets the government collect the communications of foreigners abroad without a warrant; critics object that it also sweeps up Americans' messages. The extension runs only until June 17, 2027, rather than the three years some lawmakers had wanted. Senators also passed, as a standalone package, chip export controls that had been meant to ride on the defence bill, Reuters reported.",
+      "The Senate has no more session days scheduled this year, and a new Congress convenes on January 3, The National Desk said. Democrats will then control both chambers and are expected to write their own version, which could put parts of the administration's defence agenda at risk."
+     ],
+     "w": "The failure turns the Iran war into a test of Congress's power of the purse and leaves military pay and procurement policy in limbo as control of Congress changes hands.",
+     "x": "The new Congress opens on January 3; watch whether Democratic leaders tie a new defence bill to binding limits on operations in Iran, and how the White House responds.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://cbsnews.com/news/senate-fisa-ndaa-iran-war"
+      },
+      {
+       "n": "The National Desk",
+       "u": "https://thenationaldesk.com/news/americas-news-now/defense-bill-fails-in-senate-for-first-time-in-65-years"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+      }
+     ],
+     "art": {
+      "id": "nga-63122",
+      "src": "https://api.nga.gov/iiif/4f2ed9a1-ec5a-4b23-a236-c98837e369b2/full/!1280,1280/0/default.jpg",
+      "title": "Grover Cleveland [recto]",
+      "artist": "Eastman Johnson",
+      "year": "1824",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://cbsnews.com/news/senate-fisa-ndaa-iran-war",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Sloviansk mayor urges families to flee during the Christmas truce",
+     "d": "A front-line city's leader says the first of three holiday ceasefires may be the only safe moment for remaining children to leave.",
+     "b": [
+      "The head of Sloviansk, a city in Ukraine's eastern Donetsk region that has come under daily attack, urged parents still living there with children to leave on December 24, when the first of three short holiday ceasefires is due to begin. Vadym Liakh, who leads the city's military administration, made the appeal on social media over the weekend, according to Ukrinform and Agence France-Presse.",
+      "\"Pack your things,\" Liakh told residents, as quoted by AFP. He said that the start of the truce would be the only safe chance to get out, and that even choosing a road in and out of the city had become a gamble. Charitable foundations are helping families with children find temporary shelter while longer-term housing is arranged, Ukrinform and LB.ua reported.",
+      "Liakh posted his appeal after returning from a work trip, AFP reported, and described how much harder it had been to come back to the city after a week away than it had been to leave.",
+      "## A city emptied by war",
+      "Sloviansk had more than 100,000 residents before fighting with Russian-backed forces broke out in 2014. Just under 20,000 remain, including 344 children, according to local officials cited by AFP. Ukrainian authorities ordered the compulsory evacuation of families from Sloviansk and neighbouring Kramatorsk in October. A Russian airstrike on the city centre on the morning of December 18 injured a 77-year-old woman, Ukrinform reported.",
+      "President Vladimir Putin has made capturing the whole Donetsk region a priority, and The war will reach its fifth anniversary in February.",
+      "## The holiday ceasefires",
+      "Russia and Ukraine have agreed to three-day ceasefires over Christmas, from December 24 to 26; over New Year, from December 31 to January 2; and over Orthodox Christmas, from January 6 to 8, according to AFP. ABC News in Australia, carrying AFP's reporting, said the truces came out of contacts mediated by the United States.",
+      "Fighting has continued in the days before the pause. Ukraine attacked the Crimean Bridge again over the weekend with what Russia's administrator in Crimea, Sergei Aksyonov, said were more than 200 drones and missiles, and traffic over the crossing was halted, ABC reported. AFP could not verify the extent of the damage. Russian-installed officials said much of occupied Ukraine lost power on Sunday after overnight attacks.",
+      "The bridge, which opened in 2018 and runs 19 kilometres across the Kerch Strait, has carried only trains since Ukrainian strikes in November brought down its main road span, ABC said. Satellite images from Saturday showed that Russia had begun repairs, but the road section remained severed. Putin condemned the November strikes as attacks on civilian infrastructure and promised much more painful retaliation. Hundreds of thousands of people have been killed since Russia's full-scale invasion in 2022, AFP noted."
+     ],
+     "w": "The truces offer a narrow humanitarian opening, but the mayor's warning shows how little safety civilians near the front expect outside those few days.",
+     "x": "The first ceasefire starts on December 24; watch whether it holds, and how many families use it to leave Sloviansk; the New Year truce follows from December 31.",
+     "src": [
+      {
+       "n": "Kyiv Post (AFP)",
+       "u": "https://www.kyivpost.com/post/93543"
+      },
+      {
+       "n": "Ukrinform",
+       "u": "https://www.ukrinform.net/rubric-ato/4197199-parents-urged-to-evacuate-sloviansk-with-their-children.html"
+      },
+      {
+       "n": "LB.ua",
+       "u": "https://en.lb.ua/news/2026/12/20/55438_families_sloviansk_urged.html"
+      },
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
+      }
+     ],
+     "art": {
+      "id": "nga-52514",
+      "src": "https://api.nga.gov/iiif/6058c08d-d239-4d8a-9e9a-cf65674e1b78/full/!1280,1280/0/default.jpg",
+      "title": "The Rest on the Flight into Egypt",
+      "artist": "Simone Cantarini",
+      "year": "1612",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.kyivpost.com/post/93543",
+     "m": 2
+    },
+    {
+     "k": "Technology · AI chips",
+     "h": "Senate passes AI chip export curbs after the Nvidia scandal",
+     "d": "A unanimous Senate wants chips tracked and allies pressed to cut off China, putting Congress, not just the Commerce Department, in charge of the AI chip trade.",
+     "b": [
+      "The U.S. Senate passed a package of export-control measures for advanced artificial-intelligence chips without objection early on Sunday, December 20, sending it to the House, which is expected to take it up on Monday, according to Reuters and Al Jazeera. Lawmakers had hoped to attach the measures to the annual defence bill; when that bill failed, they passed them on their own.",
+      "The package draws on three bills. The Chip Security Act would require exported chips to carry location-verification technology or other means of tracking, so that they are not diverted. The AI Overwatch Act, sponsored by Republican Senator Jim Banks of Indiana, would restrict advanced chip exports to China and other countries of concern and, Reuters reported, give Congress power over such exports. The MATCH Act, from Republican Pete Ricketts of Nebraska and Democrat Andy Kim of New Jersey, would press allies to restrict sales and servicing of advanced chipmaking equipment, including lithography tools made by the Dutch company ASML.",
+      "## The Nvidia backdrop",
+      "The legislation gathered speed after a scandal at Nvidia, the world's leading maker of AI chips. Chief executive Jensen Huang has admitted a romantic relationship with Alice Huang, a former executive at Megaspeed, a company that acquired billions of dollars' worth of advanced Nvidia chips and that is suspected of links to Chinese intelligence, Al Jazeera and Reuters reported. Huang was questioned at several congressional hearings this month. Senators also grilled Commerce Secretary Howard Lutnick over whether existing controls had been enforced; Al Jazeera said he shifted blame to other agencies.",
+      "Senate Democratic leader Chuck Schumer said the bill was aimed at Nvidia, Reuters reported. Ricketts framed it in strategic terms. \"A world where Communist China leads in AI is bad for America,\" he wrote on X. Nvidia did not immediately respond to Reuters' request for comment.",
+      "## Reaction abroad",
+      "China's foreign ministry spokesman Guo Jiakun said Beijing would take resolute measures to safeguard its sovereignty, and the ministry urged Washington on Monday not to politicise trade, Reuters reported. The measures would also hit companies in allied countries. Reuters said Dutch Prime Minister Rob Jetten had reportedly told President Trump the MATCH Act was a bad bill, and Japanese equipment makers Tokyo Electron and Nikon said they were watching closely. An analyst at the research firm Omdia said Japanese suppliers' maintenance and repair business was likely to suffer.",
+      "Nvidia shares were up about 3 percent before the opening bell on Monday, according to Reuters."
+     ],
+     "w": "If enacted, the package would shift control of the most strategic technology trade toward Congress and could pull allies such as the Netherlands and Japan into tighter limits on China.",
+     "x": "The House was expected to vote on Monday, December 21; watch for its result, any White House position, and testimony from further Nvidia executives, including board chair Harvey Jones.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+      },
+      {
+       "n": "Reuters (via Investing.com)",
+       "u": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+      },
+      {
+       "n": "Reuters (via WIMZ)",
+       "u": "https://wimz.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+      }
+     ],
+     "art": {
+      "id": "durer-draughtsman",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Draughtsman_Making_a_Perspective_Drawing_of_a_Reclining_Woman_MET_DT248024.jpg/1280px-Draughtsman_Making_a_Perspective_Drawing_of_a_Reclining_Woman_MET_DT248024.jpg",
+      "title": "Draughtsman Making a Perspective Drawing",
+      "artist": "Albrecht Dürer",
+      "year": "1525",
+      "pos": "50% 50%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+     "m": 2
+    },
+    {
+     "k": "Justice · Lebanon",
+     "h": "Lebanon arrests a former army chief over the 2020 Beirut port blast",
+     "d": "Six years after the explosion that wrecked much of Beirut, the long-blocked investigation has produced its first arrests of top security officials.",
+     "b": [
+      "Lebanese authorities on Monday, December 21, arrested Jean Kahwaji, a former commander of the army, along with three other senior officers in connection with the August 2020 explosion at the port of Beirut, according to The National and Agence France-Presse. The National named the others as Brigadier General Camille Daher, a former intelligence chief, and two former military intelligence officers, Joudat Oueidat and Ghassan Gharzeddine.",
+      "The arrests followed summonses issued last week by Judge Tarek Bitar, who leads the inquiry, to about 30 people, among them former prime minister Hassan Diab, several former ministers and security officials. Bitar also issued an arrest warrant in absentia for Major General Abbas Ibrahim, the former head of General Security, after rejecting a medical excuse for his absence, and imposed a travel ban on the army's former chief of staff, Walid Salman, The National reported. The Associated Press, citing judicial officials, confirmed the four arrests and the warrant for Ibrahim.",
+      "## A disaster without accountability",
+      "On August 4, 2020, a vast stockpile of ammonium nitrate stored at the port for years, despite repeated warnings to senior officials, exploded, AFP reported. The AP puts the death toll at at least 218 and the wounded at more than 6,000; AFP's count is more than 220 dead and more than 6,500 injured.",
+      "No one has been punished. Bitar suspended his work in January 2023 in the face of hostility from much of the political establishment, especially Hezbollah, which accused him of bias, and officials filed a string of lawsuits against him. The then public prosecutor ordered the release of all detainees that month. The investigation revived in 2025, after the balance of power in Lebanon shifted following the war between Israel and Hezbollah, and gained momentum under Prime Minister Nawaf Salam's government, according to The National and AFP.",
+      "Several legal obstacles have since been cleared away, including a travel ban that had been imposed on Bitar himself, AFP reported, and a case challenging his authority to continue was dismissed in January 2026, according to The National. Bitar completed his investigation in March. The officials he summoned were expected at Beirut's Palace of Justice from Monday. The lack of prosecutions, despite years of demands from victims' families, has fuelled deep public anger, AFP said.",
+      "## A tense backdrop",
+      "The arrests come at a fraught moment. French President Emmanuel Macron was due in Lebanon on Monday to visit French troops serving with the UN peacekeeping force, whose mandate expires on December 31, Al Jazeera reported. On Sunday, tens of thousands of Hezbollah supporters rallied in Beirut against government efforts to disarm the group, and one person was killed and 23 injured in a shooting as the crowd dispersed, according to the Lebanese Red Cross."
+     ],
+     "w": "Victims' families have demanded justice for six years; arresting a former army chief tests whether Lebanon's institutions can now hold powerful figures to account.",
+     "x": "Watch whether Bitar moves to indict, whether former ministers and Abbas Ibrahim appear for questioning, and whether political or legal challenges stall the case again.",
+     "src": [
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/"
+      },
+      {
+       "n": "Arab News (AFP)",
+       "u": "https://www.arabnews.com/middle-east/lebanon-arrests-ex-army-chief-over-2020-beirut-port-blast-judicial-source-to-afp-3017251"
+      },
+      {
+       "n": "Associated Press (via WSLS)",
+       "u": "https://www.wsls.com/news/world/2026/12/21/frances-foreign-minister-visits-gaza-crossing-as-israeli-strikes-kill-7-and-other-mideast-news/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon"
+      }
+     ],
+     "art": {
+      "id": "nga-57651",
+      "src": "https://api.nga.gov/iiif/18edfc59-c774-427a-be28-bce7aa398da4/full/!1280,1280/0/default.jpg",
+      "title": "The Petition",
+      "artist": "Jean-Louis Forain",
+      "year": "1906",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.thenationalnews.com/news/mena/2026/12/21/lebanon-arrests-former-army-chief-jean-kahwaji-over-beirut-port-blast/",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Chip stocks lead futures higher as a holiday week opens",
+     "d": "Wall Street is trying to extend a late-December rebound, but rate-hike bets and an AI slump keep the S&P 500 on course for a rare losing streak.",
+     "b": [
+      "U.S. stock futures rose early on Monday, December 21, as chipmakers and the largest technology companies looked set to extend a rally into a fourth session, Reuters reported. At about 5:20 a.m. Eastern time, Nasdaq 100 futures were up 0.65 percent, S&P 500 futures 0.41 percent and Dow futures 0.12 percent.",
+      "The gains built on a strong week. On Friday the S&P 500 rose 1.46 percent to 7,301.33 and the Dow 1.23 percent to 49,574.63, according to TipRanks market data. Over the week the Nasdaq Composite gained 5.5 percent, the S&P 500 3.3 percent and the Dow 1.2 percent.",
+      "Friday's advance was the third straight winning session for Wall Street's main indexes, helped partly by consumer stocks, Reuters reported. Semiconductor shares climbed even after Micron Technology warned of pressure on demand.",
+      "## Chips in focus",
+      "Before the open, Nvidia was up 3.1 percent, Micron 1.4 percent and AMD 0.7 percent, while Alphabet rose 3.6 percent, Reuters said. TipRanks linked Alphabet's gain to the launch on Friday of a new Gemini model. The moves came as the House prepared to vote on a Senate-passed bill tightening export controls on advanced AI chips. Anthropic slipped 1.8 percent ahead of its addition to the Nasdaq 100 index, Reuters reported.",
+      "Other large technology shares also rose before the open, with Meta up 1.9 percent and Tesla 2.1 percent, Reuters said.",
+      "The rebound follows two difficult months for AI shares. Reuters said investors had worried that the AI building boom would slow after Democrats won control of Congress in the midterm elections, and about how much of it is financed with debt. Even after the latest gains, the S&P 500 is on track for a fourth straight monthly decline, which would make 2026 the first year since 1941 to end with such a streak.",
+      "## Rates still the main test",
+      "The next hurdle is the November reading of the personal consumption expenditures price index, the Federal Reserve's preferred inflation gauge, due on Wednesday. Recent data showed price pressures easing in November but remaining high, and traders see a roughly 83 percent chance that the Fed raises rates by a quarter point in January, according to CME FedWatch figures cited by Reuters.",
+      "Elsewhere, Japan's Nikkei 225 gained 1.58 percent and Hong Kong's Hang Seng 0.95 percent, and European stocks rose, TipRanks said. Brent crude slipped 0.57 percent to about $89.50 a barrel. U.S. markets will be closed on Friday, December 25, for Christmas."
+     ],
+     "w": "With the Fed leaning toward raising rates rather than cutting them, a year-end rally rests heavily on AI stocks and on whether inflation data cooperate.",
+     "x": "The November PCE inflation report on Wednesday, December 23, is the week's key release; markets close on Friday for Christmas.",
+     "src": [
+      {
+       "n": "Reuters (via WIMZ)",
+       "u": "https://wimz.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+      },
+      {
+       "n": "TipRanks",
+       "u": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"
+      }
+     ],
+     "art": {
+      "id": "reymerswaele-banker",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Marinus_van_Reymerswale_-_The_Banker_and_His_Wife_-_WGA19323.jpg",
+      "title": "The Banker and His Wife",
+      "artist": "Marinus van Reymerswaele",
+      "year": "c. 1540",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://wimz.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/",
+     "m": 2
+    },
+    {
+     "k": "Health · Policy",
+     "h": "Senate sends a bipartisan health package to Trump's desk",
+     "d": "Doctors' Medicare pay, faster prior approvals for seniors and new limits on drug middlemen are in a rare bipartisan health bill now awaiting the president's signature.",
+     "b": [
+      "The Senate cleared a bipartisan year-end health care package early on Sunday, December 20, sending it to President Trump, according to Bloomberg Government, The Hill and Fierce Healthcare. Bloomberg Government said it passed by voice vote; The Hill said no senator objected. The House approved its version on December 14 by 358 to 6, Fierce Healthcare reported.",
+      "The measure, the Health Care Extenders and Improvement Act, was introduced by Republican Senators Bill Cassidy of Louisiana and Mike Crapo of Idaho, Democrat Ron Wyden of Oregon and independent Bernie Sanders of Vermont, and was negotiated across both parties and both chambers, The Hill reported.",
+      "## What is in it",
+      "The package raises Medicare payments to doctors through 2027 and delays cuts to payments for laboratory tests, according to The Hill and the Medical Group Management Association, quoted by Fierce Healthcare. It includes reforms to pharmacy benefit managers, the middlemen that negotiate drug prices for insurers and employers, and writes federal price-transparency rules for hospitals, insurers and those middlemen into law.",
+      "It also requires Medicare Advantage plans to use electronic prior authorisation and to report their approvals and denials, a change advocates have sought for years. \"It's time to retire the fax machine,\" said Mary Beth Donahue of the Better Medicare Alliance, as quoted by Fierce Healthcare. The bill funds community health centres and rural hospitals, The Hill said, and includes measures that let pharmacists be paid for more services.",
+      "Employers and their benefits groups welcomed the bill. The ERISA Industry Committee, which represents large employers, urged Trump to sign it, saying it would give employer health plans full access to their own claims data, Fierce Healthcare reported. CVS Health praised the pharmacist provisions, and the Medical Group Management Association welcomed the relief on doctors' pay and lab fees.",
+      "## How it got through",
+      "Two Republican holds briefly stood in the way. Senator Josh Hawley of Missouri lifted his, over petitions concerning abortion pills, after a statement from Cassidy, and Senator Rick Scott of Florida dropped his after the Food and Drug Administration agreed to pursue country-of-origin labelling for drugs next year, according to The Hill and Bloomberg Government. Wyden, expected to chair the Senate Finance Committee next year, called the bill a down payment on improving American health care.",
+      "Not everyone sees it as a lasting fix. The Medical Group Management Association said doctors' practices still depend on a patchwork of annual payment extensions, Fierce Healthcare reported."
+     ],
+     "w": "The package spares doctors a Medicare pay cut, speeds approvals for millions of older Americans in private Medicare plans, and opens the drug-pricing middlemen to more scrutiny.",
+     "x": "The bill awaits President Trump's signature; the new Congress, with Democrats in control of both chambers, begins on January 3.",
+     "src": [
+      {
+       "n": "Bloomberg Government",
+       "u": "https://news.bgov.com/bloomberg-government-news/senate-sends-health-package-with-longtime-priorities-to-trump"
+      },
+      {
+       "n": "The Hill (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/senate-passes-bipartisan-health-care-081938822.html"
+      },
+      {
+       "n": "Fierce Healthcare",
+       "u": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements"
+      }
+     ],
+     "art": {
+      "id": "steen-physician",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Jan_Steen_-_Physician_and_a_Woman_Patient.JPG",
+      "title": "The Physician and a Woman Patient",
+      "artist": "Jan Steen",
+      "year": "1660",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://news.bgov.com/bloomberg-government-news/senate-sends-health-package-with-longtime-priorities-to-trump",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin near $46,000 heads for its first back-to-back yearly loss",
+     "d": "Rate-hike bets, a strong dollar and steady ETF withdrawals have kept bitcoin and ether near their lows as the year closes.",
+     "b": [
+      "Bitcoin traded between about $45,000 and $46,000 early on Monday, December 21, down roughly 1.5 to 3 percent over 24 hours depending on the time of the snapshot. Bitcoin.com put it at about $45,900, down about 1.6 percent, at 3:30 a.m. Eastern time, while CoinDesk's price data later showed about $45,060, down 3.1 percent. Ether, the second-largest cryptocurrency, was near $1,500, with CoinDesk showing about $1,494, down 3.9 percent. Exchange data from KuCoin at midnight UTC had bitcoin at $46,442 and ether at $1,541, each down a little over 1 percent.",
+      "Bitcoin is down nearly 50 percent from a year ago and is on course for its first ever pair of consecutive annual losses, after a 6 percent fall last year, CoinDesk reported.",
+      "## Policy and money, not hype",
+      "The main drivers are macroeconomic. Traders put the chance of a quarter-point Federal Reserve rate increase in January at around 83 to 84 percent, according to CME FedWatch figures, and the November PCE inflation report due on Wednesday is the next test. KuCoin's daily report noted that the U.S. dollar index was near a 21-month high and that the Bank of Japan had lifted its policy rate to a 31-year high, both pressures on speculative assets.",
+      "Institutional money has been leaving. U.S. spot bitcoin exchange-traded funds had net outflows of about $902 million in the week to December 18, more than reversing inflows of $502 million the week before, CoinDesk reported, citing SoSoValue. Bitcoin.com said BlackRock's fund lost about $433 million and Fidelity's about $395 million that week, taking December's net outflows to roughly $1.7 billion.",
+      "The flows have swung sharply. Bitcoin.com said spot bitcoin funds had taken in about $6.2 billion in November before turning negative this month, and that short interest in BlackRock's bitcoin fund reached a record 51.3 million shares at the end of November. Analysts at The Kobeissi Letter said bearish bets on bitcoin were becoming crowded, according to Bitcoin.com.",
+      "Sentiment is weak. The widely watched Crypto Fear and Greed Index stood at 14, signalling extreme fear, according to KuCoin and Bitcoin.com. Coinbase chief executive Brian Armstrong said on Sunday that most crypto tokens were noise and speculation and that \"that phase is over,\" describing the industry's goal as building a new financial system, CoinDesk reported.",
+      "## What could move prices",
+      "Bitcoin.com noted that options on about 209,588 bitcoin expire on the Deribit exchange on December 25, an event that can amplify price swings. Developers are also still debating upgrades to protect bitcoin against future quantum computers, according to KuCoin."
+     ],
+     "w": "Bitcoin's slide shows how tightly crypto now trades with interest rates and the dollar, undercutting the idea that it acts as a haven from monetary policy.",
+     "x": "Watch Wednesday's PCE inflation data, ETF flow figures and the large options expiry on Friday, December 25.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+      },
+      {
+       "n": "Bitcoin.com News",
+       "u": "https://news.bitcoin.com/crypto-news/bitcoin-price-weekly-close-2026-low-14/"
+      },
+      {
+       "n": "KuCoin",
+       "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
+      }
+     ],
+     "art": {
+      "id": "nga-985",
+      "src": "https://api.nga.gov/iiif/de9503be-2d64-4e99-bb0d-c75601ade9d9/full/!1280,1280/0/default.jpg",
+      "title": "Bartolomé Sureda y Miserol",
+      "artist": "Francisco Goya",
+      "year": "c. 1803/1804",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+     "m": 2
+    }
+   ],
+   "id": "20261221-am",
+   "label": "Monday, December 21, 2026",
+   "published": "2026-12-21T12:44:53+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-20",
    "plate": {
