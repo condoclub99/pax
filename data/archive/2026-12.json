@@ -1,6 +1,300 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-21",
+   "plate": {
+    "id": "nga-131148",
+    "src": "https://api.nga.gov/iiif/947bdc27-a1bd-4ed8-9e82-b57c176a567b/full/!1280,1280/0/default.jpg",
+    "title": "Abraham Entertaining the Angels",
+    "artist": "Rembrandt van Rijn",
+    "year": "1656",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Iraq",
+     "h": "U.S. strike in Iraq reportedly kills militia commander and Iranians",
+     "d": "A deadly attack on a car on Iraq's main southern highway carries the Iran war onto Iraqi soil, just as Baghdad tries to rein in the militias Tehran backs.",
+     "b": [
+      "A vehicle was struck and burned on the Baghdad–Basra highway in Dhi Qar province, southern Iraq, on Monday evening, and an American official told Axios that the United States had carried out the attack, according to reports carried by AFP and Arab News. The car had been travelling from Karbala towards Basra, Arab News reported.",
+      "Accounts of who died still differ. Iraq's Security Media Cell said four charred bodies were found in the vehicle and that its owner was taken to hospital. Iran's consul general in Basra said three Iranian nationals had died, the first official confirmation of Iranian casualties. Sources close to Kataib Hezbollah, a powerful Iran-aligned militia, told AFP that one of its commanders was among the dead. A Basra council source, quoted by the Kurdish outlet Rudaw, named him as Abu Saleh al-Helfi, but the Popular Mobilisation Forces, the state umbrella for the militias, had not confirmed it.",
+      "## Baghdad calls it a breach of sovereignty",
+      "Prime Minister Ali al-Zaidi ordered an immediate investigation. His office described the strike as a \"criminal attack that violated Iraqi sovereignty\" and said those responsible would face legal measures, Arab News reported, citing AFP. A provincial security chief was more cautious, saying it had not been established that the car was hit from the air, while a Dhi Qar council spokesman told AFP that a drone had targeted it. Washington had not commented publicly; TRT World noted there was no official confirmation from either government.",
+      "The strike lands in the middle of a confrontation between Baghdad and Kataib Hezbollah. Mr al-Zaidi has ordered the group to dismantle its brigades, leave its stronghold at Jurf al-Sakhar and hand over its weapons or be treated as outlaws, according to AFP and TRT World. Few analysts expect the militias to disarm quickly, AFP reported, because Tehran relies on them as its war with the United States and Israel continues.",
+      "The United States has hit Iran-backed groups in Iraq at intervals since the war with Iran began in February, and the attack follows a Sunday car blast near Tehran that killed two people. Iraqi governments have long tried to stay neutral between Washington and Tehran, both of which have deep ties in the country."
+     ],
+     "w": "A U.S. strike that kills Iranian personnel inside Iraq widens the war's map and puts Iraq's fragile balancing act, and its effort to disarm the militias, under new strain.",
+     "x": "Watch for confirmation of the victims' identities, any statement from U.S. Central Command or Tehran, and whether Kataib Hezbollah answers with attacks on U.S. forces.",
+     "src": [
+      {
+       "n": "Arab News",
+       "u": "https://www.arabnews.com/middle-east/iraq-investigates-car-fire-that-killed-4-amid-reports-of-drone-strike-3017316"
+      },
+      {
+       "n": "TRT World",
+       "u": "https://trtworld.com/article/b9c93c0c6686"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/commander-in-pro-iran-kataeb-hezbollah-said-among-4-killed-in-iraq-car-attack/"
+      }
+     ],
+     "art": {
+      "id": "robert-arches",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Arches_in_Ruins_MET_DP312866.jpg/1280px-Arches_in_Ruins_MET_DP312866.jpg",
+      "title": "Arches in Ruins",
+      "artist": "Hubert Robert",
+      "year": "18th century",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.arabnews.com/middle-east/iraq-investigates-car-fire-that-killed-4-amid-reports-of-drone-strike-3017316",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Gaza",
+     "h": "France's foreign minister steps into Gaza as strikes kill seven",
+     "d": "Jean-Noël Barrot became the first foreign minister to enter Gaza since the war began, a symbolic opening that came on another deadly day.",
+     "b": [
+      "French Foreign Minister Jean-Noël Barrot crossed onto the Gaza side of the Kerem Shalom crossing on Monday, becoming the first foreign minister to enter the territory since the war began in October 2023, Reuters and CBS News reported. He went no further than the crossing, but he called the moment significant, describing himself as \"entering symbolically but entering nonetheless\", according to Reuters.",
+      "Mr Barrot said the door to Gaza had opened at least a crack and must not close again. Seven trucks carrying tents went in on Monday, and about 90 tonnes of French aid and ambulances, held up for two years, are due to follow in the coming days, CBS reported. Al Jazeera said the shipment was arranged with the European Union and Ireland's aid agency. Israel's foreign ministry rejected the idea that any siege had been lifted, saying none existed and that hundreds of trucks, mostly carrying food, enter each day.",
+      "## Deaths continue under the truce",
+      "The visit came as Israeli fire killed at least seven Palestinians across Gaza, according to the Associated Press, citing hospitals. Three people, including a woman and a child, died in Gaza City's Tuffah area. The UN agency for Palestinian refugees, UNRWA, said two shells struck one of its distribution buildings, which was closed and had no staff inside, though Reuters reported that the agency later revised which building was hit. The Israeli military said it was looking into the report and that other strikes had targeted militants.",
+      "More than 40 Palestinians have been killed since Gadi Eisenkot became Israel's prime minister on December 10, Reuters reported; the Gaza health ministry puts the figure at 47. The ceasefire that took effect in October 2025 under President Trump's plan has never fully stopped the strikes, and Israel says Gaza cannot be rebuilt until Hamas is disarmed.",
+      "Mr Eisenkot met Egypt's President Abdel Fattah al-Sisi on Monday and is due to meet Mr Trump in Florida on Tuesday, with Gaza and Iran on the agenda, CBS reported."
+     ],
+     "w": "A senior Western minister setting foot in Gaza signals growing European pressure for wider aid access, a test of whether Israel's new government will loosen its grip on the crossings.",
+     "x": "The Eisenkot–Trump meeting on Tuesday, December 22, and whether the promised French convoys actually enter later this week.",
+     "src": [
+      {
+       "n": "The Irish Times (Reuters)",
+       "u": "https://www.irishtimes.com/world/middle-east/2026/12/21/frances-top-diplomat-becomes-first-foreign-minister-to-enter-gaza-since-war-began/"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/french-foreign-minister-barrot-enters-gaza/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade"
+      },
+      {
+       "n": "AP via KSAT",
+       "u": "https://www.ksat.com/news/world/2026/12/21/frances-foreign-minister-visits-gaza-crossing-as-israeli-strikes-kill-7-and-other-mideast-news/"
+      }
+     ],
+     "art": {
+      "id": "ambassadors",
+      "src": "art/ambassadors.jpg",
+      "title": "The Ambassadors",
+      "artist": "Hans Holbein the Younger",
+      "year": "1533",
+      "pos": "50% 28%"
+     },
+     "good": false,
+     "u": "https://www.irishtimes.com/world/middle-east/2026/12/21/frances-top-diplomat-becomes-first-foreign-minister-to-enter-gaza-since-war-began/",
+     "m": 1
+    },
+    {
+     "k": "War · Sudan",
+     "h": "Drone strikes on a Darfur market and football pitch kill at least 43",
+     "d": "Médecins Sans Frontières says children playing football were among the dead in Nyala, the latest in a string of drone attacks on the city's markets.",
+     "b": [
+      "Drone strikes on a crowded market and a nearby football pitch in Nyala, the capital of Sudan's South Darfur state, killed at least 43 people on Saturday, December 19, including at least 10 children, the medical charity Médecins Sans Frontières (MSF) said in a statement reported by Dabanga and Radio Tamazuj. More than 150 people were wounded, according to medical teams at Nyala Teaching Hospital.",
+      "The market serves the Dereig camp for displaced people and the neighbourhoods around it, MSF said. Children and young people were playing football when the pitch was hit. The UN humanitarian office, OCHA, said in its own statement on December 20 that one strike hit a market inside the camp, and that dozens were killed and hundreds hurt. It warned that drone warfare across Sudan is doing ever greater harm to civilians, Dabanga reported.",
+      "## A pattern of attacks",
+      "MSF said Nyala's markets have now been struck at least four times since mid-October, including a livestock market on October 16 and the Domaya market later that month, when the hospital received 36 bodies and treated more than 100 wounded people. Another strike hit a food market in Domaya on Friday, December 18, a day before the latest attack, Dabanga reported.",
+      "Neither MSF nor OCHA said who carried out the strikes. South Darfur is held by the Rapid Support Forces, the paramilitary group fighting Sudan's army since April 2023, and by the parallel government aligned with it, known as Tasees. The war began in April 2023 as a power struggle between the army and the RSF, and the Darfur region has since seen some of the conflict's worst violence against civilians, including repeated attacks on places where displaced families gather.",
+      "\"Markets, football pitches, and other civilian structures must never become a target,\" MSF said, demanding accountability and calling on all parties to stop attacking civilians."
+     ],
+     "w": "Sudan's war has created one of the world's largest displacement crises, and repeated strikes on markets that feed displaced families make survival harder for people with nowhere else to go.",
+     "x": "Whether either side is formally blamed, and whether the UN Security Council or African Union respond to the mounting toll of drone attacks in Darfur.",
+     "src": [
+      {
+       "n": "Dabanga",
+       "u": "https://www.dabangasudan.org/en/all-news/article/nyala-south-darfur-10-children-among-43-dead-as-drones-hit-market-sports-field"
+      },
+      {
+       "n": "Radio Tamazuj",
+       "u": "https://www.radiotamazuj.org/en/news/article/msf-reports-43-killed-in-nyala-drone-strike"
+      }
+     ],
+     "art": {
+      "id": "vangogh-sorrow",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vincent_van_Gogh_-_Sorrow.jpg/1280px-Vincent_van_Gogh_-_Sorrow.jpg",
+      "title": "Sorrow",
+      "artist": "Vincent van Gogh",
+      "year": "1882",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.dabangasudan.org/en/all-news/article/nyala-south-darfur-10-children-among-43-dead-as-drones-hit-market-sports-field",
+     "m": 1
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "S&P 500 posts a fourth straight gain as the 10-year yield tops 5%",
+     "d": "Wall Street opened the short holiday week with its longest winning streak since October, even as oil climbed and borrowing costs rose again.",
+     "b": [
+      "U.S. stocks rose on Monday, extending a late-December recovery into a holiday-shortened week. The S&P 500 gained 47.83 points, or 0.7%, to 7,349.16, its fourth straight daily gain and its longest winning run since it set a record in early October, according to the Associated Press. The index is now within 6% of that high and up 7.4% for the year.",
+      "The Dow Jones Industrial Average added 225.20 points, or 0.5%, to 49,799.83. The Nasdaq composite rose 129.10 points, or 0.5%, to 25,017.28, and the Russell 2000 index of smaller companies gained 0.3%, the AP reported. For the year so far, the Nasdaq is up 7.6%, the Dow 3.6% and the Russell 2000 8.6%. Gains were broad, though Nvidia, which had climbed about 25% over the previous six sessions, slipped during the day, according to Yahoo Finance.",
+      "## Oil and yields climb too",
+      "The gains came despite rising borrowing costs. The yield on the 10-year Treasury note rose above 5% for the first time in two weeks, at about 5.01%, Yahoo Finance reported. Higher yields make borrowing more expensive for companies and households and tend to weigh on stock valuations. Gold, often bought as a haven, fell more than 1%.",
+      "Oil also rose, extending a gain of roughly 6% last week, as Iran stepped up attacks on shipping and Iran-backed Houthi forces hit a Saudi port, according to Yahoo Finance. U.S. crude traded near $82 a barrel late in the session. Investors were also weighing the Senate's Sunday vote to tighten exports of advanced chips to China, which now goes to the House.",
+      "Trading is expected to be thin this week. A December reading of consumer confidence is due on Tuesday. Markets close early on Thursday, December 24, and are shut on Friday for Christmas. The main data come on Wednesday, when the government releases November's PCE price index, the Federal Reserve's preferred inflation gauge, and a final estimate of third-quarter growth, Yahoo Finance reported."
+     ],
+     "w": "A rally that holds while long-term yields sit above 5% and oil climbs suggests investors are betting the economy can absorb both, a bet Wednesday's inflation data will test.",
+     "x": "November's PCE inflation figures and the final third-quarter GDP estimate on Wednesday, December 23, before the early close on Thursday.",
+     "src": [
+      {
+       "n": "AP via Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+      }
+     ],
+     "art": {
+      "id": "nga-46089",
+      "src": "https://api.nga.gov/iiif/132e789c-27da-4f54-a68d-3e2b691a9448/full/!1280,1280/0/default.jpg",
+      "title": "The Dogana and Santa Maria della Salute, Venice",
+      "artist": "Joseph Mallord William Turner",
+      "year": "1843",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+     "m": 1
+    },
+    {
+     "k": "Health · Hypertension",
+     "h": "FDA approves a second new-style pill for hard-to-treat blood pressure",
+     "d": "Lorundrostat targets the hormone aldosterone and gives doctors another option for millions whose blood pressure stays high despite several medicines.",
+     "b": [
+      "The U.S. Food and Drug Administration has approved lorundrostat, a once-daily pill from Mineralys Therapeutics sold as Lohypto, for adults whose blood pressure stays too high despite other medicines, the company announced on Monday, according to Reuters and the cardiology news site TCTMD. It is meant to be taken alongside existing blood pressure drugs.",
+      "The drug blocks aldosterone synthase, the enzyme that makes aldosterone, a hormone that leads the body to hold on to salt and water and can push blood pressure up. It is the second drug of this kind to reach the U.S. market, after AstraZeneca's baxdrostat was approved in May, TCTMD reported.",
+      "## What the trials showed",
+      "In the main late-stage trial, Launch-HTN, which enrolled 1,083 adults in 13 countries, the 50-milligram dose lowered systolic blood pressure by about 9 points more than a placebo after six weeks; Reuters and TCTMD give slightly different figures, 8.9 and 9.1 millimetres of mercury. At 12 weeks the difference was 11.6 points, and an open-label extension showed the effect lasting to 48 weeks, TCTMD reported. Nearly 29% of trial participants were Black, according to HCPLive.",
+      "The label warns of high potassium and low sodium levels, reduced kidney function and low blood pressure, and patients will need blood tests before and during treatment. Its label allows use in people with moderately reduced kidney function, down to a lower threshold than baxdrostat's, TCTMD noted.",
+      "About 20 million American adults have uncontrolled blood pressure despite taking two or more drugs, according to the company. Luke Laffin of the Cleveland Clinic said the drug \"gives physicians a meaningful new option to lower blood pressure\", HCPLive reported. Mineralys expects it to be available in early January. An analyst quoted by Reuters said the key questions now are how fast insurers cover the two new drugs and how doctors choose between them."
+     ],
+     "w": "Uncontrolled high blood pressure is a leading driver of heart attacks, strokes and kidney failure, so a new class of add-on drugs could help patients for whom existing pills fall short.",
+     "x": "The U.S. launch in early January 2027, the price Mineralys sets, and how quickly insurers add it to their coverage lists.",
+     "src": [
+      {
+       "n": "Reuters via SRN News",
+       "u": "https://srnnews.com/mineralys-blood-pressure-drug-wins-us-approval/"
+      },
+      {
+       "n": "TCTMD",
+       "u": "https://www.tctmd.com/news/lorundrostat-gains-fda-approval-hypertension-treatment"
+      },
+      {
+       "n": "HCPLive",
+       "u": "https://www.hcplive.com/view/fda-approves-lorundrostat-lohypto-for-hypertension"
+      }
+     ],
+     "art": {
+      "id": "leonardo-heart",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Leonardo_da_Vinci_-_RCIN_919071%2C_Recto_The_heart%2C_bronchi_and_bronchial_vessels.jpg/1280px-Leonardo_da_Vinci_-_RCIN_919071%2C_Recto_The_heart%2C_bronchi_and_bronchial_vessels.jpg",
+      "title": "The Heart, Bronchial Tree and Vessels",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1508",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://srnnews.com/mineralys-blood-pressure-drug-wins-us-approval/",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slips below $45,000 as funds keep pulling money out",
+     "d": "Bitcoin extended its slide through the U.S. session on Monday, with last week's heavy ETF withdrawals and rising Treasury yields weighing on the market.",
+     "b": [
+      "Bitcoin fell below $45,000 on Monday and spent most of the U.S. trading day just under that level. It was at about $44,850 late in the afternoon, down roughly 3.5% over 24 hours, CoinDesk reported. Early on Monday it had been near $45,080, already almost 3% lower than at the same time on Sunday, when it stood near $46,460, according to Fortune. Ether traded around $1,473, down about 4%, extending the drop below $1,500 reported earlier in the day.",
+      "The fall came even as U.S. stocks rose. One reason is money leaving the funds that hold bitcoin directly. U.S. spot bitcoin exchange-traded funds saw net withdrawals of about $902 million last week, according to SoSoValue data cited by CoinDesk, reversing about $502 million of inflows the week before. These funds, which let investors hold bitcoin through an ordinary brokerage account, have become one of the main channels through which large investors move in and out of the market.",
+      "## Rates and the big holders",
+      "Rising interest rates add to the pressure. The 10-year Treasury yield climbed back above 5% on Monday, which makes assets that pay no income, such as bitcoin, relatively less attractive. Bitcoin is on course for its first back-to-back yearly loss, CoinDesk noted.",
+      "Large corporate buyers kept adding to their holdings. Strategy, the largest corporate holder, said it bought another 1,500 bitcoin last week for about $68.3 million, taking its stash to about 855,000 coins bought at an average of about $75,340 each, well above the current price, CoinDesk reported. Its own shares are down 63% this year. Strive, a smaller holder, added 40 coins.",
+      "On the regulatory front, the trading platform Bitget won access to the European Union market through a licence in Austria under MiCA, the EU's crypto rulebook, according to CoinDesk. MiCA lets a firm licensed in one member state serve customers across the bloc."
+     ],
+     "w": "Steady withdrawals from bitcoin funds and long-term yields above 5% show how tightly crypto prices are now tied to mainstream investors and interest rates.",
+     "x": "Weekly ETF flow figures and Wednesday's U.S. inflation data, which could shift bets on a Federal Reserve rate increase early next year.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-21-2026/"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+      }
+     ],
+     "art": {
+      "id": "nga-166106",
+      "src": "https://api.nga.gov/iiif/b8b49ceb-c95b-420a-9c9a-e1010d0f7d2a/full/!1280,1280/0/default.jpg",
+      "title": "Vegetable Market at Pontoise (Marché aux légumes á Pontoise)",
+      "artist": "Camille Pissarro",
+      "year": "1891",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Mercy",
+    "h": "Who is my neighbour, at the edge of a crossing",
+    "d": "A minister's brief step into Gaza and a hospital counting the dead in Darfur raise an old question about how far our duty to strangers reaches.",
+    "b": [
+     "On Monday a French foreign minister stood among aid trucks on the Gaza side of the Kerem Shalom crossing and said he had entered the territory symbolically, but entered nonetheless. He went no further. Two days earlier, far to the south, doctors at a teaching hospital in Nyala, in Sudan's Darfur region, counted at least 43 people killed by drones that struck a market and a football pitch near a camp for the displaced. At least ten of the dead were children.",
+     "Both scenes take place at the edge of something: a border post, a camp, a war most of the world watches from far away. Both ask, in different ways, the oldest question about mercy. How far does our obligation to a stranger reach, and what does it mean to cross the distance even a little?",
+     "## The lawyer's question",
+     "In the Gospel of Luke, a lawyer asks Jesus who counts as his neighbour. The answer is a story. A man travelling from Jerusalem to Jericho is beaten by robbers and left half dead. A priest sees him and passes by on the other side of the road; so does a Levite. Then a Samaritan, a member of a people the listeners distrusted, stops, binds the man's wounds, carries him to an inn and pays for his care. The story turns the lawyer's question around. It does not define who deserves help; it asks who acted as a neighbour.",
+     "Sébastien Bourdon, the seventeenth-century French painter, set this parable in a print now in the National Gallery of Art in Washington. He set the story within a landscape of trees and falling water, so that the encounter on the road belongs to a wider world that goes on around it. Placed that way, the help looks modest: one traveller stopping for another in a large and indifferent country. That is close to the truth of most rescues. They are small acts inside very large places.",
+     "Seneca, writing to his friend Aebutius Liberalis in On Benefits, argued that what matters in a kindness is the will behind it rather than the size of the gift. A small thing given rightly, he thought, can be a greater benefit than a fortune handed over carelessly. Montaigne, centuries later, was suspicious of grand gestures and drawn to plain ones; he trusted what people did in ordinary hours more than what they declared in public.",
+     "## Symbols and supplies",
+     "There is a fair objection to all this. A symbolic step across a crossing is not a meal, a tent or an operating theatre. Israel's government says aid already flows in daily; aid groups and many governments say it is far from enough. In Darfur, the people struck on Saturday were themselves shopping for food at a market that serves the displaced. No parable resolves arguments about trucks and checkpoints, and no essay should pretend to.",
+     "Yet symbols can open roads that supplies then travel. Abraham Lincoln, dedicating a cemetery at Gettysburg, said that \"the world will little note, nor long remember what we say here\", and he turned out to be wrong, because the words gave shape to what came after. A minister's step, a charity's statement naming the children who died, a doctor's careful count: these are not the whole of mercy, but they refuse the posture of the priest and the Levite, who saw and kept walking.",
+     "The parable does not end with the Samaritan's good feeling. It ends with practical arrangements: oil and wine for the wounds, two coins left with the innkeeper, a promise to pay whatever more it costs. Mercy, in that telling, is measured in follow-through: in the return visit, the bill settled, the patient checked on after the first rush of feeling has passed. On Monday the French minister said more convoys would follow in the coming days. In Nyala, medical teams went on treating more than 150 wounded. Whether the road is crossed in earnest is decided not in the gesture but in the days after it."
+    ],
+    "q": "When you cannot cross the whole distance to someone in need, what is the first small step you are still able to take?",
+    "art": {
+     "id": "nga-41810",
+     "src": "https://api.nga.gov/iiif/811dc568-2568-4987-84cf-254920123a00/full/!1280,1280/0/default.jpg",
+     "title": "The Parable of the Good Samaritan",
+     "artist": "Sébastien Bourdon",
+     "year": "1616",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "The Irish Times (Reuters)",
+      "u": "https://www.irishtimes.com/world/middle-east/2026/12/21/frances-top-diplomat-becomes-first-foreign-minister-to-enter-gaza-since-war-began/"
+     },
+     {
+      "n": "Dabanga",
+      "u": "https://www.dabangasudan.org/en/all-news/article/nyala-south-darfur-10-children-among-43-dead-as-drones-hit-market-sports-field"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261221-ev",
+   "label": "Monday, December 21, 2026",
+   "published": "2026-12-21T21:40:07+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-21",
    "plate": {
