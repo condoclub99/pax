@@ -1,6 +1,256 @@
 {
- "updated": "2026-12-22T12:46:25+00:00",
+ "updated": "2026-12-22T17:38:08+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-22",
+   "plate": {
+    "id": "bruegel-hunters",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+    "title": "Hunters in the Snow",
+    "artist": "Pieter Bruegel the Elder",
+    "year": "1565",
+    "pos": "50% 45%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Gulf",
+     "h": "Gulf states rebuke Iran as the US clears a $12bn Saudi warning system",
+     "d": "Kuwait and Saudi Arabia condemned the latest Iranian fire on Kuwaiti soil while Washington approved satellites to give Riyadh earlier notice of incoming missiles.",
+     "b": [
+      "Kuwait's Foreign Ministry on Tuesday, December 22, denounced what it called repeated Iranian attacks on the country, hours after its army said air defences were engaging hostile missiles and drones. Iran's Revolutionary Guards had said they aimed at an American Patriot battery at Ali Al Salem Air Base, as Pax reported on Tuesday morning.",
+      "According to Times Kuwait, the ministry called the attack a flagrant breach of Kuwaiti sovereignty and a dangerous escalation, and said it violated international law, the UN Charter and Security Council Resolution 2817. Kuwait said it reserves the full right to take whatever measures it needs to defend its territory and vital facilities, citing the right of self-defence in Article 51 of the Charter.",
+      "Kuwait reported no damage or casualties and did not confirm that a Patriot system was hit, Al Jazeera and The Defense Post reported. Al Jazeera counted this as the fourth attack on Kuwait since mid-November. Saudi Arabia's Foreign Ministry also condemned the strikes as a threat to Kuwait's security and stability and declared its solidarity, Arab News reported.",
+      "## A warning system for Riyadh",
+      "Separately, the State Department announced late on Monday that it had approved a possible $12 billion sale to Saudi Arabia of ballistic missile warning satellites, satellite ground control stations, encryption and communications gear, and training and support, according to Al Jazeera and Agence France-Presse. The department said the package would improve the security of a major non-NATO ally. Congress has 30 days to raise objections once notified.",
+      "The kingdom is under near-daily attack from Yemen's Houthis, who have targeted tankers, energy sites, airports and buildings in Riyadh, AFP reported. Al Jazeera noted that a ceasefire with the Houthis collapsed in July, and that Washington this year has already approved a $9 billion Patriot sale and $24 billion for 48 F-35 fighters.",
+      "Tension is also rising over Iraq. A drone strike on a highway in southern Iraq on Monday killed four fighters, three of them Iranian, and a senior American official told Axios that the United States had struck Iranian elements there, The Defense Post reported. Mohsen Rezaei, described by Al Jazeera as Iran's security chief, promised \"painful revenge\" for the killings."
+     ],
+     "w": "The Gulf monarchies that host American forces are being pulled deeper into the war with Iran, and Washington is answering with long-term hardware that ties Riyadh's defence more closely to its own.",
+     "x": "Watch for any American response to the Kuwait claim, for objections in Congress during the 30-day review of the Saudi sale, and for Tuesday evening's talks between President Trump and Israel's prime minister.",
+     "src": [
+      {
+       "n": "Times Kuwait",
+       "u": "https://timeskuwait.com/kuwait-condemns-repeated-iranian-attacks-reserves-right-to-self-defence/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia"
+      },
+      {
+       "n": "Gulf News (AFP)",
+       "u": "https://gulfnews.com/world/gulf/saudi/us-approves-possible-defence-package-sale-to-saudi-arabia-1.500792165"
+      },
+      {
+       "n": "Arab News",
+       "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-renewed-iranian-attacks-on-kuwait-3017382"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/22/iran-us-patriot-kuwait/"
+      }
+     ],
+     "art": {
+      "id": "redon-eyeballoon",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg/1280px-Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg",
+      "title": "The Eye, Like a Strange Balloon",
+      "artist": "Odilon Redon",
+      "year": "1878",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://timeskuwait.com/kuwait-condemns-repeated-iranian-attacks-reserves-right-to-self-defence/",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "EU pays Ukraine €9.8bn for drones and air defence before the truce",
+     "d": "The year's last big transfer under Europe's €90bn loan funds weapons, including American interceptors, as Russia's promised holiday ceasefire windows approach.",
+     "b": [
+      "The European Commission paid Ukraine €9.82 billion on Tuesday, December 22, the final large instalment of 2026 under its Ukraine Support Loan of up to €90 billion, the Commission said. The Kyiv Independent put the sum at about $10.5 billion.",
+      "Most of it, €8.37 billion, is the tenth and last 2026 payment from the loan's defence strand. The Commission said it would cover drones, ammunition and air and missile defence, bought mainly from Ukrainian companies, with some purchases made through NATO's list of priority requirements. Brussels allowed exceptions for American-made equipment, in particular PAC-3 interceptors for Patriot systems.",
+      "The remaining €1.45 billion is budget support. The Commission said Ukraine had met 13 policy conditions to unlock it, including tax changes, a new customs code and reforms to public procurement.",
+      "With this transfer, payments in 2026 exceed €44.7 billion of the €45 billion planned. About €256 million was held back because Kyiv did not complete some steps in its reform plan, the Commission said, though it stressed the money is not lost. The Kyiv Independent reported that laws on the merit-based hiring of senior prosecutors and on the independence of the energy regulator are still outstanding.",
+      "## Pauses on the calendar",
+      "The money lands just before the first of three 48-hour pauses that Russia's Defense Ministry announced on December 14, after a call between Presidents Trump and Putin. The first runs from 11:01 p.m. Kyiv time on December 23, with the others starting on December 30 and January 5, the Kyiv Independent reported. Moscow said it would halt artillery, missile, air and drone strikes across Ukraine during those windows. Dates Mr Trump gave earlier did not fully match the ministry's.",
+      "Ursula von der Leyen, the Commission president, said news of a Christmas ceasefire \"sparks a hope for the beginning of lasting peace.\" President Volodymyr Zelenskyy was more guarded. After a call with NATO's secretary general on Monday, he warned that Russia was preparing new missile strikes and said Ukraine needed larger and more regular air defence deliveries, Euromaidan Press reported.",
+      "The loan provides another €45 billion in 2027, including €31.7 billion for defence, according to the Commission."
+     ],
+     "w": "Europe has become Ukraine's main paymaster for weapons, including American interceptors, and the money keeps air defences stocked whether or not the holiday pauses hold.",
+     "x": "Watch whether the first pause begins as announced on the night of Wednesday, December 23, and whether Ukraine passes the reform laws needed to release the withheld funds.",
+     "src": [
+      {
+       "n": "European Commission",
+       "u": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en"
+      },
+      {
+       "n": "The Kyiv Independent",
+       "u": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/"
+      },
+      {
+       "n": "The Kyiv Independent",
+       "u": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+      },
+      {
+       "n": "Euromaidan Press",
+       "u": "https://euromaidanpress.com/2026/12/22/a-christmas-truce-is-meant-to-stop-the-missiles-zelenskyy-says-russia-is-preparing-new-strikes/"
+      },
+      {
+       "n": "Eunews",
+       "u": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/"
+      }
+     ],
+     "art": {
+      "id": "velazquez-breda",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1280px-Velazquez-The_Surrender_of_Breda.jpg",
+      "title": "The Surrender of Breda",
+      "artist": "Diego Velázquez",
+      "year": "c. 1635",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en",
+     "m": 2
+    },
+    {
+     "k": "Economy · Consumers",
+     "h": "US consumer confidence tumbles as chip stocks drag on the Nasdaq",
+     "d": "Americans grew sharply gloomier about jobs and the year ahead in December, while the chip export bill pulled technology shares lower.",
+     "b": [
+      "The Conference Board's index of American consumer confidence fell 10.2 points to 92.2 in December, from a revised 102.4 in November, the group reported on Tuesday, December 22. Economists polled by Reuters had expected about 102, Quartz reported. Advisor Perspectives called it the steepest drop since April 2020.",
+      "The gauge of current conditions fell to 119.9 from 131.3. The expectations index, which tracks the outlook for the next six months, dropped to 73.8 from 83.0. That puts it back below 80, a level the Conference Board associates with a risk of recession, StockAnalysis noted.",
+      "Views of the job market soured. The share of people saying jobs were plentiful fell to 26.3 percent from 30.1 percent, while those saying jobs were hard to get rose to 20.4 percent from 17.9 percent. Inflation expected over the next 12 months eased for a third month, to 5.4 percent, but stayed high.",
+      "\"Consumer confidence nearly reversed the upswing seen in November,\" said Fergus McCormick, a senior economist at the Conference Board. He pointed to stock market losses, the higher interest rates the Federal Reserve has signalled, stubborn inflation and a sense that hiring is slowing. Falling gasoline prices offered some relief. The survey closed on December 16.",
+      "## Chips weigh on the Nasdaq",
+      "Stocks were mixed by mid-morning. The Nasdaq Composite was down about 1 percent and the S&P 500 about 0.5 percent, while the Dow Jones Industrial Average was little changed, according to Investrade. Chipmakers led the fall after the House passed export curbs on advanced semiconductors on Monday. At the open, AMD was down more than 7 percent, Micron about 6 percent and Nvidia nearly 5 percent, Oninvest reported. An analyst at Vital Knowledge said the bill could shrink the market for American chip suppliers.",
+      "The 10-year Treasury yield held near 5.01 percent. Oil rose, with Brent crude above $90 a barrel according to both Investrade and Oninvest. Investrade linked the gain to continued attacks on shipping near the Strait of Hormuz."
+     ],
+     "w": "Consumer spending drives most of the American economy, and a sharp fall in expectations alongside 5 percent bond yields raises the risk that households pull back in the new year.",
+     "x": "Watch November's personal consumption expenditures inflation figures on Wednesday, December 23, and whether President Trump signs the chip export bill.",
+     "src": [
+      {
+       "n": "Advisor Perspectives",
+       "u": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
+      },
+      {
+       "n": "Quartz",
+       "u": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
+      },
+      {
+       "n": "StockAnalysis",
+       "u": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
+      },
+      {
+       "n": "Investrade",
+       "u": "https://investrade.com/mid-morning-look-december-22-2026/"
+      },
+      {
+       "n": "Oninvest",
+       "u": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
+      }
+     ],
+     "art": {
+      "id": "daumier-thirdclass",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Honor%C3%A9_Daumier_%28French%2C_Marseilles_1808%E2%80%931879_Valmondois%29_-_The_Third-Class_Carriage_-_Google_Art_Project.jpg/1280px-Honor%C3%A9_Daumier_%28French%2C_Marseilles_1808%E2%80%931879_Valmondois%29_-_The_Third-Class_Carriage_-_Google_Art_Project.jpg",
+      "title": "The Third-Class Carriage",
+      "artist": "Honoré Daumier",
+      "year": "c. 1862–64",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026",
+     "m": 1
+    },
+    {
+     "k": "Health · Cancer",
+     "h": "FDA approves a new one-time cell therapy for hard-to-treat myeloma",
+     "d": "Gilead's anito-cel cleared people with relapsed blood cancer for a single infusion that produced responses in nearly all trial patients.",
+     "b": [
+      "The Food and Drug Administration on Tuesday, December 22, granted accelerated approval to Zenddmya, known as anito-cel, a CAR-T cell therapy from Gilead and its Kite unit, the company said. Reuters also reported the decision. It is cleared for adults with multiple myeloma that has returned or stopped responding after at least three earlier lines of treatment, including the three main drug classes used against the disease.",
+      "CAR-T therapy takes a patient's own immune T cells, engineers them to recognise a marker on cancer cells and returns them in a single infusion. Anito-cel targets a protein called BCMA. Myeloma is the second most common blood cancer in the United States and Europe, accounting for about a tenth of blood cancers and a fifth of deaths from them, according to Gilead.",
+      "In the iMMagine-1 trial, 117 patients received the recommended dose. By independent review, 96 percent responded at 12 months, CancerNetwork reported, and 76 percent had a complete response or better, according to AJMC. Responses lasted a median of 29.5 months. The results were published in the New England Journal of Medicine this month. \"Many patients achieved deep responses,\" said Ciara Freeman, the trial's lead investigator.",
+      "## A different design",
+      "Gilead says the therapy is the first approved cell treatment built on a small, stable binding component it calls the D-Domain. Among more than 400 patients dosed so far, the company said, there were no reports of parkinsonism, cranial nerve palsies or Guillain-Barré syndrome, forms of nerve damage that can follow cell therapies.",
+      "The risks are still serious. In the label's safety group of 124 patients, 86 percent had cytokine release syndrome, an inflammatory reaction, though only 1 percent had severe cases. Fourteen percent had immune-related neurotoxicity, and 5 percent developed mild delayed problems with memory or attention. Two patients with a rare inflammatory syndrome died, one of bleeding and one of a fungal infection. The drug carries a boxed warning that includes secondary blood cancers.",
+      "Because the approval is accelerated, it may depend on a confirmatory trial showing clinical benefit. Gilead said the therapy will be offered at about 200 authorised treatment centres."
+     ],
+     "w": "People whose myeloma has outlasted the standard drugs gain another single-treatment option with very high response rates and a long median duration of response.",
+     "x": "Watch for the confirmatory trial that full approval depends on, and for how quickly treatment centres can begin scheduling patients.",
+     "src": [
+      {
+       "n": "Gilead Sciences",
+       "u": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
+      },
+      {
+       "n": "CancerNetwork",
+       "u": "https://www.cancernetwork.com/view/anito-cel-earns-fda-accelerated-approval-in-r-r-multiple-myeloma"
+      },
+      {
+       "n": "AJMC",
+       "u": "https://www.ajmc.com/view/fda-grants-accelerated-approval-to-anito-cel-for-r-r-multiple-myeloma"
+      },
+      {
+       "n": "Reuters via KELO",
+       "u": "https://kelo.com/2026/12/22/us-fda-approves-gileads-blood-cancer-cell-therapy/"
+      }
+     ],
+     "art": {
+      "id": "rembrandt-tulp",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg/1280px-Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg",
+      "title": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+      "artist": "Rembrandt",
+      "year": "1632",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin stalls near $45,000 as chip curbs sap appetite for risk",
+     "d": "Prices barely moved after the morning, but bitcoin funds kept losing money while ether funds drew a third straight day of inflows.",
+     "b": [
+      "Bitcoin traded around $45,000 to $45,500 on Tuesday, December 22, little changed from Pax's morning edition. CoinDesk data showed it just above $45,500 in Asian hours with almost no move over 24 hours, and Coinbase prices cited by The Company Chronicle had it at $45,207 shortly after 8 a.m. Eastern time, up 0.2 percent. Ether was weaker, at $1,464 and down 1.8 percent on Coinbase, while CoinGecko data reported by FinFly put it near $1,488, down 1.2 percent.",
+      "CoinDesk tied the stall to the Congressional vote to tighten limits on China's access to advanced chips. An MSCI index of Asian chip shares fell 3 percent, with Samsung Electronics, SK Hynix and TSMC each down more than 2 percent, as money rotated away from technology. Alex Kuptsikevich of FxPro noted that bitcoin's rallies keep fading, saying, \"This is the third lower local high since 9 December.\"",
+      "Fund flows told a split story. American spot bitcoin exchange-traded funds lost $216.7 million on Monday, according to SoSoValue data cited by The Company Chronicle, after about $902 million left them the previous week, CoinDesk reported. Spot ether funds took in $26.6 million on Monday, their third day of inflows in a row.",
+      "## Policy and pressure",
+      "Russia's State Duma passed a bill adding criminal penalties of up to five years for illegal crypto mining in the most serious cases, The Company Chronicle reported. It still needs approval from the upper house and the president.",
+      "Sentiment is fragile. The Fear and Greed Index compiled by Alternative.me fell to 12 from 14, deep in extreme fear, The Company Chronicle reported. Higher borrowing costs add pressure: the 10-year Treasury yield closed Monday at 5.02 percent. Traders are also watching a large Christmas Day options expiry, worth about $9.9 billion by CoinDesk's count, where Jeff Ko of ViaBTC said the biggest put position sits at $40,000."
+     ],
+     "w": "Bitcoin is trading like a technology stock rather than a haven, and steady outflows from its funds show that institutional demand has not returned.",
+     "x": "Watch Wednesday's inflation data and the Christmas Day options expiry, where heavy bets on a fall cluster at $40,000.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      },
+      {
+       "n": "The Company Chronicle",
+       "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+      },
+      {
+       "n": "FinFly",
+       "u": "https://finfly.news/en/crypto/crypto-prices-2026-12-22"
+      }
+     ],
+     "art": {
+      "id": "durer-nemesis",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg/1280px-Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg",
+      "title": "Nemesis (The Great Fortune)",
+      "artist": "Albrecht Dürer",
+      "year": "c. 1502",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+     "m": 1
+    }
+   ],
+   "id": "20261222-pm",
+   "label": "Tuesday, December 22, 2026",
+   "published": "2026-12-22T17:38:08+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-22",
@@ -2483,247 +2733,6 @@
    "id": "20261219-ev",
    "label": "Saturday, December 19, 2026",
    "published": "2026-12-19T21:47:27+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-19",
-   "plate": {
-    "id": "leonardo-selfportrait",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Leonardo_da_Vinci_-_presumed_self-portrait_-_lossless.png/1280px-Leonardo_da_Vinci_-_presumed_self-portrait_-_lossless.png",
-    "title": "Presumed Self-Portrait",
-    "artist": "Leonardo da Vinci",
-    "year": "c. 1512",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · Shipping",
-     "h": "Eight nations in Berlin demand an end to attacks on shipping",
-     "d": "European and Middle Eastern powers jointly pressed for safe passage through Hormuz and the Red Sea after the heaviest day of tanker strikes since February.",
-     "b": [
-      "Foreign ministers from Germany, France, Britain, Italy, Saudi Arabia, Turkey, Egypt and Pakistan met in Berlin on Friday, December 18, and called for an immediate halt to attacks on commercial ships and civilian infrastructure in the Gulf and the Red Sea. Germany's foreign minister, Johann Wadephul, hosted the closed-door talks, Reuters reported.",
-      "In a joint statement, the eight governments demanded free and safe navigation through the Strait of Hormuz and the Bab al-Mandab strait under international law. They said the attacks were choking supply chains and flows of energy, fertiliser and food, with the heaviest burden falling on vulnerable people in the region and beyond. They welcomed the defensive naval missions already at sea: the European Union's Aspides operation, a Saudi-led maritime defence coalition and a multinational mission in Hormuz, according to the Saudi Gazette and The Defense Post.",
-      "After the talks Mr. Wadephul was blunter than the communiqué. \"Iran is holding global trade hostage in the Strait of Hormuz,\" he said, according to Reuters. Accounts of the text itself differ on whether it named Iran: Arab News reported that it did, while the versions published by the Saudi Gazette and The Defense Post call for an end to attacks without naming a culprit.",
-      "The meeting came a day after maritime security sources told Reuters that Iran had struck at least eight oil tankers within 24 hours, the most in a single day since the United States and Israel attacked Iran in February. Strikes were reported near Iraq's port of Basra, off the Emirati port of Fujairah and inside Hormuz itself, according to IranWire's summary of the reports. Pax reported Iran's own claim on Friday morning that its mines had hit ships in the strait.",
-      "Iran's foreign minister, Abbas Araqchi, criticised the gathering before it began, describing its framing on social media as provocative and escalatory, Reuters reported.",
-      "## Beyond the Gulf",
-      "The ministers also called for a ceasefire in the Black Sea so that grain exports can move, condemned Houthi attacks on Yemen and Saudi Arabia and the siege of the Yemeni city of Taiz, and urged Israel's new government to release tax revenues it holds on behalf of the Palestinian Authority, the Saudi Gazette reported. It was the group's second meeting, after one in Istanbul on October 23."
-     ],
-     "w": "The group joins Europe's four largest powers with Saudi Arabia, Turkey, Egypt and Pakistan, so its demand for open sea lanes carries weight well beyond a Western statement.",
-     "x": "The ministers agreed to meet again in Egypt in early 2027. The immediate test is whether attacks on tankers in Hormuz slow in the coming days.",
-     "src": [
-      {
-       "n": "Business Recorder (Reuters)",
-       "u": "https://www.brecorder.com/news/40454276/eight-nations-including-pakistan-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin"
-      },
-      {
-       "n": "Saudi Gazette",
-       "u": "https://saudigazette.com.sa/article/667074/saudi-arabia/r4-and-e4-foreign-ministers-call-for-urgent-regional-de-escalation-stronger-maritime-security"
-      },
-      {
-       "n": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/19/eight-nations-urge-end-to-attacks-on-ships-in-hormuz-bab-al-mandab/"
-      },
-      {
-       "n": "Eurasia Review (Arab News)",
-       "u": "https://www.eurasiareview.com/19122026-eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb/"
-      },
-      {
-       "n": "IranWire",
-       "u": "https://iranwire.com/en/news/161750-eight-tankers-attacked-in-a-single-day-across-the-middle-east"
-      }
-     ],
-     "art": {
-      "id": "nga-38382",
-      "src": "https://api.nga.gov/iiif/428ddafe-15f5-493c-8e00-f709b6c1d47b/full/!1280,1280/0/default.jpg",
-      "title": "Equestrian Portrait of Don Juan de Austria",
-      "artist": "Jusepe de Ribera",
-      "year": "1648",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.brecorder.com/news/40454276/eight-nations-including-pakistan-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin",
-     "m": 2
-    },
-    {
-     "k": "World · Cuba",
-     "h": "China protests as new U.S. sanctions hit Cuba's solar panel trade",
-     "d": "Washington's latest designations reached a Chinese-Cuban solar venture and a London bank, as Havana said its economy will shrink 12% this year.",
-     "b": [
-      "China's embassy in Havana condemned a new round of American sanctions on Saturday, December 19, after Washington blacklisted a Chinese-Cuban company that sells solar panels on the island. \"The Chinese side strongly condemns and firmly opposes this action,\" the embassy said, adding that Beijing would take all necessary measures to protect Chinese firms, according to CiberCuba. It did not say what those measures might be.",
-      "The U.S. State Department announced on Friday that it was designating 11 entities and five individuals, Al Jazeera reported. They include Havin Bank, a London lender majority-owned by Cuba's central bank, along with its chairman, two board members and a British non-executive director; four Cuban financial firms and a Panamanian subsidiary; two manufacturers; a wholesale trader; and a unit of Cuba's largest state oil company, which Washington tied to Russian involvement in the island's energy sector.",
-      "The solar business is SUMAI S.A., founded in January 2025 by Cuba's Albus S.A. and Hangzhou Iunke Industrial Development, a Chinese company, according to CiberCuba. It runs shops in Havana, Holguín and Camagüey. Secretary of State Marco Rubio said the United States would not tolerate an illegitimate regime less than 100 miles from its shores, Al Jazeera reported.",
-      "In its statement, the embassy cited United Nations figures showing that more than 2.3 million Cubans had gone without running water for over two weeks and that surgeries had been postponed for nearly 100,000 patients, including 12,000 children. It demanded that Washington lift its unilateral sanctions.",
-      "## An economy in freefall",
-      "Cuba's government said on Friday that the economy will contract by 12% this year. Economy Minister Joaquín Alonso Vázquez said that only 30% of expected tourists had arrived, 73% of hotels had closed and seven international hotel chains had pulled out, while nickel and cobalt mining had stopped and sugar output had nearly ceased, Al Jazeera reported. He called the pressure the most severe since 1993, but also blamed structural imbalances at home. Foreign Minister Bruno Rodríguez accused Washington of deliberately seeking hunger and suffering.",
-      "A former U.S. official told Al Jazeera the new sanctions would have limited effect because they are reaching the point of diminishing returns. As Pax reported on Friday evening, the Pentagon is also preparing to send troops to Guantánamo Bay for exercises."
-     ],
-     "w": "Targeting a Chinese-backed venture draws Beijing more directly into Washington's pressure campaign, while Cuba's collapse deepens a humanitarian crisis close to American shores.",
-     "x": "Beijing has not said how it will respond. Washington says any relief depends on deep and lasting reforms in Havana, and a former U.S. official expects more companies to be targeted.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know"
-      },
-      {
-       "n": "CiberCuba",
-       "u": "https://en.cibercuba.com/noticias/2026-12-19-u1-e129488-s27061-nid348649-embajada-china-emite-comunicado-sancion-impuesta"
-      },
-      {
-       "n": "CubaHeadlines",
-       "u": "https://www.cubaheadlines.com/articles/348649"
-      }
-     ],
-     "art": {
-      "id": "nga-166501",
-      "src": "https://api.nga.gov/iiif/45bad99c-e7c3-49bc-be81-dc1baccaef48/full/!1280,1280/0/default.jpg",
-      "title": "A Light on the Sea",
-      "artist": "Winslow Homer",
-      "year": "1897",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know",
-     "m": 2
-    },
-    {
-     "k": "War · Ukraine",
-     "h": "Ukraine charges a Russian-born pensioner over Kyiv car bomb",
-     "d": "Investigators say Russian intelligence lured senior officers to a booby-trapped car with a fake defence forum, killing a brigadier general and three others.",
-     "b": [
-      "Ukraine's security service, the SBU, on Saturday, December 19, charged a suspect in absentia over the car bombing in central Kyiv on December 11 that killed Brigadier General Serhii Sirchenko, Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Romaniuk and a fourth man, according to the Kyiv Post, NV and LBC.",
-      "The SBU described the suspect as a 66-year-old pensioner born in Russia's Tomsk region who had lived in Myrnohrad, in the Donetsk region, and worked for Russian intelligence. It said he brought a crossover vehicle into Ukraine, registered it in his own name and, on instructions from a handler in Russia, drove it to Kyiv with explosives in the boot, Euronews and the Kyiv Post reported.",
-      "The car carried a GSM module and a listening device, which let Russian operatives track it and set off the bomb remotely, the SBU said. To draw the officers to the vehicle, investigators say, Russian intelligence invented an international defence-industry forum and sent forged invitations, offering a shuttle ride. The SBU said the main targets were members of Ukraine's senior military leadership.",
-      "According to the SBU, the man crossed into Poland before the blast on Velyka Zhytomyrska Street and later travelled to Belarus. He is charged with a terrorist act resulting in deaths, which NV said carries a possible life sentence.",
-      "Reports differ on the fourth victim. The Kyiv Post describes him as a driver who did not know what the car held, while NV and LBC name him as Serhii Ohii, a former National Guard member. NV also noted that an investigative outlet had published a name for the suspect; the SBU has not confirmed it.",
-      "## A war behind the lines",
-      "Earlier this month the SBU said its counterintelligence officers had foiled 152 acts of sabotage and terrorism and broken up 23 Russian agent networks during 2026, the Kyiv Post reported. The charges come days before the holiday truces Pax reported on Saturday morning, which LBC said will run in three 48-hour windows between December 24 and January 8."
-     ],
-     "w": "The case shows Russia reaching Ukraine's command structure far from the front through agents and deception, not only missiles and drones.",
-     "x": "The investigation continues under Kyiv's city prosecutors with the National Police. The holiday truces are due to fall between December 24 and January 8.",
-     "src": [
-      {
-       "n": "Kyiv Post",
-       "u": "https://www.kyivpost.com/post/93441"
-      },
-      {
-       "n": "NV",
-       "u": "https://english.nv.ua/russian-war/kyiv-car-bombing-suspect-charged-police-release-video-of-dec-11-blast-50669492.html"
-      },
-      {
-       "n": "LBC",
-       "u": "https://www.lbc.co.uk/article/pensioner-charged-kyiv-car-bomb-5HjdphC_2/"
-      },
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"
-      }
-     ],
-     "art": {
-      "id": "malevich-blacksquare",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png",
-      "title": "Black Square",
-      "artist": "Kazimir Malevich",
-      "year": "1915",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.kyivpost.com/post/93441",
-     "m": 1
-    },
-    {
-     "k": "Diplomacy · EU",
-     "h": "EU opens final clusters of membership talks for Ukraine and Moldova",
-     "d": "Hungary's prime minister dropped a four-year veto, letting both countries begin full negotiations on the reforms that could one day bring them into the union.",
-     "b": [
-      "All 27 European Union governments agreed in Brussels on Friday, December 18, to open the last two of the six negotiating clusters in Ukraine's membership talks, Ukraine's envoy to the EU, Taras Kachka, said, according to Interfax-Ukraine. Moldova, whose bid has moved in step with Ukraine's, reached the same point, Euronews reported.",
-      "The EU groups the dozens of policy chapters a candidate must satisfy into six clusters. Opening one lets detailed talks begin; closing it requires the candidate to show it has adopted and applied the bloc's rules. The two newly opened clusters cover the green agenda and transport and energy links, and agriculture, resources and regional funding.",
-      "Mr. Kachka said Ukraine had opened all six within a single year. \"Now it is time for Ukraine to demonstrate that it meets the conditions,\" he wrote, Interfax-Ukraine reported.",
-      "The step became possible when Hungary's prime minister, Péter Magyar, lifted his country's veto overnight from December 16 to 17, ending a blockade that had lasted four years, according to Euronews and European Pravda. Mr. Magyar said he acted after receiving confirmation that the EU will transfer €10 billion of frozen funds to Hungary on December 23, with the remaining €6.4 billion due in 2027, and after progress on protections for the Hungarian minority in western Ukraine. He insisted the move in no way meant faster accession and said he expects the process to take more than a decade, as Serbia's has.",
-      "## A long road still",
-      "The hard part lies ahead. A European Commission letter leaked to Ukrainian media earlier this month said Kyiv had carried out only 15% of the reforms required, Euronews reported, and an EU diplomat told the outlet that accession could take ten years. President Zelensky hopes to begin closing chapters in the first half of 2027. Moldova's deputy prime minister for European integration, Cristina Gherasimov, said her country aims to be ready for membership by 2030."
-     ],
-     "w": "For two countries living in Russia's shadow, full membership talks are a political anchor to the West, and they end one of the EU's longest internal standoffs over Ukraine.",
-     "x": "Hungary's €10 billion transfer is due on December 23. EU governments must still formally approve the Commission's positive interim assessment for Moldova.",
-     "src": [
-      {
-       "n": "Interfax-Ukraine",
-       "u": "https://en.interfax.com.ua/news/general/1254557.html"
-      },
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/18/hungary-lifts-its-veto-on-ukraines-eu-accession-but-the-real-winner-is-moldova"
-      },
-      {
-       "n": "European Pravda",
-       "u": "https://www.eurointegration.com.ua/eng/news/2026/12/17/7252343/"
-      },
-      {
-       "n": "Interfax-Ukraine",
-       "u": "https://en.interfax.com.ua/news/general/1254224.html"
-      }
-     ],
-     "art": {
-      "id": "nga-30848",
-      "src": "https://api.nga.gov/iiif/e4c66bb3-5c88-4780-9daa-ce2a17086ded/full/!1280,1280/0/default.jpg",
-      "title": "Europa and the Bull (L'enlèvement d'Europe)",
-      "artist": "Claude Lorrain",
-      "year": "1634",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://en.interfax.com.ua/news/general/1254557.html",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Bitcoin tops $47,000 as short sellers are forced out",
-     "d": "A weekend rally wiped out more than $300 million in bets against bitcoin and ether, but thin holiday trading and rising global rates leave it fragile.",
-     "b": [
-      "Bitcoin extended its rebound on Saturday, December 19, trading at $47,266 on Coinbase at 8:45 a.m. in New York after touching $47,437 earlier in the morning, Bitcoin.com News reported. That left it about 7% higher than 24 hours earlier. TokenPost recorded a price of $47,006 at about 4 a.m. Eastern time, up 5.2% on the day.",
-      "The rebound has lifted bitcoin about 11% from its low of roughly $42,500 on Wednesday, December 16, according to CoinGlass data cited by Cryptonews. On-chain trackers also flagged large holders moving coins off exchanges: Lookonchain said about 4,986 bitcoin, worth some $223 million, left Binance for three new wallets on Friday, though Cryptonews cautioned that the move cannot be shown to have caused the rise.",
-      "Ether has cooled since its early jump. CoinDesk data put it at $1,536.68 at 12:32 p.m. Eastern time, up 2.8% over 24 hours, below the roughly $1,558 Pax cited in the morning edition.",
-      "The rise owed much to forced buying. Data from Coinglass cited by Bitcoin.com showed $171.6 million of bets against bitcoin and $141.8 million against ether were liquidated over 24 hours, as traders who had borrowed to wager on falling prices were made to close out. Trading volume stayed below its 30-day average, Cryptonews reported, which means relatively small orders can move prices sharply.",
-      "Fund flows have steadied. U.S. spot bitcoin exchange-traded funds took in a net $12.55 million on Friday, ending six straight sessions of withdrawals that totalled about $1.15 billion, according to SoSoValue data cited by Bitcoin.com. Fidelity's fund drew $29.73 million and BlackRock's $18.57 million, offsetting outflows elsewhere.",
-      "## Rates still set the tone",
-      "The wider backdrop is tighter money. The Bank of Japan raised its policy rate to 1.5% on Friday, its highest in 31 years, and the Federal Reserve lifted its target range to 4% to 4.25% nine days earlier, Bitcoin.com noted, with the ten-year Treasury yield near 5%. Higher returns on safe assets tend to pull money away from speculative ones. Some analysts remain wary: the research firm Ecoinometrics said there was \"very little confidence in the strength of support at $40K.\""
-     ],
-     "w": "A rally driven by short sellers being squeezed rather than by fresh buying can fade quickly, especially while central banks in Japan and the United States keep raising rates.",
-     "x": "Watch whether ETF inflows continue when U.S. markets reopen on Monday, December 21, and how thin holiday trading affects prices into year-end.",
-     "src": [
-      {
-       "n": "Bitcoin.com News",
-       "u": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/price/ethereum"
-      },
-      {
-       "n": "TokenPost",
-       "u": "https://www.tokenpost.com/news/investing/78773"
-      },
-      {
-       "n": "Cryptonews",
-       "u": "https://cryptonews.net/news/bitcoin/33922722/"
-      }
-     ],
-     "art": {
-      "id": "hogarth-rake",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_Rake%27s_Progress%2C_Plate_1_MET_DP827003.jpg/1280px-A_Rake%27s_Progress%2C_Plate_1_MET_DP827003.jpg",
-      "title": "A Rake’s Progress, Plate 1",
-      "artist": "William Hogarth",
-      "year": "1735",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/",
-     "m": 2
-    }
-   ],
-   "id": "20261219-pm",
-   "label": "Saturday, December 19, 2026",
-   "published": "2026-12-19T17:43:38+00:00"
   }
  ]
 }
