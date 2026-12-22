@@ -221,6 +221,25 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--lapis);outline-offs
   <button id="sheetX">Close</button>
 </div></div>
 
+<style>
+.plate img,.art figure img,.gate .fr img,.sub .band img,.row img{cursor:zoom-in}
+.zbtn{position:absolute;top:14px;right:14px;width:44px;height:44px;padding:0;display:grid;place-items:center;border:1px solid #fff5;border-radius:999px;background:#111c;color:#fff}
+.zoom{position:fixed;inset:0;z-index:20;background:#0b0b0c;color:#f2efe8;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.zbar{display:flex;align-items:center;gap:8px;padding:10px 14px}
+.zoom button{min-width:44px;min-height:44px;padding:0 12px;border:1px solid #fff4;border-radius:999px;background:#1c1c1f;color:inherit;font-size:16px}
+.zoom button:disabled{opacity:.4;cursor:default}.zoom button:focus-visible{outline-color:#c9a85c}
+.zoom #zPct{min-width:68px;font-variant-numeric:tabular-nums}.zoom #zX{margin-left:auto}
+.zstage{flex:1;min-height:0;overflow:hidden;display:grid;place-items:center;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.zstage img{max-width:100%;max-height:100%;min-height:0;filter:grayscale(1) contrast(1.04);transform-origin:center;will-change:transform;pointer-events:none;-webkit-touch-callout:none}
+.zfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px 14px;font-size:15px}
+.zoom .cap{margin:0;color:#b9b4a8;font-size:15px;column-gap:12px;justify-content:flex-start}.zoom .cap i{color:#f2efe8}.zoom #zGo{flex:none}
+</style>
+<div class="zoom" id="zoom" hidden role="dialog" aria-modal="true" aria-label="Picture viewer">
+  <div class="zbar"><button id="zOut" aria-label="Zoom out">−</button><button id="zPct" aria-label="Reset zoom">100%</button><button id="zIn" aria-label="Zoom in">+</button><button id="zX">Close</button></div>
+  <div class="zstage" id="zStage"><img id="zImg" alt="" draggable="false"></div>
+  <div class="zfoot"><p class="cap" id="zCap"></p><button id="zGo" hidden>Read the story</button></div>
+</div>
+
 <script src="app.js"></script>
 </body>
 </html>

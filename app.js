@@ -39,7 +39,7 @@ const etHour=()=>+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",h
 let kept=[];try{kept=JSON.parse(localStorage.getItem("pax-kept")||"[]")}catch(e){}
 const saveKept=()=>{try{localStorage.setItem("pax-kept",JSON.stringify(kept))}catch(e){};$("keptN").textContent=kept.length?kept.length+" saved":"Saved"};
 
-const row=(ed,i)=>{const s=ed.stories[i],a=artOf(s);return `<li><a class="row" href="#s-${esc(ed.id)}-${i+1}"><span class="rn">${RN[i]||i+1}</span><span><span class="kick">${esc(s.k)}${s.m?" · "+esc(s.m)+" min":""}</span><h3>${esc(s.h)}</h3><p>${esc(s.d)}</p></span><img src="${esc(a.src)}" alt="" style="object-position:${esc(a.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`};
+const row=(ed,i)=>{const s=ed.stories[i],a=artOf(s);return `<li><a class="row" href="#s-${esc(ed.id)}-${i+1}"><span class="rn">${RN[i]||i+1}</span><span><span class="kick">${esc(s.k)}${s.m?" · "+esc(s.m)+" min":""}</span><h3>${esc(s.h)}</h3><p>${esc(s.d)}</p></span><img src="${esc(a.src)}" alt="" data-t="${esc(a.title)}" data-by="${esc(a.by)}" style="object-position:${esc(a.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`};
 const CC="https://condoclub.pages.dev/";
 const WING=`<img class="logo" src="${CC}images/ANGEL_LOGO_WING.jpg" alt="" width="30" height="30">`;
 const SPON=`<li style="border:0"><a class="ad" href="${CC}#p-overcomer-tracksuit" target="_blank" rel="noopener sponsored"><img src="${CC}images/IMG_1451.jpg" alt="Model wearing the Overcomer tracksuit by a window" loading="lazy"><span><span class="lbl">Presented by</span><span class="wm">${WING}CONDO CLUB</span><em>Come on up.</em><p>The Overcomer set: heavyweight brushed fleece, cut, washed and finished by hand in limited runs. $295.</p><span class="cta">Shop the collection →</span></span></a></li>`;
@@ -62,7 +62,7 @@ function front(ed,note){shown=ed;if(!ed)return;const en=$("edNote");en.textConte
 }
 
 const views=["front","story","later","patron"].map(id=>$(id));
-const show=id=>views.forEach(v=>v.hidden=v.id!==id);
+const show=id=>{views.forEach(v=>v.hidden=v.id!==id);zoomButtons()};
 const tabs=[...document.querySelectorAll(".tabs button")];
 const press=k=>tabs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.ed===k));
 const isToday=ed=>ed&&ed.date===day;
@@ -79,30 +79,47 @@ function wireSignup(id,src,done){const f=$(id);if(!f)return;f.onsubmit=async e=>
 /* ---------- Pax Listen: stories read aloud (OpenAI voices via the pax-voice worker) ---------- */
 const LISTEN={api:"https://pax-voice.99thcondo.workers.dev",free:2,price:"$3.99 a month",link:""};
 const VOICE_NAMES={marin:"Woman",cedar:"Man"};
-let lsAudio=null,lsUrl=null,lsBusy=false;
+let lsAudio=null,lsUrl=null,lsBusy=false,lsTok=0;
+let lsReady=null; // true once the OpenAI voice is switched on; until then Listen uses the phone's own voice, free
 const lsGet=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 if(/[?&]listen=all\b/.test(location.search))lsSet("pax-listen-pro",true);
-function lsStop(){if(lsAudio){lsAudio.pause();lsAudio=null}if(lsUrl){URL.revokeObjectURL(lsUrl);lsUrl=null}}
+const synth=window.speechSynthesis;if(synth)try{synth.getVoices()}catch(e){}
+let dev=null; // device reading: {parts,i,on}
+fetch(LISTEN.api+"/health").then(r=>r.json()).then(h=>lsReady=!!(h.key&&h.store)).catch(()=>lsReady=false);
+function lsText(id,n){const ed=byId(id),x=ed&&(+n===0?ed.reflection:ed.stories[n-1]);if(!x)return[];
+ const t=[x.h,x.d,...(x.b||[]).map(p=>String(p).replace(/^## /,""))];if(+n===0){if(x.q)t.push("To sit with. "+x.q)}else{if(x.w)t.push("Why it matters. "+x.w);if(x.x)t.push("What to watch. "+x.x)}
+ return t.filter(Boolean).flatMap(p=>{const out=[];let c="";for(const q of String(p).match(/[^.!?]+(?:[.!?]+["”’)]*\s*|$)/g)||[p]){if(c&&(c+q).length>220){out.push(c);c=q}else c+=q}if(c.trim())out.push(c);return out})}
+function devVoice(){const vs=synth.getVoices().filter(v=>/^en/i.test(v.lang)),man=lsGet("pax-voice","marin")==="cedar";
+ const re=man?/\b(male|aaron|daniel|alex|evan|nathan|tom|guy|david|mark|arthur|oliver|fred|reed)\b/i:/\b(female|samantha|ava|allison|zoe|susan|karen|serena|moira|jenny|aria|zira|google us english)\b/i;
+ const hit=vs.filter(v=>re.test(v.name)),best=l=>l.find(v=>/premium|enhanced|natural/i.test(v.name))||l.find(v=>/US/.test(v.lang))||l[0];return best(hit)||vs.find(v=>v.default)||vs[0]||null}
+function devPlay(done){const run=dev;run.on=true;const tok=++lsTok;const next=()=>{if(dev!==run||!run.on||tok!==lsTok)return;if(run.i>=run.parts.length){dev=null;done();return}
+  const u=new SpeechSynthesisUtterance(run.parts[run.i]);run.u=u;const v=devVoice();if(v)u.voice=v;u.lang=v?v.lang:"en-US";u.rate=.97;u.onend=()=>{if(tok===lsTok){run.i++;next()}};u.onerror=()=>{if(tok===lsTok&&run.on){dev=null;done(true)}};synth.speak(u)};synth.cancel();next()}
+function devPause(){if(dev)dev.on=false;lsTok++;synth.cancel()}
+function lsStop(){lsTok++;if(dev){dev=null;synth.cancel()}if(lsAudio){lsAudio.pause();lsAudio=null}if(lsUrl){URL.revokeObjectURL(lsUrl);lsUrl=null}}
 function listenBar(id,n){const v=lsGet("pax-voice","marin");
  return `<div class="listen" id="listen" data-ed="${esc(id)}" data-n="${n}"><button class="lsplay" id="lsPlay" aria-label="Listen to this story"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path id="lsIcon" d="M8 5v14l11-7z" fill="currentColor"/></svg><span id="lsTxt">Listen</span></button><span class="lsv" role="group" aria-label="Voice">${Object.entries(VOICE_NAMES).map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===v}">${t}</button>`).join("")}</span><span class="lsmsg" id="lsMsg"></span></div>`}
 function lsPaywall(){const box=$("listen");if(!box)return;box.insertAdjacentHTML("afterend",`<div class="box lspay"><h3>Keep listening with Pax Listen</h3><p>You've heard your ${LISTEN.free} free stories. Pax Listen reads every story and every Reflection aloud, in a woman's or a man's voice, for ${esc(LISTEN.price)}.</p>${LISTEN.link?`<p><a class="cta" href="${esc(LISTEN.link)}" target="_blank" rel="noopener">Subscribe to Pax Listen →</a></p>`:`<p><i>Memberships open soon.</i></p>`}</div>`)}
 function wireListen(){const box=$("listen");if(!box)return;const id=box.dataset.ed,n=box.dataset.n;
  const icon=on=>$("lsIcon").setAttribute("d",on?"M7 5h4v14H7zM13 5h4v14h-4z":"M8 5v14l11-7z");
- box.querySelectorAll(".lsv button").forEach(b=>b.onclick=()=>{lsSet("pax-voice",b.dataset.v);box.querySelectorAll(".lsv button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(lsAudio){lsStop();icon(false);$("lsTxt").textContent="Listen"}});
+ box.querySelectorAll(".lsv button").forEach(b=>b.onclick=()=>{lsSet("pax-voice",b.dataset.v);box.querySelectorAll(".lsv button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(lsAudio||dev){lsStop();icon(false);$("lsTxt").textContent="Listen"}});
+ const phone=()=>{const parts=synth?lsText(id,n):[];if(!parts.length){$("lsTxt").textContent="Listen";$("lsMsg").textContent="Audio isn't available right now. Try again in a moment.";return}
+  dev={parts,i:0};go();$("lsMsg").textContent="Read by your device's voice."};
+ const go=()=>{icon(true);$("lsTxt").textContent="Pause";devPlay(bad=>{if(!box.isConnected)return;icon(false);$("lsTxt").textContent=bad?"Listen":"Listen again";if(bad)$("lsMsg").textContent="Your device couldn't read this aloud. Try again."})};
  $("lsPlay").onclick=async()=>{
+  if(dev){if(dev.on){devPause();icon(false);$("lsTxt").textContent="Resume"}else go();return}
   if(lsAudio&&!lsAudio.paused){lsAudio.pause();icon(false);$("lsTxt").textContent="Resume";return}
   if(lsAudio){lsAudio.play();icon(true);$("lsTxt").textContent="Pause";return}
-  if(lsBusy)return;const key=id+"-"+n,heard=lsGet("pax-heard",[]),pro=lsGet("pax-listen-pro",false);
+  if(lsBusy)return;if(!lsReady){phone();return}const key=id+"-"+n,heard=lsGet("pax-heard",[]),pro=lsGet("pax-listen-pro",false);
   if(!pro&&!heard.includes(key)&&heard.length>=LISTEN.free){if(!document.querySelector(".lspay"))lsPaywall();return}
-  if(!pro&&!lsGet("pax-email",false)){if(!$("lsSign")){box.insertAdjacentHTML("afterend",signupForm("lsSign","Enter your email to listen free","Listen"));wireSignup("lsSign","Pax Listen",()=>{$("lsSign").remove();$("lsPlay").click()})}return}
-  const v=lsGet("pax-voice","marin");lsBusy=true;$("lsTxt").textContent="Preparing…";$("lsMsg").textContent="The first listen can take up to 30 seconds.";
+  if(MAIL.paxList&&!pro&&!lsGet("pax-email",false)){if(!$("lsSign")){box.insertAdjacentHTML("afterend",signupForm("lsSign","Enter your email to listen free","Listen"));wireSignup("lsSign","Pax Listen",()=>{$("lsSign").remove();$("lsPlay").click()})}return}
+  const v=lsGet("pax-voice","marin");lsBusy=true;const tok=++lsTok;$("lsTxt").textContent="Preparing…";$("lsMsg").textContent="The first listen can take up to 30 seconds.";
   try{const r=await fetch(`${LISTEN.api}/tts?ed=${encodeURIComponent(id)}&n=${n}&v=${v}`);if(!r.ok)throw new Error(r.status);
-   const blob=await r.blob();lsStop();lsUrl=URL.createObjectURL(blob);lsAudio=new Audio(lsUrl);
+   const blob=await r.blob();if(tok!==lsTok||!box.isConnected){lsBusy=false;return}lsStop();lsUrl=URL.createObjectURL(blob);lsAudio=new Audio(lsUrl);
    lsAudio.onended=()=>{icon(false);$("lsTxt").textContent="Listen again";lsAudio=null};
    await lsAudio.play();icon(true);$("lsTxt").textContent="Pause";$("lsMsg").textContent="";
    if(!heard.includes(key)){heard.push(key);lsSet("pax-heard",heard)}
-  }catch(e){$("lsTxt").textContent="Listen";$("lsMsg").textContent="Audio isn't available right now. Try again in a moment."}
+  }catch(e){lsReady=false;lsStop();if(box.isConnected)phone()}
   lsBusy=false};
 }
 function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kept.includes(key),n=ed.stories.length,b=backOf(ed);
@@ -111,7 +128,7 @@ function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kep
  <span class="kick">${RN[i]||i+1} · ${esc(s.k)}</span><h2>${esc(s.h)}</h2><p class="dek">${esc(s.d)}</p>
  <div class="meta"><span>${esc(ed.edition)} Edition · ${esc(ed.label)}${s.m?" · "+esc(s.m)+" min read":""}</span><button id="keep" aria-pressed="${on}">${on?"Kept":"Keep"}</button></div>
  ${listenBar(ed.id,i+1)}
- <div class="body">${(s.b||[]).map((p,j)=>(String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`)+(j===1&&!lsGet("pax-email",false)?signupForm("inSign","Get Pax every morning, free","Sign up"):"")).join("")}</div>
+ <div class="body">${(s.b||[]).map((p,j)=>(String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`)+(j===1&&MAIL.paxList&&!lsGet("pax-email",false)?signupForm("inSign","Get Pax every morning, free","Sign up"):"")).join("")}</div>
  ${s.w||s.x?`<div class="box">${s.w?`<h3>Why it matters</h3><p>${esc(s.w)}</p>`:""}${s.x?`<h3>What to watch</h3><p>${esc(s.x)}</p>`:""}</div>`:""}
  <p class="srcs"><b>Sources</b><br>${(s.src&&s.src.length?s.src:[{n:"Source",u:s.u}]).map(x=>`<a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join(" · ")}</p>
  ${SPON_S}
@@ -119,6 +136,44 @@ function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kep
  wireListen();wireSignup("inSign","Pax story");
  $("keep").onclick=e=>{const k=kept.indexOf(key);k<0?kept.push(key):kept.splice(k,1);saveKept();const now=kept.includes(key);e.target.textContent=now?"Kept":"Keep";e.target.setAttribute("aria-pressed",now)};
 }
+
+
+/* ---------- Zoom: tap any artwork to see the whole picture, then pinch, double-tap, scroll or use + and − ---------- */
+const BIG=".plate img,.art figure img,.gate .fr img,.sub .band img";
+const zv=$("zoom"),zi=$("zImg"),zs=$("zStage"),MAXZ=8;
+let Z={s:1,x:0,y:0},zBig="",zTok=0,zFrom=null;
+function zoomButtons(){document.querySelectorAll(BIG).forEach(i=>{const p=i.parentElement;if(p.querySelector(".zbtn"))return;p.style.position="relative";
+ p.insertAdjacentHTML("beforeend",`<button class="zbtn" aria-label="Zoom in on this picture"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M10.5 7.8v5.4M7.8 10.5h5.4"/></svg></button>`)})}
+const bigSrc=u=>/^https:\/\/api\.nga\.gov\/iiif\//.test(u)?u.replace(/\/full\/![\d,]+\//,"/full/!3840,3840/"):/wikimedia\.org\/.*\/thumb\//.test(u)?u.replace(/([\/-])\d+px-/,"$13840px-"):"";
+function zPaint(){const w=zi.offsetWidth*Z.s,h=zi.offsetHeight*Z.s,mx=Math.max(0,(w-zs.clientWidth)/2),my=Math.max(0,(h-zs.clientHeight)/2);
+ Z.x=Math.min(mx,Math.max(-mx,Z.x));Z.y=Math.min(my,Math.max(-my,Z.y));zi.style.transform=`translate(${Z.x}px,${Z.y}px) scale(${Z.s})`;$("zPct").textContent=Math.round(Z.s*100)+"%";
+ $("zOut").disabled=Z.s<=1;$("zIn").disabled=Z.s>=MAXZ;
+ if(Z.s>1.2&&zBig){const u=zBig,t=zTok;zBig="";const n=new Image();n.referrerPolicy="no-referrer";n.onload=()=>{if(t===zTok)zi.src=u};n.src=u}} // sharper scan, fetched only once someone zooms
+function zTo(k,cx,cy){const r=zs.getBoundingClientRect(),px=(cx??r.left+r.width/2)-r.left-r.width/2,py=(cy??r.top+r.height/2)-r.top-r.height/2,n=Math.min(MAXZ,Math.max(1,k)),f=n/Z.s;Z.x=px-(px-Z.x)*f;Z.y=py-(py-Z.y)*f;Z.s=n;zPaint()}
+function zOpen(img){const cap=img.closest("figure,.gate,.sub"),c=cap&&cap.querySelector(".cap"),link=img.closest("a.row");
+ const t=img.dataset.t||(c&&c.querySelector("i")?c.querySelector("i").textContent:img.alt),by=img.dataset.by||(c&&c.querySelector("span")?c.querySelector("span").textContent:"");
+ zTok++;zFrom=document.activeElement;Z={s:1,x:0,y:0};const src=img.getAttribute("src");zBig=bigSrc(src);zi.referrerPolicy="no-referrer";zi.alt=t;zi.src=src;
+ $("zCap").innerHTML=`<i>${esc(t)}</i>${by?`<span>${esc(by)}</span>`:""}`;const g=$("zGo");g.hidden=!link;g.dataset.to=link?link.getAttribute("href"):"";
+ zv.hidden=false;document.documentElement.style.overflow="hidden";zPaint();history.pushState({zoom:1},"");$("zX").focus()}
+function zHide(){if(zv.hidden)return;zv.hidden=true;zTok++;zPts.clear();document.documentElement.style.overflow="";if(zFrom&&zFrom.isConnected)zFrom.focus({preventScroll:true})}
+const zClose=()=>{if(history.state&&history.state.zoom)history.back();else zHide()};
+const zPts=new Map();let zGap=0,zTap=0,zTX=0,zTY=0,zMoved=false;
+window.addEventListener("popstate",zHide);
+$("zX").onclick=zClose;$("zIn").onclick=()=>zTo(Z.s*1.6);$("zOut").onclick=()=>zTo(Z.s/1.6);$("zPct").onclick=()=>zTo(1);
+$("zGo").onclick=()=>{const to=$("zGo").dataset.to;zHide();location.replace(to)};
+zi.onload=()=>zPaint();window.addEventListener("resize",()=>{if(!zv.hidden)zPaint()});
+zs.addEventListener("wheel",e=>{e.preventDefault();zTo(Z.s*Math.exp(-e.deltaY*(e.ctrlKey?.01:.002)),e.clientX,e.clientY)},{passive:false});
+zs.addEventListener("pointerdown",e=>{zs.setPointerCapture(e.pointerId);zPts.set(e.pointerId,[e.clientX,e.clientY]);if(zPts.size===1){zMoved=false;zTX=e.clientX;zTY=e.clientY}else{zMoved=true;zGap=0}});
+zs.addEventListener("pointermove",e=>{const o=zPts.get(e.pointerId);if(!o)return;const was=[...zPts.values()];zPts.set(e.pointerId,[e.clientX,e.clientY]);
+ if(zPts.size===1){if(Math.hypot(e.clientX-zTX,e.clientY-zTY)>8)zMoved=true;if(Z.s>1){Z.x+=e.clientX-o[0];Z.y+=e.clientY-o[1];zPaint()}return}
+ const [a,b]=[...zPts.values()],g=Math.hypot(a[0]-b[0],a[1]-b[1]),mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;Z.x+=mx-(was[0][0]+was[1][0])/2;Z.y+=my-(was[0][1]+was[1][1])/2;zTo(zGap?Z.s*g/zGap:Z.s,mx,my);zGap=g});
+const zUp=e=>{if(!zPts.delete(e.pointerId))return;zGap=0;if(e.type==="pointercancel"||zMoved||zPts.size)return;const now=Date.now();if(now-zTap<320){zTap=0;zTo(Z.s>1.05?1:3,e.clientX,e.clientY)}else zTap=now};
+zs.addEventListener("pointerup",zUp);zs.addEventListener("pointercancel",zUp);
+document.addEventListener("click",e=>{const b=e.target.closest(".zbtn"),i=b?b.parentElement.querySelector("img"):e.target.closest(BIG+",.row img");if(!i)return;e.preventDefault();zOpen(i)});
+document.addEventListener("keydown",e=>{if(zv.hidden)return;const k=e.key;if(k==="Tab"){const f=[...zv.querySelectorAll("button")].filter(b=>!b.hidden&&!b.disabled),i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus()}
+ else if(k==="Escape")zClose();else if(k==="+"||k==="=")zTo(Z.s*1.6);else if(k==="-")zTo(Z.s/1.6);else if(k==="0")zTo(1);
+ else if(k.startsWith("Arrow")){e.preventDefault();Z.x+=k==="ArrowLeft"?80:k==="ArrowRight"?-80:0;Z.y+=k==="ArrowUp"?80:k==="ArrowDown"?-80:0;zPaint()}
+ e.stopImmediatePropagation()},true);
 
 const LATER={Morning:["melencolia.jpg","Melencolia I","The Morning Edition","The day's biggest stories in full: war and diplomacy, markets, medicine, engineering and culture."],
  Afternoon:["primavera.jpg","Primavera","The Afternoon Edition","What changed since morning: breaking news, updates to the day's stories and how the markets are moving."],
@@ -159,7 +214,7 @@ function essay(ed){const r=ed.reflection,a=artOf(r),list=refl().filter(e=>e.id!=
  ${r.q?`<div class="box"><h3>To sit with</h3><p>${esc(r.q)}</p></div>`:""}
  ${r.src&&r.src.length?`<p class="srcs"><b>Sources</b><br>${r.src.map(x=>`<a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join(" · ")}</p>`:""}
  ${SPON_S}
- ${list.length?`<div class="lede"><h2>Earlier Reflections</h2><span>${list.length}</span></div><ol class="list">${list.map(e=>{const x=e.reflection,b=artOf(x);return `<li><a class="row" href="#r-${esc(e.id)}"><span class="rn">✦</span><span><span class="kick">${esc(e.label)}</span><h3>${esc(x.h)}</h3><p>${esc(x.d)}</p></span><img src="${esc(b.src)}" alt="" style="object-position:${esc(b.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`}).join("")}</ol>`:""}`;wireListen()}
+ ${list.length?`<div class="lede"><h2>Earlier Reflections</h2><span>${list.length}</span></div><ol class="list">${list.map(e=>{const x=e.reflection,b=artOf(x);return `<li><a class="row" href="#r-${esc(e.id)}"><span class="rn">✦</span><span><span class="kick">${esc(e.label)}</span><h3>${esc(x.h)}</h3><p>${esc(x.d)}</p></span><img src="${esc(b.src)}" alt="" data-t="${esc(b.title)}" data-by="${esc(b.by)}" style="object-position:${esc(b.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`}).join("")}</ol>`:""}`;wireListen()}
 async function reflectionsView(){if(!allLoaded)await loadAll();const r=refl();
  if(r.length){essay(r[0]);show("story");return true}
  $("later").innerHTML=`<div class="fr"><img src="art/jerome.jpg" alt="Saint Jerome in His Study"></div><p class="cap"><i>Saint Jerome in His Study</i></p><h2>Reflections</h2><p class="when">The first Reflection arrives at 5:00 PM ET</p><p>Each evening, one longer essay steps back from the headlines: a single theme from the day's news, set beside a work of art and the thinkers who wrestled with the same question.</p>`;show("later");return false}
@@ -201,6 +256,6 @@ window.addEventListener("appinstalled",()=>{document.querySelector(".install").h
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 $("sheetX").onclick=()=>sheet.hidden=true;
 /* pick up a new edition if the page stays open */
-setInterval(async()=>{if(document.hidden)return;const f=await getJSON([REPO+"data/feed.json"+bust()]);if(f&&f.editions&&f.editions[0]&&latest&&f.editions[0].id!==latest.id)location.reload()},10*60*1000);
+setInterval(async()=>{if(document.hidden||lsAudio||dev||!zv.hidden)return;const f=await getJSON([REPO+"data/feed.json"+bust()]);if(f&&f.editions&&f.editions[0]&&latest&&f.editions[0].id!==latest.id)location.reload()},10*60*1000);
 window.addEventListener("hashchange",route);saveKept();route();
 })();
