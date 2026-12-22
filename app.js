@@ -19,8 +19,10 @@ const artOf=x=>{ // -> {src,title,by,pos}
 /* ---- data ---- */
 const bust=()=>"?t="+Math.floor(Date.now()/120000);
 async function getJSON(paths){for(const p of paths){try{const r=await fetch(p,{cache:"no-cache"});if(r.ok)return await r.json()}catch(e){}}return null}
+const audioIndex=getJSON(["https://raw.githubusercontent.com/condoclub99/pax/audio/index.json"+bust()]);
 let feed=await getJSON([REPO+"data/feed.json"+bust(),"data/feed.json"]);
 if(!feed||!Array.isArray(feed.editions)||!feed.editions.length){const old=await getJSON(["editions.json"]);feed={editions:(old&&old.editions)||[]}}
+const voiced=await Promise.race([audioIndex,new Promise(r=>setTimeout(r,3000))])||{}; // {"<edition>_<n>":{marin:"file.mp3",cedar:"file.mp3"}}
 const ALL=new Map();
 const add=list=>(list||[]).forEach(e=>{if(e&&e.id&&Array.isArray(e.stories))ALL.set(e.id,e)});
 add(feed.editions);
@@ -39,7 +41,7 @@ const etHour=()=>+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",h
 let kept=[];try{kept=JSON.parse(localStorage.getItem("pax-kept")||"[]")}catch(e){}
 const saveKept=()=>{try{localStorage.setItem("pax-kept",JSON.stringify(kept))}catch(e){};$("keptN").textContent=kept.length?kept.length+" saved":"Saved"};
 
-const row=(ed,i)=>{const s=ed.stories[i],a=artOf(s);return `<li><a class="row" href="#s-${esc(ed.id)}-${i+1}"><span class="rn">${RN[i]||i+1}</span><span><span class="kick">${esc(s.k)}${s.m?" · "+esc(s.m)+" min":""}</span><h3>${esc(s.h)}</h3><p>${esc(s.d)}</p></span><img src="${esc(a.src)}" alt="" data-t="${esc(a.title)}" data-by="${esc(a.by)}" style="object-position:${esc(a.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`};
+const row=(ed,i)=>{const s=ed.stories[i],a=artOf(s);return `<li><a class="row" href="#s-${esc(ed.id)}-${i+1}"><span class="rn">${RN[i]||i+1}</span><span><span class="kick">${esc(s.k)}${s.m?" · "+esc(s.m)+" min":""}${voiced[ed.id+"_"+(i+1)]?" · Listen":""}</span><h3>${esc(s.h)}</h3><p>${esc(s.d)}</p></span><img src="${esc(a.src)}" alt="" data-t="${esc(a.title)}" data-by="${esc(a.by)}" style="object-position:${esc(a.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`};
 const CC="https://condoclub.pages.dev/";
 const WING=`<img class="logo" src="${CC}images/ANGEL_LOGO_WING.jpg" alt="" width="30" height="30">`;
 const SPON=`<li style="border:0"><a class="ad" href="${CC}#p-overcomer-tracksuit" target="_blank" rel="noopener sponsored"><img src="${CC}images/IMG_1451.jpg" alt="Model wearing the Overcomer tracksuit by a window" loading="lazy"><span><span class="lbl">Presented by</span><span class="wm">${WING}CONDO CLUB</span><em>Come on up.</em><p>The Overcomer set: heavyweight brushed fleece, cut, washed and finished by hand in limited runs. $295.</p><span class="cta">Shop the collection →</span></span></a></li>`;
@@ -76,51 +78,31 @@ async function joinPax(email,condo,src){if(!MAIL.paxList)throw 0;const ok=await 
 const signupForm=(id,title,btn)=>`<form class="box psign" id="${id}" novalidate><h3>${title}</h3><div class="prow"><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Email"><button type="submit">${btn}</button></div><label class="pchk"><input type="checkbox" name="condo"> Also get first access to Condo Club drops</label><p class="lsmsg" role="status"></p></form>`;
 function wireSignup(id,src,done){const f=$(id);if(!f)return;f.onsubmit=async e=>{e.preventDefault();const em=f.email.value.trim(),m=f.querySelector(".lsmsg");if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent="Enter a valid email.";return}m.textContent="Signing you up…";try{if(!await joinPax(em,f.condo.checked,src))throw 0;m.textContent="You're in. Pax arrives every morning.";if(done)done()}catch(_){m.textContent="Couldn't sign you up. Try again in a moment."}}}
 
-/* ---------- Pax Listen: stories read aloud (OpenAI voices via the pax-voice worker) ---------- */
-const LISTEN={api:"https://pax-voice.99thcondo.workers.dev",free:2,price:"$3.99 a month",link:""};
+/* ---------- Pax Listen: natural AI recordings made by tools/voice.py. Only stories in the audio index get a Listen button ---------- */
+const AUDIO="https://raw.githubusercontent.com/condoclub99/pax/audio/";
+const LISTEN={free:2,price:"$3.99 a month",link:""}; // the free limit starts once link holds a payment link
 const VOICE_NAMES={marin:"Woman",cedar:"Man"};
-let lsAudio=null,lsUrl=null,lsBusy=false,lsTok=0;
-let lsReady=null; // true once the OpenAI voice is switched on; until then Listen uses the phone's own voice, free
+let lsAudio=null;
 const lsGet=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 if(/[?&]listen=all\b/.test(location.search))lsSet("pax-listen-pro",true);
-const synth=window.speechSynthesis;if(synth)try{synth.getVoices()}catch(e){}
-let dev=null; // device reading: {parts,i,on}
-fetch(LISTEN.api+"/health").then(r=>r.json()).then(h=>lsReady=!!(h.key&&h.store)).catch(()=>lsReady=false);
-function lsText(id,n){const ed=byId(id),x=ed&&(+n===0?ed.reflection:ed.stories[n-1]);if(!x)return[];
- const t=[x.h,x.d,...(x.b||[]).map(p=>String(p).replace(/^## /,""))];if(+n===0){if(x.q)t.push("To sit with. "+x.q)}else{if(x.w)t.push("Why it matters. "+x.w);if(x.x)t.push("What to watch. "+x.x)}
- return t.filter(Boolean).flatMap(p=>{const out=[];let c="";for(const q of String(p).match(/[^.!?]+(?:[.!?]+["”’)]*\s*|$)/g)||[p]){if(c&&(c+q).length>220){out.push(c);c=q}else c+=q}if(c.trim())out.push(c);return out})}
-function devVoice(){const vs=synth.getVoices().filter(v=>/^en/i.test(v.lang)),man=lsGet("pax-voice","marin")==="cedar";
- const re=man?/\b(male|aaron|daniel|alex|evan|nathan|tom|guy|david|mark|arthur|oliver|fred|reed)\b/i:/\b(female|samantha|ava|allison|zoe|susan|karen|serena|moira|jenny|aria|zira|google us english)\b/i;
- const hit=vs.filter(v=>re.test(v.name)),best=l=>l.find(v=>/premium|enhanced|natural/i.test(v.name))||l.find(v=>/US/.test(v.lang))||l[0];return best(hit)||vs.find(v=>v.default)||vs[0]||null}
-function devPlay(done){const run=dev;run.on=true;const tok=++lsTok;const next=()=>{if(dev!==run||!run.on||tok!==lsTok)return;if(run.i>=run.parts.length){dev=null;done();return}
-  const u=new SpeechSynthesisUtterance(run.parts[run.i]);run.u=u;const v=devVoice();if(v)u.voice=v;u.lang=v?v.lang:"en-US";u.rate=.97;u.onend=()=>{if(tok===lsTok){run.i++;next()}};u.onerror=()=>{if(tok===lsTok&&run.on){dev=null;done(true)}};synth.speak(u)};synth.cancel();next()}
-function devPause(){if(dev)dev.on=false;lsTok++;synth.cancel()}
-function lsStop(){lsTok++;if(dev){dev=null;synth.cancel()}if(lsAudio){lsAudio.pause();lsAudio=null}if(lsUrl){URL.revokeObjectURL(lsUrl);lsUrl=null}}
-function listenBar(id,n){const v=lsGet("pax-voice","marin");
- return `<div class="listen" id="listen" data-ed="${esc(id)}" data-n="${n}"><button class="lsplay" id="lsPlay" aria-label="Listen to this story"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path id="lsIcon" d="M8 5v14l11-7z" fill="currentColor"/></svg><span id="lsTxt">Listen</span></button><span class="lsv" role="group" aria-label="Voice">${Object.entries(VOICE_NAMES).map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===v}">${t}</button>`).join("")}</span><span class="lsmsg" id="lsMsg"></span></div>`}
-function lsPaywall(){const box=$("listen");if(!box)return;box.insertAdjacentHTML("afterend",`<div class="box lspay"><h3>Keep listening with Pax Listen</h3><p>You've heard your ${LISTEN.free} free stories. Pax Listen reads every story and every Reflection aloud, in a woman's or a man's voice, for ${esc(LISTEN.price)}.</p>${LISTEN.link?`<p><a class="cta" href="${esc(LISTEN.link)}" target="_blank" rel="noopener">Subscribe to Pax Listen →</a></p>`:`<p><i>Memberships open soon.</i></p>`}</div>`)}
-function wireListen(){const box=$("listen");if(!box)return;const id=box.dataset.ed,n=box.dataset.n;
- const icon=on=>$("lsIcon").setAttribute("d",on?"M7 5h4v14H7zM13 5h4v14h-4z":"M8 5v14l11-7z");
- box.querySelectorAll(".lsv button").forEach(b=>b.onclick=()=>{lsSet("pax-voice",b.dataset.v);box.querySelectorAll(".lsv button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(lsAudio||dev){lsStop();icon(false);$("lsTxt").textContent="Listen"}});
- const phone=()=>{const parts=synth?lsText(id,n):[];if(!parts.length){$("lsTxt").textContent="Listen";$("lsMsg").textContent="Audio isn't available right now. Try again in a moment.";return}
-  dev={parts,i:0};go();$("lsMsg").textContent="Read by your device's voice."};
- const go=()=>{icon(true);$("lsTxt").textContent="Pause";devPlay(bad=>{if(!box.isConnected)return;icon(false);$("lsTxt").textContent=bad?"Listen":"Listen again";if(bad)$("lsMsg").textContent="Your device couldn't read this aloud. Try again."})};
- $("lsPlay").onclick=async()=>{
-  if(dev){if(dev.on){devPause();icon(false);$("lsTxt").textContent="Resume"}else go();return}
-  if(lsAudio&&!lsAudio.paused){lsAudio.pause();icon(false);$("lsTxt").textContent="Resume";return}
-  if(lsAudio){lsAudio.play();icon(true);$("lsTxt").textContent="Pause";return}
-  if(lsBusy)return;if(!lsReady){phone();return}const key=id+"-"+n,heard=lsGet("pax-heard",[]),pro=lsGet("pax-listen-pro",false);
-  if(!pro&&!heard.includes(key)&&heard.length>=LISTEN.free){if(!document.querySelector(".lspay"))lsPaywall();return}
+function lsStop(){if(lsAudio){lsAudio.onended=lsAudio.onerror=null;lsAudio.pause();lsAudio.removeAttribute("src");lsAudio=null}}
+function listenBar(id,n){const clips=voiced[id+"_"+n];if(!clips)return"";const names=Object.entries(VOICE_NAMES).filter(([k])=>clips[k]);if(!names.length)return"";const w=lsGet("pax-voice","marin"),v=clips[w]?w:names[0][0];
+ return `<div class="listen" id="listen" data-ed="${esc(id)}" data-n="${n}"><button class="lsplay" id="lsPlay"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path id="lsIcon" d="M8 5v14l11-7z" fill="currentColor"/></svg><span id="lsTxt">Listen</span></button>${names.length>1?`<span class="lsv" role="group" aria-label="Voice">${names.map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===v}">${t}</button>`).join("")}</span>`:""}<span class="lsmsg" id="lsMsg" role="status">AI voice</span></div>`}
+function lsPaywall(){const box=$("listen");if(!box)return;box.insertAdjacentHTML("afterend",`<div class="box lspay"><h3>Keep listening with Pax Listen</h3><p>You've heard your ${LISTEN.free} free stories. Pax Listen gives you the top stories of every edition and each day's Reflection, read aloud, for ${esc(LISTEN.price)}.</p><p><a class="cta" href="${esc(LISTEN.link)}" target="_blank" rel="noopener">Subscribe to Pax Listen →</a></p></div>`)}
+function wireListen(){const box=$("listen");if(!box)return;const id=box.dataset.ed,n=box.dataset.n,clips=voiced[id+"_"+n];
+ const set=(on,t)=>{$("lsIcon").setAttribute("d",on?"M7 5h4v14H7zM13 5h4v14h-4z":"M8 5v14l11-7z");$("lsTxt").textContent=t};
+ box.querySelectorAll(".lsv button").forEach(b=>b.onclick=()=>{lsSet("pax-voice",b.dataset.v);box.querySelectorAll(".lsv button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(lsAudio){lsStop();set(false,"Listen")}});
+ $("lsPlay").onclick=()=>{
+  if(lsAudio&&!lsAudio.paused){lsAudio.pause();set(false,"Resume");return}
+  if(lsAudio){lsAudio.play();set(true,"Pause");return}
+  const key=id+"-"+n,heard=lsGet("pax-heard",[]),pro=lsGet("pax-listen-pro",false);
+  if(LISTEN.link&&!pro&&!heard.includes(key)&&heard.length>=LISTEN.free){if(!document.querySelector(".lspay"))lsPaywall();return}
   if(MAIL.paxList&&!pro&&!lsGet("pax-email",false)){if(!$("lsSign")){box.insertAdjacentHTML("afterend",signupForm("lsSign","Enter your email to listen free","Listen"));wireSignup("lsSign","Pax Listen",()=>{$("lsSign").remove();$("lsPlay").click()})}return}
-  const v=lsGet("pax-voice","marin");lsBusy=true;const tok=++lsTok;$("lsTxt").textContent="Preparing…";$("lsMsg").textContent="The first listen can take up to 30 seconds.";
-  try{const r=await fetch(`${LISTEN.api}/tts?ed=${encodeURIComponent(id)}&n=${n}&v=${v}`);if(!r.ok)throw new Error(r.status);
-   const blob=await r.blob();if(tok!==lsTok||!box.isConnected){lsBusy=false;return}lsStop();lsUrl=URL.createObjectURL(blob);lsAudio=new Audio(lsUrl);
-   lsAudio.onended=()=>{icon(false);$("lsTxt").textContent="Listen again";lsAudio=null};
-   await lsAudio.play();icon(true);$("lsTxt").textContent="Pause";$("lsMsg").textContent="";
-   if(!heard.includes(key)){heard.push(key);lsSet("pax-heard",heard)}
-  }catch(e){lsReady=false;lsStop();if(box.isConnected)phone()}
-  lsBusy=false};
+  const on=box.querySelector('.lsv [aria-pressed="true"]'),v=on?on.dataset.v:Object.keys(clips)[0],a=lsAudio=new Audio(AUDIO+clips[v]);
+  const fail=()=>{if(lsAudio!==a)return;lsStop();set(false,"Listen");$("lsMsg").textContent="The audio didn't load. Check your connection and try again."};
+  a.onended=()=>{set(false,"Listen again");lsAudio=null};a.onerror=fail;set(true,"Pause");$("lsMsg").textContent="AI voice";
+  a.play().then(()=>{if(!heard.includes(key)){heard.push(key);lsSet("pax-heard",heard)}}).catch(e=>{if(e.name!=="AbortError")fail()})};
 }
 function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kept.includes(key),n=ed.stories.length,b=backOf(ed);
  $("story").innerHTML=`<button class="back" data-go="${b.h}">← ${esc(b.t)}</button>
@@ -256,6 +238,6 @@ window.addEventListener("appinstalled",()=>{document.querySelector(".install").h
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 $("sheetX").onclick=()=>sheet.hidden=true;
 /* pick up a new edition if the page stays open */
-setInterval(async()=>{if(document.hidden||lsAudio||dev||!zv.hidden)return;const f=await getJSON([REPO+"data/feed.json"+bust()]);if(f&&f.editions&&f.editions[0]&&latest&&f.editions[0].id!==latest.id)location.reload()},10*60*1000);
+setInterval(async()=>{if(document.hidden||(lsAudio&&!lsAudio.paused)||!zv.hidden)return;const f=await getJSON([REPO+"data/feed.json"+bust()]);if(f&&f.editions&&f.editions[0]&&latest&&f.editions[0].id!==latest.id)location.reload()},10*60*1000);
 window.addEventListener("hashchange",route);saveKept();route();
 })();

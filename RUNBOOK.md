@@ -180,6 +180,17 @@ git add -A && git commit -m "Pax: <Edition> edition, <date>" && git push
   3. commit and push.
 - The site (pax.99thcondo.workers.dev) reads `data/feed.json` from GitHub, so the edition is live within about 5 minutes. Nothing else needs deploying.
 
+## 6b. Record the audio
+
+After the edition is pushed, run this. It records the top 2 stories (plus the Reflection in the evening) with a free AI voice and puts them on the `audio` branch. Allow 10 minutes per call.
+
+```bash
+python3 tools/voice.py   # run again until it prints DONE, at most 5 times
+```
+
+- Never raise the cap (`CAP` in the script), and don't add a paid voice service.
+- Audio is optional. If it fails, leave the edition as published, don't debug it, and mention it in the report.
+
 ## 7. Report
 
 End the run with a short summary:
