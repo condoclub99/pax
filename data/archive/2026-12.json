@@ -1,6 +1,310 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-22",
+   "plate": {
+    "id": "nga-43643",
+    "src": "https://api.nga.gov/iiif/aa9578b2-d777-4f08-94c1-3b82f3dbd509/full/!1280,1280/0/default.jpg",
+    "title": "Memory Copy of Holbein's Erasmus",
+    "artist": "Alphonse Legros",
+    "year": "1837",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Justice · Lebanon",
+     "h": "Beirut blast judge indicts ex-president Aoun and dozens of officials",
+     "d": "After six years of obstruction, the probe into one of history's largest non-nuclear explosions has finally named those it holds responsible.",
+     "b": [
+      "Judge Tarek Bitar, who has led Lebanon's investigation into the August 2020 explosion at Beirut's port, issued his long-awaited indictment on Monday, December 21. Middle East Eye reported that it charges more than 50 former officials with murder and other offences, including former President Michel Aoun and former Prime Minister Hassan Diab.",
+      "Pax reported on Monday morning that a former army chief had been arrested ahead of the ruling. The indictment now goes much further. According to Middle East Eye, Diab faces an arrest warrant in absentia and is accused of homicide for failing to act when inaction could prove fatal. Aoun is accused of negligence. Because a former president cannot be tried in an ordinary court, the judge referred his case to parliament, which must decide whether to send it to the special council that tries presidents and ministers, The New Arab reported.",
+      "Abbas Ibrahim, the former head of General Security, was arrested at a Beirut hospital after the judge rejected a medical excuse for missing a summons, The New Arab said. Warrants were also issued or recirculated for a former public prosecutor, Ghassan Oueidat, and for three former ministers, two of whom still sit in parliament.",
+      "## Years of delay",
+      "The blast on August 4, 2020, was caused by about 2,750 tonnes of ammonium nitrate stored at the port alongside fireworks and other flammable goods. It killed more than 220 people, injured over 6,500 and left some 300,000 homeless; casualty counts differ slightly between outlets. The first investigating judge was removed, and Bitar himself faced a stream of lawsuits seeking to oust him. In 2023 a clash with the then public prosecutor led to the release of detainees, whom authorities have now been told to bring back.",
+      "A judicial source told AFP that the judge found no political party responsible for importing or using the chemicals, and Hezbollah, which Middle East Eye said had frustrated the probe for years, was not blamed. Prime Minister Nawaf Salam welcomed the ruling, writing: \"We are taking an essential step toward truth and justice.\" Aoun rejected it on Tuesday, accusing the court of covering up a political settlement.",
+      "The indictment is not a conviction. It closes the investigative phase and opens the way to trial before Lebanon's Judicial Council."
+     ],
+     "w": "Lebanon's elite has long escaped accountability for state failures; a trial of former leaders over the port blast would be a test of whether its courts can now hold power to account.",
+     "x": "Watch whether parliament acts on the referral of Aoun's case and whether Diab and others named in warrants are detained. No trial dates have been set.",
+     "src": [
+      {
+       "n": "Middle East Eye",
+       "u": "https://middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/analysis/what-does-lebanons-landmark-beirut-port-blast-indictment-mean"
+      },
+      {
+       "n": "South China Morning Post (AFP)",
+       "u": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast"
+      }
+     ],
+     "art": {
+      "id": "nga-130895",
+      "src": "https://api.nga.gov/iiif/edc2237a-36a1-471e-aac0-73465c96cfbe/full/!1280,1280/0/default.jpg",
+      "title": "Ancient Ruins near Messina, Sicily",
+      "artist": "Jean-Charles-Joseph Rémond",
+      "year": "1842",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast",
+     "m": 2
+    },
+    {
+     "k": "World · Serbia",
+     "h": "Kremlin denies role in Serbian arms plant blasts as toll reaches 20",
+     "d": "American intelligence has reportedly tied Russia's military spies to the explosions, putting Moscow at odds with one of its closest partners in Europe.",
+     "b": [
+      "The death toll from the December 12 explosions at the Prva Iskra explosives plant in Baric, about 30 kilometres southwest of Belgrade, has risen to 20, Serbia's acting interior minister, Ivica Dacic, said on Tuesday. One more person died in hospital and three others were confirmed as victims, The Moscow Times reported. Pax reported 13 deaths in the days after the blasts.",
+      "The plant is one of Europe's largest makers of TNT. Radio Free Europe/Radio Liberty said the blasts injured more than 1,700 people and displaced more than 6,000. Serbia's acting president, Aleksandar Cupic, convened an emergency meeting of the National Security Council the day after the explosions.",
+      "The New York Times reported on December 19 that U.S. intelligence agencies believe Russia's military intelligence service, the GRU, caused the explosions. Two senior American intelligence officials confirmed that account to RFE/RL, describing the assessment as preliminary and saying it had been shared with European allies. The White House did not immediately comment.",
+      "## Moscow pushes back",
+      "Kremlin spokesman Dmitry Peskov rejected the claims at his daily briefing on Tuesday, calling them \"completely empty accusations that have nothing to do with reality.\" He also said, without naming them, that Serbian officials had denied the allegations. Russia's economy minister, Maxim Reshetnikov, visiting Belgrade on Monday, called Western coverage an information attack and said Moscow had no motive because Serbia had assured it that it does not send munitions to Ukraine. He said Russia expects to take part in any international inquiry, according to The Moscow Times.",
+      "Serbia says the cause remains under investigation and has asked for international help to determine it. Defence Minister Bratislav Gasic has said sabotage has not been ruled out, the Kyiv Independent reported. Serbian-made ammunition has reached Ukraine through third countries, the Kyiv Independent noted, though Belgrade denies supplying Kyiv directly."
+     ],
+     "w": "If the American assessment holds, it would be among the deadliest suspected acts of Russian sabotage in Europe and a hard blow to Moscow's ties with Serbia, a traditional ally.",
+     "x": "Watch for the findings of Serbia's investigation, whether Belgrade accepts Russian participation in it, and whether Washington releases more of its evidence.",
+     "src": [
+      {
+       "n": "The Moscow Times",
+       "u": "https://themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595"
+      },
+      {
+       "n": "Radio Free Europe/Radio Liberty",
+       "u": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
+      }
+     ],
+     "art": {
+      "id": "nga-46173",
+      "src": "https://api.nga.gov/iiif/b9d23370-fd60-4816-ac63-6974db1ce03f/full/!1280,1280/0/default.jpg",
+      "title": "Don Antonio Noriega",
+      "artist": "Francisco Goya",
+      "year": "1801",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595",
+     "m": 1
+    },
+    {
+     "k": "World · South Sudan",
+     "h": "UN agencies project famine in three South Sudan counties by March",
+     "d": "War, drought and thin funding have pushed parts of Jonglei State toward the worst category of hunger, with a record 8.7 million South Sudanese at risk.",
+     "b": [
+      "Famine is expected by the end of March in three counties of South Sudan's Jonglei State, Nyirol, Uror and Akobo West, according to an analysis released on Monday, December 21, by the UN's food, children's and agriculture agencies. A fourth county, Akobo East, is at risk of famine over the same period, UN News reported.",
+      "The agencies said malnutrition in Akobo West and Uror is already close to or above the famine threshold, and that death rates are expected to cross it by the end of March. Across the country, a record 8.7 million people, more than half the population, are projected to face crisis-level hunger or worse by July, nearly a million more than this year, the World Food Programme said.",
+      "## Why it is happening",
+      "The agencies blamed fighting that has driven families from their homes and cut them off from markets and aid, a dry spell with rainfall up to 60 percent below average in the east, and high food prices heading into the lean season that begins in April. Al Jazeera, citing UN figures, said renewed clashes between government and opposition forces have displaced about 465,000 people and killed more than 1,000 since January, and that about 2.16 million young children are expected to suffer acute malnutrition through June.",
+      "\"Famine is not inevitable,\" said Qu Dongyu, director-general of the Food and Agriculture Organization. WFP's executive director, Luke Lindberg, pledged to rally governments, aid groups and businesses behind a response. The agencies said funding and access have fallen far short of what is needed: insecurity makes road convoys dangerous and high air-freight costs limit what can be flown in.",
+      "Some help is arriving. WFP said it has delivered more than 700 tonnes of food to 63,500 people in Nyirol, and UNICEF said it has treated almost 20,000 severely malnourished children in the three counties. The agencies welcomed a presidential order on humanitarian access but said promises must become aid on the ground."
+     ],
+     "w": "A formal famine finding is rare and signals that people are already dying of hunger; South Sudan, the world's youngest country, has slid back into conflict as aid budgets shrink.",
+     "x": "Watch whether fighting in Jonglei eases enough for convoys to move before the April lean season, and whether donors fund the response in the coming weeks.",
+     "src": [
+      {
+       "n": "UN News",
+       "u": "https://news.un.org/en/story/2026/12/1169040"
+      },
+      {
+       "n": "World Food Programme",
+       "u": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
+      }
+     ],
+     "art": {
+      "id": "nga-46718",
+      "src": "https://api.nga.gov/iiif/585ed1f6-d8fa-4cbb-8bb1-af196126b6e9/full/!1280,1280/0/default.jpg",
+      "title": "Mother and Baby",
+      "artist": "Honoré Daumier",
+      "year": "1808",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.un.org/en/story/2026/12/1169040",
+     "m": 1
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Nvidia's slide ends Wall Street's four-day winning streak",
+     "d": "Chip stocks fell on new export curbs and a credit downgrade for Nvidia, while oil climbed again on attacks near the Strait of Hormuz.",
+     "b": [
+      "The S&P 500 fell 31.09 points, or 0.4 percent, to 7,318.07 on Tuesday, its first loss in five sessions, the Associated Press reported. The Nasdaq composite dropped 271.30 points, or 1.1 percent, to 24,745.98, while the Dow slipped 18.60 points to 49,781.23. Most stocks in the S&P 500 actually rose; the index fell because of heavy losses in a few large technology companies.",
+      "Nvidia fell 4.6 percent and was the heaviest drag on the S&P 500. Besides the chip export bill that Congress sent to President Trump, covered in the morning edition, S&P Global Ratings cut the company's credit rating to AA- from AA with a negative outlook, citing potential export-control violations, ongoing investigations and weaknesses in executive oversight, according to Invezz and a Bloomberg markets wrap. Congress is investigating Nvidia and its chief executive, Jensen Huang, over advanced chips reaching China.",
+      "Other chipmakers followed. AMD lost 5.8 percent and Broadcom 2.7 percent, the AP said, while the Dutch equipment maker ASML fell 3.2 percent in Amsterdam. Gilead Sciences rose 3.8 percent after the FDA approved its new myeloma cell therapy, reported in the afternoon edition, and ConocoPhillips gained 2.2 percent as crude prices rose.",
+      "## Oil and rates",
+      "Brent crude rose 3.6 percent to $93.90 a barrel, roughly $10 above its level a week earlier, the AP reported. Bloomberg tied the climb to fresh attacks on tankers near the Strait of Hormuz. The yield on the 10-year Treasury eased to 5.01 percent from 5.02 percent late Monday.",
+      "Investors are bracing for higher borrowing costs. The AP said the Federal Reserve is expected to raise its main rate at least twice next year, and Invezz reported that markets widely expect a quarter-point increase in January. A drop in consumer confidence that was steeper than forecast added to the gloom. The Bloomberg wrap said inflation probably cooled in November, but likely not by enough to change the path of higher rates."
+     ],
+     "w": "Chipmakers led the market's gains for much of the year, so curbs on sales to China and legal clouds over Nvidia strike at the heart of the rally as rates climb.",
+     "x": "The Personal Consumption Expenditures price index, the Fed's preferred inflation gauge, is due on Wednesday, December 23, and will shape bets on a January rate rise.",
+     "src": [
+      {
+       "n": "Associated Press (via Newser)",
+       "u": "https://www.newser.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak.html"
+      },
+      {
+       "n": "Bloomberg (via Swissinfo)",
+       "u": "https://www.swissinfo.ch/eng/stocks-hit-by-us-chip-curbs-and-nvidias-downgrade:-markets-wrap/92581178"
+      },
+      {
+       "n": "Invezz",
+       "u": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+      }
+     ],
+     "art": {
+      "id": "lissitzky-selfportrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_lissitzky_self_portrait_1924.jpg/1280px-El_lissitzky_self_portrait_1924.jpg",
+      "title": "Self-Portrait (The Constructor)",
+      "artist": "El Lissitzky",
+      "year": "1924",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.newser.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak.html",
+     "m": 1
+    },
+    {
+     "k": "Space · Starship",
+     "h": "SpaceX recovers a whole orbital rocket as the tower catches Starship",
+     "d": "With both stages back on the launch tower, Starship became the first orbital rocket to be recovered in full, a step toward cheaper spaceflight.",
+     "b": [
+      "SpaceX's launch tower at Starbase, Texas, caught the upper stage of its Starship rocket at about 2:46 p.m. Eastern time on Tuesday, December 22, after more than 21 hours in orbit, SpacePolicyOnline reported. The Super Heavy booster had been caught about six and a half minutes after liftoff on Monday afternoon, as Pax reported in the morning edition.",
+      "It was the first time an orbital rocket had been recovered in its entirety, according to SpacePolicyOnline and the Cyprus Mail. SpaceX's Falcon 9 and Blue Origin's New Glenn reuse only their first stages, and the Space Shuttle discarded its large external fuel tank on every flight.",
+      "During Flight 16 the ship, which the Cyprus Mail identified as Ship 43, released 24 of SpaceX's new Starlink V3 internet satellites and tested its heat shield on the way down. On the previous flight, about a month ago, the ship was caught but the booster ran low on fuel and came down in the Gulf of Mexico.",
+      "## What comes next",
+      "Elon Musk wrote that both stages were in good shape and would fly again. The Cyprus Mail noted that SpaceX has not said whether it will refurbish them, and that catching a rocket is not the same as flying it again. NASA Administrator Jared Isaacman called it \"an extraordinary threshold crossed in space exploration.\"",
+      "The stakes go beyond cost. NASA picked Starship in 2021 as a lunar lander for its Artemis programme, but the craft must be refuelled from depots in Earth orbit, and that kind of transfer has never been demonstrated, SpacePolicyOnline noted. NASA plans a test next year in which its Orion capsule will dock with a Starship in Earth orbit, and Isaacman hopes for crewed Moon landings in 2028. Musk has said he expects as many as 10,000 Starships a year by 2030 from sites in Texas, Florida and Louisiana, a goal rather than a schedule."
+     ],
+     "w": "Rockets that can be reused like aircraft could sharply cut the cost of reaching orbit, opening the way to larger space stations, lunar bases and far bigger satellite networks.",
+     "x": "Watch for whether SpaceX reflies the caught stages and for the first in-orbit propellant transfer tests that Artemis lunar landings depend on.",
+     "src": [
+      {
+       "n": "SpacePolicyOnline",
+       "u": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/"
+      },
+      {
+       "n": "Cyprus Mail",
+       "u": "https://cyprus-mail.com/2026/12/22/spacex-makes-history-with-double-catch-of-starship-rocket"
+      }
+     ],
+     "art": {
+      "id": "flammarion",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_Flammarion_Engraving_%28ca._1888%29.jpg/1280px-The_Flammarion_Engraving_%28ca._1888%29.jpg",
+      "title": "The Flammarion Engraving",
+      "artist": "Unknown artist",
+      "year": "1888",
+      "pos": "50% 50%"
+     },
+     "good": true,
+     "u": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin jumps above $47,000 as quantum-security worries ease",
+     "d": "The world's largest cryptocurrency rose even as tech stocks fell, a rebound traders linked to new research on defending crypto wallets against quantum computers.",
+     "b": [
+      "Bitcoin climbed as much as 5.7 percent to around $47,400 in New York afternoon trading on Tuesday, Bloomberg reported, recovering from the flat, nervous trade of the morning. Early in the Asian session it had been stuck just above $45,500 as chip stocks slid on new U.S. export curbs, CoinDesk said.",
+      "Coinbase prices cited by Around Prague put bitcoin at $47,325 at 4:12 p.m. Eastern time, up 5.5 percent over 24 hours, and ether at $1,530, up 3.7 percent. The privacy coin Zcash rose as much as 19 percent, according to Bloomberg.",
+      "## The quantum question",
+      "Traders tied the move to the AI company Anthropic, which published a public repository of working notes on cryptography research, including how digital wallets could withstand attacks from future quantum computers, Bloomberg reported. One fund manager told Bloomberg that traders read it as a leading AI lab treating the quantum-proofing of crypto networks as practical engineering work. Around Prague said the notes appeared shortly before the rally began, but called the link likely rather than proven; the notes are not a formal proposal and do not change either network.",
+      "Fears that quantum computers could one day break the signatures that secure crypto wallets drove a sharp sell-off earlier this month, when bitcoin fell to about $40,800 on December 5, its lowest level in nearly three years, according to CoinDesk. Even after the rebound, bitcoin is worth roughly half what it was a year ago, according to Fortune's daily price tracker.",
+      "Big buyers remain divided. Strategy, the largest corporate holder, disclosed on Monday that it bought another 1,500 bitcoin, while U.S. spot bitcoin funds lost about $217 million that day, according to Farside data cited by Around Prague. Higher U.S. interest rates and the Fed's expected hikes next year continue to weigh on speculative assets."
+     ],
+     "w": "Quantum computing is the most serious long-term technical threat to bitcoin's security, so signs that defences are being worked on can move a market already in extreme fear.",
+     "x": "U.S. inflation data on Wednesday, December 23, and roughly $9.9 billion of bitcoin options expiring on Christmas Day, as CoinDesk reported, could test whether the rebound holds.",
+     "src": [
+      {
+       "n": "Bloomberg (via Financial Advisor)",
+       "u": "https://www.fa-mag.com/news/bitcoin-rallies-after-anthropic-research-on-quantum-threat-89681.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      },
+      {
+       "n": "Around Prague",
+       "u": "https://aroundprague.cz/en/news/us/why-is-bitcoin-up-today-btc-tops-47-000-as-anthropic-posts-quantum-notes"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-22-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-161648",
+      "src": "https://api.nga.gov/iiif/fed44c43-1de2-41ed-98cd-5dc35f39d20a/full/!1280,1280/0/default.jpg",
+      "title": "The Alchemist",
+      "artist": "Cornelis Bega",
+      "year": "1663",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.fa-mag.com/news/bitcoin-rallies-after-anthropic-research-on-quantum-threat-89681.html",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Justice",
+    "h": "The long road to a verdict",
+    "d": "Six years after Beirut's port exploded, an indictment arrives, and with it an old question about what justice owes those who wait.",
+    "b": [
+     "On the first Monday of this Christmas week, a judge in Beirut finished a task that powerful people had tried for six years to stop him from finishing. Tarek Bitar's indictment over the August 2020 port explosion names a former president, a former prime minister and dozens of officials. The blast killed more than 220 people. For their families the ruling is a milestone, but it is also a measure of how long they have had to wait.",
+     "The first judge on the case was removed. Bitar was hit with lawsuit after lawsuit seeking his dismissal, and at one point detainees were simply released. The indictment is not a conviction; trials, if they come, lie further ahead. Still, a fact has been placed on the record that many hoped would never be written down: that people in charge knew, and did not act.",
+     "## The law's delay",
+     "Delay is among the oldest complaints against justice. When Hamlet lists the burdens that make life hard to bear, he sets \"the law's delay\" beside the insolence of office and the pangs of love scorned. Shakespeare's audience knew what he meant. So, in every age, have the widow waiting on a court, the prisoner waiting on a hearing, the village waiting for someone to admit what happened.",
+     "Yet delay is not always the enemy. Seneca, in his treatise On Anger, argued that the best remedy for rage is time, because a judgment made in the heat of grief is rarely a just one. Courts move slowly partly by design. Evidence must be gathered, the accused must be heard, and vengeance must be kept apart from judgment. The difficulty is that the same slowness that protects the innocent can also shelter the guilty, and those with power know how to turn patience into impunity.",
+     "Augustine, in The City of God, asked what kingdoms are without justice, and answered that they are little more than great bands of robbers. His point was not that rulers are bad, but that authority loses its claim on us once it places itself beyond account. A state that cannot answer for the death of its own citizens has lost something that no budget or army can buy back.",
+     "## A bridge in the rain",
+     "Hiroshige's Sudden Shower over Shin-Ohashi Bridge, from his One Hundred Famous Views of Edo of 1857, shows a long wooden bridge seen from above at a steep slant. Rain falls in fine dark lines across the whole sheet. A handful of travellers, bent under umbrellas and straw capes, hurry across; a lone raftsman poles along the grey river below, and the far shore has dissolved into mist. Van Gogh admired the print enough to paint his own copy of it.",
+     "Nothing in the picture is heroic. No one stops the storm. The figures simply keep crossing, heads down, because the other side is where they need to go. That is close to what the long pursuit of accountability looks like: not a single dramatic moment, but people who keep walking through weather that would have turned most others back.",
+     "The same week brought other reminders of how slowly truth can travel. In Serbia, the toll from blasts at an explosives plant has climbed to 20 as officials still search for the cause, while Moscow and Washington offer opposite stories. In South Sudan, UN agencies are racing to stop a famine they can already see coming. There, justice may mean arriving early rather than late, by acting before the harm is done instead of judging it afterward.",
+     "Bitar's indictment does not end the story in Beirut. It may be years before anyone stands trial, and some may never do so. But it shows that delay need not mean defeat, and that a record, once written, is hard to erase. For the families who lost children, parents and homes that August evening, no ruling can restore what was taken. What it offers is narrower and still precious: a public acknowledgment that their loss was not an act of fate but the result of choices people made."
+    ],
+    "q": "When justice is slow, what keeps people walking toward it rather than turning back?",
+    "art": {
+     "id": "hiroshige-shower",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C5%8Chashi_Atake_no_y%C5%ABdachi-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%A4%A7%E3%81%AF%E3%81%97%E3%81%82%E3%81%9F%E3%81%91%E3%81%AE%E5%A4%95%E7%AB%8B-Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake_%28%C5%8Chashi_Atake_no_y%C5%ABdachi%29%2C_from_the_series_One_Hundred_Famous_Views_of_Edo_%28Meisho_Edo_hyakkei%29_MET_DP123602.jpg/1280px-thumbnail.jpg",
+     "title": "Sudden Shower over Shin-Ōhashi Bridge",
+     "artist": "Utagawa Hiroshige",
+     "year": "1857",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Middle East Eye",
+      "u": "https://middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast"
+     },
+     {
+      "n": "The New Arab",
+      "u": "https://www.newarab.com/analysis/what-does-lebanons-landmark-beirut-port-blast-indictment-mean"
+     },
+     {
+      "n": "The Moscow Times",
+      "u": "https://themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595"
+     },
+     {
+      "n": "UN News",
+      "u": "https://news.un.org/en/story/2026/12/1169040"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261222-ev",
+   "label": "Tuesday, December 22, 2026",
+   "published": "2026-12-22T21:44:16+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-22",
    "plate": {

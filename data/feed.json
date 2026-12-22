@@ -1,6 +1,310 @@
 {
- "updated": "2026-12-22T17:38:08+00:00",
+ "updated": "2026-12-22T21:44:16+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2026-12-22",
+   "plate": {
+    "id": "nga-43643",
+    "src": "https://api.nga.gov/iiif/aa9578b2-d777-4f08-94c1-3b82f3dbd509/full/!1280,1280/0/default.jpg",
+    "title": "Memory Copy of Holbein's Erasmus",
+    "artist": "Alphonse Legros",
+    "year": "1837",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Justice · Lebanon",
+     "h": "Beirut blast judge indicts ex-president Aoun and dozens of officials",
+     "d": "After six years of obstruction, the probe into one of history's largest non-nuclear explosions has finally named those it holds responsible.",
+     "b": [
+      "Judge Tarek Bitar, who has led Lebanon's investigation into the August 2020 explosion at Beirut's port, issued his long-awaited indictment on Monday, December 21. Middle East Eye reported that it charges more than 50 former officials with murder and other offences, including former President Michel Aoun and former Prime Minister Hassan Diab.",
+      "Pax reported on Monday morning that a former army chief had been arrested ahead of the ruling. The indictment now goes much further. According to Middle East Eye, Diab faces an arrest warrant in absentia and is accused of homicide for failing to act when inaction could prove fatal. Aoun is accused of negligence. Because a former president cannot be tried in an ordinary court, the judge referred his case to parliament, which must decide whether to send it to the special council that tries presidents and ministers, The New Arab reported.",
+      "Abbas Ibrahim, the former head of General Security, was arrested at a Beirut hospital after the judge rejected a medical excuse for missing a summons, The New Arab said. Warrants were also issued or recirculated for a former public prosecutor, Ghassan Oueidat, and for three former ministers, two of whom still sit in parliament.",
+      "## Years of delay",
+      "The blast on August 4, 2020, was caused by about 2,750 tonnes of ammonium nitrate stored at the port alongside fireworks and other flammable goods. It killed more than 220 people, injured over 6,500 and left some 300,000 homeless; casualty counts differ slightly between outlets. The first investigating judge was removed, and Bitar himself faced a stream of lawsuits seeking to oust him. In 2023 a clash with the then public prosecutor led to the release of detainees, whom authorities have now been told to bring back.",
+      "A judicial source told AFP that the judge found no political party responsible for importing or using the chemicals, and Hezbollah, which Middle East Eye said had frustrated the probe for years, was not blamed. Prime Minister Nawaf Salam welcomed the ruling, writing: \"We are taking an essential step toward truth and justice.\" Aoun rejected it on Tuesday, accusing the court of covering up a political settlement.",
+      "The indictment is not a conviction. It closes the investigative phase and opens the way to trial before Lebanon's Judicial Council."
+     ],
+     "w": "Lebanon's elite has long escaped accountability for state failures; a trial of former leaders over the port blast would be a test of whether its courts can now hold power to account.",
+     "x": "Watch whether parliament acts on the referral of Aoun's case and whether Diab and others named in warrants are detained. No trial dates have been set.",
+     "src": [
+      {
+       "n": "Middle East Eye",
+       "u": "https://middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/analysis/what-does-lebanons-landmark-beirut-port-blast-indictment-mean"
+      },
+      {
+       "n": "South China Morning Post (AFP)",
+       "u": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast"
+      }
+     ],
+     "art": {
+      "id": "nga-130895",
+      "src": "https://api.nga.gov/iiif/edc2237a-36a1-471e-aac0-73465c96cfbe/full/!1280,1280/0/default.jpg",
+      "title": "Ancient Ruins near Messina, Sicily",
+      "artist": "Jean-Charles-Joseph Rémond",
+      "year": "1842",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast",
+     "m": 2
+    },
+    {
+     "k": "World · Serbia",
+     "h": "Kremlin denies role in Serbian arms plant blasts as toll reaches 20",
+     "d": "American intelligence has reportedly tied Russia's military spies to the explosions, putting Moscow at odds with one of its closest partners in Europe.",
+     "b": [
+      "The death toll from the December 12 explosions at the Prva Iskra explosives plant in Baric, about 30 kilometres southwest of Belgrade, has risen to 20, Serbia's acting interior minister, Ivica Dacic, said on Tuesday. One more person died in hospital and three others were confirmed as victims, The Moscow Times reported. Pax reported 13 deaths in the days after the blasts.",
+      "The plant is one of Europe's largest makers of TNT. Radio Free Europe/Radio Liberty said the blasts injured more than 1,700 people and displaced more than 6,000. Serbia's acting president, Aleksandar Cupic, convened an emergency meeting of the National Security Council the day after the explosions.",
+      "The New York Times reported on December 19 that U.S. intelligence agencies believe Russia's military intelligence service, the GRU, caused the explosions. Two senior American intelligence officials confirmed that account to RFE/RL, describing the assessment as preliminary and saying it had been shared with European allies. The White House did not immediately comment.",
+      "## Moscow pushes back",
+      "Kremlin spokesman Dmitry Peskov rejected the claims at his daily briefing on Tuesday, calling them \"completely empty accusations that have nothing to do with reality.\" He also said, without naming them, that Serbian officials had denied the allegations. Russia's economy minister, Maxim Reshetnikov, visiting Belgrade on Monday, called Western coverage an information attack and said Moscow had no motive because Serbia had assured it that it does not send munitions to Ukraine. He said Russia expects to take part in any international inquiry, according to The Moscow Times.",
+      "Serbia says the cause remains under investigation and has asked for international help to determine it. Defence Minister Bratislav Gasic has said sabotage has not been ruled out, the Kyiv Independent reported. Serbian-made ammunition has reached Ukraine through third countries, the Kyiv Independent noted, though Belgrade denies supplying Kyiv directly."
+     ],
+     "w": "If the American assessment holds, it would be among the deadliest suspected acts of Russian sabotage in Europe and a hard blow to Moscow's ties with Serbia, a traditional ally.",
+     "x": "Watch for the findings of Serbia's investigation, whether Belgrade accepts Russian participation in it, and whether Washington releases more of its evidence.",
+     "src": [
+      {
+       "n": "The Moscow Times",
+       "u": "https://themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595"
+      },
+      {
+       "n": "Radio Free Europe/Radio Liberty",
+       "u": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
+      }
+     ],
+     "art": {
+      "id": "nga-46173",
+      "src": "https://api.nga.gov/iiif/b9d23370-fd60-4816-ac63-6974db1ce03f/full/!1280,1280/0/default.jpg",
+      "title": "Don Antonio Noriega",
+      "artist": "Francisco Goya",
+      "year": "1801",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595",
+     "m": 1
+    },
+    {
+     "k": "World · South Sudan",
+     "h": "UN agencies project famine in three South Sudan counties by March",
+     "d": "War, drought and thin funding have pushed parts of Jonglei State toward the worst category of hunger, with a record 8.7 million South Sudanese at risk.",
+     "b": [
+      "Famine is expected by the end of March in three counties of South Sudan's Jonglei State, Nyirol, Uror and Akobo West, according to an analysis released on Monday, December 21, by the UN's food, children's and agriculture agencies. A fourth county, Akobo East, is at risk of famine over the same period, UN News reported.",
+      "The agencies said malnutrition in Akobo West and Uror is already close to or above the famine threshold, and that death rates are expected to cross it by the end of March. Across the country, a record 8.7 million people, more than half the population, are projected to face crisis-level hunger or worse by July, nearly a million more than this year, the World Food Programme said.",
+      "## Why it is happening",
+      "The agencies blamed fighting that has driven families from their homes and cut them off from markets and aid, a dry spell with rainfall up to 60 percent below average in the east, and high food prices heading into the lean season that begins in April. Al Jazeera, citing UN figures, said renewed clashes between government and opposition forces have displaced about 465,000 people and killed more than 1,000 since January, and that about 2.16 million young children are expected to suffer acute malnutrition through June.",
+      "\"Famine is not inevitable,\" said Qu Dongyu, director-general of the Food and Agriculture Organization. WFP's executive director, Luke Lindberg, pledged to rally governments, aid groups and businesses behind a response. The agencies said funding and access have fallen far short of what is needed: insecurity makes road convoys dangerous and high air-freight costs limit what can be flown in.",
+      "Some help is arriving. WFP said it has delivered more than 700 tonnes of food to 63,500 people in Nyirol, and UNICEF said it has treated almost 20,000 severely malnourished children in the three counties. The agencies welcomed a presidential order on humanitarian access but said promises must become aid on the ground."
+     ],
+     "w": "A formal famine finding is rare and signals that people are already dying of hunger; South Sudan, the world's youngest country, has slid back into conflict as aid budgets shrink.",
+     "x": "Watch whether fighting in Jonglei eases enough for convoys to move before the April lean season, and whether donors fund the response in the coming weeks.",
+     "src": [
+      {
+       "n": "UN News",
+       "u": "https://news.un.org/en/story/2026/12/1169040"
+      },
+      {
+       "n": "World Food Programme",
+       "u": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
+      }
+     ],
+     "art": {
+      "id": "nga-46718",
+      "src": "https://api.nga.gov/iiif/585ed1f6-d8fa-4cbb-8bb1-af196126b6e9/full/!1280,1280/0/default.jpg",
+      "title": "Mother and Baby",
+      "artist": "Honoré Daumier",
+      "year": "1808",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.un.org/en/story/2026/12/1169040",
+     "m": 1
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Nvidia's slide ends Wall Street's four-day winning streak",
+     "d": "Chip stocks fell on new export curbs and a credit downgrade for Nvidia, while oil climbed again on attacks near the Strait of Hormuz.",
+     "b": [
+      "The S&P 500 fell 31.09 points, or 0.4 percent, to 7,318.07 on Tuesday, its first loss in five sessions, the Associated Press reported. The Nasdaq composite dropped 271.30 points, or 1.1 percent, to 24,745.98, while the Dow slipped 18.60 points to 49,781.23. Most stocks in the S&P 500 actually rose; the index fell because of heavy losses in a few large technology companies.",
+      "Nvidia fell 4.6 percent and was the heaviest drag on the S&P 500. Besides the chip export bill that Congress sent to President Trump, covered in the morning edition, S&P Global Ratings cut the company's credit rating to AA- from AA with a negative outlook, citing potential export-control violations, ongoing investigations and weaknesses in executive oversight, according to Invezz and a Bloomberg markets wrap. Congress is investigating Nvidia and its chief executive, Jensen Huang, over advanced chips reaching China.",
+      "Other chipmakers followed. AMD lost 5.8 percent and Broadcom 2.7 percent, the AP said, while the Dutch equipment maker ASML fell 3.2 percent in Amsterdam. Gilead Sciences rose 3.8 percent after the FDA approved its new myeloma cell therapy, reported in the afternoon edition, and ConocoPhillips gained 2.2 percent as crude prices rose.",
+      "## Oil and rates",
+      "Brent crude rose 3.6 percent to $93.90 a barrel, roughly $10 above its level a week earlier, the AP reported. Bloomberg tied the climb to fresh attacks on tankers near the Strait of Hormuz. The yield on the 10-year Treasury eased to 5.01 percent from 5.02 percent late Monday.",
+      "Investors are bracing for higher borrowing costs. The AP said the Federal Reserve is expected to raise its main rate at least twice next year, and Invezz reported that markets widely expect a quarter-point increase in January. A drop in consumer confidence that was steeper than forecast added to the gloom. The Bloomberg wrap said inflation probably cooled in November, but likely not by enough to change the path of higher rates."
+     ],
+     "w": "Chipmakers led the market's gains for much of the year, so curbs on sales to China and legal clouds over Nvidia strike at the heart of the rally as rates climb.",
+     "x": "The Personal Consumption Expenditures price index, the Fed's preferred inflation gauge, is due on Wednesday, December 23, and will shape bets on a January rate rise.",
+     "src": [
+      {
+       "n": "Associated Press (via Newser)",
+       "u": "https://www.newser.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak.html"
+      },
+      {
+       "n": "Bloomberg (via Swissinfo)",
+       "u": "https://www.swissinfo.ch/eng/stocks-hit-by-us-chip-curbs-and-nvidias-downgrade:-markets-wrap/92581178"
+      },
+      {
+       "n": "Invezz",
+       "u": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+      }
+     ],
+     "art": {
+      "id": "lissitzky-selfportrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_lissitzky_self_portrait_1924.jpg/1280px-El_lissitzky_self_portrait_1924.jpg",
+      "title": "Self-Portrait (The Constructor)",
+      "artist": "El Lissitzky",
+      "year": "1924",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.newser.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak.html",
+     "m": 1
+    },
+    {
+     "k": "Space · Starship",
+     "h": "SpaceX recovers a whole orbital rocket as the tower catches Starship",
+     "d": "With both stages back on the launch tower, Starship became the first orbital rocket to be recovered in full, a step toward cheaper spaceflight.",
+     "b": [
+      "SpaceX's launch tower at Starbase, Texas, caught the upper stage of its Starship rocket at about 2:46 p.m. Eastern time on Tuesday, December 22, after more than 21 hours in orbit, SpacePolicyOnline reported. The Super Heavy booster had been caught about six and a half minutes after liftoff on Monday afternoon, as Pax reported in the morning edition.",
+      "It was the first time an orbital rocket had been recovered in its entirety, according to SpacePolicyOnline and the Cyprus Mail. SpaceX's Falcon 9 and Blue Origin's New Glenn reuse only their first stages, and the Space Shuttle discarded its large external fuel tank on every flight.",
+      "During Flight 16 the ship, which the Cyprus Mail identified as Ship 43, released 24 of SpaceX's new Starlink V3 internet satellites and tested its heat shield on the way down. On the previous flight, about a month ago, the ship was caught but the booster ran low on fuel and came down in the Gulf of Mexico.",
+      "## What comes next",
+      "Elon Musk wrote that both stages were in good shape and would fly again. The Cyprus Mail noted that SpaceX has not said whether it will refurbish them, and that catching a rocket is not the same as flying it again. NASA Administrator Jared Isaacman called it \"an extraordinary threshold crossed in space exploration.\"",
+      "The stakes go beyond cost. NASA picked Starship in 2021 as a lunar lander for its Artemis programme, but the craft must be refuelled from depots in Earth orbit, and that kind of transfer has never been demonstrated, SpacePolicyOnline noted. NASA plans a test next year in which its Orion capsule will dock with a Starship in Earth orbit, and Isaacman hopes for crewed Moon landings in 2028. Musk has said he expects as many as 10,000 Starships a year by 2030 from sites in Texas, Florida and Louisiana, a goal rather than a schedule."
+     ],
+     "w": "Rockets that can be reused like aircraft could sharply cut the cost of reaching orbit, opening the way to larger space stations, lunar bases and far bigger satellite networks.",
+     "x": "Watch for whether SpaceX reflies the caught stages and for the first in-orbit propellant transfer tests that Artemis lunar landings depend on.",
+     "src": [
+      {
+       "n": "SpacePolicyOnline",
+       "u": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/"
+      },
+      {
+       "n": "Cyprus Mail",
+       "u": "https://cyprus-mail.com/2026/12/22/spacex-makes-history-with-double-catch-of-starship-rocket"
+      }
+     ],
+     "art": {
+      "id": "flammarion",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/The_Flammarion_Engraving_%28ca._1888%29.jpg/1280px-The_Flammarion_Engraving_%28ca._1888%29.jpg",
+      "title": "The Flammarion Engraving",
+      "artist": "Unknown artist",
+      "year": "1888",
+      "pos": "50% 50%"
+     },
+     "good": true,
+     "u": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin jumps above $47,000 as quantum-security worries ease",
+     "d": "The world's largest cryptocurrency rose even as tech stocks fell, a rebound traders linked to new research on defending crypto wallets against quantum computers.",
+     "b": [
+      "Bitcoin climbed as much as 5.7 percent to around $47,400 in New York afternoon trading on Tuesday, Bloomberg reported, recovering from the flat, nervous trade of the morning. Early in the Asian session it had been stuck just above $45,500 as chip stocks slid on new U.S. export curbs, CoinDesk said.",
+      "Coinbase prices cited by Around Prague put bitcoin at $47,325 at 4:12 p.m. Eastern time, up 5.5 percent over 24 hours, and ether at $1,530, up 3.7 percent. The privacy coin Zcash rose as much as 19 percent, according to Bloomberg.",
+      "## The quantum question",
+      "Traders tied the move to the AI company Anthropic, which published a public repository of working notes on cryptography research, including how digital wallets could withstand attacks from future quantum computers, Bloomberg reported. One fund manager told Bloomberg that traders read it as a leading AI lab treating the quantum-proofing of crypto networks as practical engineering work. Around Prague said the notes appeared shortly before the rally began, but called the link likely rather than proven; the notes are not a formal proposal and do not change either network.",
+      "Fears that quantum computers could one day break the signatures that secure crypto wallets drove a sharp sell-off earlier this month, when bitcoin fell to about $40,800 on December 5, its lowest level in nearly three years, according to CoinDesk. Even after the rebound, bitcoin is worth roughly half what it was a year ago, according to Fortune's daily price tracker.",
+      "Big buyers remain divided. Strategy, the largest corporate holder, disclosed on Monday that it bought another 1,500 bitcoin, while U.S. spot bitcoin funds lost about $217 million that day, according to Farside data cited by Around Prague. Higher U.S. interest rates and the Fed's expected hikes next year continue to weigh on speculative assets."
+     ],
+     "w": "Quantum computing is the most serious long-term technical threat to bitcoin's security, so signs that defences are being worked on can move a market already in extreme fear.",
+     "x": "U.S. inflation data on Wednesday, December 23, and roughly $9.9 billion of bitcoin options expiring on Christmas Day, as CoinDesk reported, could test whether the rebound holds.",
+     "src": [
+      {
+       "n": "Bloomberg (via Financial Advisor)",
+       "u": "https://www.fa-mag.com/news/bitcoin-rallies-after-anthropic-research-on-quantum-threat-89681.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      },
+      {
+       "n": "Around Prague",
+       "u": "https://aroundprague.cz/en/news/us/why-is-bitcoin-up-today-btc-tops-47-000-as-anthropic-posts-quantum-notes"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-22-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-161648",
+      "src": "https://api.nga.gov/iiif/fed44c43-1de2-41ed-98cd-5dc35f39d20a/full/!1280,1280/0/default.jpg",
+      "title": "The Alchemist",
+      "artist": "Cornelis Bega",
+      "year": "1663",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.fa-mag.com/news/bitcoin-rallies-after-anthropic-research-on-quantum-threat-89681.html",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Justice",
+    "h": "The long road to a verdict",
+    "d": "Six years after Beirut's port exploded, an indictment arrives, and with it an old question about what justice owes those who wait.",
+    "b": [
+     "On the first Monday of this Christmas week, a judge in Beirut finished a task that powerful people had tried for six years to stop him from finishing. Tarek Bitar's indictment over the August 2020 port explosion names a former president, a former prime minister and dozens of officials. The blast killed more than 220 people. For their families the ruling is a milestone, but it is also a measure of how long they have had to wait.",
+     "The first judge on the case was removed. Bitar was hit with lawsuit after lawsuit seeking his dismissal, and at one point detainees were simply released. The indictment is not a conviction; trials, if they come, lie further ahead. Still, a fact has been placed on the record that many hoped would never be written down: that people in charge knew, and did not act.",
+     "## The law's delay",
+     "Delay is among the oldest complaints against justice. When Hamlet lists the burdens that make life hard to bear, he sets \"the law's delay\" beside the insolence of office and the pangs of love scorned. Shakespeare's audience knew what he meant. So, in every age, have the widow waiting on a court, the prisoner waiting on a hearing, the village waiting for someone to admit what happened.",
+     "Yet delay is not always the enemy. Seneca, in his treatise On Anger, argued that the best remedy for rage is time, because a judgment made in the heat of grief is rarely a just one. Courts move slowly partly by design. Evidence must be gathered, the accused must be heard, and vengeance must be kept apart from judgment. The difficulty is that the same slowness that protects the innocent can also shelter the guilty, and those with power know how to turn patience into impunity.",
+     "Augustine, in The City of God, asked what kingdoms are without justice, and answered that they are little more than great bands of robbers. His point was not that rulers are bad, but that authority loses its claim on us once it places itself beyond account. A state that cannot answer for the death of its own citizens has lost something that no budget or army can buy back.",
+     "## A bridge in the rain",
+     "Hiroshige's Sudden Shower over Shin-Ohashi Bridge, from his One Hundred Famous Views of Edo of 1857, shows a long wooden bridge seen from above at a steep slant. Rain falls in fine dark lines across the whole sheet. A handful of travellers, bent under umbrellas and straw capes, hurry across; a lone raftsman poles along the grey river below, and the far shore has dissolved into mist. Van Gogh admired the print enough to paint his own copy of it.",
+     "Nothing in the picture is heroic. No one stops the storm. The figures simply keep crossing, heads down, because the other side is where they need to go. That is close to what the long pursuit of accountability looks like: not a single dramatic moment, but people who keep walking through weather that would have turned most others back.",
+     "The same week brought other reminders of how slowly truth can travel. In Serbia, the toll from blasts at an explosives plant has climbed to 20 as officials still search for the cause, while Moscow and Washington offer opposite stories. In South Sudan, UN agencies are racing to stop a famine they can already see coming. There, justice may mean arriving early rather than late, by acting before the harm is done instead of judging it afterward.",
+     "Bitar's indictment does not end the story in Beirut. It may be years before anyone stands trial, and some may never do so. But it shows that delay need not mean defeat, and that a record, once written, is hard to erase. For the families who lost children, parents and homes that August evening, no ruling can restore what was taken. What it offers is narrower and still precious: a public acknowledgment that their loss was not an act of fate but the result of choices people made."
+    ],
+    "q": "When justice is slow, what keeps people walking toward it rather than turning back?",
+    "art": {
+     "id": "hiroshige-shower",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C5%8Chashi_Atake_no_y%C5%ABdachi-%E5%90%8D%E6%89%80%E6%B1%9F%E6%88%B8%E7%99%BE%E6%99%AF_%E5%A4%A7%E3%81%AF%E3%81%97%E3%81%82%E3%81%9F%E3%81%91%E3%81%AE%E5%A4%95%E7%AB%8B-Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake_%28%C5%8Chashi_Atake_no_y%C5%ABdachi%29%2C_from_the_series_One_Hundred_Famous_Views_of_Edo_%28Meisho_Edo_hyakkei%29_MET_DP123602.jpg/1280px-thumbnail.jpg",
+     "title": "Sudden Shower over Shin-Ōhashi Bridge",
+     "artist": "Utagawa Hiroshige",
+     "year": "1857",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Middle East Eye",
+      "u": "https://middleeasteye.net/news/former-lebanese-prime-minister-and-president-indicted-over-2020-beirut-port-blast"
+     },
+     {
+      "n": "The New Arab",
+      "u": "https://www.newarab.com/analysis/what-does-lebanons-landmark-beirut-port-blast-indictment-mean"
+     },
+     {
+      "n": "The Moscow Times",
+      "u": "https://themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595"
+     },
+     {
+      "n": "UN News",
+      "u": "https://news.un.org/en/story/2026/12/1169040"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261222-ev",
+   "label": "Tuesday, December 22, 2026",
+   "published": "2026-12-22T21:44:16+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2026-12-22",
@@ -2416,323 +2720,6 @@
    "id": "20261220-am",
    "label": "Sunday, December 20, 2026",
    "published": "2026-12-20T12:50:32+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-19",
-   "plate": {
-    "id": "nga-1121",
-    "src": "https://api.nga.gov/iiif/26a07dd0-941a-4d1c-8381-d8125547ff24/full/!1280,1280/0/default.jpg",
-    "title": "George Washington (Vaughan portrait)",
-    "artist": "Gilbert Stuart",
-    "year": "1795",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "War · Gulf",
-     "h": "Iran says two more tankers are burning after striking its mines",
-     "d": "The Revolutionary Guards' latest claim extends a campaign against oil transfers off Oman that has cut Hormuz traffic to a fraction of its prewar level.",
-     "b": [
-      "Iran's Revolutionary Guards said on Saturday, December 19, that two oil tankers had caught fire after hitting naval mines in the early hours. One was north of Oman's Umm al-Ghanam island and the other in the eastern part of the Strait of Hormuz, near Oman's Musandam Peninsula, according to statements carried by Iranian state media and reported by Middle East Monitor and Middle East Eye. Both ships were still burning, the Guards said.",
-      "The Guards said the vessels had broken Iran's navigation restrictions by using routes it had not authorised. They did not name the tankers or say which flags they flew, who owned them, or whether any crew were hurt. None of the claims had been independently confirmed, Al Jazeera noted.",
-      "## A widening campaign",
-      "The announcement follows similar statements on Wednesday and Thursday, when Iran said tankers carrying out unauthorised ship-to-ship transfers of crude had caught fire after striking mines. Iranian accounts quoted by Al Jazeera said the ships had switched off their tracking transponders and sailed under the cover of U.S. fighter jets. Sources told Reuters that at least eight tankers were hit within 24 hours on those two days, and Iranian military figures put the number struck since the start of December at about 30, Al Jazeera reported.",
-      "Ship-to-ship transfers in the Gulf of Oman have become one of the main ways crude still leaves the region. The United States and Israel went to war with Iran on February 28, and Washington imposed a naval blockade on Iranian ports in April. The strait briefly reopened in June under a U.S.-Iran understanding, then closed again on July 8 when U.S. attacks resumed, according to Middle East Monitor.",
-      "Traffic has fallen sharply. The UK Maritime Trade Operations centre verified 174 transits in the seven days to December 16, about 80% below prewar levels, Al Jazeera said. The U.S. has said it does not provide point defence for individual ships, and at a meeting in London last week its officials urged more transits without offering extra military protection, Reuters reported.",
-      "Brent crude has traded between $80 and $90 a barrel for most of the war after peaking near $120, Gulf News reported. In Yemen, the Houthis declared all Saudi Red Sea ports to be targets after the Saudi-led coalition struck vessels and supplies at the port of Ras Isa, Al Jazeera's live coverage reported."
-     ],
-     "w": "Mines in the transfer zones off Oman threaten one of the last working outlets for Gulf crude, and the crews of every nationality who sail through them.",
-     "x": "Watch for shipowners or maritime agencies to identify the damaged tankers, and for any progress in Qatar's continuing mediation between Washington and Tehran.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
-      },
-      {
-       "n": "Middle East Monitor",
-       "u": "https://www.middleeastmonitor.com/20261219-iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-2/"
-      },
-      {
-       "n": "Middle East Eye",
-       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
-      },
-      {
-       "n": "Al Jazeera (live)",
-       "u": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
-      }
-     ],
-     "art": {
-      "id": "nga-50303",
-      "src": "https://api.nga.gov/iiif/966daf66-223c-4e5c-9b7a-64b0de6bc83c/full/!1280,1280/0/default.jpg",
-      "title": "Connecticut Sea Captain",
-      "artist": "Isaac Sheffield",
-      "year": "1833",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
-     "m": 2
-    },
-    {
-     "k": "Diplomacy · UN",
-     "h": "UN turns to a caretaker chief after 11 failed votes on a successor",
-     "d": "With António Guterres's term ending on December 31, the world body is preparing a stopgap it has needed only once before, in 1961.",
-     "b": [
-      "The United Nations is preparing to install a temporary leader on January 1 after the Security Council failed, in 11 rounds of informal voting since July, to agree on a successor to Secretary-General António Guterres. His term ends on December 31, according to Reuters and the Associated Press.",
-      "Al Jazeera, citing diplomats who spoke to AP and Reuters, reported that the council had settled on naming a caretaker and that the leading choice was Catherine Pollard, 66, a Guyanese official who serves as the UN's under-secretary-general for management strategy, policy and compliance and joined the organisation in 1989. Panama's UN ambassador, Eloy Alfaro de Alba, said the council's 15 members would consult their governments over the weekend and meet again on Monday. The council recommends a name and the 193-member General Assembly decides. He said the interim term would run for two months at first and could be extended.",
-      "A caretaker would keep the bureaucracy running but would not make senior appointments or launch diplomatic initiatives, the AP reported. Guterres said this week he hoped the interim period would be \"as short as possible.\"",
-      "## Vetoes and a regional claim",
-      "Seven candidates remain, among them Rebeca Grynspan of Costa Rica, who leads the UN's trade and development agency; Lana Nusseibeh of the United Arab Emirates; and Rafael Grossi of Argentina, head of the International Atomic Energy Agency. In the latest poll on Wednesday, December 16, Grynspan drew 10 votes of encouragement but two discouraging votes from permanent members, the AP reported. Diplomats told Reuters they believe the United States and Russia oppose her. Britain has withheld support for Nusseibeh over allegations, denied by the UAE, that her government backed fighters in Sudan's civil war, according to Reuters.",
-      "By custom the post rotates among regions, and many governments say it is Latin America's turn. There is also pressure to choose the first woman to hold the job in the UN's 81-year history.",
-      "The organisation has been without a chosen leader only once before. When Dag Hammarskjöld was killed in a plane crash in 1961, the General Assembly named U Thant of Burma, now Myanmar, acting secretary-general and later gave him the post. Five new elected members, including Portugal and Austria, join the council in January, which the AP said could shift the arithmetic."
-     ],
-     "w": "The deadlock shows how rivalry among the five veto-holding powers now reaches even the routine choice of who runs the UN, at a time of overlapping wars.",
-     "x": "The council is due to meet on Monday, December 21, to formalise a caretaker, with the General Assembly to confirm before the January 1 handover.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
-      },
-      {
-       "n": "Al-Monitor (Reuters)",
-       "u": "https://www.al-monitor.com/originals/2026/12/un-security-council-fails-break-deadlock-over-un-chief"
-      },
-      {
-       "n": "The Korea Times (AP)",
-       "u": "https://koreatimes.co.kr/world/20261217/with-time-running-out-un-fails-to-agree-on-successor-to-guterres-for-11th-time"
-      }
-     ],
-     "art": {
-      "id": "nga-46144",
-      "src": "https://api.nga.gov/iiif/63988a66-b4cb-44b5-9c07-4a28dfe9f426/full/!1280,1280/0/default.jpg",
-      "title": "Doge Andrea Gritti",
-      "artist": "Titian",
-      "year": "c. 1546/1550",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
-     "m": 2
-    },
-    {
-     "k": "Politics · Arms sales",
-     "h": "U.S. clears $6 billion in Israel arms sales over Democrats' holds",
-     "d": "The State Department pushed the weapons packages past informal objections in Congress, reigniting a fight over oversight of arms sent to Israel.",
-     "b": [
-      "The State Department said on Friday, December 18, that it had approved 13 arms sales to four countries worth a combined $7.75 billion, according to Agence France-Presse. Senator Jeanne Shaheen of New Hampshire, the senior Democrat on the Senate Foreign Relations Committee, said about $6 billion of that was for Israel.",
-      "Shaheen said the administration had moved \"to blow through the longstanding holds\" she had placed on the sales. Under a long-standing informal practice, the senior members of the House and Senate foreign affairs committees review major sales before Congress is formally notified and can delay them by placing holds. The administration skipped that step and formally notified Congress on Friday, Al Jazeera reported.",
-      "## What is in the packages",
-      "The New York Times, citing government documents, reported that the sales include heavy bombs, bunker-penetrating warheads, guided munitions and interceptor missiles, Al Jazeera said. The State Department said Israel needed to replenish stockpiles after years of defending itself against Hamas, Hezbollah and other Iran-backed groups, and described America's commitment to Israel's security as unwavering. A spokesperson told Reuters the sales had been fully discussed with Congress.",
-      "Representative Gregory Meeks of New York, whom Al Jazeera described as the incoming chairman of the House Foreign Affairs Committee, said he was outraged and warned the weapons could be used in violation of U.S. and international law in Lebanon and Gaza. Congress is not due back until January, leaving little time for review.",
-      "A ceasefire brokered by President Trump has been in place in Gaza since October 2025, but Israel has killed at least 1,735 Palestinians since it began, and the Israeli military says seven of its soldiers have died, AFP reported. Shaheen urged Israel to respect the truce and to avoid a new escalation with Iran. AFP said spending on the war with Iran had become a prominent issue in U.S. politics and contributed to Republican losses in the midterm elections.",
-      "The approvals come shortly before Israel's prime minister, Gadi Eisenkot, is due to visit Mr. Trump at Mar-a-Lago, AFP reported."
-     ],
-     "w": "The move tests how much practical say Congress keeps over weapons sales to close allies, and sharpens a partisan divide over U.S. support for Israel.",
-     "x": "Watch whether Democrats try to block the sales by resolution when Congress returns in January, and what Mr. Trump and Mr. Eisenkot announce at their meeting.",
-     "src": [
-      {
-       "n": "Gulf News (AFP)",
-       "u": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.yahoo.com/news/politics/articles/white-house-accused-bypassing-congress-074957438.html"
-      },
-      {
-       "n": "Dawn (AFP)",
-       "u": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel"
-      }
-     ],
-     "art": {
-      "id": "holbein-southwell",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Sir_Richard_Southwell%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
-      "title": "Sir Richard Southwell",
-      "artist": "Hans Holbein the Younger",
-      "year": "1536",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356",
-     "m": 1
-    },
-    {
-     "k": "Justice · Immigration",
-     "h": "Judge rules the U.S. cannot hold immigrants at Guantánamo Bay",
-     "d": "A federal court found that immigration law does not let the government detain people awaiting deportation at an offshore military base.",
-     "b": [
-      "A federal judge in Washington ruled on Friday, December 18, that the Department of Homeland Security has no legal power to use Guantánamo Bay, or any other site abroad, to detain immigrants awaiting deportation, the Associated Press reported.",
-      "In an 80-page opinion, U.S. District Judge Sparkle Sooknanan rejected the government's argument that the Immigration and Nationality Act gives it broad authority to hold people with removal orders anywhere outside the country. \"Congress conferred authority that stops at the US border,\" she wrote, according to the AP. She said the court must declare the policy unlawful and set it aside.",
-      "## Who sued, and how many were held",
-      "The case was brought by two Nicaraguan nationals who were sent to the base after being ordered deported, with help from the American Civil Liberties Union. The judge certified it as a class action covering detainees first held in the United States who are or will be moved to Guantánamo. An ACLU lawyer, My Khanh Ngo, called the ruling a major win for immigrants' rights.",
-      "The judge found that 227 people were sent to the base between June 4, 2025, and February 2, 2026, according to the AP. An earlier ruling in the case, in December 2025, said about 500 had been held there between February and June 2025, Al Jazeera reported. Anadolu Agency, cited by TRT World, gave a figure from court records of 797 transfers between January 2025 and March 2026, with an average stay of 31 days.",
-      "TRT World also reported that the judge found the policy arbitrary and capricious under the Administrative Procedure Act, and noted that the government had spent $21.9 million on 31 military flights over six months without weighing cheaper options inside the country. Roughly 40% of those sent to the base were later flown back to the mainland before deportation, it said.",
-      "James Percival, the homeland security department's general counsel, accused the judge of judicial activism in a post on X. It was not immediately clear whether the administration would appeal, the AP said. The ruling comes as the Pentagon prepares to send more troops to the base for training, a plan Pax reported on Friday."
-     ],
-     "w": "The decision removes, for now, one of the administration's most visible tools of deterrence and sets up a test of how far U.S. immigration powers reach beyond its borders.",
-     "x": "Watch for a government appeal and any request to pause the ruling while higher courts review it.",
-     "src": [
-      {
-       "n": "Dayton Daily News (AP)",
-       "u": "https://www.daytondailynews.com/nation-world/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/article_02a487fa-aa7a-52a7-8882-08e7761cafa3.html"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
-      },
-      {
-       "n": "TRT World",
-       "u": "https://www.trtworld.com/article/fa6f16a6ae86"
-      }
-     ],
-     "art": {
-      "id": "nga-168817",
-      "src": "https://api.nga.gov/iiif/543c6df3-90c8-45d9-9705-d91b968d4f4a/full/!1280,1280/0/default.jpg",
-      "title": "Le Défenseur (Counsel for the Defense)",
-      "artist": "Honoré Daumier",
-      "year": "c. 1862/1865",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.daytondailynews.com/nation-world/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/article_02a487fa-aa7a-52a7-8882-08e7761cafa3.html",
-     "m": 2
-    },
-    {
-     "k": "Economy · Trade",
-     "h": "Smaller importers win a path to up to $30 billion in tariff refunds",
-     "d": "Businesses that paid tariffs the Supreme Court struck down, but were left out of earlier repayments, can now seek their money back.",
-     "b": [
-      "The Trump administration agreed on Friday, December 18, to extend refunds of illegal tariffs to smaller importers who had been shut out of earlier repayments, Reuters reported. Judge Richard Eaton, who oversees all litigation over the refunds, ordered the government to update its electronic refund system within 60 days so that more importers can use it.",
-      "Up to $30 billion could be returned to those businesses, according to Reuters. Attorneys for the importers said in a joint statement that the order clears the way for \"potentially tens of thousands of importers\" to be repaid.",
-      "## How the refunds began",
-      "The Supreme Court ruled in February that tariffs imposed under the International Emergency Economic Powers Act, which the president used to justify sweeping import duties, were illegal because he had exceeded his authority. Judge Eaton began ordering refunds in March.",
-      "By November 24, customs officials said, about $138 billion of an estimated $166 billion collected under those tariffs had been paid back, Reuters reported. But lawyers who sued on behalf of smaller firms in February argued that the government's system favoured large companies with the staff and resources to file refund applications. Smaller businesses make up the great majority of those that paid the duties, Reuters said.",
-      "The government had argued that some importers would need to file their own lawsuits to recover their money. Judge Eaton rejected that position in October, when he certified a class covering importers who paid the emergency tariffs.",
-      "The administration is still weighing whether to appeal Judge Eaton's earlier ruling that importers who did not sue may claim refunds, and it had first sought to delay the extra payments while it decided, Al Jazeera reported. The judge said he was not inclined to hold up the refunds even if the government appeals, according to Reuters.",
-      "Separately, new tariffs on 14 major trading partners, imposed under different legal authorities, are due to take effect in January, Al Jazeera said."
-     ],
-     "w": "For many small manufacturers and retailers, a refund of duties already paid can mean real relief, and the order extends to them a remedy that large firms have largely already received.",
-     "x": "The government has 60 days to open its refund system to the new class of importers, which points to mid-February; watch for any appeal.",
-     "src": [
-      {
-       "n": "Reuters (via Investing.com)",
-       "u": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers"
-      }
-     ],
-     "art": {
-      "id": "piranesi-ripa",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Porto_di_Ripa_Grande_te_Rome_Veduta_del_Porto_di_Ripa_Grande_%28titel_op_object%29_Gezichten_op_Rome_%28serietitel%29_Vedute_di_Roma_disegnate_ed_incise_da_Giambattista_Piranesi_architetto_Ve%28nez%29iano_%28serietitel%29%2C_RP-P-1941-606.jpg/1280px-thumbnail.jpg",
-      "title": "The Port of Ripa Grande, Rome",
-      "artist": "Giovanni Battista Piranesi",
-      "year": "c. 1750",
-      "pos": "50% 50%"
-     },
-     "good": true,
-     "u": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Binance cuts off KuCoin under EU sanctions as bitcoin holds $47,000",
-     "d": "The world's largest exchange moved quickly to apply Europe's newest Russia sanctions, as a weekend rally lifted bitcoin and ether.",
-     "b": [
-      "Binance said it had begun restricting transfers on Friday, December 18, involving 16 crypto platforms, payment firms and banks named in the European Union's 22nd package of sanctions against Russia, which was adopted on Thursday. The list includes Peken Global, the operator of the KuCoin Global exchange, along with the payment services Cryptomus and Heleket, the exchanges Rosveksel and Netex24, and three banks: API Bank of Belgrade, OJSC MBANK and the Vietnam-Russia Joint Venture Bank, according to Bitcoin.com News, Crypto Times and CoinCentral.",
-      "Binance said users may not send funds to or receive funds from the listed entities, directly or indirectly, and that it may hold transactions for review and limit affected wallets. An exception for winding down existing business runs until January 7. Binance did not say whether the curbs apply worldwide or only in certain jurisdictions, CoinCentral reported.",
-      "## Europe's widening crypto net",
-      "The new package goes further than earlier rounds. For the first time it bans transactions with an entire country's crypto sector, Kyrgyzstan's, which the EU describes as a growing hub for evading sanctions, CoinDesk reported. It also targets platforms in Canada, Kazakhstan, Uzbekistan and the United Arab Emirates, many tied to the sanctioned Russian payment network A7.",
-      "KuCoin rejects the accusations and says it will ask EU governments to review the decision. \"We have never knowingly helped anyone to circumvent EU sanctions,\" its chief executive, BC Wong, told CoinDesk. The company says its Austrian unit is not covered by the ban, although Austria's financial regulator separately barred that unit from doing business earlier this month.",
-      "Bitcoin traded a little above $47,000 on Saturday, up more than 6% over 24 hours, and ether rose about 8.5% to roughly $1,565, according to CoinDesk. Bitcoin.com News put bitcoin at $47,266 on Coinbase at 8:45 a.m. Eastern time. About $313 million in bets against the two coins were forced closed, CoinGlass data showed.",
-      "U.S. spot bitcoin funds took in $12.6 million on Friday, ending six sessions of withdrawals totalling about $1.15 billion, CoinDesk reported. Analysts at Glassnode warned that borrowing in bitcoin futures remains high for a market of its size, leaving the rebound vulnerable."
-     ],
-     "w": "How fast large exchanges comply shows whether Europe's sanctions can actually close the crypto channels Russia uses to move money abroad.",
-     "x": "Watch KuCoin's challenge before the Council of the EU and the January 7 deadline for winding down existing ties with the listed firms.",
-     "src": [
-      {
-       "n": "Bitcoin.com News",
-       "u": "https://news.bitcoin.com/exchanges/binance-restricts-transfers-with-16-providers-under-new-eu-sanctions/"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
-      },
-      {
-       "n": "CoinCentral",
-       "u": "https://coincentral.com/binance-restricts-transfers-involving-kucoin-global-and-15-other-providers-under-eu-sanctions/"
-      },
-      {
-       "n": "Crypto Times",
-       "u": "https://www.cryptotimes.io/2026/12/18/binance-blocks-transactions-with-16-entities-under-eu-russia-sanctions/"
-      }
-     ],
-     "art": {
-      "id": "gris-checkerboard",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Juan_Gris_-_Damier_et_cartes_%C3%A0_jouer_%28Checkerboard_and_Playing_Cards%29_%281916%29.jpg",
-      "title": "Checkerboard and Playing Cards",
-      "artist": "Juan Gris",
-      "year": "1915",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://news.bitcoin.com/exchanges/binance-restricts-transfers-with-16-providers-under-new-eu-sanctions/",
-     "m": 2
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Limits",
-    "h": "Where authority stops",
-    "d": "A court, a Senate hold and a deadlocked council each asked the same old question this week: what keeps power within its bounds?",
-    "b": [
-     "On Friday in Washington, a federal judge wrote that the power Congress gave the government to detain people awaiting deportation ends at the edge of the country, and so does not reach a naval base in Cuba. The same day, a senator complained that the administration had brushed aside her holds on billions of dollars in weapons sales. And in New York, fifteen governments, after eleven rounds of voting, admitted they could not agree on who should lead the United Nations, and began arranging for a caretaker to keep the lights on.",
-     "These are different stories with different stakes, and each will be argued on its merits. But they share a shape. In each, someone tried to act, and something stood in the way: a statute, a custom of consultation, a veto. Whether that resistance looks like wisdom or obstruction depends a great deal on who is pushing and who is pushed. The harder question is older than any of them. What actually keeps power inside its lines?",
-     "## Ambition against ambition",
-     "The American founders answered with machinery. In Federalist No. 51, James Madison argued that no one should rely on rulers being good, since if men were angels no government would be needed. Instead, the constitution should set the branches against one another, so that each has the motive and the means to resist the others' overreach. \"Ambition must be made to counteract ambition,\" he wrote in 1788.",
-     "Augustine, writing The City of God centuries earlier, was less confident that any arrangement could do the work alone. He told the story of a pirate brought before Alexander the Great and asked what he meant by seizing the seas. The pirate replied that he did the same as the emperor, only with a small ship rather than a fleet. Take away justice, Augustine concluded, and a kingdom is little more than a large band of robbers. Rules could restrain power, but only if people still cared what the rules were for.",
-     "Montaigne, in his essay Of Experience, offered a gentler correction. However high the seat, he observed, the person on it is still only sitting down. The limits on authority are not just written in law; they are written in the body and in time. Every office passes, and every holder will someday be a caretaker for someone else. George Washington, whose portrait by Gilbert Stuart stands at the top of this edition, is remembered as much for leaving the presidency after two terms as for anything he did in it.",
-     "## A pier into the sea",
-     "Piet Mondrian's Composition No. X, painted in 1915 and also called Pier and Ocean, is made of almost nothing: short black bars, some vertical and some horizontal, scattered across a pale field and gathered into a rough oval. Mondrian built it from studies of the sea along the Dutch coast. At first the marks look like restless water, a field of small crossings without a centre. Then, near the bottom, a narrow column of upright strokes reads as a pier reaching out into the waves, the one firm line in a moving world.",
-     "The pier is useful precisely because it ends. It gives people a place to stand above the water and a point beyond which they cannot walk. A pier that ran on forever would not be a stronger pier; it would be no pier at all, only a bridge to nowhere. Mondrian's painting holds those two forces in balance, the made thing and the open sea, without letting either swallow the other.",
-     "The week's news suggests that balance is never settled for long. Where institutions still function, the limits are argued over in courts, committees and council chambers, sometimes clumsily and often slowly. In the Strait of Hormuz, where Iran says two more tankers were set ablaze by its mines on Saturday, the only limit that seems to remain is the one force can impose, and the ships that test it pay the price. Between those two worlds lies most of the history of politics, and the quiet daily work of keeping the pier from washing away."
-    ],
-    "q": "Which limits on your own authority, at work or at home, have you come to be grateful for?",
-    "art": {
-     "id": "mondrian-x",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Piet_Mondriaan_-_Composition_no._X_%28authentic%29_-_B25_-_Piet_Mondrian%2C_catalogue_raisonn%C3%A9.jpg",
-     "title": "Composition No. X (Pier and Ocean)",
-     "artist": "Piet Mondrian",
-     "year": "1915",
-     "pos": "50% 40%"
-    },
-    "src": [
-     {
-      "n": "Dayton Daily News (AP)",
-      "u": "https://www.daytondailynews.com/nation-world/federal-judge-bars-us-from-holding-immigrants-awaiting-deportation-at-guantanamo/article_02a487fa-aa7a-52a7-8882-08e7761cafa3.html"
-     },
-     {
-      "n": "Gulf News (AFP)",
-      "u": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356"
-     },
-     {
-      "n": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261219-ev",
-   "label": "Saturday, December 19, 2026",
-   "published": "2026-12-19T21:47:27+00:00"
   }
  ]
 }
