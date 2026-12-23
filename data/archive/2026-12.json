@@ -1,6 +1,418 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-23",
+   "plate": {
+    "id": "rembrandt-sill",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Self_portrait_leaning_on_si_373x470.jpg/1280px-Self_portrait_leaning_on_si_373x470.jpg",
+    "title": "Self-Portrait Leaning on a Stone Sill",
+    "artist": "Rembrandt",
+    "year": "1639",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Russian missiles kill civilians hours before Ukraine’s Christmas truce",
+     "d": "A night of ballistic and cruise missile strikes on Kyiv and Zaporizhzhia tested a U.S.-brokered holiday pause before it had even begun.",
+     "b": [
+      "Russia fired waves of missiles at Kyiv, Zaporizhzhia and other Ukrainian cities from Tuesday night into Wednesday, killing at least a dozen civilians only hours before the first of three holiday ceasefires was due to take effect.",
+      "President Volodymyr Zelensky said Russia launched about 30 ballistic missiles overnight and followed them with a volley of cruise missiles on Wednesday morning, according to Al Jazeera. He said the strikes were aimed at energy and logistics sites and at ordinary life in Ukrainian cities.",
+      "## The toll city by city",
+      "In Kyiv, Ukraine’s National Police said two people were killed and 20 injured, among them an 8-year-old child, the Associated Press reported. Apartment towers, a school, a preschool and shops were damaged. Mayor Vitali Klitschko said one body was recovered from the courtyard of a badly hit residential block, and power and water supplies in parts of the capital were disrupted.",
+      "The figures from Zaporizhzhia, a city close to the front line in the south, differ between reports. The AP, citing Ukraine’s Interior Ministry, said a three-hour attack late on Tuesday killed seven people and injured nine and damaged a Red Cross building. Al Jazeera, citing local authorities, put the city’s dead at nine across the overnight and morning strikes. Mykhailo Semikin, the regional head, said the region now comes under attack about every two minutes on average.",
+      "In the Dnipropetrovsk region, Governor Oleksandr Hanzha said Russian artillery and drones killed three people, two of them in a car near Synelnykove. Al Jazeera’s overall count for the night stood at at least 14 dead.",
+      "Russia’s Defense Ministry said it struck military-industrial sites, energy facilities and ports, and both governments deny deliberately targeting civilians. Moscow also said its air defenses brought down 852 Ukrainian drones over Russian regions and occupied Crimea overnight, while Moscow’s mayor, Sergei Sobyanin, said 581 had flown toward the capital region.",
+      "## A fragile set of pauses",
+      "The first truce is due to begin at 12:01 a.m. Moscow time on Thursday, which is 4:01 p.m. in New York on Wednesday. Further pauses are planned around New Year and from January 6 to 8, when Orthodox Christians mark Christmas. Al Jazeera reported that both sides pledged to observe them after President Donald Trump raised holiday ceasefires in separate calls with Mr. Zelensky and Vladimir Putin.",
+      "U.S.-led peace efforts have produced few concrete results so far beyond prisoner exchanges. More than 2,000 prisoners came home in a two-stage swap earlier this month, and Mr. Zelensky said he expects about 700 more Ukrainians to return from Russian captivity soon.",
+      "Writing on X, Mr. Zelensky said: “These attacks must not be ignored or met with silence.”"
+     ],
+     "w": "The holiday truces are the first coordinated pause in months, and a heavy barrage on their eve shows how little trust either side brings to them.",
+     "x": "Watch whether the first pause holds after it starts at 4:01 p.m. ET on Wednesday, and whether the next prisoner exchange goes ahead.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+      },
+      {
+       "n": "AP via WDIV ClickOnDetroit",
+       "u": "https://www.clickondetroit.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+      }
+     ],
+     "art": {
+      "id": "nga-39823",
+      "src": "https://api.nga.gov/iiif/68540c5f-45e8-4b85-835e-926d644bffeb/full/!1280,1280/0/default.jpg",
+      "title": "Orphan Man, Standing",
+      "artist": "Vincent van Gogh",
+      "year": "1882",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Israel",
+     "h": "Trump says he would back Israeli force if Hamas refuses to disarm",
+     "d": "In his first meeting with Prime Minister Gadi Eisenkot, the president also said he expects Israel to hand back land it holds in Syria.",
+     "b": [
+      "President Donald Trump said on Tuesday that he would support Israeli military action against Hamas if the group refuses to give up its weapons, after hosting Israel’s new prime minister, Gadi Eisenkot, at Mar-a-Lago in Palm Beach, Florida.",
+      "Mr. Trump told reporters that the decision to act would rest with Israel’s prime minister, but added that he hoped Hamas would disarm and called that a real possibility, according to Reuters, as published by Dawn. Asked about a three-month deadline for disarmament set by Israel’s defense minister, Avigdor Liberman, which runs to March, Mr. Trump said it could well be the right window, The Defense Post reported.",
+      "The Board of Peace, the body overseeing Mr. Trump’s 20-point plan for Gaza, said afterward that Hamas must be disarmed “one way or another,” preferably through the diplomatic route it is offering. Reuters reported that the board has said diplomacy will get only a limited period, and that further Israeli withdrawals and reconstruction depend on verified demilitarization.",
+      "## A new government, a different tone",
+      "Mr. Eisenkot, a former military chief of staff, was sworn in on December 10 after defeating Benjamin Netanyahu in an October election, and this was his first trip to the United States as prime minister. He gave a short statement calling Mr. Trump Israel’s best friend and took no questions. Reuters noted that he has committed his government to the Gaza plan, which calls for Hamas to disarm, Israeli forces to withdraw and the territory to be rebuilt.",
+      "A ceasefire is formally in place in Gaza, but Israeli strikes have continued. The Israeli military said it killed a Hamas commander in Deir al-Balah whom it accused of moving money to the group’s armed wing.",
+      "On Syria, Mr. Trump said he believes Israel will return territory it seized after Bashar al-Assad’s fall in 2024, land separate from the Golan Heights, though he did not say which areas. He praised Syria’s president, Ahmed al-Sharaa, and said: “Israel is going to get along well with Syria.” The U.S. envoy Thomas Barrack wants stalled Israel–Syria talks to resume.",
+      "Mr. Trump said there was no immediate plan for new action against Iran and that the United States was in a strong position. He also said Israel, which receives about $3.8 billion a year in U.S. military aid under an agreement that runs to 2028, no longer needs the money, and that Saudi Arabia was very close to joining the Abraham Accords."
+     ],
+     "w": "Washington’s backing for force in Gaza and its push for an Israeli pullback in Syria set the first test of how far the Eisenkot government will move from its predecessor’s course.",
+     "x": "The three-month disarmament window runs to March; watch for Hamas’s response and any resumption of Israel–Syria talks.",
+     "src": [
+      {
+       "n": "Reuters via Dawn",
+       "u": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/23/trump-israel-gaza-war/"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog_entry/board-of-peace-hamas-must-be-disarmed-one-way-or-another-trump-made-this-clear-in-eisenkot-meeting/"
+      }
+     ],
+     "art": {
+      "id": "nga-85",
+      "src": "https://api.nga.gov/iiif/b29d07fb-c785-41af-8c3f-a48045e4013c/full/!1280,1280/0/default.jpg",
+      "title": "A Polish Nobleman",
+      "artist": "Rembrandt van Rijn",
+      "year": "1637",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.dawn.com/news/2053219/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-after-first-meeting-with-eisenkot",
+     "m": 2
+    },
+    {
+     "k": "Health · MERS",
+     "h": "China reports its first MERS cases in a decade, with no clear source",
+     "d": "Three infections and one death in Urumqi, among people with no travel or camel contact, have left investigators searching for how the virus arrived.",
+     "b": [
+      "China has confirmed three cases of Middle East respiratory syndrome, one of them fatal, in Urumqi, the capital of the northwestern Xinjiang region. They are the country’s first reported cases since 2015, and the World Health Organization says how the patients were infected is still unknown.",
+      "China’s national disease-control agency notified the WHO on December 18, and the agency published its assessment on December 20. All three patients are over 50, live in Urumqi and had chronic illnesses; none is a health worker.",
+      "## Three patients, one hospital link",
+      "According to the WHO, a man in his 50s fell ill in November, was admitted on November 21 with pneumonia in both lungs and has since recovered. A woman over 80 was admitted on November 17 and has improved but remains in hospital. A woman over 70, treated at the same hospital, was moved to intensive care and died of multiple organ failure on December 2. Laboratory confirmation for all three came between December 10 and 16.",
+      "None of them travelled abroad or outside Urumqi in the two weeks before falling ill, and none reported contact with camels, camel products or other MERS patients. Investigators have found no direct link among the three.",
+      "Genetic sequencing of the virus from the patient who died showed a 99.87 percent match with samples taken from camels in neighboring Kazakhstan in December 2025, the WHO said, though it cautioned that this alone does not establish where the infection came from. Bactrian camels are kept in Urumqi, and the WHO has asked for more information on testing them.",
+      "Health workers traced 367 contacts. By December 16, 281 had completed 14 days of monitoring without falling ill, and checks on the rest continue. The WHO said that “no sustained person-to-person transmission has been observed to date.”",
+      "## What MERS is",
+      "MERS is caused by a coronavirus first identified in Saudi Arabia and Jordan in 2012. Camels are its main known animal reservoir, and people usually catch it through close contact, often in hospitals. About 37 percent of confirmed patients have died, a figure the WHO says may overstate the true rate because mild cases are missed. There is no vaccine or specific treatment. Since 2012 the WHO has recorded 2,649 cases and 967 deaths worldwide.",
+      "Experts quoted by Al Jazeera said the cluster was unusual for its location, and one suggested an undiagnosed case with camel contact as the likeliest link. A U.S. health department spokesperson told ABC News the risk to the American public remains very low."
+     ],
+     "w": "An unexplained cluster far from the Arabian Peninsula raises the possibility of undetected spread, which is why the WHO is watching closely.",
+     "x": "The WHO says it will update its risk assessment as China’s investigation continues; results of camel testing in Urumqi will be key.",
+     "src": [
+      {
+       "n": "World Health Organization",
+       "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id=139088934"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know"
+      }
+     ],
+     "art": {
+      "id": "nga-57022",
+      "src": "https://api.nga.gov/iiif/ad49efa3-2daf-4b3e-a673-7ee17e29789c/full/!1280,1280/0/default.jpg",
+      "title": "The Young Doctor",
+      "artist": "Eastman Johnson",
+      "year": "probably c. 1848",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+     "m": 2
+    },
+    {
+     "k": "Politics · Technology",
+     "h": "Trump won’t say whether he will sign the AI chip export bill",
+     "d": "A unanimous Congress sent him sweeping chip curbs, but the president says they could hurt markets and his trade talks with China.",
+     "b": [
+      "President Donald Trump has declined to commit to signing a bill that would sharply limit sales of advanced American AI chips to China, even though it passed both chambers of Congress without a single vote against it.",
+      "Asked on Tuesday outside Mar-a-Lago whether he would sign it, Mr. Trump said he had only just received it and was looking at it, ABC News reported. In an interview with The Wall Street Journal, cited by ABC, he said he had reservations because the measure could drive chip stocks down substantially.",
+      "In a separate phone interview with Politico, reported by the Indian news agency IANS, Mr. Trump said he had not yet read the bill closely and that every word mattered. He said his administration was working to improve economic ties with Beijing, noted that China had agreed to buy more American farm goods, and said lawmakers of both parties had backed the bill because they were nervous about China.",
+      "## What the bill would do",
+      "The Senate approved the measure by unanimous consent, and the House followed on Monday by 331 to 0. It sorts chips into tiers. Nvidia’s top Blackwell chips would be “restricted,” and the Commerce Department could not license their sale to companies in China. Older H200 chips would be “covered,” and could be licensed only with 15 days’ notice to Congress, according to ABC News and Quartz.",
+      "The bill also targets Chinese firms that rent American chips through cloud services, requires tracking of advanced AI chips shipped abroad, and directs the government to identify foreign groups that copy American AI models at scale. Quartz reported that it doubles the maximum civil penalties for export violations and extends the time limit for prosecution from five years to ten.",
+      "Support grew after the Commerce Department blacklisted a Singapore-based company, Megaspeed, last month over suspicions that it diverted Nvidia chips to China. Nvidia says those allegations were investigated and debunked.",
+      "## Allies uneasy, Beijing angry",
+      "China’s commerce ministry has called the bill egregious and threatened retaliation. European Commission President Ursula von der Leyen urged Washington to find common ground before enforcement, and the Dutch and Japanese governments warned against pressure on allies’ own export policies.",
+      "Both chambers have left until the new year, and the current Congress ends in less than two weeks. Quartz, citing CNBC, reported that this timing could let Mr. Trump kill the bill simply by not signing it, a so-called pocket veto. Washington and Beijing are meanwhile negotiating an extension of a trade truce that expires on January 10."
+     ],
+     "w": "The decision pits a rare unanimous Congress against the president’s trade diplomacy with China, with America’s leading chipmakers caught between them.",
+     "x": "Watch for a signature, a veto or silence before the Congress ends in early January, and for progress on extending the U.S.–China trade truce before January 10.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+      },
+      {
+       "n": "Quartz",
+       "u": "https://qz.com/trump-ai-chip-export-bill-signing-122326"
+      },
+      {
+       "n": "Yahoo News",
+       "u": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html"
+      },
+      {
+       "n": "Morung Express (IANS)",
+       "u": "https://www.morungexpress.com/trump-questions-congress-china-chip-curbs"
+      }
+     ],
+     "art": {
+      "id": "nga-1236",
+      "src": "https://api.nga.gov/iiif/c948cf32-e6c7-41a0-a053-0ad0562960c4/full/!1280,1280/0/default.jpg",
+      "title": "Woman Holding a Balance",
+      "artist": "Johannes Vermeer",
+      "year": "c. 1664",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+     "m": 2
+    },
+    {
+     "k": "Markets · Oil",
+     "h": "Oil holds near $94 as Gulf attacks spread before key U.S. inflation data",
+     "d": "A week of tanker fires and strikes on shipping has added about $10 to crude, feeding inflation worries just as new price data arrives.",
+     "b": [
+      "Oil prices have climbed sharply as attacks on shipping around the Gulf widen, adding pressure on inflation just as American investors await fresh readings on prices and growth on Wednesday morning.",
+      "Brent crude for February settled at $93.90 a barrel on Tuesday, up 3.6 percent and roughly 13 percent higher over five sessions, Bloomberg reported via Rigzone. U.S. benchmark West Texas Intermediate rose 3.3 percent to $84.34.",
+      "## Shipping in the line of fire",
+      "Iran claimed that four more tankers caught fire on Tuesday near the Strait of Hormuz, according to Bloomberg. Exports from the Persian Gulf have kept flowing, but the attacks now reach waters near ship-to-ship transfer hubs off Oman and the United Arab Emirates and in the Red Sea. Last week The New Arab reported that at least eight tankers had been hit in the strait, while Yemen’s Houthis claimed strikes on Saudi energy facilities that Saudi Arabia did not immediately confirm.",
+      "Washington is seeking to extend its naval blockade of Iranian ports beyond the Gulf, and Iranian officials have promised revenge for a U.S. strike in southern Iraq that killed three Iranian citizens. “In the Middle East, the perimeter of risk is clearly widening,” said Will Cunliffe, an analyst at Onyx Capital Group. Bank of America’s commodities chief, Francisco Blanch, said on Bloomberg Television that the bank does not expect a return to full-scale conflict.",
+      "Stocks on Wall Street fell on Tuesday as chipmakers slid, with the S&P 500 down 0.4 percent for its first loss in five days and the Nasdaq Composite down 1.1 percent, the Associated Press reported. The yield on the 10-year Treasury note stayed near 5 percent, and the AP noted that higher oil prices are pushing up on inflation.",
+      "## Data in a short holiday week",
+      "At 8:30 a.m. Eastern time on Wednesday the government is due to publish the November index of personal consumption expenditures, the Federal Reserve’s preferred inflation gauge, along with the third estimate of third-quarter economic growth and figures on durable goods orders, according to a preview by the broker Admirals. In October, headline PCE inflation ran at 3.8 percent from a year earlier and the core measure at 3.3 percent. The previous estimate put third-quarter growth at an annual rate of 4.3 percent.",
+      "The Fed raised its benchmark rate by a quarter point on December 9, to a range of 4.00 to 4.25 percent, and the AP reported that it is on track for further increases next year. Costlier oil makes the inflation picture harder."
+     ],
+     "w": "Energy prices feed straight into inflation, and with the Fed already raising rates, a sustained jump in crude could keep borrowing costs high well into next year.",
+     "x": "Watch the 8:30 a.m. ET release of November PCE inflation and third-quarter GDP on Wednesday, and any further attacks on Gulf shipping over the holiday.",
+     "src": [
+      {
+       "n": "Bloomberg via Rigzone",
+       "u": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/"
+      },
+      {
+       "n": "AP via BNN Bloomberg",
+       "u": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
+      },
+      {
+       "n": "AP via Pittsburgh Post-Gazette",
+       "u": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-22-2026-COV3JFEP62NQ64E4UH4EAXZGDU/"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/eight-tankers-hit-hormuz-houthis-target-saudi-energy-sites"
+      },
+      {
+       "n": "Admirals",
+       "u": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026"
+      }
+     ],
+     "art": {
+      "id": "vandevelde-fleet",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg/1280px-A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg",
+      "title": "A Large Dutch Ship with a Fleet at Sea",
+      "artist": "Willem van de Velde the Elder",
+      "year": "c. 1672",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/",
+     "m": 2
+    },
+    {
+     "k": "Space · Voyager",
+     "h": "Voyager 1 sends science data home again after a month of silence",
+     "d": "Engineers revived the nearly 50-year-old probe, now a full light-day from Earth, with help from notes on a similar fault decades ago.",
+     "b": [
+      "NASA’s Voyager 1, which last month became the first spacecraft to travel a full light-day from Earth, is sending science data to Earth again after more than a month in which it could transmit nothing but a bare radio tone.",
+      "The spacecraft stopped returning both science and engineering data on November 14, NASA said. It kept broadcasting its carrier signal, which told engineers it was alive, but the information that normally rides on that signal had vanished.",
+      "## Tracing the fault",
+      "Engineers traced the problem to the flight data subsystem, a 1970s-era computer that packages information for transmission, Popular Science reported. They found that a set of its internal settings had fallen out of alignment, and they still do not know how that happened.",
+      "Documentation from a similar episode about 45 years ago helped guide the repair, NASA said, referring to a problem in 1981. After the team restored the computer’s normal settings, engineering data returned on December 8. The team then kept the probe in a cautious mode until it was confident it could resume normal work.",
+      "On December 17, controllers sent the command to restart the science instruments. Because the spacecraft is now just over one light-day away, about 16.1 billion miles, each message takes a full day to arrive and the reply another full day to return. The first science data reached NASA’s Deep Space Network on December 19.",
+      "## Work still to do",
+      "Along with the science data, Voyager 1 sent full memory readouts from two of its three onboard computers, which engineers are now studying. They expect the clock on the command computer to be out of step with the data computer, and a test has been sent to find out whether it must be reset. The timing of the stored commands that point the spacecraft also needs correcting.",
+      "“Both fixes are planned for the first few weeks of the new year,” said Kareem Badaruddin, the Voyager mission manager at NASA’s Jet Propulsion Laboratory. The probe can still aim its antenna well enough to reach Earth, but fine-tuning that aim could take several months.",
+      "Voyager 1 entered interstellar space in 2012; its twin, Voyager 2, followed in 2018. It travels at about 38,000 miles per hour. Popular Science reported that this was the third major communications blackout of the mission, after a hiccup in 1981 and technical trouble in 2023, and that NASA hopes to keep in contact into the 2030s as the probes’ power slowly runs down."
+     ],
+     "w": "Voyager 1 is humanity’s only working instrument sampling interstellar space directly, so every extra year of data is irreplaceable.",
+     "x": "Engineers plan clock and pointing fixes in the first weeks of January, and will study the memory readouts for the cause of the fault.",
+     "src": [
+      {
+       "n": "NASA",
+       "u": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+      },
+      {
+       "n": "Popular Science",
+       "u": "https://www.popsci.com/science/voyager-1-back-online-2026"
+      }
+     ],
+     "art": {
+      "id": "trouvelot-saturn",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%C3%89tienne_L%C3%A9opold_Trouvelot%2C_%E2%80%9CThe_Planet_Saturn%2C_from_The_Trouvelot_Astronomical_Drawings%E2%80%9D_2006_48_10v1.jpg",
+      "title": "The Planet Saturn",
+      "artist": "Étienne Léopold Trouvelot",
+      "year": "1881–82",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+     "m": 2
+    },
+    {
+     "k": "Culture · Film",
+     "h": "Clint Eastwood, Western star turned Oscar-winning director, dies at 96",
+     "d": "Over a seven-decade career he moved from Spaghetti Western gunman to one of Hollywood’s most durable filmmakers.",
+     "b": [
+      "Clint Eastwood, who rose to fame as the laconic gunman of Italian Westerns and went on to win four Academy Awards as a director and producer, has died at the age of 96.",
+      "He died peacefully of natural causes at his ranch in Carmel, California, on Tuesday, his family’s spokesperson, Susie Arons, said, according to CBS News and Al Jazeera. “He passed away peacefully at his ranch in Carmel, California,” she said.",
+      "## From the Dollars films to Dirty Harry",
+      "Born in San Francisco on May 31, 1930, and raised in Oakland and Piedmont, Eastwood began acting in the mid-1950s, Al Jazeera reported. International fame came with the so-called Dollars trilogy of Spaghetti Westerns: A Fistful of Dollars in 1964, For a Few Dollars More and The Good, the Bad and the Ugly, in which he played the nameless drifter known as Blondie.",
+      "As the San Francisco detective Harry Callahan he became one of the defining screen figures of the 1970s and 1980s, returning to the role in films including Magnum Force in 1973 and Sudden Impact in 1983. Other hits included Every Which Way but Loose and Escape From Alcatraz. CBS News reported that his films earned more than $2.4 billion worldwide.",
+      "## The director",
+      "Eastwood made his debut as a director with the thriller Play Misty for Me in 1971 and went on to direct around 40 features, according to ABC7. His bleak 1992 Western Unforgiven won the Oscars for best picture and best director, and Million Dollar Baby repeated the double at the 2005 ceremony. His range ran from Bird, a 1988 tribute to the jazz saxophonist Charlie Parker, to The Bridges of Madison County, Mystic River, the paired war films Flags of Our Fathers and Letters from Iwo Jima, and Gran Torino in 2008.",
+      "In all he appeared in more than 70 films, CBS News said. Away from the set, he was elected mayor of Carmel, the small coastal town where he owned a restaurant, in 1986. He described himself as a libertarian, and in politics he endorsed Mitt Romney for president in 2012 and Michael Bloomberg in 2020. He also received a lifetime achievement award. His spokesperson noted that he was still appearing in films into his 90s.",
+      "He had a long relationship with the actress Sondra Locke, his co-star in six films including The Outlaw Josey Wales, which ended in a court battle. Eastwood was married twice and had eight children, among them the actors Scott, Francesca and Morgan Eastwood, Al Jazeera reported. Tributes came quickly from colleagues including Steven Spielberg and Arnold Schwarzenegger."
+     ],
+     "w": "Eastwood bridged classic Hollywood and the modern era, and few artists have reinvented themselves so completely, from icon of the Western to one of its sharpest critics.",
+     "x": "Expect retrospectives and tributes from studios, festivals and fellow filmmakers in the coming weeks.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+      },
+      {
+       "n": "ABC7 New York",
+       "u": "https://abc7ny.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/"
+      }
+     ],
+     "art": {
+      "id": "durer-selfportrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg/1280px-Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg",
+      "title": "Self-Portrait with Fur-Trimmed Robe",
+      "artist": "Albrecht Dürer",
+      "year": "1500",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+     "m": 2
+    },
+    {
+     "k": "Culture · Archaeology",
+     "h": "Vast mosaic found at the school where Aristotle taught Alexander",
+     "d": "A 150-square-metre floor of flowers and nymphs at Mieza in northern Greece is being called one of the finest of the Macedonian age.",
+     "b": [
+      "Archaeologists in northern Greece have uncovered a huge pebble mosaic in a banqueting hall at Mieza, the royal school where the philosopher Aristotle tutored the young Alexander the Great, Greek officials announced on Monday.",
+      "The floor covers about 150 square metres of a hall of roughly 240 square metres and dates to the middle of the fourth century BC, according to the Greek newspaper To Vima and the archaeology site HeritageDaily. It is made from thousands of small river pebbles.",
+      "## Flowers, nymphs and a royal shield",
+      "A double meander pattern frames a central circle that, the excavators say, echoes the decoration on Philip II’s gold-and-ivory shield. At its heart a large white flower rises from a golden calyx amid tendrils, leaves and buds, surrounded by lilies, roses, crocuses, irises and narcissi. In the four corners are figures that are half woman and half flower, nymphs adorned with gold.",
+      "A similar design is known from a hall of the royal palace at Aigai, but the Mieza floor is about three times larger. The excavators believe the same artist conceived both, with different craftsmen laying the stones.",
+      "The room appears to have served as Philip II’s official banquet hall for school festivals, with space for 24 couches for Aristotle, the teachers, the king and the Macedonian elite. It lies diagonally across from a three-room teaching building whose pebble floors were uncovered earlier this year.",
+      "Culture Minister Lina Mendoni called the floor by far the largest of its kind and among the finest. She described Mieza as “the world’s first university,” as conceived by the Macedonians, according to Proto Thema.",
+      "## A slow uncovering",
+      "The dig is led by the archaeologist Angeliki Kottaridi, a former head of the regional antiquities service, under an agreement signed in August 2024 by Ms. Mendoni and the mayor of Naousa, Nikos Koutsogiannis, which funds work at the site. Only about half the floor has so far been cleaned of a hard crust of ash and salt, and the layer above it was removed partly to stop tree roots from damaging it. Greek reports say the mosaic survived the destruction of the site by Roman forces.",
+      "Philip II became king of Macedon in 359 BC, and Alexander, born in 356 BC, succeeded him after his assassination in 336 BC. Mieza is where the boy and other young Macedonian nobles studied under Aristotle."
+     ],
+     "w": "The find gives a vivid picture of the setting in which one of history’s most influential teachers shaped one of its most consequential rulers.",
+     "x": "Full uncovering and conservation of the mosaic are planned for the next excavation season.",
+     "src": [
+      {
+       "n": "To Vima",
+       "u": "https://tovima.com/culture/vast-mosaic-found-at-mieza-where-aristotle-taught-alexander"
+      },
+      {
+       "n": "HeritageDaily",
+       "u": "https://www.heritagedaily.com/2026/12/monumental-mosaic-uncovered-at-gymnasium-where-aristotle-taught-alexander-the-great/160443"
+      },
+      {
+       "n": "Proto Thema",
+       "u": "https://en.protothema.gr/2026/12/21/impressive-150-square-meter-mosaic-uncovered-at-mieza-at-the-school-where-aristotle-taught-alexander-the-great/"
+      }
+     ],
+     "art": {
+      "id": "nga-953",
+      "src": "https://api.nga.gov/iiif/bfbf122e-b44d-4d40-900f-37785b1b6a34/full/!1280,1280/0/default.jpg",
+      "title": "Standing Philosopher and Two Other Figures",
+      "artist": "Giovanni Battista Tiepolo",
+      "year": "published 1785",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://tovima.com/culture/vast-mosaic-found-at-mieza-where-aristotle-taught-alexander",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin holds near $47,000 as the CFTC presses on with crypto rules",
+     "d": "Prices steadied after Tuesday’s rebound, while the derivatives regulator said it will build a federal framework without waiting for Congress.",
+     "b": [
+      "Bitcoin held most of a sharp rebound on Wednesday as the main U.S. derivatives regulator said it would use powers it already has to bring crypto trading under federal rules, after Congress failed to pass a market-structure law this year.",
+      "Bitcoin traded at about $47,270 early on Wednesday, up 5.7 percent over 24 hours, and Ether at about $1,524, up 5.2 percent, according to CoinGecko prices reported by TechBullion at 07:07 UTC. FXStreet reported that Bitcoin steadied near $47,000 after gaining more than 6 percent on Tuesday and briefly approaching $49,000, while Ether slipped back after touching nearly $1,600.",
+      "## Why the market moved",
+      "FXStreet linked this week’s recovery largely to newly published research from Anthropic on quantum security and upgrades to cryptography, the technology that protects crypto networks.",
+      "Investors in exchange-traded funds stayed cautious. U.S. spot Bitcoin ETFs saw net outflows of $77.3 million on Tuesday after $216.6 million left on Monday, according to Farside data cited by TechBullion, making six days of outflows in the last seven. Ether funds lost $32.5 million on Tuesday. The total value of all cryptocurrencies stood near $1.75 trillion, with Bitcoin accounting for about 54 percent. A widely watched sentiment gauge, the Crypto Fear and Greed Index, sat at 10, in its extreme-fear range. FXStreet also pointed to a firmer dollar ahead of Wednesday’s U.S. inflation data.",
+      "## Rules without a new law",
+      "Michael Selig, chairman of the Commodity Futures Trading Commission, said in a statement on Tuesday that the agency is using its existing authority to set out a federal regulatory pathway for crypto, TechBullion reported. The CFTC issued an advance notice of proposed rules in October and took public comments until December 14; no date has been set for formal proposals. The agency already approved the first perpetual Bitcoin futures in May.",
+      "Earlier this month Mr. Selig told a Blockchain Association summit that the agency intends to finalize two rules, one setting when leveraged retail crypto trades fall under its oversight and another requiring platforms that offer them to register, The Block reported. He also promised protection for software developers, saying the agency does not intend to force them to register as financial intermediaries, after the Senate failed to advance the CLARITY Act. “We intend to provide a framework for developers,” he said."
+     ],
+     "w": "With Congress stalled, the CFTC’s rules are likely to shape how Americans trade crypto in the near term, while quantum-security fears remain a live risk for prices.",
+     "x": "Watch U.S. inflation data on Wednesday morning, ETF flows through the holidays, and the timing of the CFTC’s formal proposed rules.",
+     "src": [
+      {
+       "n": "TechBullion",
+       "u": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/"
+      },
+      {
+       "n": "FXStreet",
+       "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-bitcoin-crypto-european-wrap-23-december-202612231156"
+      },
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540"
+      }
+     ],
+     "art": {
+      "id": "kepler-cosmographicum",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mysterium_Cosmographicum_solar_system_model.jpg/1280px-Mysterium_Cosmographicum_solar_system_model.jpg",
+      "title": "The Solar System Model, from Mysterium Cosmographicum",
+      "artist": "Johannes Kepler",
+      "year": "1596",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/",
+     "m": 2
+    }
+   ],
+   "id": "20261223-am",
+   "label": "Wednesday, December 23, 2026",
+   "published": "2026-12-23T12:51:55+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-22",
    "plate": {
