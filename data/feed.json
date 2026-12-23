@@ -1,6 +1,314 @@
 {
- "updated": "2026-12-23T17:43:10+00:00",
+ "updated": "2026-12-23T21:43:49+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2026-12-23",
+   "plate": {
+    "id": "dore-dove",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dove_Sent_Forth_from_the_Ark_%2889393604%29.jpg/1280px-Dove_Sent_Forth_from_the_Ark_%2889393604%29.jpg",
+    "title": "The Dove Sent Forth from the Ark",
+    "artist": "Gustave Doré",
+    "year": "1866",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Ukraine's Christmas truce takes effect after a deadly final barrage",
+     "d": "A 48-hour pause brokered by Washington began on Wednesday night, the first of three holiday truces meant to test whether either side will hold fire.",
+     "b": [
+      "A Christmas ceasefire between Russia and Ukraine took effect at 11:01 p.m. Kyiv time on Wednesday, December 23, which was one minute past midnight in Moscow. It is due to last 48 hours, until the same time on Friday, December 25, according to the Kyiv Independent and Azerbaijan's APA news agency.",
+      "Russia's Defence Ministry said its artillery, missile, air and drone strikes on Ukrainian territory were fully suspended for the period, APA reported, and warned that its forces would answer any Ukrainian breach. Kremlin spokesman Dmitry Peskov said earlier in the day that the truce could succeed if Kyiv observed it as Moscow would, according to the Turkish outlet A News.",
+      "The pause came after a heavy Russian bombardment, as Pax reported on Wednesday morning. Ukrainian authorities said at least 14 people were killed across the country in the final day before the truce, Al Jazeera reported, with the Kyiv Independent putting the toll at 15 dead and 66 injured. Kyiv and the southern city of Zaporizhzhia, near the front line, were hit hardest. President Volodymyr Zelensky said Russia had fired around 30 ballistic missiles overnight, followed by a further volley of cruise missiles during the day.",
+      "Russia's Defence Ministry said it had struck military, energy and port targets. Both governments deny aiming at civilians. Zelensky said the attacks \"must not be ignored or met with silence.\"",
+      "## Three pauses, one test",
+      "The truces followed separate calls on December 11 between President Donald Trump and the two leaders, Al Jazeera said. David Arakhamia, who leads Zelensky's party in parliament, announced an updated schedule after further consultations with Moscow, according to the Kyiv Independent. Two more 48-hour pauses are planned, from the evening of December 30 over the New Year, and from the evening of January 5 around Orthodox Christmas.",
+      "Earlier truces have fared poorly. The Kyiv Independent said Moscow had repeatedly violated previous pauses, including an Easter ceasefire in April and an energy truce in October. Zelensky has said Kyiv hopes about 700 more Ukrainian prisoners will come home soon, after a large exchange in mid-December that Al Jazeera described as one of the few concrete results of U.S.-led peace efforts."
+     ],
+     "w": "A quiet 48 hours would give Washington evidence that its step-by-step approach can work; a broken truce would harden both sides before the New Year pause.",
+     "x": "The first truce ends at 11:01 p.m. Kyiv time on Friday, December 25. Watch for reports of violations and for any word on the next prisoner exchange.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+      },
+      {
+       "n": "APA",
+       "u": "https://en.apa.az/europe/two-day-christmas-ceasefire-between-russia-and-ukraine-comes-into-effect-544089"
+      },
+      {
+       "n": "A News",
+       "u": "https://www.anews.com.tr/europe/2026/12/23/kremlin-vows-immediate-response-to-christmas-ceasefire-violations-in-ukraine"
+      }
+     ],
+     "art": {
+      "id": "malevich-selfportrait",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Self-Portrait_%281908_or_1910-1911%29_%28Kazimir_Malevich%29.jpg/1280px-Self-Portrait_%281908_or_1910-1911%29_%28Kazimir_Malevich%29.jpg",
+      "title": "Self-Portrait",
+      "artist": "Kazimir Malevich",
+      "year": "1910–11",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+     "m": 2
+    },
+    {
+     "k": "War · Iraq",
+     "h": "Iraq halts oil exports after drones hit three tankers near Basra",
+     "d": "Attacks on shipping off Iraq's main oil port widen the Gulf conflict to a country that depends on crude sales for almost all its revenue.",
+     "b": [
+      "Iraq was unable to export oil on Wednesday, December 23, after drones struck three tankers near the southern port of Basra, an Iraqi security official told Al Jazeera. Iraqi News reported that the three ships were hit within about six hours, two of them in Iraqi waters south of the Basra Oil Terminal and a third, the Norwegian-flagged Stella, in the area where cargoes are moved from ship to ship.",
+      "No casualties were reported. Iran International, citing Reuters, said one tanker caught fire, while the British maritime agency UKMTO said a tanker struck by a projectile south of Basra suffered minor damage, stayed operational and its crew were safe. No group has claimed the attacks.",
+      "Aqeel al-Fariji, who heads the security committee of Basra's provincial council, said the drones targeted foreign vessels carrying fuel oil away from the crude-loading terminals, according to Iran International. One outlet, Tilt, reported that crude exports were continuing through the southern terminals, but Al Jazeera, Iraqi News and Iran International all reported a halt.",
+      "## A war at Iraq's door",
+      "Oil provides about 90 percent of Iraq's government revenue, and most of its exports leave through Basra, Al Jazeera noted. An Iraqi investigative committee found that earlier attacks on tankers did not come from inside Iraq. Prime Minister Ali al-Zaidi has sent a delegation led by Hadi al-Amiri, head of the Iran-aligned Badr Organisation, to Tehran to examine the attacks' causes and motives. Iraqi News said the aim was to persuade Iran to keep Iraqi oil out of the widening confrontation.",
+      "The strikes came on a day when Iran's Revolutionary Guards said a fourth tanker had hit a mine in the Strait of Hormuz, a claim that has not been independently confirmed. Qatar's foreign ministry called a Tuesday attack on its LNG carrier Al Shamal a \"hostile act.\" President Donald Trump told Israel's Channel 12 that he was considering further action against Iran but that nothing would happen quickly, Iran International reported."
+     ],
+     "w": "Oil pays for nearly all of Iraq's state budget, and any halt at Basra removes supply at a time when Gulf shipping is already under attack.",
+     "x": "Watch whether Basra loadings resume on Thursday, and what the Iraqi delegation brings back from Tehran.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+      },
+      {
+       "n": "Iraqi News",
+       "u": "https://www.iraqinews.com/iraq/iraq-halts-oil-exports-three-tankers-targeted-basra-december-23-2026/"
+      },
+      {
+       "n": "Iran International",
+       "u": "https://www.iranintl.com/en/liveblog/202612223424"
+      }
+     ],
+     "art": {
+      "id": "nga-154215",
+      "src": "https://api.nga.gov/iiif/de1707f6-1d8a-4fbd-b364-061f79fd1b04/full/!1280,1280/0/default.jpg",
+      "title": "Amsterdam Harbor Scene",
+      "artist": "Reinier Nooms, called Zeeman",
+      "year": "c. 1654/1655",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · Israel",
+     "h": "Israel agrees to talks with Syria as the Gaza board backs its line",
+     "d": "After his first meeting with Trump, Israel's new prime minister accepted a dialogue with Damascus while the Board of Peace sided with Israel on Hamas's weapons.",
+     "b": [
+      "Israeli Prime Minister Gadi Eisenkot said on Wednesday, December 23, that he had agreed to President Donald Trump's request to open talks with Syria, though the format has not been settled, according to the Times of Israel. The two men met at Mar-a-Lago in Florida on Tuesday night, their first face-to-face meeting since Eisenkot took office this month.",
+      "At a news conference after the talks, Trump praised the government of Syrian President Ahmed al-Sharaa and said he believed Israel would eventually give back land it holds in Syria, Al Jazeera reported. Israeli troops have occupied a buffer zone several kilometres into the Syrian side of the Golan Heights since the fall of Bashar al-Assad in 2024. Jewish Insider described Trump as pressing for a withdrawal. Eisenkot said the president had not pushed for one, and that Israel would stay until security arrangements were in place. \"Israel has no territorial desires in Syria,\" he said.",
+      "Eisenkot said the main subject was keeping Iran from nuclear weapons. He argued that economic pressure alone would not stop a country holding roughly 440 kilograms of highly enriched uranium, and warned that any use of chemical weapons would carry an unbearable price, the Times of Israel reported.",
+      "## Disarmament first",
+      "On Gaza, the Board of Peace, the Trump-chaired body overseeing the ceasefire, said after Eisenkot met its envoys Tony Blair and Nickolay Mladenov that it and Israel's government were aligned, according to Al Jazeera. It said Hamas must disarm fully and verifiably, and that reconstruction and any Israeli pullback depend on verified demilitarisation. Hamas spokesman Hazem Qasem said the board had adopted Israel's position entirely while ignoring daily killings in Gaza.",
+      "Gaza's health ministry says more than 1,800 Palestinians have been killed since the October 2025 ceasefire began. Eisenkot said he did not believe Hamas would simply disarm and that it would take at least 18 months."
+     ],
+     "w": "The meeting set the terms of the U.S.-Israeli relationship under a new Israeli leader, with Syria, Gaza and Iran all on the table at once.",
+     "x": "Watch for the format of any Israel-Syria talks, and whether the Board of Peace sets a deadline for Hamas to hand over weapons.",
+     "src": [
+      {
+       "n": "Times of Israel",
+       "u": "https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas"
+      },
+      {
+       "n": "Jewish Insider",
+       "u": "https://jewishinsider.com/2026/12/trump-presses-israel-to-withdraw-from-syria-in-first-meeting-with-eisenkot/"
+      }
+     ],
+     "art": {
+      "id": "titian-venier",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Titian_-_Portrait_of_the_Doge_Francesco_Venier_-_WGA22975.jpg",
+      "title": "Portrait of Doge Francesco Venier",
+      "artist": "Titian",
+      "year": "1554–56",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price/",
+     "m": 1
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Tech stocks rebound and oil falls on Wall Street's last full day",
+     "d": "Chipmakers recovered from Tuesday's sell-off and crude slid on hopes of restraint toward Iran, though bond yields stayed above 5 percent.",
+     "b": [
+      "U.S. stocks rose on Wednesday, December 23, in the last full trading session before Christmas. The Nasdaq composite gained about 1.1 percent and the S&P 500 about 0.8 percent, according to Yahoo Finance market data, ending a one-day dip; the Associated Press had reported smaller gains in mid-afternoon. The Dow Jones industrial average added roughly 0.6 percent, and the Russell 2000 index of smaller companies rose about 0.4 percent.",
+      "Technology shares led. Nvidia rose about 4 percent after a drop of more than 4 percent on Tuesday, when Congress sent Trump a bill to keep the most advanced American chips and chipmaking tools out of China. AP said the measure could limit the industry's revenue growth and invite Chinese retaliation; Trump has not said whether he will sign it.",
+      "Anthropic, the artificial-intelligence company that listed in November, was the best performer in the Nasdaq-100, according to Yahoo Finance. Its shares closed up roughly 11 percent near $153, recovering a two-day fall of about 11 percent that Yahoo described as the steepest since the listing. A second batch of up to 303 million shares becomes eligible for sale on January 5, when early holders' lockup ends.",
+      "## Rates and oil",
+      "The day's data gave mixed signals. The Fed's preferred inflation gauge showed prices up 3.8 percent from a year earlier, as Pax reported on Wednesday afternoon, and new home sales fell to their lowest level since 2022. Yahoo Finance said futures markets priced a more than 80 percent chance of a Federal Reserve rate increase in January. The 10-year Treasury yield edged up to 5.03 percent, AP said.",
+      "Oil moved the other way. Brent crude fell more than 3 percent to around $88 a barrel, AP reported, after Trump said there was no immediate plan for new military action against Iran.",
+      "Markets close early on Thursday, December 24, and stay shut on Friday for Christmas."
+     ],
+     "w": "High bond yields and the prospect of further rate rises remain the main weight on stocks, even as technology shares recover.",
+     "x": "Trading is light in Thursday's half session. Watch whether Trump signs the chip export bill and how oil trades if Gulf attacks continue.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+      },
+      {
+       "n": "Associated Press (via BNN Bloomberg)",
+       "u": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+      }
+     ],
+     "art": {
+      "id": "vaneyck-arnolfini",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/1280px-Van_Eyck_-_Arnolfini_Portrait.jpg",
+      "title": "The Arnolfini Portrait",
+      "artist": "Jan van Eyck",
+      "year": "1434",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+     "m": 1
+    },
+    {
+     "k": "Space · Engineering",
+     "h": "Rocket Lab launches a NASA-backed test of keeping fuel cold in orbit",
+     "d": "LOXSAT will spend nine months learning how to keep liquid oxygen from boiling away in space, a key step toward refuelling spacecraft beyond Earth.",
+     "b": [
+      "A small satellite built to test how rocket propellant can be stored and moved in orbit lifted off from New Zealand at 12:16 a.m. Eastern time on Wednesday, December 23, NASA said. The spacecraft, called LOXSAT, flew on a Rocket Lab Electron rocket from the company's Launch Complex 1 on the Mahia Peninsula.",
+      "NASA said the launch was successful and that commissioning of the spacecraft would begin over the coming days. Rocket Lab, which named the flight LOX'd & Loaded, said it was aiming for an orbit about 450 kilometres high, inclined 40 degrees to the equator.",
+      "The mission, developed by the company Eta Space on a Rocket Lab Photon spacecraft, will spend nine months in low Earth orbit. It will try to store liquid oxygen with minimal losses, control pressure in its tanks, and transfer the fuel from one tank to another in weightlessness, according to NASA. It combines active cooling with passive insulation to stop the propellant boiling away. NASA said the data could help future spacecraft top up their tanks in orbit before setting out for the Moon, Mars or deeper space.",
+      "## Why fuel depots matter",
+      "Super-cold propellants tend to warm and boil off over time, which limits how long they can be kept ready in orbit. NASA says proving that cryogenic fuel can be held and moved for long periods would support future orbital depots and lunar landers, which it calls essential to a lasting presence on the Moon and to crewed missions to Mars.",
+      "The work is funded through a NASA Tipping Point contract awarded in 2020 and overseen by the agency's cryogenic fluid management project. Rocket Lab said the results will inform Cryo-Dock, a full-scale propellant depot in low Earth orbit planned to begin operating in 2030. \"Every in-space demonstration teaches us something we can't learn in a lab,\" said Sean Kenny, acting manager of NASA's cryogenic fluid management project."
+     ],
+     "w": "Refuelling in orbit underpins NASA's plans for the Moon and Mars, and very little long-duration data on storing super-cold fuel in space exists.",
+     "x": "Watch for NASA and Eta Space to confirm the spacecraft is healthy and begin its first storage tests in the coming weeks.",
+     "src": [
+      {
+       "n": "NASA",
+       "u": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"
+      },
+      {
+       "n": "NASA",
+       "u": "https://www.nasa.gov/space-travel-technology/liquid-oxygen-flight-demonstration/"
+      },
+      {
+       "n": "Rocket Lab",
+       "u": "https://rocketlabcorp.com/missions/missions-launched/loxsat/"
+      }
+     ],
+     "art": {
+      "id": "cellarius-atlas",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Harmonia_Macrocosmica_Star_Atlas.jpg",
+      "title": "Harmonia Macrocosmica Star Atlas",
+      "artist": "Andreas Cellarius",
+      "year": "1660",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Report traces $366m from Trump-backed crypto firm to family wallets",
+     "d": "A ProPublica investigation and a UAE-backed investor's exit put the president's crypto business under fresh scrutiny as bitcoin eased below $47,000.",
+     "b": [
+      "Bitcoin traded just under $47,000 late on Wednesday, December 23, down a little over 2 percent over 24 hours, according to price data from CoinDesk and Yahoo Finance. Ether was near $1,518, down about 2 percent, CoinDesk data showed. Prices have drifted lower since a Wednesday inflation report that, according to Yahoo Finance, left futures markets pricing a likely Federal Reserve rate increase in January.",
+      "The day's larger crypto story was political. ProPublica reported on Tuesday evening that about $366 million moved in 2025 from World Liberty Financial, the crypto venture backed by President Donald Trump and his sons, to wallets it linked to the family, including more than $256 million to the president. The payments came in three rounds between January and June 2025, largely in ether.",
+      "ProPublica said the wallets carry no names, but that the payouts matched World Liberty's published ownership split and that one series matched, to the dollar, an amount on Trump's financial disclosure form. Some transfers followed soon after large token purchases by outside investors, including the crypto entrepreneur Justin Sun and a UAE-based fund. Trump told CNBC in an earlier interview that there was \"nothing illegal\" in his crypto dealings. A World Liberty spokesperson declined to discuss specific wallets and said publicly linking addresses to people invites fraud.",
+      "## An investor walks away",
+      "Separately, Decrypt, citing the Wall Street Journal, reported on Wednesday that Aryam Investment 1, a company backed by the UAE's national security adviser, Sheikh Tahnoon bin Zayed al Nahyan, is giving its 49 percent stake in World Liberty to a new charity overseen by former Senator Tom Harkin. The stake was bought for $500 million days before Trump's inauguration in January 2025.",
+      "Democrats in Congress plan to make Trump's crypto profits a top oversight target in 2027, ProPublica said. Large options contracts on bitcoin and ether still settle on Friday, December 25, in thin holiday trading."
+     ],
+     "w": "The president's family business sits at the centre of U.S. crypto policy, so questions about who paid whom will shape the politics of regulation next year.",
+     "x": "Watch for congressional requests for World Liberty's records in January, and for price swings around Friday's options settlement.",
+     "src": [
+      {
+       "n": "ProPublica",
+       "u": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"
+      },
+      {
+       "n": "Decrypt (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/crypto/articles/emirati-royal-gives-away-49-113812658.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+      }
+     ],
+     "art": {
+      "id": "nga-45879",
+      "src": "https://api.nga.gov/iiif/1cda4bcd-a63a-4a4c-bbac-28e2452ffd00/full/!1280,1280/0/default.jpg",
+      "title": "Gold and Brown: Self-Portrait",
+      "artist": "James McNeill Whistler",
+      "year": "c. 1896-1898",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Truce",
+    "h": "What a pause in the fighting can hold",
+    "d": "On the night a Christmas truce began in Ukraine, an old question returns: what can two days of quiet do in a war that has not ended?",
+    "b": [
+     "At one minute past eleven on Wednesday night, Kyiv time, the guns in Ukraine were meant to fall silent for two days. The hours before had been anything but quiet. Ukrainian officials counted at least 14 dead across the country from the last Russian barrage before the pause, many of them in Kyiv and in Zaporizhzhia. Then, by agreement brokered from Washington, Russia's defence ministry said its strikes were suspended. Nobody pretended this was peace. It was a pause, with a clock on it.",
+     "A truce of this kind is a strange object. It does not settle anything. Each side reserves the right to answer the other's breach, and the Kremlin said so plainly on Wednesday. Yet both agreed to it, and both will be watched. For forty-eight hours, at least on paper, the war admits that it is not the only thing in the world.",
+     "## A time of peace",
+     "The idea is very old. The writer of Ecclesiastes, in the King James rendering, sets the seasons of human life side by side, a time to plant and a time to pluck up, and ends the list with \"a time of war, and a time of peace.\" The passage is often read as resignation. It can also be read as a claim that war is a season, not a permanent condition, and that people keep the capacity to recognise when another season might begin.",
+     "Europe remembers one such moment. Around Christmas 1914, in the first winter of the First World War, soldiers along stretches of the Western Front stopped firing without orders. In places they climbed out of their trenches, met in the ground between the lines, exchanged small gifts and buried their dead. Their commanders disapproved, and nothing like it happened on that scale again. The war went on for almost four more years. But the episode has never been forgotten, because it showed that the men on either side had not stopped seeing one another as men.",
+     "Marcus Aurelius, writing his Meditations in army camps along the Danube, returned again and again to the thought that every person he met, even an enemy, shared the same reason and the same short life. He did not conclude that fighting was always wrong; he was an emperor at war. He concluded that one should not let the fighting decide who one was. A truce is a small public version of that discipline. It asks armies, for a fixed number of hours, to behave as though the people across the line were neighbours who will still be there when the shooting is over, which, in the end, they will be.",
+     "## The man from Touraine",
+     "Juan Gris, a Spaniard who made his life in France, painted Man from Touraine in 1918, the year the war that began with that Christmas truce finally ended. The figure is built from flat, interlocking planes, so that the viewer has to assemble a person from pieces. Nothing in it is a battle scene. It is simply a man, put back together with care after years in which Europe had been taking men apart. In black and white the effect is quieter still.",
+     "That is perhaps the most a holiday truce can do. It cannot rebuild a power station or return a soldier from captivity by itself. It can give families an evening without sirens and give negotiators a small piece of evidence that an agreement, once made, can be kept. Kyiv says it hopes around 700 more prisoners will come home soon. Two further pauses are planned, for the New Year and for Christmas as it is kept in the Orthodox calendar in January. Each will be another test, and each a chance to show that the last one was not an accident.",
+     "Lincoln, at his second inauguration, with his own war not yet over, spoke of binding up wounds and caring for those who had borne the battle. He did not pretend the fighting was finished. He asked his listeners to think, even then, about what would come after. Whether this week's quiet holds will be known by Friday night. What it is for depends on what both sides, and those who brokered it, choose to build on it."
+    ],
+    "q": "When a pause in a conflict is offered, what would it take for you to trust that it is the beginning of something rather than a breath before more of the same?",
+    "art": {
+     "id": "gris-touraine",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Juan_Gris_-_Le_Tourangeau_%28Man_from_Touraine%29_%281918%29.jpg/1280px-Juan_Gris_-_Le_Tourangeau_%28Man_from_Touraine%29_%281918%29.jpg",
+     "title": "Man from Touraine",
+     "artist": "Juan Gris",
+     "year": "1918",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+     },
+     {
+      "n": "APA",
+      "u": "https://en.apa.az/europe/two-day-christmas-ceasefire-between-russia-and-ukraine-comes-into-effect-544089"
+     },
+     {
+      "n": "Kyiv Independent",
+      "u": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261223-ev",
+   "label": "Wednesday, December 23, 2026",
+   "published": "2026-12-23T21:43:49+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2026-12-23",
@@ -2454,324 +2762,6 @@
    "id": "20261221-am",
    "label": "Monday, December 21, 2026",
    "published": "2026-12-21T12:44:53+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-20",
-   "plate": {
-    "id": "rembrandt-prodigal",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg",
-    "title": "The Return of the Prodigal Son",
-    "artist": "Rembrandt",
-    "year": "c. 1668",
-    "pos": "50% 35%"
-   },
-   "stories": [
-    {
-     "k": "War · Ukraine",
-     "h": "Russia says Ukraine hit the Crimean Bridge again, halting its trains",
-     "d": "A second attack in three days on Russia's link to occupied Crimea came just four days before the first of three short holiday ceasefires.",
-     "b": [
-      "Russian-installed authorities in Crimea said Ukraine fired more than 200 drones and missiles at the Crimean Bridge overnight into Sunday, December 20, the second attack on the crossing in three days. Russia's transport ministry said rail traffic over the bridge had been suspended for a time so that specialists could inspect the structure, the Kyiv Post reported.",
-      "Sergei Aksyonov, the Russian-installed head of Crimea, said the bridge had once again been attacked but did not describe any damage, according to The Defense Post. Suburban trains between Kerch and Taman stopped running, and four passenger trains bound for the peninsula were held up on the way, the Kyiv Post said. The head of the Russian-installed Crimean government, Yuriy Gotsanyuk, said power restrictions had been imposed across Crimea. Ukraine has not officially confirmed either of the two attacks.",
-      "## Rival pictures of the damage",
-      "What the strike achieved could not be independently verified. A co-owner of the Ukrainian arms maker Fire Point posted video of missiles being launched, which the Ukrainian defence outlet Militarnyi said showed seven of the company's FP-5 Flamingo cruise missiles. An open-source channel said satellite images showed the railway arch on the Kerch side badly bent, but the monitoring channel Crimean Wind later published a photo in which the arch was still standing, The Defense Post reported. Crimean Wind also reported explosions near an oil terminal in Kerch and an air-defence site, according to the Kyiv Post.",
-      "Road traffic over the bridge has been halted since mid-November, when the crossing was hit three times in a week and one support arch collapsed. Trains were briefly stopped after the previous attack, overnight into Friday, December 18. After that strike the Kremlin spokesman, Dmitry Peskov, said the bridge would be restored as quickly as possible and insisted it serves only peaceful purposes. Russia has opened criminal terrorism cases over the attacks.",
-      "The strikes land just before a run of holiday pauses. Russia's defence ministry has said it will hold fire from December 24 to 26, from December 31 to January 2 and from January 6 to 8, The Defense Post reported. President Volodymyr Zelensky has asked instead for one unbroken truce from December 24 to January 8, including the Black Sea, and for it to run longer, but said he had heard no positive signal from Moscow. The Kremlin has said any Black Sea truce depends on Ukraine halting strikes there.",
-      "The violence has not paused in the meantime. As Pax reported on Sunday morning, Russian attacks killed four people and wounded more than 60 in the Zaporizhzhia region over the previous day."
-     ],
-     "w": "Repeated strikes on Russia's main crossing to Crimea show Kyiv pressing its long-range campaign right up to the holiday truces, testing whether either side will hold its fire.",
-     "x": "The first 48-hour pause is due to begin just after midnight Moscow time on December 24. Watch whether rail service over the bridge resumes and whether Kyiv comments on the strike.",
-     "src": [
-      {
-       "n": "Kyiv Post",
-       "u": "https://www.kyivpost.com/post/93474"
-      },
-      {
-       "n": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/20/russia-says-ukraine-fired-over-200-drones-missiles-at-crimean-bridge/"
-      },
-      {
-       "n": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/19/zelensky-wants-holiday-ceasefires-with-russia-extended-beyond-january-8/"
-      },
-      {
-       "n": "Crux",
-       "u": "https://cruxnow.com/church-in-europe/2026/12/pope-leo-weclomes-peace-in-russia-ukraine-war/"
-      }
-     ],
-     "art": {
-      "id": "nga-52166",
-      "src": "https://api.nga.gov/iiif/173199d6-cab0-4c52-9d36-25da0c54f10e/full/!1280,1280/0/default.jpg",
-      "title": "Bridge on the Saône River at Mâcon",
-      "artist": "Jean-Baptiste-Camille Corot",
-      "year": "1834",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.kyivpost.com/post/93474",
-     "m": 2
-    },
-    {
-     "k": "Diplomacy · Gaza",
-     "h": "Egyptian builders edge closer to starting work in Gaza's Rafah",
-     "d": "A UAE-funded housing project in Rafah's ruins would be an early step in rebuilding Gaza, but Israel ties every step to Hamas disarming.",
-     "b": [
-      "Israel appears close to a deal with Egypt and the Board of Peace, the body now overseeing Gaza's governance, that would let hundreds of Egyptian workers into the Gaza Strip to start rebuilding, Israeli security officials said on Sunday, December 20, according to The Jerusalem Post. A security source told the Israeli news site Walla that the only question was when it would happen. No date has been set, however, and Israel's political leadership has not yet given its approval.",
-      "The first phase would provide temporary housing, paid for by the United Arab Emirates, in the Tel al-Sultan neighbourhood of Rafah. The Times of Israel, citing Bloomberg, reported on Friday that Israel had already agreed to let more than 200 Egyptian labourers and supervisors in to build a complex informally called the Emirati Neighbourhood on the rubble there. It described the project as a pilot for the Board of Peace, expected to take four to twelve months and to house about 20,000 to 22,000 Palestinians in caravan-style homes, with residents screened to keep out Hamas members and weapons. The two reports differ on whether final approval has been given.",
-      "## Police training and a disarmament clock",
-      "A second track concerns security. The Board of Peace and Egypt signed an agreement on Thursday, December 17, for Egypt to train a new civilian police force for Gaza, the BBC reported. Israel's Shin Bet security service has cleared several hundred of the roughly 4,000 Palestinians slated for training, and a first course for about 400 recruits is due to open in Egypt in January, The Jerusalem Post said, citing The New York Times.",
-      "Israel makes reconstruction conditional on Hamas giving up its weapons. Israel's Channel 12 reported that Prime Minister Gadi Eisenkot's government is willing to give the group four months to carry out the board's disarmament plan, and that Defence Minister Avigdor Liberman has ordered the army to prepare plans that include retaking Gaza City, according to The National. Mr. Eisenkot told mayors of border towns that targeted killings and strikes would continue in the meantime.",
-      "Hamas objects to the housing scheme. Its spokesman Ismail al-Thawabta told Bloomberg that such projects must not be built in areas under Israeli occupation or military control, the Times of Israel reported. Israeli security officials say Hamas is trying to work its way into the board's plan in order to undermine it."
-     ],
-     "w": "Housing in Rafah would move Gaza's rebuilding from plans toward construction, and is an early test of whether reconstruction can proceed while Hamas remains armed.",
-     "x": "Mr. Eisenkot meets President Trump in Florida on Tuesday, December 22, and the first police course in Egypt is due to begin in January.",
-     "src": [
-      {
-       "n": "The Jerusalem Post",
-       "u": "https://www.jpost.com/middle-east/article-918801"
-      },
-      {
-       "n": "The Times of Israel",
-       "u": "https://www.timesofisrael.com/liveblog_entry/israel-reportedly-okays-gaza-entry-of-egyptians-tasked-with-building-uae-funded-pilot-housing-project/"
-      },
-      {
-       "n": "The National",
-       "u": "https://www.thenationalnews.com/news/mena/2026/12/19/gaza-faces-new-assault-if-hamas-does-not-disarm-in-four-months-say-israeli-media/"
-      },
-      {
-       "n": "BBC via MyJoyOnline",
-       "u": "https://www.myjoyonline.com/board-of-peace-and-cairo-sign-deal-to-train-new-gaza-police-force-in-egypt/"
-      }
-     ],
-     "art": {
-      "id": "nga-11835",
-      "src": "https://api.nga.gov/iiif/4bc63ead-86e6-4a48-9dbf-9f7b6d82c7b8/full/!1280,1280/0/default.jpg",
-      "title": "Man Carrying a Sack",
-      "artist": "Honoré Daumier",
-      "year": "1808",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.jpost.com/middle-east/article-918801",
-     "m": 2
-    },
-    {
-     "k": "Politics · Elections",
-     "h": "Trump says a classified election interference report has been filed",
-     "d": "The president gave no findings from the review of the 2026 midterms, which Democrats won, and said only that it would be declassified later.",
-     "b": [
-      "President Trump said on Sunday, December 20, that his administration had submitted a report on election fraud and foreign interference in elections, describing it as comprehensive and highly accurate but offering no details, The Hill reported. In a post on Truth Social, he said the report was \"temporarily classified, but will be declassified at the appropriate time.\" He did not name its author or say when it would be released.",
-      "Mr. Trump thanked Jay Clayton, whom he identified as the Director of National Intelligence, and the White House Government Transparency Task Force. On Saturday he extended the task force's mandate from December 31 to January 28, according to reporting by the New York Post cited by the Express Gazette. The panel, led by John Solomon, was set up in May.",
-      "## A review the law requires",
-      "An executive order Mr. Trump signed in 2018, during his first term, requires the Director of National Intelligence to assess within 45 days of a federal election whether foreign governments tried to interfere. That deadline fell on Friday, December 18, 45 days after the November 3 midterms. The same day, the Office of the Director of National Intelligence said on X that the intelligence community had finished its required assessment and was sending the classified report to the president, Cabinet members and Congress. Nothing in the order requires the findings to be made public.",
-      "Mr. Trump did not say whether his post referred to that same document, the Express Gazette and AOL reported.",
-      "The process has another step. The attorney general, Todd Blanche, and the homeland security secretary have 45 days from receiving the assessment to tell the president whether any foreign interference materially affected voting systems or vote counts, a deadline that falls around February 1, according to the New York Post report.",
-      "The report comes weeks after Democrats won control of both chambers of Congress in the midterms. Earlier, ABC News and the Associated Press reviewed the first batch of files released by the transparency task force and found no evidence that anyone had changed votes, although both reported foreign attempts to collect voter data and sway opinion online."
-     ],
-     "w": "Official findings about foreign meddling in an election the president's party lost could shape coming fights over voting rules, yet for now the public has only his description of them.",
-     "x": "The attorney general and homeland security secretary face a deadline around February 1. Watch whether any part of the assessment is declassified and how Congress's intelligence committees respond.",
-     "src": [
-      {
-       "n": "The Hill (via Yahoo News)",
-       "u": "https://www.yahoo.com/news/politics/articles/trump-submits-report-election-fraud-145631161.html"
-      },
-      {
-       "n": "Express Gazette",
-       "u": "https://www.express-gazette.com/us-politics/trump-says-election-fraud-report-is-submitted-but-remains-classified-303076"
-      },
-      {
-       "n": "AOL",
-       "u": "https://www.aol.com/articles/temporarily-classified-trump-submits-report-165904000.html"
-      }
-     ],
-     "art": {
-      "id": "nga-52085",
-      "src": "https://api.nga.gov/iiif/866a1a6c-2e3e-452c-ad91-5b2339e56da2/full/!1280,1280/0/default.jpg",
-      "title": "The Artist's Father, Reading \"L'Événement\"",
-      "artist": "Paul Cezanne",
-      "year": "1866",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.yahoo.com/news/politics/articles/trump-submits-report-election-fraud-145631161.html",
-     "m": 2
-    },
-    {
-     "k": "Health · Ebola",
-     "h": "WHO chief says Congo's Ebola surge follows the fighting",
-     "d": "Visiting conflict-torn North Kivu, Tedros said attacks on towns have scattered patients and contacts in one of the largest Ebola outbreaks on record.",
-     "b": [
-      "The head of the World Health Organization, Tedros Adhanom Ghebreyesus, visited Congo's North Kivu province on Sunday, December 20, and met residents of the town of Mabalako, the Associated Press reported. On Saturday he had toured neighbouring Ituri province, after arriving in the region, as Pax reported on Saturday. He said the outbreak was under control in places spared by violence but was persisting in conflict zones.",
-      "Ebola cases have doubled and deaths have tripled since two attacks last month on Mabalako and the nearby town of Cantine, Tedros said. The attacks, blamed on the Allied Democratic Forces, a group linked to the Islamic State, killed nearly 100 civilians and drove about 34,000 people from their homes. Among those who fled were five confirmed Ebola patients and about 1,000 people at high risk of infection, which he said had badly hampered efforts to trace contacts. \"The best medicine is peace,\" he said, renewing his call for humanitarian truces. Earlier this month he asked the UN Security Council to back a six-month truce in affected areas.",
-      "## The size of the outbreak",
-      "As of December 15, there had been 13,423 confirmed cases and 6,714 confirmed deaths, almost all of them in Congo, according to U.S. Centers for Disease Control and Prevention figures reported by Contagion Live. New confirmed cases averaged about 59 a day in the latest reporting window, down from about 74 in the one before. The AP, citing Congolese government data, said the disease had killed half of the more than 13,000 people infected since the outbreak began in May. North Kivu accounted for nearly 60 percent of new cases in the three weeks to December 15, and four of the eight affected provinces are gripped by fighting.",
-      "Cases have also been confirmed in Uganda, Kenya, Nigeria and France, according to the CDC data. The CDC calls it the second-largest Ebola outbreak on record, while the AP describes it as the fastest-growing.",
-      "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or treatment, though trials of both are under way in the worst-hit areas, the AP reported. Moderna's experimental vaccine mRNA-1469 has joined one of those trials, which vaccinates the contacts of confirmed cases, Contagion Live said.",
-      "Health centres have been looted and burned and health workers forced to flee, the AP reported, and mobs fed by mistrust, including a belief that Ebola is not real, have attacked response teams."
-     ],
-     "w": "The outbreak shows how war undoes public health: where fighting stops, the response works, and where it does not, the virus spreads beyond reach.",
-     "x": "Watch whether armed groups or the UN Security Council respond to the call for humanitarian truces, and for results from the vaccine and treatment trials.",
-     "src": [
-      {
-       "n": "Associated Press via ABC News",
-       "u": "https://abcnews.com/Health/wireStory/chief-visits-eastern-congo-fighting-disrupts-efforts-ebola-139074945"
-      },
-      {
-       "n": "Associated Press via WDIV",
-       "u": "https://www.clickondetroit.com/news/world/2026/12/20/who-chief-visits-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/"
-      },
-      {
-       "n": "Contagion Live",
-       "u": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700"
-      }
-     ],
-     "art": {
-      "id": "nga-10717",
-      "src": "https://api.nga.gov/iiif/8df790e2-9791-4da9-8e67-a861d497028a/full/!1280,1280/0/default.jpg",
-      "title": "Dr. Gachet (Man with a Pipe)",
-      "artist": "Vincent van Gogh",
-      "year": "1890",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://abcnews.com/Health/wireStory/chief-visits-eastern-congo-fighting-disrupts-efforts-ebola-139074945",
-     "m": 2
-    },
-    {
-     "k": "Diplomacy · Vatican",
-     "h": "Pope Leo hails Cuba's Christmas pardons and the Ukraine truces",
-     "d": "In his last Sunday blessing before Christmas, the pope welcomed the release of more than 700 Cuban prisoners and urged Ukraine and Russia to keep their truces.",
-     "b": [
-      "Pope Leo XIV on Sunday, December 20, welcomed Cuba's decision to pardon 709 prisoners before Christmas and said he hoped other countries would consider similar gestures, the Associated Press reported. Speaking from the window of his studio above St. Peter's Square, he said Christmas reminds people that no one should be denied the chance to begin again, and he called for reconciliation among people and peace among nations. Reuters described the release as covering more than 700 prisoners.",
-      "The AP noted that Cuba has in the past timed prisoner releases to coincide with Vatican occasions such as papal visits or Jubilee years, although it did not say whether this release was tied to one.",
-      "## Hopes for the holiday truces",
-      "The pope also welcomed the short ceasefires that Russia and Ukraine have agreed to observe over Christmas, the New Year and Orthodox Christmas. He said he hoped the commitments would be honoured so that the guns could fall silent, and that the pauses would open the way to a permanent ceasefire, dialogue and \"a just and lasting peace,\" according to Reuters and the AP. He also hoped people worn down by war could attend Christmas services without fear.",
-      "Reuters said the truces consist of three 48-hour pauses between December 24 and January 8, brokered by President Trump. Accounts differ on how they came about: the AP said Mr. Trump announced the Christmas and New Year pauses after a call with President Vladimir Putin on Friday, while the Catholic news site Crux said Russia had announced the schedule the week before.",
-      "Ukraine's president, Volodymyr Zelensky, told Sky News on Friday that he supported the ceasefire and that the two countries had agreed to exchange more than 1,000 military prisoners, Crux reported.",
-      "Sunday's address was the pope's last noon blessing before he leads the Vatican's Christmas celebrations at the end of the week, the AP said."
-     ],
-     "w": "Hundreds of Cuban families will have relatives home for Christmas, and the Vatican is putting its moral weight behind the holiday pauses in Ukraine's war.",
-     "x": "The first 48-hour truce in Ukraine is due to begin on December 24; watch whether it holds and whether the promised prisoner exchange goes ahead.",
-     "src": [
-      {
-       "n": "Associated Press via NPR",
-       "u": "https://www.wbgo.org/npr-news/2026-12-20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-      },
-      {
-       "n": "Reuters via Yahoo News",
-       "u": "https://www.yahoo.com/news/world/articles/pope-welcomes-christmas-ceasefires-ukraine-113844396.html"
-      },
-      {
-       "n": "Crux",
-       "u": "https://cruxnow.com/church-in-europe/2026/12/pope-leo-weclomes-peace-in-russia-ukraine-war/"
-      }
-     ],
-     "art": {
-      "id": "panini-stpeters",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Interior_of_Saint_Peter%27s%2C_Rome_MET_DP123936.jpg/1280px-Interior_of_Saint_Peter%27s%2C_Rome_MET_DP123936.jpg",
-      "title": "Interior of Saint Peter’s, Rome",
-      "artist": "Giovanni Paolo Panini",
-      "year": "after 1754",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.wbgo.org/npr-news/2026-12-20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Bitcoin slips toward $46,300 as Hyperliquid shuts out KuCoin wallets",
-     "d": "A third major trading venue moved to enforce EU sanctions on KuCoin, while bitcoin and ether gave back more of Saturday's rally.",
-     "b": [
-      "Bitcoin traded at $46,297 at 4:38 p.m. Eastern time on Sunday, December 20, down 1.94 percent over 24 hours, according to CoinDesk. Ether was at $1,537 at 4:40 p.m., down 1.59 percent. Both were slightly lower than in the afternoon, when bitcoin hovered near $46,500, and further below Saturday's brief climb above $47,000. The site crypto.news showed similar declines of about 1.5 percent for both coins.",
-      "## Europe's sanctions reach another platform",
-      "The day's main development was regulatory. Hyperliquid, a crypto derivatives trading platform, said on Saturday, December 19, that it had blocked wallets that sent money to or received money from KuCoin as of December 17 from using its web app, including activity from before the European Union's ban took effect, crypto.news and Blockonomi reported. It cited its terms of use and KuCoin's inclusion in the EU's 22nd package of sanctions against Russia, adopted on December 17. The step bars access to the app but does not freeze anyone's funds, and Hyperliquid did not say how long it would last or what happens to existing positions.",
-      "Hyperliquid follows two larger exchanges. Bybit updated its list of restricted counterparties on December 18 and applied the rules to customers worldwide, with no grace period, while Binance, as Pax reported on Saturday, is giving users until January 7 to wind down dealings with KuCoin and 15 other listed firms.",
-      "KuCoin is contesting the listing. Its chief executive, BC Wong, wrote in a December 17 letter that the measure is a ban on transactions rather than an asset freeze, and the company plans to seek a review by EU governments and at the EU's Court of Justice, crypto.news reported. The blockchain analysis firm Global Ledger estimated that $4.45 billion in high-risk funds passed through KuCoin from 2021 to 2025, of which $2.82 billion was linked to sanctioned parties, while cautioning that this does not prove the exchange knowingly helped anyone evade sanctions.",
-      "Traders now face a thin holiday week. About $13.8 billion in bitcoin and ether options expire on December 25, according to CoinGlass data cited by ETHNews, and large expiries in quiet markets can magnify price swings."
-     ],
-     "w": "The KuCoin case shows EU sanctions now reaching crypto trading through private platforms' own compliance rules, even beyond Europe's borders.",
-     "x": "Binance's wind-down window for KuCoin dealings closes on January 7, and KuCoin's legal challenge in the EU is pending. The Christmas Day options expiry may test prices.",
-     "src": [
-      {
-       "n": "CoinDesk (bitcoin price)",
-       "u": "https://www.coindesk.com/price/bitcoin"
-      },
-      {
-       "n": "CoinDesk (ether price)",
-       "u": "https://www.coindesk.com/price/ethereum"
-      },
-      {
-       "n": "crypto.news",
-       "u": "https://crypto.news/hyperliquid-restricts-kucoin-wallets-eu-sanctions/"
-      },
-      {
-       "n": "Blockonomi",
-       "u": "https://blockonomi.com/hyperliquid-blocks-wallets-linked-to-kucoin-from-its-frontend-after-eu-sanctions/"
-      },
-      {
-       "n": "ETHNews",
-       "u": "https://ethnews.com/bitcoin-and-ethereum-face-a-13-8b-christmas-options-expiry/"
-      }
-     ],
-     "art": {
-      "id": "reymerswaele-tax",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Reymerswaele_Two_tax_collectors_01.jpg/1280px-Reymerswaele_Two_tax_collectors_01.jpg",
-      "title": "Two Tax Collectors",
-      "artist": "Marinus van Reymerswaele",
-      "year": "1540s",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/price/bitcoin",
-     "m": 2
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Mercy",
-    "h": "The chance to begin again",
-    "d": "A papal blessing, a list of pardons and a truce calendar raise an old question: what does mercy ask of the powerful, and of the rest of us?",
-    "b": [
-     "On Sunday at noon, Pope Leo XIV stood at his window above St. Peter's Square and welcomed news from Havana: the Cuban government would pardon 709 prisoners before Christmas. The season, he told the crowd, reminds us that no one should be denied the chance to begin again. Within the same day, Russia said Ukraine had fired more than 200 drones and missiles at the bridge to Crimea, and in eastern Congo the head of the World Health Organization, standing among people driven from their homes by gunmen, said that peace would do more than any medicine.",
-     "These are not the same kind of event, and none of them can be judged from a distance. A pardon may be generous, or political, or both. A truce may be sincere, or a pause to reload. But each raises a question older than any of the governments involved: when someone holds the power to punish, what should make them stop?",
-     "## The virtue of those who could do otherwise",
-     "Seneca put the question to an emperor. In his essay On Clemency, addressed to the young Nero, he argued that mercy is the virtue that best suits a ruler, precisely because only a ruler can practise it on a large scale. Anyone can be cruel, he suggested, but restraint belongs to those who could do otherwise. He was careful to separate clemency from mere softness or pity: it was not a refusal to judge, but a judgement that chose moderation. The essay did not save Rome from Nero, which is its own lesson about how far good advice can carry.",
-     "Shakespeare gave the idea its most famous voice. In The Merchant of Venice, Portia tells Shylock that mercy cannot be forced, that it falls like gentle rain, and that it is twice blessed: \"It blesseth him that gives and him that takes.\" The scene is uncomfortable to read now, because the Christian characters who praise mercy show so little of it to Shylock himself. Perhaps that discomfort is part of the teaching. Mercy is easy to recommend to others.",
-     "Abraham Lincoln faced the harder version. In his second inaugural address, delivered in March 1865 as the Civil War neared its end, he declined to claim that his side alone had God's favour and asked the country to act without malice and with charity toward all, to bind up its wounds and care for those the war had left behind. He did not live to carry out that policy. But he had named something that every war's end requires: a decision, made by the stronger party, about what kind of peace to build.",
-     "In December 1914, along parts of the Western Front, soldiers on both sides stopped fighting on their own for Christmas. Some sang carols across the lines and met in the ground between the trenches. Their commanders disapproved, and the war went on for nearly four more years. It is remembered not because it changed the war, but because it showed how thin the line can be between enemies when, for a moment, no one is ordering them to fight.",
-     "## The father at the door",
-     "Rembrandt's Return of the Prodigal Son, at the top of this edition, is one of the last great paintings he made. A young man in rags kneels with his shaved head pressed against his father's chest, one shoe off, his feet worn. The old father bends over him, his eyes nearly closed, resting both hands on his son's back. Off to the side stands the elder brother, upright and unsmiling, who stayed home and did everything right. The painting does not tell us whether he will come in to the feast. That unanswered question is where most of us live.",
-     "This week will test promises of restraint in several places at once: short truces in Ukraine, a disarmament deadline in Gaza, appeals for ceasefires so health workers can reach the sick in Congo. None of them is guaranteed, and some may fail within hours. Mercy, as Seneca understood, is not the same as naivety. Yet the thinkers who took it most seriously all saw it as a form of strength rather than weakness: the choice, by someone able to strike, to leave room for a different future."
-    ],
-    "q": "Is there someone in your own life to whom you could offer the chance to begin again?",
-    "art": {
-     "id": "delaunay-rainbow",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/The_Rainbow_oil_on_canvas_painting_by_Robert_Delaunay%2C_1913.JPG/1280px-The_Rainbow_oil_on_canvas_painting_by_Robert_Delaunay%2C_1913.JPG",
-     "title": "The Rainbow",
-     "artist": "Robert Delaunay",
-     "year": "1913",
-     "pos": "50% 40%"
-    },
-    "src": [
-     {
-      "n": "Associated Press via NPR",
-      "u": "https://www.wbgo.org/npr-news/2026-12-20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-     },
-     {
-      "n": "The Defense Post",
-      "u": "https://thedefensepost.com/2026/12/20/russia-says-ukraine-fired-over-200-drones-missiles-at-crimean-bridge/"
-     },
-     {
-      "n": "Associated Press via ABC News",
-      "u": "https://abcnews.com/Health/wireStory/chief-visits-eastern-congo-fighting-disrupts-efforts-ebola-139074945"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261220-ev",
-   "label": "Sunday, December 20, 2026",
-   "published": "2026-12-20T21:44:00+00:00"
   }
  ]
 }
