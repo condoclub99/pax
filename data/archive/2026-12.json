@@ -1,6 +1,238 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-23",
+   "plate": {
+    "id": "vangogh-zouave",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG/1280px-The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG",
+    "title": "The Zouave (drawing)",
+    "artist": "Vincent van Gogh",
+    "year": "1888",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "World · Finland",
+     "h": "Finnish jets shoot down a suspected drone over central Finland",
+     "d": "Finland's air force fired on an intruder inside its own borders, a step its commander described as the first of its kind since the Second World War.",
+     "b": [
+      "Finnish fighter jets shot down an unmanned object over central Finland shortly before noon on Wednesday, December 23, after tracking it for an extended period. Reuters put the moment of firing at 11:55 a.m. local time, over a sparsely populated area near Havukkamäki, roughly 20 kilometres northeast of Pihtipudas. No injuries were reported.",
+      "The air force first described the object as a suspected drone and later said it could also have been a missile, according to the Associated Press. It was not clear whether it carried explosives. AP reported that the air force said the object had flown in from Russia, but officials did not say which country launched it. Reuters, citing a photo caption, said F/A-18 Hornets followed the aircraft.",
+      "## A line crossed",
+      "At a news conference, air force commander Timo Herranen said the shootdown is believed to be the first time Finland has fired on a hostile target inside its borders since the Second World War, AP reported. Defence Minister Antti Häkkänen had authorised the jets to fire once the object was over a safe area, according to Reuters.",
+      "Aerial images showed fire and smoke in a forest, and the authorities asked the public to stay away while they search for wreckage. The Finnish Border Guard said it was treating the case as a suspected airspace violation and was in contact with Russia's border service. Russia's embassy in Helsinki did not respond to Reuters.",
+      "President Alexander Stubb wrote on X that Finns were feeling the effects of a war being fought near their borders, adding: \"we remain alert and prepared at all times.\" Sweden's prime minister, Ulf Kristersson, said his country stood ready to help its neighbour.",
+      "Finland shares a 1,340-kilometre border with Russia and joined NATO in 2023. The incident is the latest in a run of stray drones across the Nordic and Baltic region this year. Italian jets under NATO command shot down drones over Latvia and Lithuania in August and September, Reuters noted, and Ukrainian drones knocked off course while heading for targets in Russia have crashed in Finland, Estonia and Latvia. Kyiv has blamed Russian electronic jamming for those strays. Poland has urged NATO to consider shooting down more missiles and drones after three Russian missiles landed on Polish soil in November."
+     ],
+     "w": "Firing on an intruder over its own territory marks a new threshold for a frontline NATO member and shows how the war in Ukraine keeps spilling into neighbouring airspace.",
+     "x": "Investigators are recovering the wreckage, which should show what the object was and where it came from; watch for any NATO response or Russian comment.",
+     "src": [
+      {
+       "n": "AP via ABC News",
+       "u": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095"
+      },
+      {
+       "n": "Reuters via Yahoo News",
+       "u": "https://www.yahoo.com/news/articles/finlands-air-force-intercepts-suspected-112831950.html"
+      },
+      {
+       "n": "AP via WSLS",
+       "u": "https://www.wsls.com/news/world/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
+      }
+     ],
+     "art": {
+      "id": "brueghel-birdtrap",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg",
+      "title": "Winter Landscape with a Bird Trap",
+      "artist": "Pieter Brueghel the Younger",
+      "year": "1630s",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
+     "m": 2
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran says three tankers hit mines as the UN pushes a Hormuz corridor",
+     "d": "Tehran's claims of new explosions in the strait came as UN envoys reported progress on a plan to move fertiliser ships safely through it.",
+     "b": [
+      "Iranian forces said early on Wednesday, December 23, that three oil tankers had caught fire after striking sea mines in and near the Strait of Hormuz. According to Xinhua, the Revolutionary Guards' navy said two tankers it accused of violating its rules exploded, one north of Oman's port of Khasab and one east of the Musandam peninsula, while Iran's regular navy said a third burned east of the strait shortly before 1 a.m. local time. Euronews reported the Guards' statement as covering all three.",
+      "None of the vessels was named, and there was no independent confirmation. Neither U.S. Central Command nor the British maritime agency UKMTO had commented, Euronews said. The Guards said the ships used unauthorised routes even though U.S. aircraft were escorting them, and claimed to have shot down another American MQM-170 drone.",
+      "## A sharper week",
+      "The claims capped days of escalation. A strike on Monday on a car in Iraq's Dhi Qar province killed three Iranians and an Iraqi; Washington has not claimed it, but Tehran blamed the United States and promised revenge, and Iran has launched missile and drone attacks on U.S. targets in Kuwait and Bahrain, Euronews reported. On Tuesday an LNG carrier part-owned by Qatar's Gas Transport Company, the Al Shamal, was damaged by an unidentified object in the Gulf without injuries. Central Command said the same day that a U.S. aircraft disabled the Panama-flagged Ken G after it left Bandar Abbas, and that 175 ships had been turned back from the blockade of Iranian ports since July. The State Department urged Americans in the region to stay vigilant.",
+      "Diplomacy moved in parallel. Jorge Moreira da Silva, head of the UN Office for Project Services, met Foreign Minister Abbas Araghchi in Tehran on Tuesday about a corridor for fertiliser cargoes. A UN spokesman called the talks \"very productive,\" Gulf News reported, while stressing that Washington and Tehran still need a political agreement. Moreira da Silva told Euronews the scheme could begin with five ships a day and warned that a prolonged crisis could push 45 million people toward hunger.",
+      "Oil eased on Wednesday after Donald Trump said he had no plan for imminent military action against Iran. Euronews put Brent down 2 percent near $92 a barrel."
+     ],
+     "w": "The strait carries a large share of the world's oil and fertiliser trade, so each new incident feeds prices, inflation and food security far from the Gulf.",
+     "x": "Watch whether Washington and Tehran sign off on the UN fertiliser corridor, and whether Iran follows through on its promised retaliation for the Iraq strike.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+      },
+      {
+       "n": "Xinhua",
+       "u": "https://english.news.cn/20261223/a2e5aa6da2e340cdb97b77ac0cc5ffae/c.html"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266"
+      }
+     ],
+     "art": {
+      "id": "turner-snowstorm",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg/1280px-Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
+      "title": "Snow Storm: Steam-Boat off a Harbour’s Mouth",
+      "artist": "J. M. W. Turner",
+      "year": "1842",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+     "m": 2
+    },
+    {
+     "k": "Economy · Inflation",
+     "h": "Inflation stays at 3.8% as new home sales sink to a three-year low",
+     "d": "The Fed's preferred price gauge refused to cool in November, keeping a January rate rise firmly in view as the housing market weakens.",
+     "b": [
+      "Prices paid by American consumers rose 3.8 percent in the year to November, the Commerce Department reported on Wednesday, the same pace as October and a touch above the 3.7 percent economists had expected, according to Yahoo Finance and CoinDesk. The personal consumption expenditures index, which the Federal Reserve watches most closely, rose 0.1 percent from the month before.",
+      "The core measure, which leaves out food and energy, climbed 3.4 percent from a year earlier, up from 3.3 percent. Yahoo Finance, citing Schwab strategist Kevin Gordon, said that was the highest reading since November 2023. Its monthly gain slowed to 0.2 percent. Forecasters had disagreed about the core number, so some called it in line and others called it hot.",
+      "## More bad news for housing",
+      "Other figures were mixed. Sales of new homes fell to an annual rate of 562,000 in November, the weakest since September 2022 and well short of forecasts near 650,000, Yahoo Finance reported. A third estimate left growth in the third quarter unchanged at a 4.3 percent annual rate.",
+      "Traders read the data as keeping the central bank on course to keep raising rates. CoinDesk said futures markets put the chance of a rise at the Fed's late-January meeting at 85 percent, up from 63 percent a month earlier. Raphael Bostic, the former Atlanta Fed president, told Bloomberg: \"We have an inflation problem, and we don't have an employment problem.\" The 10-year Treasury yield held just above 5 percent.",
+      "Stocks shrugged it off. Around midday, the S&P 500 was up about 0.3 percent at roughly 7,337, the Dow was up 0.2 percent near 49,880 and the Nasdaq had gained about 0.4 percent, according to Yahoo Finance. Rare-earth miners rallied on reports that Beijing is weighing new export curbs, while chipmakers including Nvidia, Broadcom and AMD stayed under pressure, Invezz reported. The S&P 500 had gained about 6 percent in the five sessions before Wednesday, Invezz noted, after flirting with an eight-month low in mid-December."
+     ],
+     "w": "Inflation running near 4 percent, with the core rate still rising, leaves the Fed little room to stop raising borrowing costs, which is already weighing on housing.",
+     "x": "U.S. markets close early on Thursday, December 24, and stay shut for Christmas; the Fed's next decision comes at its late-January meeting.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+      },
+      {
+       "n": "Invezz",
+       "u": "https://invezz.com/news/2026/12/23/dow-jones-opens-higher-as-us-inflation-data-clouds-santa-claus-rally-outlook/"
+      }
+     ],
+     "art": {
+      "id": "bruegel-carnival",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Fight_Between_Carnival_and_Lent.jpg/1280px-The_Fight_Between_Carnival_and_Lent.jpg",
+      "title": "The Fight Between Carnival and Lent",
+      "artist": "Pieter Bruegel the Elder",
+      "year": "1559",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · United Nations",
+     "h": "A Guyanese veteran is set to become the first woman to lead the UN",
+     "d": "Catherine Pollard will serve as caretaker secretary-general after the Security Council failed, in eleven rounds, to agree on a permanent successor to Guterres.",
+     "b": [
+      "The UN Security Council has recommended Catherine Pollard, a career official from Guyana, as interim secretary-general. The 15 members agreed by acclamation, without a formal vote, at a private meeting on Monday, December 21, Al Jazeera reported. If the 193-member General Assembly endorses the choice, which AP called certain, she will become the first woman to run the organisation in its 81-year history.",
+      "Pollard, 66, joined the UN in 1989 and now serves as under-secretary-general for management strategy, policy and compliance, a post that oversees the budget. She would take over on January 1, when António Guterres's second term ends, and serve until February 28. The Council's resolution states that she cannot be considered for the permanent job.",
+      "## Why a caretaker",
+      "The stopgap reflects a deadlock. Since July the Council has held eleven secret straw polls, and none of the seven finalists won the backing of all five veto-holding members: Britain, China, France, Russia and the United States. Al Jazeera reported that Britain objected to the UAE's Lana Nusseibeh over Abu Dhabi's alleged role in Sudan's war, and the Council on Foreign Relations said Washington and Moscow reportedly opposed Costa Rica's Rebeca Grynspan. Four of the seven come from Latin America, whose turn it is under the informal regional rotation.",
+      "The Council on Foreign Relations points to 1961 as the nearest precedent: after Dag Hammarskjöld died in a plane crash, the UN went 46 days without a secretary-general before U Thant was chosen to finish his term. AP noted that Pollard is not expected to make appointments or launch diplomatic initiatives, and the resolution says nothing about her powers.",
+      "Few expect the search to end quickly. Richard Gowan of the International Crisis Group said a two-month window \"seems distinctly optimistic,\" according to AP. The new leader will also inherit a cash squeeze: Al Jazeera reported that the United States owes the UN more than $3 billion."
+     ],
+     "w": "After eight decades of male secretaries-general, a woman will run the UN, even briefly, while the institution keeps working through a leadership standoff among the great powers.",
+     "x": "Pollard is due to take office on January 1; the Council must find a permanent choice before her term ends on February 28 or extend it.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+      },
+      {
+       "n": "AP via ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"
+      },
+      {
+       "n": "Council on Foreign Relations",
+       "u": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+      }
+     ],
+     "art": {
+      "id": "leonardo-womanhead",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Leonardo_da_Vinci_-_study_of_a_woman%27s_head.jpg",
+      "title": "Study of a Woman’s Head",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1490",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin slips after inflation data as a $10.6bn options expiry nears",
+     "d": "The token slipped after U.S. price data raised the odds of a January Fed hike, while traders braced for a $10.6 billion options expiry on Christmas Day.",
+     "b": [
+      "Bitcoin slipped after the release of U.S. inflation figures on Wednesday, December 23, trimming part of the rebound it staged earlier in the week. CoinDesk said the price fell about 1 percent, to roughly $46,800, minutes after the report showed consumer prices still rising 3.8 percent a year.",
+      "Around midday in New York, bitcoin was near $46,900 and ether near $1,510, according to price data from Yahoo Finance and CoinDesk. Both were still about 3 to 4 percent higher than a day earlier, but below the roughly $47,200 and $1,525 they fetched early in the day, according to CoinReporter.",
+      "## Rates take over",
+      "The inflation data pushed futures markets to price an 85 percent chance that the Federal Reserve raises rates again at its late-January meeting, up from 63 percent a month ago, CoinDesk reported. Bond yields and the dollar rose. Higher interest rates tend to weigh on assets that pay no income. The analyst Will Clemente argued on X that recent weakness in bitcoin owed more to tight liquidity than to fears about quantum computing, CoinDesk said.",
+      "New figures also showed how forced the earlier rally was. CoinReporter, citing CoinGlass, said more than $612 million of leveraged positions were wiped out over 24 hours, about 69 percent of them bets on falling prices. CoinDesk noted that open interest in bitcoin futures fell during the jump, a sign that short sellers were closing out rather than new buyers piling in.",
+      "## A big Christmas expiry",
+      "About $10.6 billion of bitcoin and ether options on the Deribit exchange settle on Friday, December 25, CoinDesk reported, roughly 44 percent of the open contracts on the two coins there. Bitcoin positions are heavy with protective puts at $45,000, $40,000 and $35,000. Jean-David Péquignot, Deribit's chief commercial officer, said many older bullish bets between $60,000 and $120,000 are set to expire worthless.",
+      "Settlements of that size, landing in thin holiday trading, can amplify price swings as traders roll or close their hedges."
+     ],
+     "w": "With the Fed still raising rates into 2027, crypto prices are taking their cue from inflation data more than from technology headlines.",
+     "x": "The Deribit quarterly settlement on Friday, December 25, falls in thin holiday trading; the Fed's next rate decision comes in late January.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story"
+      },
+      {
+       "n": "CoinReporter",
+       "u": "https://www.coinreporter.io/2026/12/bitcoin-price-jumps-49500-short-squeeze-ether-etfs/"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+      }
+     ],
+     "art": {
+      "id": "nga-9974",
+      "src": "https://api.nga.gov/iiif/2e4fc8bc-1b26-4929-986a-37cfd7d965b0/full/!1280,1280/0/default.jpg",
+      "title": "Student at a Table by Candlelight",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1642",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+     "m": 1
+    }
+   ],
+   "id": "20261223-pm",
+   "label": "Wednesday, December 23, 2026",
+   "published": "2026-12-23T17:43:10+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-23",
    "plate": {

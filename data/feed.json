@@ -1,6 +1,238 @@
 {
- "updated": "2026-12-23T12:51:55+00:00",
+ "updated": "2026-12-23T17:43:10+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-23",
+   "plate": {
+    "id": "vangogh-zouave",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG/1280px-The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG",
+    "title": "The Zouave (drawing)",
+    "artist": "Vincent van Gogh",
+    "year": "1888",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "World · Finland",
+     "h": "Finnish jets shoot down a suspected drone over central Finland",
+     "d": "Finland's air force fired on an intruder inside its own borders, a step its commander described as the first of its kind since the Second World War.",
+     "b": [
+      "Finnish fighter jets shot down an unmanned object over central Finland shortly before noon on Wednesday, December 23, after tracking it for an extended period. Reuters put the moment of firing at 11:55 a.m. local time, over a sparsely populated area near Havukkamäki, roughly 20 kilometres northeast of Pihtipudas. No injuries were reported.",
+      "The air force first described the object as a suspected drone and later said it could also have been a missile, according to the Associated Press. It was not clear whether it carried explosives. AP reported that the air force said the object had flown in from Russia, but officials did not say which country launched it. Reuters, citing a photo caption, said F/A-18 Hornets followed the aircraft.",
+      "## A line crossed",
+      "At a news conference, air force commander Timo Herranen said the shootdown is believed to be the first time Finland has fired on a hostile target inside its borders since the Second World War, AP reported. Defence Minister Antti Häkkänen had authorised the jets to fire once the object was over a safe area, according to Reuters.",
+      "Aerial images showed fire and smoke in a forest, and the authorities asked the public to stay away while they search for wreckage. The Finnish Border Guard said it was treating the case as a suspected airspace violation and was in contact with Russia's border service. Russia's embassy in Helsinki did not respond to Reuters.",
+      "President Alexander Stubb wrote on X that Finns were feeling the effects of a war being fought near their borders, adding: \"we remain alert and prepared at all times.\" Sweden's prime minister, Ulf Kristersson, said his country stood ready to help its neighbour.",
+      "Finland shares a 1,340-kilometre border with Russia and joined NATO in 2023. The incident is the latest in a run of stray drones across the Nordic and Baltic region this year. Italian jets under NATO command shot down drones over Latvia and Lithuania in August and September, Reuters noted, and Ukrainian drones knocked off course while heading for targets in Russia have crashed in Finland, Estonia and Latvia. Kyiv has blamed Russian electronic jamming for those strays. Poland has urged NATO to consider shooting down more missiles and drones after three Russian missiles landed on Polish soil in November."
+     ],
+     "w": "Firing on an intruder over its own territory marks a new threshold for a frontline NATO member and shows how the war in Ukraine keeps spilling into neighbouring airspace.",
+     "x": "Investigators are recovering the wreckage, which should show what the object was and where it came from; watch for any NATO response or Russian comment.",
+     "src": [
+      {
+       "n": "AP via ABC News",
+       "u": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095"
+      },
+      {
+       "n": "Reuters via Yahoo News",
+       "u": "https://www.yahoo.com/news/articles/finlands-air-force-intercepts-suspected-112831950.html"
+      },
+      {
+       "n": "AP via WSLS",
+       "u": "https://www.wsls.com/news/world/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
+      }
+     ],
+     "art": {
+      "id": "brueghel-birdtrap",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg",
+      "title": "Winter Landscape with a Bird Trap",
+      "artist": "Pieter Brueghel the Younger",
+      "year": "1630s",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
+     "m": 2
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran says three tankers hit mines as the UN pushes a Hormuz corridor",
+     "d": "Tehran's claims of new explosions in the strait came as UN envoys reported progress on a plan to move fertiliser ships safely through it.",
+     "b": [
+      "Iranian forces said early on Wednesday, December 23, that three oil tankers had caught fire after striking sea mines in and near the Strait of Hormuz. According to Xinhua, the Revolutionary Guards' navy said two tankers it accused of violating its rules exploded, one north of Oman's port of Khasab and one east of the Musandam peninsula, while Iran's regular navy said a third burned east of the strait shortly before 1 a.m. local time. Euronews reported the Guards' statement as covering all three.",
+      "None of the vessels was named, and there was no independent confirmation. Neither U.S. Central Command nor the British maritime agency UKMTO had commented, Euronews said. The Guards said the ships used unauthorised routes even though U.S. aircraft were escorting them, and claimed to have shot down another American MQM-170 drone.",
+      "## A sharper week",
+      "The claims capped days of escalation. A strike on Monday on a car in Iraq's Dhi Qar province killed three Iranians and an Iraqi; Washington has not claimed it, but Tehran blamed the United States and promised revenge, and Iran has launched missile and drone attacks on U.S. targets in Kuwait and Bahrain, Euronews reported. On Tuesday an LNG carrier part-owned by Qatar's Gas Transport Company, the Al Shamal, was damaged by an unidentified object in the Gulf without injuries. Central Command said the same day that a U.S. aircraft disabled the Panama-flagged Ken G after it left Bandar Abbas, and that 175 ships had been turned back from the blockade of Iranian ports since July. The State Department urged Americans in the region to stay vigilant.",
+      "Diplomacy moved in parallel. Jorge Moreira da Silva, head of the UN Office for Project Services, met Foreign Minister Abbas Araghchi in Tehran on Tuesday about a corridor for fertiliser cargoes. A UN spokesman called the talks \"very productive,\" Gulf News reported, while stressing that Washington and Tehran still need a political agreement. Moreira da Silva told Euronews the scheme could begin with five ships a day and warned that a prolonged crisis could push 45 million people toward hunger.",
+      "Oil eased on Wednesday after Donald Trump said he had no plan for imminent military action against Iran. Euronews put Brent down 2 percent near $92 a barrel."
+     ],
+     "w": "The strait carries a large share of the world's oil and fertiliser trade, so each new incident feeds prices, inflation and food security far from the Gulf.",
+     "x": "Watch whether Washington and Tehran sign off on the UN fertiliser corridor, and whether Iran follows through on its promised retaliation for the Iraq strike.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+      },
+      {
+       "n": "Xinhua",
+       "u": "https://english.news.cn/20261223/a2e5aa6da2e340cdb97b77ac0cc5ffae/c.html"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266"
+      }
+     ],
+     "art": {
+      "id": "turner-snowstorm",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg/1280px-Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
+      "title": "Snow Storm: Steam-Boat off a Harbour’s Mouth",
+      "artist": "J. M. W. Turner",
+      "year": "1842",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+     "m": 2
+    },
+    {
+     "k": "Economy · Inflation",
+     "h": "Inflation stays at 3.8% as new home sales sink to a three-year low",
+     "d": "The Fed's preferred price gauge refused to cool in November, keeping a January rate rise firmly in view as the housing market weakens.",
+     "b": [
+      "Prices paid by American consumers rose 3.8 percent in the year to November, the Commerce Department reported on Wednesday, the same pace as October and a touch above the 3.7 percent economists had expected, according to Yahoo Finance and CoinDesk. The personal consumption expenditures index, which the Federal Reserve watches most closely, rose 0.1 percent from the month before.",
+      "The core measure, which leaves out food and energy, climbed 3.4 percent from a year earlier, up from 3.3 percent. Yahoo Finance, citing Schwab strategist Kevin Gordon, said that was the highest reading since November 2023. Its monthly gain slowed to 0.2 percent. Forecasters had disagreed about the core number, so some called it in line and others called it hot.",
+      "## More bad news for housing",
+      "Other figures were mixed. Sales of new homes fell to an annual rate of 562,000 in November, the weakest since September 2022 and well short of forecasts near 650,000, Yahoo Finance reported. A third estimate left growth in the third quarter unchanged at a 4.3 percent annual rate.",
+      "Traders read the data as keeping the central bank on course to keep raising rates. CoinDesk said futures markets put the chance of a rise at the Fed's late-January meeting at 85 percent, up from 63 percent a month earlier. Raphael Bostic, the former Atlanta Fed president, told Bloomberg: \"We have an inflation problem, and we don't have an employment problem.\" The 10-year Treasury yield held just above 5 percent.",
+      "Stocks shrugged it off. Around midday, the S&P 500 was up about 0.3 percent at roughly 7,337, the Dow was up 0.2 percent near 49,880 and the Nasdaq had gained about 0.4 percent, according to Yahoo Finance. Rare-earth miners rallied on reports that Beijing is weighing new export curbs, while chipmakers including Nvidia, Broadcom and AMD stayed under pressure, Invezz reported. The S&P 500 had gained about 6 percent in the five sessions before Wednesday, Invezz noted, after flirting with an eight-month low in mid-December."
+     ],
+     "w": "Inflation running near 4 percent, with the core rate still rising, leaves the Fed little room to stop raising borrowing costs, which is already weighing on housing.",
+     "x": "U.S. markets close early on Thursday, December 24, and stay shut for Christmas; the Fed's next decision comes at its late-January meeting.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+      },
+      {
+       "n": "Invezz",
+       "u": "https://invezz.com/news/2026/12/23/dow-jones-opens-higher-as-us-inflation-data-clouds-santa-claus-rally-outlook/"
+      }
+     ],
+     "art": {
+      "id": "bruegel-carnival",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Fight_Between_Carnival_and_Lent.jpg/1280px-The_Fight_Between_Carnival_and_Lent.jpg",
+      "title": "The Fight Between Carnival and Lent",
+      "artist": "Pieter Bruegel the Elder",
+      "year": "1559",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · United Nations",
+     "h": "A Guyanese veteran is set to become the first woman to lead the UN",
+     "d": "Catherine Pollard will serve as caretaker secretary-general after the Security Council failed, in eleven rounds, to agree on a permanent successor to Guterres.",
+     "b": [
+      "The UN Security Council has recommended Catherine Pollard, a career official from Guyana, as interim secretary-general. The 15 members agreed by acclamation, without a formal vote, at a private meeting on Monday, December 21, Al Jazeera reported. If the 193-member General Assembly endorses the choice, which AP called certain, she will become the first woman to run the organisation in its 81-year history.",
+      "Pollard, 66, joined the UN in 1989 and now serves as under-secretary-general for management strategy, policy and compliance, a post that oversees the budget. She would take over on January 1, when António Guterres's second term ends, and serve until February 28. The Council's resolution states that she cannot be considered for the permanent job.",
+      "## Why a caretaker",
+      "The stopgap reflects a deadlock. Since July the Council has held eleven secret straw polls, and none of the seven finalists won the backing of all five veto-holding members: Britain, China, France, Russia and the United States. Al Jazeera reported that Britain objected to the UAE's Lana Nusseibeh over Abu Dhabi's alleged role in Sudan's war, and the Council on Foreign Relations said Washington and Moscow reportedly opposed Costa Rica's Rebeca Grynspan. Four of the seven come from Latin America, whose turn it is under the informal regional rotation.",
+      "The Council on Foreign Relations points to 1961 as the nearest precedent: after Dag Hammarskjöld died in a plane crash, the UN went 46 days without a secretary-general before U Thant was chosen to finish his term. AP noted that Pollard is not expected to make appointments or launch diplomatic initiatives, and the resolution says nothing about her powers.",
+      "Few expect the search to end quickly. Richard Gowan of the International Crisis Group said a two-month window \"seems distinctly optimistic,\" according to AP. The new leader will also inherit a cash squeeze: Al Jazeera reported that the United States owes the UN more than $3 billion."
+     ],
+     "w": "After eight decades of male secretaries-general, a woman will run the UN, even briefly, while the institution keeps working through a leadership standoff among the great powers.",
+     "x": "Pollard is due to take office on January 1; the Council must find a permanent choice before her term ends on February 28 or extend it.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+      },
+      {
+       "n": "AP via ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"
+      },
+      {
+       "n": "Council on Foreign Relations",
+       "u": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+      }
+     ],
+     "art": {
+      "id": "leonardo-womanhead",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Leonardo_da_Vinci_-_study_of_a_woman%27s_head.jpg",
+      "title": "Study of a Woman’s Head",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1490",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin slips after inflation data as a $10.6bn options expiry nears",
+     "d": "The token slipped after U.S. price data raised the odds of a January Fed hike, while traders braced for a $10.6 billion options expiry on Christmas Day.",
+     "b": [
+      "Bitcoin slipped after the release of U.S. inflation figures on Wednesday, December 23, trimming part of the rebound it staged earlier in the week. CoinDesk said the price fell about 1 percent, to roughly $46,800, minutes after the report showed consumer prices still rising 3.8 percent a year.",
+      "Around midday in New York, bitcoin was near $46,900 and ether near $1,510, according to price data from Yahoo Finance and CoinDesk. Both were still about 3 to 4 percent higher than a day earlier, but below the roughly $47,200 and $1,525 they fetched early in the day, according to CoinReporter.",
+      "## Rates take over",
+      "The inflation data pushed futures markets to price an 85 percent chance that the Federal Reserve raises rates again at its late-January meeting, up from 63 percent a month ago, CoinDesk reported. Bond yields and the dollar rose. Higher interest rates tend to weigh on assets that pay no income. The analyst Will Clemente argued on X that recent weakness in bitcoin owed more to tight liquidity than to fears about quantum computing, CoinDesk said.",
+      "New figures also showed how forced the earlier rally was. CoinReporter, citing CoinGlass, said more than $612 million of leveraged positions were wiped out over 24 hours, about 69 percent of them bets on falling prices. CoinDesk noted that open interest in bitcoin futures fell during the jump, a sign that short sellers were closing out rather than new buyers piling in.",
+      "## A big Christmas expiry",
+      "About $10.6 billion of bitcoin and ether options on the Deribit exchange settle on Friday, December 25, CoinDesk reported, roughly 44 percent of the open contracts on the two coins there. Bitcoin positions are heavy with protective puts at $45,000, $40,000 and $35,000. Jean-David Péquignot, Deribit's chief commercial officer, said many older bullish bets between $60,000 and $120,000 are set to expire worthless.",
+      "Settlements of that size, landing in thin holiday trading, can amplify price swings as traders roll or close their hedges."
+     ],
+     "w": "With the Fed still raising rates into 2027, crypto prices are taking their cue from inflation data more than from technology headlines.",
+     "x": "The Deribit quarterly settlement on Friday, December 25, falls in thin holiday trading; the Fed's next rate decision comes in late January.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story"
+      },
+      {
+       "n": "CoinReporter",
+       "u": "https://www.coinreporter.io/2026/12/bitcoin-price-jumps-49500-short-squeeze-ether-etfs/"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+      }
+     ],
+     "art": {
+      "id": "nga-9974",
+      "src": "https://api.nga.gov/iiif/2e4fc8bc-1b26-4929-986a-37cfd7d965b0/full/!1280,1280/0/default.jpg",
+      "title": "Student at a Table by Candlelight",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1642",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+     "m": 1
+    }
+   ],
+   "id": "20261223-pm",
+   "label": "Wednesday, December 23, 2026",
+   "published": "2026-12-23T17:43:10+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-23",
@@ -2540,237 +2772,6 @@
    "id": "20261220-ev",
    "label": "Sunday, December 20, 2026",
    "published": "2026-12-20T21:44:00+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-20",
-   "plate": {
-    "id": "nga-7502",
-    "src": "https://api.nga.gov/iiif/f44b3d3d-d3a5-4cd2-b7f2-30b4479c6741/full/!1280,1280/0/default.jpg",
-    "title": "El sueño de la razon produce monstruos (The Sleep of Reason Produces Monsters)",
-    "artist": "Francisco Goya",
-    "year": "published 1799",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "War · Yemen",
-     "h": "Houthi drone hits a Jeddah gas company, Saudi-led coalition says",
-     "d": "The strike on Saudi Arabia's main Red Sea city came a day after the Houthis named its ports as targets, carrying their campaign closer to civilian fuel and power.",
-     "b": [
-      "A drone launched by Yemen's Houthi movement struck the Khazeen Gas Company in Jeddah on Sunday, December 20, according to the Saudi-led coalition fighting the group. Coalition spokesman Maj. Gen. Turki al-Maliki said the authorities were inspecting the site, Reuters and Arab News reported. He gave no details of damage or casualties, and the Houthis had not claimed the attack when Reuters published its report.",
-      "Khazeen, a subsidiary of the National Gas and Industrialization Company, stores and bottles liquefied petroleum gas across the kingdom, Reuters reported. Mr. al-Maliki said attacks on civilians and civilian sites would meet \"a firm response,\" according to Arab News.",
-      "The strike followed a warning on Saturday. Houthi military spokesman Yahya Saree declared Jeddah and every other Saudi port on the Red Sea to be targets, told shipping companies to withdraw their vessels and urged port workers and nearby residents to leave, Reuters and Al Jazeera reported. The group said it was answering a Saudi attack on Ras Isa, the main entry point for fuel into Houthi-held Yemen. The coalition said it had acted against three ships it accused of smuggling supplies to that port in breach of a UN inspection system.",
-      "## From refineries to the grid",
-      "The Houthis have also turned on Saudi electricity. The Saudi Energy Ministry said a projectile hit a power station in the southern province of Jazan on December 16, and that another set a transformer on fire at a distribution station in Al Madaya two days later, briefly cutting power to a small number of customers, The National and Al Jazeera reported. The Houthis say they struck three Jazan stations on Saturday; Riyadh has confirmed only the Al Madaya attack.",
-      "Saudi air strikes are hitting Yemen in turn. The Houthi-run Saba agency said strikes near Sanaa on Saturday killed seven people, Al Jazeera reported, while a later count from Houthi health officials cited by The Defense Post put the toll at 10. Neither figure can be independently checked.",
-      "Fighting between Saudi Arabia and the Houthis resumed in July, ending the relative calm that followed a UN-brokered truce in 2022, and has since become part of the wider regional war set off by U.S. and Israeli attacks on Iran, Reuters reported. Analysts quoted by The National say the group is shifting from refineries and shipping toward the utilities Saudi households rely on."
-     ],
-     "w": "With the Strait of Hormuz already disrupted, attacks on Saudi Arabia's Red Sea coast threaten the routes and services the kingdom has leaned on through the Iran war.",
-     "x": "Watch whether the coalition answers with new strikes around Hodeidah, and whether shipping lines heed the Houthi call to leave Saudi Red Sea ports.",
-     "src": [
-      {
-       "n": "Reuters via Business Recorder",
-       "u": "https://www.brecorder.com/news/40454488/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
-      },
-      {
-       "n": "Arab News",
-       "u": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-      },
-      {
-       "n": "The National",
-       "u": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/"
-      },
-      {
-       "n": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/20/saudi-led-coalition-says-houthi-drone-hit-jeddah-gas-facility/"
-      }
-     ],
-     "art": {
-      "id": "nga-224453",
-      "src": "https://api.nga.gov/iiif/205b0055-67ee-4045-83db-bf0522a01cea/full/!1280,1280/0/default.jpg",
-      "title": "Harbor with a Large Tower (Le Port de mer à la grosse tour)",
-      "artist": "Claude Lorrain",
-      "year": "c. 1641",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.brecorder.com/news/40454488/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah",
-     "m": 2
-    },
-    {
-     "k": "War · Iran",
-     "h": "Car blast west of Tehran kills a tech expert and his driver",
-     "d": "Iranian media called Sunday's explosion a targeted assassination, recalling past killings of the country's scientists, though no one has claimed it and the victims are unnamed.",
-     "b": [
-      "An explosion in Safadasht, west of Tehran, killed a specialist at a state-backed technology company and his driver on the morning of Sunday, December 20, Iranian news agencies reported. Tasnim said a vehicle blew up at about 8:30 a.m. local time, AFP reported, and the Fars agency described the incident as a \"targeted assassination.\"",
-      "Iranian officials have not named the dead. Tasnim described the man as a senior expert at a \"knowledge-based\" company, Iran's term for state-supported technology firms. The broadcaster Al Arabiya, citing unnamed sources, said the company works in nuclear technology, according to the Times of Israel and i24NEWS, but that link has not been confirmed. Unverified reports have offered two different names for the victim.",
-      "Accounts of the blast differ in detail. Fars said fire spread from the first vehicle to a car parked nearby, while Israel Hayom reported that local fire services had not yet identified the dead. Mizan, the judiciary's news agency, said an investigation had been ordered, the Times of Israel reported.",
-      "No one has claimed responsibility. The Israeli military did not immediately respond to AFP's request for comment. Raja News, a conservative Iranian outlet, wrote that if Israel was behind the attack it would be the first such act by the government of Prime Minister Gadi Eisenkot, which took office on December 10, Israel Hayom reported.",
-      "## A familiar pattern",
-      "Iran has long accused Israel of killing its nuclear scientists and sabotaging its programme, AFP noted. An Israeli military official has said about 11 senior Iranian nuclear scientists were killed during the brief war of June 2025, according to the Times of Israel. The current U.S.-Israeli war with Iran began on February 28.",
-      "The blast comes as Washington weighs whether to resume major combat operations in the new year, and two days before Mr. Eisenkot is due to meet President Trump in Florida, Axios has reported."
-     ],
-     "w": "If confirmed as a targeted killing, the bombing would show that covert pressure on Iran's technical experts continues while the next phase of the open war is still undecided.",
-     "x": "Watch for Iran to name the victims and assign blame, and for any Iranian response before the Trump–Eisenkot meeting on Tuesday, December 22.",
-     "src": [
-      {
-       "n": "Times of Israel",
-       "u": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/"
-      },
-      {
-       "n": "AFP via Business Recorder",
-       "u": "https://www.brecorder.com/news/40454503/iran-local-media-label-explosion-near-tehran-as-assassination"
-      },
-      {
-       "n": "Israel Hayom",
-       "u": "https://www.israelhayom.com/2026/12/20/iran-two-vehicles-explode-safadasht-west-tehran"
-      },
-      {
-       "n": "i24NEWS",
-       "u": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-expert-reportedly-tied-to-iranian-nuclear-tech-firm-and-his-driver-killed-in-car-bombing-near-tehran"
-      }
-     ],
-     "art": {
-      "id": "nga-52561",
-      "src": "https://api.nga.gov/iiif/20a7829b-bd06-4a5f-8c01-2db19d600ccb/full/!1280,1280/0/default.jpg",
-      "title": "Philosopher Seated, with Globe, Book, and Compass",
-      "artist": "Giovanni Battista Tiepolo",
-      "year": "1696",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.timesofisrael.com/iranian-technological-specialist-killed-in-allegedly-targeted-car-blast-near-tehran/",
-     "m": 1
-    },
-    {
-     "k": "Diplomacy · Israel",
-     "h": "Iran, Gaza and the Saudis top Eisenkot's first talks with Trump",
-     "d": "Israel's new prime minister flies to Mar-a-Lago on Tuesday for a meeting Washington hopes will produce a shared plan for the region's wars and possible deals.",
-     "b": [
-      "Israeli Prime Minister Gadi Eisenkot will meet President Trump at Mar-a-Lago in Florida on Tuesday, December 22, less than two weeks after he was sworn in. He will fly in on the state jet and return the same day, the Times of Israel reported. According to Axios, Mr. Eisenkot's team had hoped for a January meeting, but Mr. Trump wanted it sooner, aiming to agree a joint \"playbook\" for the coming months.",
-      "Iran is the first item. Mr. Trump has said he wants to defer any decision on a new major offensive until after the new year, the Times of Israel reported, and Axios said options include a strike on an alleged fortified nuclear site. Axios reported that Mr. Eisenkot is focused on eliminating Iran's stockpile of highly enriched uranium rather than seeking regime change, while Israel Hayom wrote that he would support a joint strike.",
-      "On Gaza, Mr. Eisenkot has said he will give Mr. Trump's 20-point peace plan a chance but will use force if Hamas does not disarm. Touring border communities on Friday, he said Israeli troops would not withdraw from the so-called Yellow Line, Al Jazeera reported. Gaza's health ministry says Israeli attacks have killed at least 47 people since he took office. He is also likely to be asked to let thousands of vetted Palestinian police recruits leave Gaza to train in Egypt, according to the Times of Israel.",
-      "## The Saudi question",
-      "Washington wants progress toward normal relations between Israel and Saudi Arabia. A U.S. official told Axios that Mr. Trump will ask Mr. Eisenkot what Israel would give in return. The Saudis want steps on Gaza, the West Bank, Lebanon and Syria and a path toward a Palestinian state, Axios reported. A Gulf source told Israel Hayom that a deal would come only once Iran can no longer directly threaten Gulf states.",
-      "Lebanon and Syria are on the agenda too. Israeli forces hold buffer zones in both countries, which have slowed U.S.-led security talks, and pressure to pull back grew after an errant Israeli shell killed UN peacekeepers on the Golan Heights, the Times of Israel reported. U.S. Ambassador Mike Huckabee said he expects the meeting to be \"very positive, warm, friendly and productive.\""
-     ],
-     "w": "The meeting is the first real test of whether Israel's change of government changes its course on Iran, Gaza and Saudi normalization, choices that will shape the region in 2027.",
-     "x": "The leaders meet at 4 p.m. local time on Tuesday, December 22. Watch for any joint line on Iran and for Israel's answer on the Gaza police training plan.",
-     "src": [
-      {
-       "n": "Axios",
-       "u": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats"
-      },
-      {
-       "n": "Israel Hayom",
-       "u": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/"
-      },
-      {
-       "n": "Times of Israel",
-       "u": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
-      }
-     ],
-     "art": {
-      "id": "nga-1208",
-      "src": "https://api.nga.gov/iiif/83fa68e7-ed75-449d-935d-deeaefb7a0dc/full/!1280,1280/0/default.jpg",
-      "title": "Portrait of a Man in a Tall Hat",
-      "artist": "Rembrandt van Rijn",
-      "year": "c. 1663",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Bitcoin drifts near $46,500 as a large Christmas options expiry looms",
-     "d": "Prices barely moved on Sunday after a volatile week, as traders looked ahead to U.S. inflation data and billions of dollars in expiring contracts.",
-     "b": [
-      "Bitcoin traded between about $46,500 and $46,800 on Sunday, December 20, little changed from the morning. Over 24 hours it was flat to about 1% lower depending on the data source, according to CoinDesk and crypto.news. Ether held near $1,550; CoinDesk showed it up 0.4%, while crypto.news showed it down about 1%.",
-      "The calm follows a rally that briefly lifted bitcoin above $47,000 on Saturday, when a 6% jump forced traders out of more than $300 million in bets against bitcoin and ether, CoinDesk reported. Fund flows remain weak. U.S. spot bitcoin ETFs lost $902.4 million in the week through Friday, December 18, according to Farside Investors data cited by crypto.news, although Friday's small inflow of about $12.6 million ended six straight days of withdrawals.",
-      "## Rates and the Christmas expiry",
-      "The bigger pressure is interest rates. The Federal Reserve raised its target range to 4% to 4.25% on December 9, the European Central Bank raised rates on December 17 and the Bank of Japan lifted its rate to a 31-year high on December 18, CoinDesk and crypto.news reported. CoinDesk said markets see a better than 80% chance of another Fed increase in January, and observers it quoted called global tightening a serious headwind for crypto.",
-      "Traders are also watching options. Contracts covering about 209,900 bitcoin on the Deribit exchange expire on Friday, December 25, CryptoTicker reported, with the largest bets on a fall clustered at $40,000 and $35,000. Big expiries in thin holiday trading can amplify price swings. U.S. data on the PCE price index, the Fed's preferred inflation gauge, is due on Wednesday, December 23.",
-      "Sentiment is poor. The Crypto Fear and Greed Index stood at 13, deep in \"extreme fear,\" CryptoTicker reported, and bitcoin was down about 3.4% over seven days, according to crypto.news. Jeff Ko, chief analyst at the mining pool ViaBTC, told crypto.news he expects bitcoin to stay between $40,000 and $50,000 through the end of the year."
-     ],
-     "w": "With central banks in the U.S., Europe and Japan all tightening, crypto is trading as a rate-sensitive risk asset, and fund flows are steering prices more than any single headline.",
-     "x": "U.S. PCE inflation data arrives on Wednesday, December 23, and the Deribit options expire on Friday, December 25. ETF flow figures resume on Monday.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets"
-      },
-      {
-       "n": "crypto.news",
-       "u": "https://crypto.news/bitcoin-price-50000-breakout-etf-outflows"
-      },
-      {
-       "n": "CryptoTicker",
-       "u": "https://cryptoticker.io/en/bitcoin-price-christmas-options-expiry-46000/"
-      }
-     ],
-     "art": {
-      "id": "moneylender",
-      "src": "art/moneylender.jpg",
-      "title": "The Moneylender and His Wife",
-      "artist": "Quentin Matsys",
-      "year": "1514",
-      "pos": "50% 45%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/markets",
-     "m": 1
-    },
-    {
-     "k": "Culture · Film",
-     "h": "Avengers and Dune give cinemas the biggest weekend on record",
-     "d": "Early estimates show an all-time opening for Avengers: Doomsday and a combined haul larger than any weekend North American theatres have seen.",
-     "b": [
-      "Avengers: Doomsday opened to an estimated $365 million in North America over the weekend of December 18 to 20, the largest debut on record, Variety and TheWrap reported. The Marvel Studios film, released by Disney in 4,020 theatres, took about $610 million abroad for a global opening of $975 million, according to Variety.",
-      "Together with Dune: Part Three, which took an estimated $78 million domestically, the two releases produced the biggest combined weekend in box office history. TheWrap put the domestic total at $465 million and Variety at more than $460 million. Both said it beat the record set in the summer, when Spider-Man: Brand New Day opened alongside The Odyssey, although they gave that earlier mark as $434 million and $437 million respectively.",
-      "The figures are estimates. TheWrap noted that Doomsday's record will be settled by Monday's actual numbers, because Brand New Day's opening, put at $357 million by TheWrap and $360 million by Variety, is close behind. Doomsday also set an opening-day record of $180 million, Variety reported, and earned $120.9 million in China, according to TheWrap.",
-      "Dune: Part Three, from Warner Bros. and Legendary, earned $181 million worldwide. It opened a little below Dune: Part Two's $82.5 million start and plays exclusively on IMAX screens for three weeks. Audiences gave Dune an A-minus CinemaScore grade, compared with a B for Doomsday, Variety reported. Critics were cooler still on the Marvel film: its 41% score on Rotten Tomatoes is the lowest of any Marvel Cinematic Universe release, against 77% for Dune, according to Variety.",
-      "The rest of the market was quiet. Every other film in the top 10 fell by 55% or more, Variety reported, with Hunger Games: Sunrise on the Reaping a distant third at about $6 million.",
-      "For cinema owners, the result is a strong end to the year. \"This weekend is monumental,\" box office analyst Paul Dergarabedian told Variety. Not everyone was impressed: TD Cowen analyst Doug Creutz told Variety that a film with Doomsday's budget, about $400 million to make, should have done better with critics and audiences."
-     ],
-     "w": "A record weekend at the start of the holiday season shows that big shared events can still fill theatres, a welcome lift for an industry that depends on them.",
-     "x": "Final weekend figures are due on Monday, December 21, and the Christmas week will show how well both films hold their audiences.",
-     "src": [
-      {
-       "n": "Variety (via Yahoo)",
-       "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html"
-      },
-      {
-       "n": "TheWrap",
-       "u": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"
-      }
-     ],
-     "art": {
-      "id": "nga-45878",
-      "src": "https://api.nga.gov/iiif/cd58282b-1b91-47f3-8434-03f91efb6f9d/full/!1280,1280/0/default.jpg",
-      "title": "The Tragic Actor (Rouvière as Hamlet)",
-      "artist": "Edouard Manet",
-      "year": "1866",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-avengers-doomsday-shatters-163843420.html",
-     "m": 2
-    }
-   ],
-   "id": "20261220-pm",
-   "label": "Sunday, December 20, 2026",
-   "published": "2026-12-20T17:43:28+00:00"
   }
  ]
 }
