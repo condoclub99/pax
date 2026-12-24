@@ -1,6 +1,240 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-24",
+   "plate": {
+    "id": "nga-106382",
+    "src": "https://api.nga.gov/iiif/54ee6643-e0f9-4b92-a1d2-441e5108724d/full/!1280,1280/0/default.jpg",
+    "title": "Self-Portrait",
+    "artist": "Vincent van Gogh",
+    "year": "1889",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Two Indian seafarers missing after a tanker is struck off Oman",
+     "d": "The attack on an anchored ship off Oman's coast widens a shipping crisis that has already cut traffic through Hormuz by about 40%.",
+     "b": [
+      "Two Indian seafarers are missing and three are in hospital after an oil tanker anchored off the Omani port of Shinas was hit by a projectile early on Thursday, India's shipping minister said. The vessel, the Nicaragua-flagged MT Al Tarf, had 13 Indian sailors on board, according to Gulf News and the Indian news agency ANI.",
+      "Eight Indian crew members and one from Bangladesh were brought ashore safely at Shinas, both outlets reported. The injured are being treated in hospitals in Sohar and Shinas, and Oman's coast guard is searching for the two who are missing. Sarbananda Sonowal, India's minister for ports and shipping, said on X that New Delhi was working with Omani officials and the ship's management company. Al Jazeera reported that India's foreign ministry condemned the attack.",
+      "Accounts of what was hit still differ. The British military's maritime agency, UKMTO, first said a tanker anchored near Shinas had been struck by an unidentified projectile at about 5 a.m. UTC. A later UKMTO notice said the projectile had hit a tug attached to the tanker and that the tanker and its crew were safe, Gulf News reported, adding that the gap between that notice and India's account had not been publicly explained. No one has said who fired.",
+      "## A strait under pressure",
+      "The incident came as Iran's Revolutionary Guards said three more tankers had exploded and caught fire after striking naval mines near the Strait of Hormuz, as Pax reported in the morning edition. Iranian officials told Al Jazeera the ships had used unauthorised routes, and argued that the blasts disproved American claims of a mine-free safe channel. The Guards also said they had shot down an American MQ-9 drone south of Jask; US Central Command had not responded, Al Jazeera said. None of these claims has been independently verified.",
+      "The Forward Seamen's Union of India said the Al Tarf's crew had watched attacks on nearby ships before their own vessel was hit, ANI reported. The Joint Maritime Information Center, which tracks threats to shipping in the region, judged further deliberate attacks in the strait highly likely, according to The National.",
+      "Traffic has fallen sharply. Ship-tracking data from Kpler and MarineTraffic counted 126 crossings of Hormuz last week, down 41% from 215 the week before, The National reported. The United States has enforced a naval blockade of Iranian ports since July 14."
+     ],
+     "w": "Attacks on ships at anchor off Oman, outside the strait itself, widen the danger zone for crews and for the oil they carry, much of it bound for Asia.",
+     "x": "Watch for news of the two missing sailors, for any claim of responsibility, and for whether insurers and shipowners pull more vessels from the Gulf of Oman over the holiday.",
+     "src": [
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222"
+      },
+      {
+       "n": "The Tribune (ANI)",
+       "u": "https://www.tribuneindia.com/news/world/two-indian-seafarers-missing-after-projectile-attack-on-oil-tanker-in-gulf-of-oman-sonowal"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+      },
+      {
+       "n": "Al Jazeera (live)",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+      }
+     ],
+     "art": {
+      "id": "nga-180936",
+      "src": "https://api.nga.gov/iiif/6715e95f-e753-4f9d-b53a-ec1e1e559403/full/!1280,1280/0/default.jpg",
+      "title": "Fisherman, Isle of Shoals",
+      "artist": "Childe Hassam",
+      "year": "1903",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://gulfnews.com/world/gulf/oman/two-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Ukraine's Christmas truce largely holds as both sides allege breaches",
+     "d": "Neither side reported long-range air attacks in the first day of the pause, though each accused the other of violations along the front.",
+     "b": [
+      "The first of three US-brokered holiday ceasefires between Russia and Ukraine appeared broadly to be holding on Thursday, ABC News reported, even as each side accused the other of breaking it along the front line. Neither Ukraine's air force nor Russia's defence ministry reported long-range air attacks after the pause began at 11:01 p.m. Kyiv time on Wednesday.",
+      "\"The situation remains relatively calm on most fronts,\" Volodymyr Zelensky wrote on Telegram, according to ABC. He said almost all of the violations involved drones, artillery and small arms in communities close to the fighting, and that there had been deaths and injuries. Ukrainian officials reported attacks on infrastructure in Kramatorsk, a drone strike on a car in Zaporizhzhia and a civilian wounded by a drone in Beryslav, in the Kherson region.",
+      "Russia's defence ministry said Ukrainian forces had committed 346 violations, while also saying the intensity of fighting had fallen along the whole front, ABC reported. Officials in Russia's Rostov region said a Ukrainian drone killed one person soon after the truce began, though CBS News said it was unclear whether the attack came before or after the start time. CBS noted that Moscow's claims could not be independently verified.",
+      "## Monitoring and what comes next",
+      "The Kremlin gave no ground on Mr. Zelensky's call to keep the guns silent through the whole holiday period. Asked about it, the Kremlin said three truces had been agreed and that no other decisions had been made, CBS reported. Spokesman Dmitry Peskov also said Russia was not aware of a US monitoring mechanism, according to Reuters as cited by CBS, a claim at odds with Ukrainian lawmaker Davyd Arakhamia's account of a joint monitoring group run from US European Command.",
+      "Accounts of the end of the first pause also differ. CBS said it would expire at the same time on Christmas Day, while President Trump wrote on Truth Social that it would continue through Saturday, December 26. Mr. Trump said he expected both sides to honour their commitments. Mr. Zelensky thanked Washington and asked it to guarantee a complete ceasefire throughout Ukraine.",
+      "The truce followed a final Russian barrage on Wednesday that Pax reported in its evening edition. Two further pauses are planned, from December 31 to January 2 and from January 6 to 8."
+     ],
+     "w": "A truce that holds in the air, even imperfectly on the ground, is the first test of whether Washington can broker a wider ceasefire in a war now in its fifth year.",
+     "x": "Watch whether the pause ends on Friday or Saturday as scheduled, and whether the New Year truce starts on December 31 without a new wave of strikes.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+      }
+     ],
+     "art": {
+      "id": "brueghel-winterriver",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pieter_Brueghel_%28II%29_-_Winter_landscape_with_a_river.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_landscape_with_a_river.jpg",
+      "title": "Winter Landscape with a River",
+      "artist": "Pieter Brueghel the Younger",
+      "year": "c. 1600",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+     "m": 2
+    },
+    {
+     "k": "World · Pakistan",
+     "h": "Suicide bomber kills at least 27 at a funeral in northwest Pakistan",
+     "d": "The attack, at the funeral of a local peace negotiator, came a day after Pakistani air raids in Afghanistan deepened a war along the border.",
+     "b": [
+      "A suicide bomber attacked mourners at a funeral in northwestern Pakistan on Thursday, killing at least 27 people and wounding dozens, a spokesperson for the provincial government told Al Jazeera. The blast struck as funeral prayers ended in Qambar Khel, a village in the Bara area of Khyber district in Khyber Pakhtunkhwa province, which borders Afghanistan.",
+      "The toll rose through the day. Officials first said 18 people had died, and an earlier provincial count reported by AFP, via Gulf News, put the wounded at more than 30, five of them critically. The wounded were taken first to a hospital in Khyber, and critical cases were moved to Peshawar, the provincial capital.",
+      "The funeral was for a member of a local peace committee, a group that negotiates with militants in the area, and for his police guard, a local police official told AFP, according to Gulf News. Gunmen had killed both men on Wednesday night.",
+      "## Blame and denials",
+      "No group claimed responsibility. Provincial police blamed what they called khawarij, the government's term for the Pakistani Taliban, known as the TTP, and other armed groups, Al Jazeera reported. The TTP denied any role and condemned the attack, both outlets said. President Asif Ali Zardari called the bombing an \"extremely cowardly and inhumane act\", and Prime Minister Shehbaz Sharif and Interior Minister Mohsin Naqvi also condemned it.",
+      "The bombing deepened a crisis on the Afghan border. On Wednesday Pakistan carried out air raids in Afghanistan that it said killed 19 militants in TTP hideouts, Al Jazeera reported. The Taliban government in Kabul said 13 civilians died and that it had struck back in North Waziristan, which Islamabad denied. Pakistan accuses Kabul of sheltering the TTP; the Afghan government denies it.",
+      "Fighting between the two countries escalated into full-scale war in late February, and the United Nations says hundreds have been killed and tens of thousands displaced, Gulf News reported. Khyber Pakhtunkhwa has been under emergency rule since October, when the federal government dissolved the provincial assembly, and attacks have risen since then. Last month gunmen killed 10 police officers in Kohat district."
+     ],
+     "w": "Attacks on peace committees strike at the local go-betweens Pakistan relies on to contain militancy, and each bombing raises the risk of wider strikes into Afghanistan.",
+     "x": "Watch for any claim of responsibility, for Pakistani retaliation across the border, and for a final death toll as the critically wounded are treated in Peshawar.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+      },
+      {
+       "n": "Gulf News (AFP)",
+       "u": "https://gulfnews.com/world/asia/pakistan/at-least-18-dead-more-than-30-injured-in-pakistan-funeral-bombing-1.500794906"
+      }
+     ],
+     "art": {
+      "id": "nga-34163",
+      "src": "https://api.nga.gov/iiif/9b390c82-01dd-4538-94fb-9091e489e17f/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of an Old Man",
+      "artist": "Alphonse Legros",
+      "year": "1837",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Wall Street gains in a short Christmas Eve session on the trade truce",
+     "d": "Stocks built on Wednesday's gains after China confirmed the six-month trade truce, even as bond yields near 5% and pricey oil linger.",
+     "b": [
+      "US stocks rose in a holiday-shortened session on Thursday after China confirmed the six-month extension of its trade truce with the United States. By late morning the S&P 500 was up about 0.7% at 7,426, the Dow Jones Industrial Average 0.7% higher at about 50,458 and the Nasdaq composite up 0.7% at 25,213, according to Yahoo Finance data shortly before noon Eastern time.",
+      "Stocks opened more cautiously, Reuters reported, with the Dow up 0.3% and the S&P 500 and Nasdaq gaining about as much in the first minutes of trade. Markets close at 1 p.m. Eastern time and stay shut for Christmas Day, and bond trading ends at 2 p.m., according to Yahoo Finance. Trading resumes on Monday, December 28.",
+      "China's commerce ministry on Thursday confirmed the extension, which keeps the truce in force until July 10 rather than January 10, the Associated Press reported. Under the deal, the two countries keep triple-digit tariffs off each other's goods and China has pledged not to restrict rare-earth exports, according to Yahoo Finance. Shares of some American rare-earth producers fell in early trading, Yahoo Finance said, with MP Materials down about 5%.",
+      "## Risks over the holiday",
+      "One threat to the truce is still pending. A bill tightening limits on China's access to advanced AI chips has cleared Congress but has not been signed by President Trump, and Beijing has signalled it could retaliate, possibly with new rare-earth restrictions, the AP reported.",
+      "Borrowing costs remain high. The yield on the 10-year Treasury held near 5.02%, up from about 4.98% a week earlier, after inflation data that the AP said remained well above the Federal Reserve's target. Brent crude slipped 20 cents to $88.25 a barrel, still far above the roughly $72 it fetched in late February before the Iran war began. Yahoo Finance said oil eased after Mr. Trump said he had no immediate plans to attack Iran.",
+      "Thursday opened the seasonal \"Santa Claus rally\" window, the last five trading days of the year and the first two of the next, which runs to January 5. Yahoo Finance and 24/7 Wall St noted that the S&P 500 fell during that window in each of the past three years."
+     ],
+     "w": "The truce has steadied markets after a tech-led slide earlier in December, but high yields and the unsigned chip bill leave investors exposed to shocks while trading is thin.",
+     "x": "Trading resumes on Monday, December 28. Watch whether Mr. Trump signs the chip bill and how Beijing responds.",
+     "src": [
+      {
+       "n": "Reuters (via Investing.com)",
+       "u": "https://investing.com/news/stock-market-news/wall-st-opens-higher-as-uschina-trade-truce-brings-christmas-cheer-5103905"
+      },
+      {
+       "n": "Associated Press (via KHQA)",
+       "u": "https://www.khqa.com/news/nation-world/wall-street-ticks-higher-on-china-trade-truce-extension-ahead-of-holiday-weekend/article_252277fa-3621-5396-876e-3e81a257c5a1.html"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+      },
+      {
+       "n": "24/7 Wall St",
+       "u": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/"
+      }
+     ],
+     "art": {
+      "id": "nga-46120",
+      "src": "https://api.nga.gov/iiif/4f19b8fc-4d02-4d7f-8933-647ecabd2326/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Young Man",
+      "artist": "Hans Holbein the Younger",
+      "year": "c. 1520/1530",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://investing.com/news/stock-market-news/wall-st-opens-higher-as-uschina-trade-truce-brings-christmas-cheer-5103905",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin nears $50,000 as bearish bets unwind before a $9bn expiry",
+     "d": "Crypto extended its morning bounce as traders who bet on falls were forced out, though rising odds of a January Fed hike cloud the outlook.",
+     "b": [
+      "Bitcoin climbed toward $50,000 on Thursday, extending the bounce Pax reported in its morning edition. Yahoo Finance data showed it at about $49,840 shortly before noon Eastern time, up about 6.7% over 24 hours. Ether rose about 4.7% to around $1,575 by mid-morning, according to CoinGecko figures cited by EconoTimes. Earlier on Thursday, TheStreet put bitcoin at about $48,280 and ether near $1,560, and CoinDesk described bitcoin as stuck in a narrowing range near $47,500, with $49,000 the level chart-watchers saw as a signal of a stronger recovery.",
+      "Part of the move came from traders who had bet on falling prices being forced to buy back. About $93 million of such short positions were liquidated in four hours on Thursday morning, out of roughly $104 million in total, EconoTimes reported. Thin holiday trading can magnify such swings.",
+      "The rally comes before a large options expiry. More than $9 billion of bitcoin options contracts expire on the Deribit exchange at 3 a.m. Eastern time on Christmas morning, TheStreet reported; TipRanks, citing Bloomberg, put the figure at about $9.4 billion. Crypto-linked shares also rose before the stock market opened, with Coinbase up 3.7% and the bitcoin-holding company Strategy up 4.5%, according to TheStreet.",
+      "## Policy and the quantum question",
+      "The wider backdrop is less friendly. After November's PCE inflation reading came in at 3.8%, slightly above forecasts, futures markets put an 85% chance on a quarter-point Federal Reserve rate rise in January, TipRanks reported, citing CME FedWatch. Higher rates tend to weigh on assets that pay no interest. Cheaper oil, after President Trump said he had no immediate plans to strike Iran, helped sentiment, as did the US-China trade truce, according to TipRanks and TheStreet.",
+      "Traders are also still weighing whether bitcoin's encryption can be protected from future quantum computers. TheStreet, citing Bloomberg, said bitcoin jumped more than 7% on Tuesday after Anthropic published research on quantum-resistant wallets. Kelly Ye, head of research at the trading firm Talos, told Bloomberg that the tools already exist and that the hard part is coordinating an upgrade across bitcoin's decentralised network, TipRanks reported.",
+      "Even after the bounce, bitcoin has lost nearly half its value in 2026 and remains far below its record of about $126,000, TipRanks noted."
+     ],
+     "w": "With liquidity thin and a Fed rate rise increasingly expected, crypto prices are swinging on headlines about policy and technology more than on steady investor demand.",
+     "x": "Watch the Deribit expiry early on December 25 and US spot bitcoin ETF flows when markets reopen on Monday, December 28.",
+     "src": [
+      {
+       "n": "TheStreet",
+       "u": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas"
+      },
+      {
+       "n": "TipRanks",
+       "u": "https://www.tipranks.com/news/bitcoin-climbs-to-48257-on-cheaper-oil-and-ai-stock-gains-while-hotter-inflation-tests-holiday-rally"
+      },
+      {
+       "n": "EconoTimes",
+       "u": "https://econotimes.com/Bitcoin-and-Ether-Rise-as-Crypto-Liquidations-Reach-104-Million-1789603"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+      }
+     ],
+     "art": {
+      "id": "nga-9962",
+      "src": "https://api.nga.gov/iiif/b17ec840-7695-456c-a95f-1cdccfbebb72/full/!1280,1280/0/default.jpg",
+      "title": "Lieven Willemsz van Coppenol: the Smaller Plate",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1658",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas",
+     "m": 2
+    }
+   ],
+   "id": "20261224-pm",
+   "label": "Thursday, December 24, 2026",
+   "published": "2026-12-24T17:39:22+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-24",
    "plate": {
