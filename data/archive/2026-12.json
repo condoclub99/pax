@@ -1,6 +1,364 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-24",
+   "plate": {
+    "id": "nga-255",
+    "src": "https://api.nga.gov/iiif/b6f187a4-7c28-4347-a465-f296cbe6b2c7/full/!1280,1280/0/default.jpg",
+    "title": "A Gentleman in Adoration before the Madonna",
+    "artist": "Giovanni Battista Moroni",
+    "year": "c. 1560",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Iran says four more tankers hit mines as Houthis target Saudi energy",
+     "d": "Tehran's claims of a mined shipping lane and fresh Houthi strikes on Saudi plants widen a war that already threatens the world's most important oil corridor.",
+     "b": [
+      "Iran's army said four more oil tankers caught fire after striking sea mines in the eastern Strait of Hormuz between Wednesday evening and early Thursday, according to Euronews and Middle East Monitor, which cited the Iranian agencies ISNA and Anadolu. The army put the total at 11 tankers and other vessels damaged by mines over two days in the eastern strait and the western Gulf of Oman.",
+      "Iranian officials blamed the ships themselves. The army said the vessels had switched off their positioning systems, entered what it called a prohibited zone and ignored Iran's rules for passage. None of the reports named the tankers or their flags, and Euronews said it could not verify video of burning ships shown on Iranian television.",
+      "Accounts of the damage differ. An Al Jazeera live report quoted the Revolutionary Guards as saying three tankers suffered explosions and severe fires, one east of the strait and two to its west. Media close to the Guards reported at least one person killed and four injured on a tanker near the Omani coast, Euronews said. The British military's maritime agency, UKMTO, reported a tanker hit by an unknown projectile off Sohar in Oman, with multiple casualties reported, according to Al Jazeera, though another live report of a strike off Oman said the crew was safe.",
+      "## Claims against American drones",
+      "The Guards' navy said it destroyed an American autonomous surface vessel in the strait, the fourth US unmanned boat it says it has destroyed or seized. Its aerospace force separately claimed to have shot down a US MQ-9 Reaper drone south of the port of Jask. Al Jazeera reported no response from US Central Command to either claim.",
+      "The war is also spreading on the Arabian Peninsula. Yahya Saree, the military spokesman for Yemen's Houthi movement, said its forces struck a power station and a refinery in Riyadh, a distillation tower at the Yanbu refinery and Saudi Aramco's Shedgum gas plant in the Eastern Province, according to The Defense Post and Xinhua. Neither outlet could verify the claims. The Saudi-led coalition said it shot down a ballistic missile aimed at the east of the kingdom without injuries and intercepted four drones fired at Riyadh.",
+      "## A long squeeze on shipping",
+      "Iran restricted traffic through Hormuz after the war began in February, Middle East Monitor reported. The strait reopened in June under a framework deal and closed again on July 8, after American attacks resumed. Shipping data firm Kpler, cited by Euronews, said traffic has improved since June but remains below its level in January. On Wednesday, a drone attack on three tankers south of Basra left Iraq unable to export oil, as Pax reported in its evening edition. The Institute for the Study of War said Iranian officials had threatened further attacks on Iraqi oil cargoes unless Baghdad eased its curbs on Iranian influence.",
+      "Markets reacted calmly. Brent crude slipped 0.4% to about $88 a barrel in Asian trading on Thursday, the Associated Press reported, after President Trump said he and Israel's prime minister had no immediate plan for new military action against Iran."
+     ],
+     "w": "A mined strait and attacks on Saudi energy plants threaten oil supplies from both shores of the Gulf at once, and draw more countries into the war.",
+     "x": "Watch for any US response to the drone claims, for Saudi confirmation of damage at the named sites, and for whether Iraq can resume exports through Basra.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries"
+      },
+      {
+       "n": "Middle East Monitor",
+       "u": "https://www.middleeastmonitor.com/20261224-iran-says-4-more-oil-tankers-caught-fire-after-striking-sea-mines-near-strait-of-hormuz/"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/mellow-christmas-hormuz-tensions-strikes-yemen-and-gaza"
+      }
+     ],
+     "art": {
+      "id": "nga-148426",
+      "src": "https://api.nga.gov/iiif/bfc889b9-de35-4116-9496-325fc76ff64c/full/!1280,1280/0/default.jpg",
+      "title": "The Signal of Distress",
+      "artist": "Winslow Homer",
+      "year": "1891",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Zelensky seeks a two-week truce as the Christmas pause takes hold",
+     "d": "The first US-brokered holiday ceasefire is largely holding, and Kyiv wants to stretch it into an unbroken pause through early January.",
+     "b": [
+      "A 48-hour ceasefire between Russia and Ukraine took effect at 21:01 GMT on Wednesday, 11:01 p.m. in Kyiv, and is due to run until the end of Christmas Day on Friday, according to the Associated Press and Al Jazeera. The truce was arranged by the United States at President Trump's request.",
+      "On Thursday, Volodymyr Zelensky said Ukraine had proposed keeping the guns silent from Christmas through a full two weeks, until January 7. \"It would be even better not to return to war after these ceasefires,\" he said, according to the AP. Kremlin spokesman Dmitry Peskov responded that there had so far been no talk of an extension, Al Jazeera reported.",
+      "## Three pauses, uneven dates",
+      "The current pause is the first of three. Moscow has agreed to further truces over the New Year and the Orthodox Christmas, but outlets give slightly different dates: the AP reported December 31 to January 2 and January 6 to 8, while Vatican News, citing Russia's defence ministry, gave December 31 to January 1 and January 6 to 7. A joint declaration from France, Germany, Italy, Poland, Britain and the EU's two main institutions called for a full ceasefire on land, in the air and at sea from December 24 to January 8.",
+      "The truce is being watched through a system run from US European Command, according to Davyd Arakhamia, who leads Mr. Zelensky's party in parliament. He said Ukrainian and Russian intelligence officials sit in the same monitoring group and report several times a day.",
+      "Both sides have promised to answer any breach. Russia's defence ministry said its forces had strictly observed the ceasefire while Ukraine kept up attacks, citing 337 drone launches, 80 munitions drops and nine artillery and mortar strikes. The AP said the claim could not be independently verified, and Ukraine did not immediately respond. Officials in Russia's Rostov region said a Ukrainian drone killed one person shortly after the truce began, though it was unclear whether the strike came before or after the deadline.",
+      "## A grim run-up",
+      "The pause followed one of the deadliest barrages of recent weeks. The AP said Russian missiles and drones killed 17 people before the deadline, while Al Jazeera counted at least five dead in Kyiv and 11 in Zaporizhzhia. Pax reported that attack in its Wednesday editions.",
+      "Mr. Trump wrote that he expected \"both sides to fully honor their commitments.\" The EU's foreign policy chief, Kaja Kallas, said the world would be watching how Russia behaves. Pope Leo XIV had welcomed the plan on Sunday, saying he hoped it could open the way to a lasting ceasefire. Mr. Zelensky said teams were preparing another prisoner exchange after a swap in mid-December returned 1,002 prisoners to each side.",
+      "Little else has moved. Al Jazeera noted that US-led talks have made scant progress toward ending the war, and that Vladimir Putin has hardened his demands for territorial and political concessions."
+     ],
+     "w": "A truce that holds for two days could become the template for a longer pause, and a shared monitoring system gives both sides a channel to settle disputes over violations.",
+     "x": "The pause is due to end late on Friday, December 25. Watch whether Moscow answers Kyiv's two-week proposal and whether the New Year truce begins on schedule.",
+     "src": [
+      {
+       "n": "Associated Press",
+       "u": "https://www.news4jax.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+      },
+      {
+       "n": "Vatican News",
+       "u": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-christmas-truce-ukraine-russia-cuba-detainees-peace.html"
+      }
+     ],
+     "art": {
+      "id": "durer-hands",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project_%28cropped_4x5%29.jpg/1280px-Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project_%28cropped_4x5%29.jpg",
+      "title": "Praying Hands",
+      "artist": "Albrecht Dürer",
+      "year": "1508",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.news4jax.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · China",
+     "h": "US and China extend trade truce to July, averting a January cliff",
+     "d": "The six-month extension keeps tariffs at reduced levels between the world's two largest economies, even as a fight over AI chips looms.",
+     "b": [
+      "The United States and China have agreed to extend their trade truce by six months, to July 10, 2027, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said in a joint statement on Wednesday. The pause had been due to expire on January 10, according to Al Jazeera and the Associated Press.",
+      "China's commerce ministry confirmed the extension on Thursday. \"The extension meets the expectations of the people of both countries,\" the ministry said, adding that the two sides would keep up what it called constructive communication and would announce details of how the extension will be carried out in due course.",
+      "The American statement said the move avoids unnecessary disruption to the economy while Washington works to rebuild critical industries. It said the administration's priority remained national security, resilient supply chains and prosperity for Americans.",
+      "## How the truce came about",
+      "The arrangement grew out of a 90-day pause agreed in Geneva in May 2025, at the height of a tariff war. That October, Presidents Trump and Xi Jinping agreed to a one-year truce on the sidelines of the Asia-Pacific summit in South Korea, Al Jazeera reported. Under it, Washington cut the combined new tariffs it had imposed on Chinese goods since Mr. Trump's return to office from 145% to 30%, and Beijing cut its retaliatory rate from 125% to 10%.",
+      "The two leaders last extended the deal in September, when Mr. Xi visited the White House. They left the Group of 20 summit in Florida last week without agreeing on another extension, which left businesses facing the prospect of sharply higher tariffs in the new year.",
+      "## The chip question",
+      "The extension does not settle the biggest open dispute. A bill that would tighten limits on China's access to advanced AI chips has cleared Congress but has not been signed by Mr. Trump, the AP reported. China has signalled that it would retaliate, possibly with new restrictions on exports of rare earth minerals.",
+      "Investors welcomed the news. Shares rose across Asia on Thursday, with Taiwan's main index up 2.1% and Japan's Nikkei up 0.7%, according to the AP. Al Jazeera noted that the two countries still head into 2027 at odds over technology and trade.",
+      "Experts quoted by the AP cautioned that tensions between the two powers could still rise in the coming months. Fortune described the extension as an announcement from the White House, while Beijing's statement said the move would bring greater certainty and stability to trade.",
+      "For importers and exporters, the immediate effect is certainty: tariff rates that would otherwise have jumped in January will stay where they are for at least another half-year. That matters for companies that had been weighing whether to rush shipments before the old deadline or to delay orders until the outlook cleared."
+     ],
+     "w": "A lapse in January would have reopened a tariff war between the world's two largest economies; the extension removes that risk until mid-2027.",
+     "x": "Watch whether Mr. Trump signs the AI chip bill and how Beijing responds; either could unsettle the truce well before its new July 10 deadline.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+      },
+      {
+       "n": "Associated Press",
+       "u": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399"
+      }
+     ],
+     "art": {
+      "id": "charles-v",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_of_Emperor_Charles_V_MET_DP879923.jpg/1280px-Portrait_of_Emperor_Charles_V_MET_DP879923.jpg",
+      "title": "Portrait of Emperor Charles V",
+      "artist": "Lucas Vorsterman",
+      "year": "c. 1620–30",
+      "pos": "50% 30%"
+     },
+     "good": true,
+     "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+     "m": 2
+    },
+    {
+     "k": "World · Poland",
+     "h": "Poland tells citizens to keep cash and fuel as cyberattacks surge",
+     "d": "A warning to households over the holidays shows how far digital attacks on energy and payment systems now reach into daily life in a frontline NATO state.",
+     "b": [
+      "Poland's government has told people to fill their cars and keep some cash at home over Christmas and the New Year, in case cyberattacks disrupt fuel and payment systems. Deputy Energy Minister Piotr Masłowski gave the advice in an interview with the broadcaster RMF on Tuesday, according to the Taipei Times and UNITED24 Media. \"Never in history have there been so many attacks,\" he said.",
+      "The warning follows a hack last week at Orlen, the state-controlled oil company and Poland's biggest fuel retailer. Orlen shut several operations to stop the attack spreading and briefly suspended fuel distribution and trading, according to reporting by Bloomberg cited by UNITED24 and Insider Paper. Some Polish stations accepted only cash, and stations in Slovakia and Lithuania closed. Orlen's chief executive, Ireneusz Fąfara, said operations were returning to normal but that a full recovery would take several weeks.",
+      "## A wider wave",
+      "Orlen was not alone. The power company Tauron reported a ransomware attack that encrypted some of its data, and the national grid operator briefly took its website offline after an attack, the same reports said. Government figures cited by Bloomberg put the number of cybersecurity incidents at about 900 a day in December, ranging from phishing to ransomware and intelligence operations.",
+      "The financial sector has been hit hard. Poland's financial regulator said attacks on financial institutions in November and early December exceeded the total for the previous two years combined, though it said Polish banks remained resilient, according to UNITED24. The regulator has told banks to put at least a tenth of their profits into cyber defence, the outlet reported.",
+      "Krzysztof Gawkowski, the digital affairs minister, told Bloomberg that hackers increasingly use artificial intelligence to find weak points and automate their operations. He named energy providers, banks and water suppliers as areas of concern. The Taipei Times reported that a watchdog had also warned payment companies about AI-assisted attacks. UNITED24 noted that Google said in November it had identified what it called the first fully automated AI cyberattack, aimed at French websites, though Google did not establish whether a state was behind it.",
+      "## No formal blame yet",
+      "Officials have not formally attributed the latest attacks while investigations continue. But Poland sits beside Russia and Belarus and is the main hub for Western military aid to Ukraine, and officials regard Kremlin-linked hacking groups as the chief threat, the Taipei Times reported. Britain sanctioned a unit of Russia's FSB security service on December 14 over attacks on British and Polish electricity infrastructure, UNITED24 said.",
+      "Mr. Masłowski said authorities had no specific sign of an imminent attack and that refineries were secure, according to Insider Paper. The government plans to bring its military cyber defence units and intelligence services into the protection of state-owned companies."
+     ],
+     "w": "When a NATO government asks households to prepare for digital disruption, it signals that hybrid attacks below the threshold of war have become a routine risk to essential services.",
+     "x": "Watch for the results of the Orlen investigation and any formal attribution, and for disruption to payments or fuel during the holiday period through the New Year.",
+     "src": [
+      {
+       "n": "Taipei Times",
+       "u": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040"
+      },
+      {
+       "n": "UNITED24 Media",
+       "u": "https://united24media.com/world/poland-warns-citizens-to-stock-up-on-cash-and-fuel-as-kremlin-linked-cyber-threats-grow-25505"
+      },
+      {
+       "n": "Insider Paper",
+       "u": "https://insiderpaper.com/poland-warns-of-ai-powered-cyberattacks-urges-citizens-to-keep-cash-and-fuel-ahead-of-holidays/"
+      }
+     ],
+     "art": {
+      "id": "piranesi-tower",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/The_Round_Tower%2C_from_%27Carceri_d%27invenzione%27_%28Imaginary_Prisons%29_MET_37.45.3.27.R.jpg",
+      "title": "The Round Tower, from the Imaginary Prisons",
+      "artist": "Giovanni Battista Piranesi",
+      "year": "c. 1749",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040",
+     "m": 2
+    },
+    {
+     "k": "Markets · Stocks",
+     "h": "Asian stocks rise on the trade truce before a short Wall Street day",
+     "d": "Relief over US-China trade and softer oil lifted shares worldwide, though Treasury yields near 5% are a reminder that the Federal Reserve may not be finished.",
+     "b": [
+      "Stocks rose across Asia on Thursday after Washington and Beijing extended their trade truce, and US futures pointed to further gains before an early close on Wall Street for Christmas Eve, according to the Associated Press and Fortune.",
+      "On Wednesday, the S&P 500 gained 0.8%, the Dow Jones Industrial Average 0.7% and the Nasdaq composite 1.1%, the AP reported, as chip stocks recovered from a slide earlier in the week that Pax reported on Tuesday. Nvidia rose 4.4%, Broadcom 2.8% and AMD 2.5%. Fortune reported a smaller gain for the S&P 500, and said the index is up nearly 8% for the year.",
+      "## Asia and Europe",
+      "In Tokyo, the Nikkei 225 closed 0.7% higher at 60,615.39. South Korea's Kospi rose 0.4% to 5,246.43, and Taiwan's main index jumped 2.1% as chipmaker TSMC gained 2.7%. Hong Kong's Hang Seng added 0.5% to 22,697.41 in a half-day session, and the Shanghai Composite edged up 0.1%, according to the AP. Chip and technology names led: Tokyo Electron gained 1.3%, SoftBank 2% and Samsung 1.6%. India's Nifty 50 lagged, down almost 1% in early trading, Fortune reported.",
+      "Europe was quieter. Germany's markets were closed, while Britain's FTSE 100 rose 0.4% and France's CAC 40 0.2% in shortened sessions. Europe's broad Stoxx 600 index also rose in early trading, Fortune said. Futures for the S&P 500 were up 0.2% and those for the Dow 0.3%.",
+      "Fortune said the seasonal \"Santa rally\" that traders look for at the turn of the year remains on track.",
+      "## Oil, rates and risks",
+      "Oil eased. Brent crude fell 0.4% to $88.08 a barrel, the AP said, after President Trump said he and Israel's prime minister, Gadi Eisenkot, had no immediate plan for new military action against Iran. Brent is still well above the roughly $72 it fetched in late February, before the Iran war began.",
+      "Borrowing costs remain high. The yield on the 10-year US Treasury held at about 5.02%, up from about 4.98% a week earlier. Economists at Goldman Sachs expect the Federal Reserve to raise interest rates by another quarter point in January, to a peak range of 4.25% to 4.5%, before cutting from November 2027, Fortune reported. In currency markets the dollar edged up to 161.94 yen, and the euro was little changed at $1.0675. Bitcoin rose to about $48,200, Fortune said.",
+      "Some analysts warn that the technology rally rests on shaky ground. \"The AI infrastructure buildout faces a range of challenges,\" said Jonas Goltermann of Capital Economics, according to the AP. The pending US bill to tighten AI chip exports to China remains a risk for chipmakers.",
+      "US stock markets close at 1 p.m. Eastern time on Thursday and stay shut on Friday for Christmas."
+     ],
+     "w": "The trade truce removed one of the biggest risks hanging over 2027, but a Fed that may still raise rates and oil prices tied to a Gulf war keep markets exposed.",
+     "x": "Trading resumes on Monday, December 28. The Fed's January meeting is the next big test for rate expectations.",
+     "src": [
+      {
+       "n": "Associated Press",
+       "u": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/2026/12/24/santa-rally-remains-on-track-as-china-trade-truce-boosts-stocks-globally/"
+      }
+     ],
+     "art": {
+      "id": "nga-48579",
+      "src": "https://api.nga.gov/iiif/e4ebe7a4-1966-4eed-8813-3194da4c072d/full/!1280,1280/0/default.jpg",
+      "title": "Clement de Jonghe",
+      "artist": "Rembrandt van Rijn",
+      "year": "1651",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399",
+     "m": 2
+    },
+    {
+     "k": "Health · Ebola",
+     "h": "Kenya declares its Ebola outbreak over after 42 days without a case",
+     "d": "Kenya contained a rare strain with no vaccine to nine cases, a rare success as Congo battles the second-largest Ebola epidemic on record.",
+     "b": [
+      "Kenya declared its Ebola outbreak over on Wednesday, after 42 consecutive days without a new confirmed case, the health ministry said. Health Cabinet Secretary Aden Duale made the declaration at the ministry's headquarters in Nairobi on behalf of President William Ruto, alongside representatives of the World Health Organization, the World Bank and UNICEF.",
+      "The 42-day mark is the standard WHO test for ending an Ebola outbreak: twice the virus's longest incubation period. Kenya's countdown began on November 11, when the last patient was discharged, according to the Associated Press.",
+      "## Nine cases, one chain",
+      "Kenya recorded nine confirmed cases, two deaths and seven recoveries, according to the ministry, the AP and USA Today. The first case, announced on October 6, was a Kenyan who lived in Congo and travelled home through Uganda, the AP reported. According to the CDC, cited by USA Today, he was taken to hospital in Nairobi and later died in an isolation unit. The other eight were close contacts: four health workers and four relatives. The ministry said all the cases were linked to a single chain of transmission and that it found no evidence of spread in the wider community.",
+      "The ministry said it traced all 135 identified contacts, screened more than 870,000 travellers, tested more than 800 samples and trained 7,300 health workers and 2,400 community health promoters. It also prepared 211 isolation and treatment beds and will keep up enhanced surveillance for 90 days. Jomo Kenyatta International Airport in Nairobi set aside a dedicated gate for passengers arriving from the countries at the centre of the epidemic, the AP reported.",
+      "The outbreak was caused by the Bundibugyo species of Ebola, which has no approved vaccine or treatment, though trials of both are under way, the AP said. That made fast isolation and contact tracing the main tools.",
+      "## The larger epidemic",
+      "Mr. Duale warned that the danger has not passed. \"Ending this Ebola outbreak does not mean the threat is over,\" he said, according to USA Today. He also called on other countries to lift remaining Ebola-related travel restrictions on Kenya. Saudi Arabia barred Kenyan travellers on October 30, affecting hundreds of domestic and hospitality workers, the AP said.",
+      "The wider epidemic in Congo continues. WHO figures as of December 15, cited by USA Today, put it at 13,392 cases and 6,710 deaths, and the US Centers for Disease Control and Prevention has called it the second-largest Ebola outbreak ever recorded. The AP, citing Congolese government data, said more than 13,000 people have been infected since May and about half have died. The CDC has also said it is spreading faster than previous outbreaks. Uganda and Congo both declared outbreaks in May, and USA Today reported that Uganda and Nigeria have since declared theirs over. The ministry stressed that Kenya remains open for tourism, trade and travel."
+     ],
+     "w": "Kenya showed that tracing, isolation and border screening can stop Ebola even without a vaccine, a lesson for neighbours of Congo's still-spreading epidemic.",
+     "x": "Kenya's 90-day enhanced surveillance runs into late March; watch whether Saudi Arabia and others lift travel bans, and for new WHO figures from Congo.",
+     "src": [
+      {
+       "n": "Kenya Ministry of Health",
+       "u": "https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"
+      },
+      {
+       "n": "Associated Press",
+       "u": "https://www.kiro7.com/news/health/kenya-declared-ebola/RMLH7FP5IY2GVLRVAD3S7DKYXU/"
+      },
+      {
+       "n": "USA Today",
+       "u": "https://www.yahoo.com/news/world/articles/kenya-declares-ebola-outbreak-over-140545567.html"
+      }
+     ],
+     "art": {
+      "id": "nga-5934",
+      "src": "https://api.nga.gov/iiif/bd0f243f-0e55-4843-aeeb-cfd1fb14ca86/full/!1280,1280/0/default.jpg",
+      "title": "Mother's Kiss",
+      "artist": "Mary Cassatt",
+      "year": "1890-1891",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+     "m": 2
+    },
+    {
+     "k": "Health · Depression",
+     "h": "FDA sets a July decision on the first psychedelic depression drug",
+     "d": "A fast-tracked review of a psilocybin treatment could make it the first psychedelic medicine ever approved in the United States.",
+     "b": [
+      "The US Food and Drug Administration has accepted an application from Compass Pathways for COMP360, a synthetic form of psilocybin, the active ingredient in so-called magic mushrooms, the company said on Wednesday. The agency granted the drug priority review and is expected to decide by early July, according to the Associated Press and Reuters.",
+      "The drug is meant for treatment-resistant depression, a severe form of the illness that does not improve with standard antidepressants or talk therapy. The AP said an estimated 3 million to 4 million Americans have it. If approved, COMP360 would be the first psychedelic medicine endorsed by the FDA, and the first psychedelic treatment for this form of depression, Reuters noted.",
+      "## A faster review, but not the fastest",
+      "Priority review shortens the FDA's clock to six months from the usual ten. Compass said the agency's acceptance letter said it plans to act early, and that regulators had not flagged any potential review issues, according to the AP. Reuters reported that the FDA does not currently plan to convene an outside advisory panel. Compass shares rose 5% to $11.78 in premarket trading on Wednesday, Reuters said. The AP described the target as early July, while Reuters said a decision was expected by July 4.",
+      "The timeline disappointed some supporters. Compass is one of three psychedelic drugmakers that received FDA vouchers promising ultra-fast reviews of about one to two months, the AP reported, after President Trump signed an executive order directing agencies to speed research into psychedelics. Because Compass filed in early November, advocates had hoped for a decision as soon as December. The company said the six-month timetable reflects the agency's customary review for high-priority drugs.",
+      "## What the trials showed",
+      "Results from three Compass studies showed that patients given psilocybin improved on a 60-point depression scale, the AP said. Reuters recalled that the company reported in February that the drug had eased symptoms in a late-stage trial. Neither report gave detailed figures, and the FDA's review will weigh the full data on safety as well as benefit.",
+      "The application reaches the FDA amid strong political support. Health Secretary Robert F. Kennedy Jr. is among the cabinet members who have voiced enthusiasm for the field, according to the AP, and the podcaster Joe Rogan attended the White House signing of the executive order. Reuters dated that order to April. Psychedelics remain illegal under federal law. Researchers gave LSD experimentally in the 1950s and 1960s, but a national ban in 1970 halted most such research for decades.",
+      "Other psychedelic compounds, including MDMA for post-traumatic stress disorder, are also being studied for hard-to-treat conditions, the AP noted. The FDA grants priority review to drugs that could offer a significant improvement over existing treatments for serious conditions, and an approval for COMP360 would be the first test of how the agency handles a psychedelic from application to label."
+     ],
+     "w": "Approval would open a new class of treatment for millions of patients whom existing drugs fail, and would test how regulators handle medicines given under supervision.",
+     "x": "The FDA's decision is due by early July 2027; Reuters put the target at July 4. Watch for any request for more data or a change of plan on an advisory panel.",
+     "src": [
+      {
+       "n": "Associated Press",
+       "u": "https://www.hawaiinewsnow.com/2026/12/23/fda-will-decide-next-year-whether-approve-first-psychedelic-medicine-depression/"
+      },
+      {
+       "n": "Reuters",
+       "u": "https://finance.yahoo.com/healthcare/articles/us-fda-grants-priority-review-124748270.html"
+      }
+     ],
+     "art": {
+      "id": "munch-brain",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%27In_the_Man%27s_Brain%27_by_Edvard_Munch%2C_1897%2C_woodcut%2C_Bergen_Kunstmuseum.JPG/1280px-%27In_the_Man%27s_Brain%27_by_Edvard_Munch%2C_1897%2C_woodcut%2C_Bergen_Kunstmuseum.JPG",
+      "title": "In the Man’s Brain",
+      "artist": "Edvard Munch",
+      "year": "1897",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.hawaiinewsnow.com/2026/12/23/fda-will-decide-next-year-whether-approve-first-psychedelic-medicine-depression/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin climbs back above $48,000 as the quantum-defence debate grows",
+     "d": "A modest rebound comes as developers weigh how to protect the network from future quantum computers, and a new review finds costly gaps in one leading plan.",
+     "b": [
+      "Bitcoin rose about 2% on Thursday to trade above $48,000, while ether gained nearly 3% to about $1,570, according to FXStreet at midday in Europe. CoinDesk's price data showed bitcoin at $48,347, up 2.4% over 24 hours, and ether at $1,565, up 2.9%. Both remain far below their peaks: FXStreet reported last week that bitcoin had lost more than 65% from its record high.",
+      "The bounce followed a dip on Wednesday, when bitcoin slipped back toward $47,000 after US inflation data pointed to further interest-rate rises, CoinDesk reported. Higher rates tend to weigh on assets such as crypto that pay no interest. FXStreet said US spot bitcoin funds took in about $20 million on Wednesday, a small sign of renewed institutional interest, and that on-chain data showed about 50,000 bitcoin leaving exchanges over the same period, which traders often read as holders moving coins into long-term storage.",
+      "## The quantum problem",
+      "Much of the recent movement has turned on a longer-term question: whether the encryption that protects bitcoin could one day be broken by quantum computers. On December 7, ten Bitcoin developers published a design on the Delving Bitcoin forum that would give new addresses two ways to authorise payments: a stronger everyday signature and a quantum-resistant backup that could take over if the everyday method were ever switched off.",
+      "A detailed review of that design, published by the AI company Anthropic and written by its Claude model, found significant gaps, CoinDesk reported on Wednesday. It said wallets could follow the proposed rules without giving users a working quantum-resistant backup, partly because the weaker path would be cheaper. It also found that backup signatures would be about 5,777 bytes, roughly 90 times the size of the 64-byte Schnorr signatures now in use. In a worst case, that could stretch the time needed to verify a block from about 3 seconds to 33 seconds on a single processor core, and cut the number of payments in a block from about 4,700 to just over 300.",
+      "## Sound maths, hard engineering",
+      "The review concluded that the underlying backup cryptography remains mathematically sound, CoinDesk said. Its concerns were about cost and implementation, including the changes hardware wallets and the Lightning payment network would need. According to CoinDesk, bitcoin rose above $48,000 on Tuesday as the research came out, a rally Pax reported that evening.",
+      "The debate matters beyond price. Changes to Bitcoin's rules require broad agreement among developers, miners and users, so the size and speed penalties identified in the review are likely to shape which design, if any, wins support.",
+      "Analysts at FXStreet put near-term resistance at about $48,865 and said a sustained move above $50,000 would be needed to signal a broader recovery, with the 50-day average near $55,939 as the next marker. XRP, another large token, traded near $0.80. Nothing here is investment advice."
+     ],
+     "w": "How Bitcoin prepares for quantum computing will shape whether institutions and states treat it as a durable reserve asset, and the trade-offs are now being measured in detail.",
+     "x": "Watch for developers' responses to the review on the Delving Bitcoin forum, and for ETF flows when US markets reopen on Monday, December 28.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
+      },
+      {
+       "n": "FXStreet",
+       "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-bitcoin-pi-crypto-european-wrap-24-december-202612241154"
+      }
+     ],
+     "art": {
+      "id": "nga-6672",
+      "src": "https://api.nga.gov/iiif/2cd6b88f-9bcf-488b-a305-8717eae8cba5/full/!1280,1280/0/default.jpg",
+      "title": "Erasmus of Rotterdam",
+      "artist": "Albrecht Dürer",
+      "year": "1526",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+     "m": 2
+    }
+   ],
+   "id": "20261224-am",
+   "label": "Thursday, December 24, 2026",
+   "published": "2026-12-24T12:45:24+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-23",
    "plate": {
