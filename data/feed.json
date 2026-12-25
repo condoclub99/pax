@@ -1,6 +1,252 @@
 {
- "updated": "2026-12-25T12:46:24+00:00",
+ "updated": "2026-12-25T17:44:36+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-25",
+   "plate": {
+    "id": "nga-12207",
+    "src": "https://api.nga.gov/iiif/e01097e5-8831-47bf-be73-941c4e20f549/full/!1280,1280/0/default.jpg",
+    "title": "Head of One of the Three Kings: Melchior, The Assyrian King",
+    "artist": "Sir Peter Paul Rubens",
+    "year": "c. 1618",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Iran threatens US AI hubs in the Gulf if American strikes resume",
+     "d": "The Revolutionary Guards widened their list of potential targets to the data centres behind America's AI expansion, as Tehran raised its count of tankers hit by mines.",
+     "b": [
+      "Iran's Islamic Revolutionary Guard Corps has warned that it would destroy American artificial intelligence infrastructure in the Middle East if US air strikes on Iran resume, according to Al Jazeera, Middle East Eye and Türkiye Today. The warning came from the corps' spokesman, Brigadier General Hossein Mohebbi, at a news conference in Tehran that Türkiye Today said was framed as a Christmas and New Year message to the American people.",
+      "\"We will turn America's artificial intelligence center in the region into ashes!\" Mr. Mohebbi said, as quoted by Türkiye Today. Middle East Eye reported that he spoke of striking US investments worth hundreds of billions of dollars, as well as American aircraft carriers in the region. None of the outlets said he named a specific facility. Türkiye Today noted that three Amazon Web Services sites in the United Arab Emirates and Bahrain were hit earlier in the conflict.",
+      "Mr. Mohebbi also threatened the region's energy exports. He said that if attacks resumed, some 25 million barrels of oil a day and around 2 billion cubic metres of gas would stop flowing, and that Middle Eastern production could be paralysed for two to three years, according to Türkiye Today and Gulf News. He added that American farmers would lose about 75 million tonnes of chemical fertiliser a year from the region, Middle East Eye reported.",
+      "## Rival claims at sea",
+      "Iran's tally of ships damaged by mines in the Strait of Hormuz kept rising on Friday. Iran's military said 14 vessels had struck mines over two days, up from 11, while a separate count from Iran's army carried by the state agency IRNA put the figure at 12, Gulf News reported. The Pax morning edition noted Washington's denial of earlier claims; on Friday, Treasury Secretary Scott Bessent again rejected them, saying the strait remained open to ships not linked to the Revolutionary Guards.",
+      "Iran also said its air defences shot down an American MQ-9 Reaper drone south of the port of Jask on Thursday, and that its army destroyed a smaller target drone near Qeshm Island. Gulf News said the US military had not confirmed either loss.",
+      "President Donald Trump, for his part, repeated that the United States controlled Iran's oil and the Strait of Hormuz, Gulf News reported. Iran's parliament speaker and chief negotiator, Mohammad Bagher Ghalibaf, said Iran had arranged safe passage through the strait for Chinese ships."
+     ],
+     "w": "The threat stretches the war's potential reach from oil tankers to the computing centres that the United States and Gulf states have been building, raising the cost of any return to US strikes.",
+     "x": "Watch for a US response to the threats, for independent confirmation of the mine and drone claims, and for whether the lull in American strikes holds into the new year.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+      },
+      {
+       "n": "Middle East Eye",
+       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-threatens-turn-us-ai-infrastructure-ashes-if-war-resumes"
+      },
+      {
+       "n": "Türkiye Today",
+       "u": "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+      }
+     ],
+     "art": {
+      "id": "melencolia",
+      "src": "art/melencolia.jpg",
+      "title": "Melencolia I",
+      "artist": "Albrecht Dürer",
+      "year": "1514",
+      "pos": "50% 34%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+     "m": 2
+    },
+    {
+     "k": "War · Sudan",
+     "h": "Sudan says RSF fighters attacked from Ethiopia and blames Addis Ababa",
+     "d": "Fighting at a key border crossing in Gedaref state risks drawing Ethiopia into Sudan's civil war and widening a conflict that has already displaced millions.",
+     "b": [
+      "Sudan's army said on Friday that fighters from the paramilitary Rapid Support Forces crossed the border from Ethiopia at dawn and attacked its positions in Gedaref state, in the country's east, according to Al Jazeera and Reuters. The fighting centred on the border town of Gallabat, where a major crossing was closed.",
+      "\"Our forces responded decisively to the attack,\" the army said in a statement. Army sources said the assault had been repelled and the attackers had pulled back into Ethiopia, and the military said its troops had killed and wounded dozens of RSF fighters. Reuters said it could not independently confirm the army's account.",
+      "The effects were felt across the frontier. Artillery fire struck houses and petrol stations inside Ethiopia, a local administrator and two residents told Reuters, and one resident said he saw about 50 wounded civilians at a hospital in the Ethiopian town of Genda Wuha. On the Ethiopian side of the crossing, at Metema, activity came to a halt and residents began moving to nearby towns as gunfire carried on into midday, the Ethiopia Observer reported, citing residents who spoke to the BBC.",
+      "## A diplomatic offensive",
+      "Sudan's foreign ministry held Ethiopia responsible for the attack and demanded that it stop providing military and logistical support to the RSF, Reuters reported. Khartoum called for emergency meetings of the African Union's Peace and Security Council and the Arab League, and Sudan's UN envoy, Al-Harith Idriss, wrote to the president of the Security Council on Thursday urging action against what he called Ethiopian military intervention, according to Al Jazeera.",
+      "Ethiopia's prime minister, Abiy Ahmed, said on Thursday that RSF elements had been told to move away from the border and that no attacks would be launched from Ethiopian territory, Reuters reported. Ethiopian spokespeople did not respond to Reuters' questions about Friday's fighting.",
+      "The clash follows a series of drone strikes in Gedaref that Sudan's army says were launched from Ethiopia, including attacks on the towns of Basinda and Doka earlier in the week, according to the Sudan Tribune. Sudan's war between the army and the RSF began in April 2023 and has killed tens of thousands of people and displaced nearly 14 million, Al Jazeera said. Each government accuses the other of backing rebels on its soil, and both deny it."
+     ],
+     "w": "Open fighting along the Sudan–Ethiopia border would turn Sudan's civil war into a confrontation between two neighbouring states in the Horn of Africa.",
+     "x": "Watch whether the African Union, the Arab League or the UN Security Council convenes on Sudan's complaint, and whether Ethiopia responds formally.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+      },
+      {
+       "n": "Arab News (Reuters)",
+       "u": "https://www.arabnews.com/middle-east/sudan-repels-rsf-cross-border-attack-from-ethiopia-military-says-3017734"
+      },
+      {
+       "n": "Ethiopia Observer",
+       "u": "https://www.ethiopiaobserver.com/2026/12/25/sudan-fighting-prompts-halt-in-activity-in-metema/"
+      },
+      {
+       "n": "Sudan Tribune",
+       "u": "https://sudantribune.com/article/322695"
+      }
+     ],
+     "art": {
+      "id": "nga-38874",
+      "src": "https://api.nga.gov/iiif/dc224216-88aa-47e3-8db7-a47dc3da6056/full/!1280,1280/0/default.jpg",
+      "title": "William, Count of Nassau, Prince of Orange",
+      "artist": "Hendrick Goltzius",
+      "year": "1581",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "Ukraine's truce nears its end as a large prisoner swap takes shape",
+     "d": "Moscow has declined to discuss extending the Christmas pause, but US mediators say another exchange could bring 1,400 prisoners of war home for the holidays.",
+     "b": [
+      "The 48-hour Christmas ceasefire between Russia and Ukraine was due to end at 11:01 p.m. Kyiv time on Friday, 4:01 p.m. in New York, with no sign that it would be extended, according to NBC News and the Associated Press. As the Pax morning edition reported, the pause has largely spared cities from missile and drone barrages, although both sides have reported breaches along the front.",
+      "The Kremlin has held to the schedule agreed with Washington. Its spokesman, Dmitry Peskov, said on Thursday that an extension had not been discussed and that the three agreed 48-hour truces remained in force, the German agency DPA reported, citing Interfax. President Vladimir Putin told state television that extending or linking the pauses was not part of his understandings with President Donald Trump, DPA said.",
+      "President Volodymyr Zelensky has asked for the ceasefire to run without a break through the two weeks to Orthodox Christmas. The leaders of Britain, France, Germany, Italy and Poland, together with the heads of the European Commission and European Council, have backed a full ceasefire from December 24 to January 8, the AP reported. The next two pauses are planned for New Year and Orthodox Christmas in early January, though DPA and the AP give slightly different end dates.",
+      "## A larger exchange",
+      "The more hopeful news concerns prisoners. Jared Kushner, Mr. Trump's special envoy, said in a post on X reported on December 24 that the United States was working to arrange a 700-for-700 exchange over Christmas and New Year, which he said would \"bring another 1,400 prisoners of war home to their families for the holidays\", Ukrainska Pravda reported.",
+      "Russia's human rights commissioner, Yana Lantratova, said on December 22 that the next swap would likely follow that formula and take place before the new year, while describing the talks as difficult, according to Censor.NET. In mid-December the two countries exchanged 1,002 prisoners of war each, the AP has reported. On Thursday Ukraine also received the remains of 251 soldiers and Russia the remains of 22, DPA said.",
+      "The front was not silent. Ukrainian police said Russian attacks on Christmas Eve killed two people and wounded six in the Donetsk region, the AP reported, while Russia's defence ministry claimed thousands of Ukrainian violations, a figure the AP could not verify."
+     ],
+     "w": "A truce that holds and a large prisoner exchange would be the clearest signs in months that US-brokered talks can deliver results on the ground.",
+     "x": "Watch whether fighting resumes after the truce expires late on Friday, whether the New Year pause begins on December 31, and when the 700-for-700 exchange takes place.",
+     "src": [
+      {
+       "n": "NBC News",
+       "u": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html"
+      },
+      {
+       "n": "Associated Press",
+       "u": "https://www.wsls.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
+      },
+      {
+       "n": "The Korea Times (DPA)",
+       "u": "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches"
+      },
+      {
+       "n": "Ukrainska Pravda",
+       "u": "https://www.yahoo.com/news/world/articles/us-envoy-kushner-kushner-working-060400970.html"
+      },
+      {
+       "n": "Censor.NET",
+       "u": "https://censor.net/en/news/4039910/russia-has-announced-new-prisoner-exchange-on-700-for-700-basis-before-new-year-s-eve"
+      }
+     ],
+     "art": {
+      "id": "blake-job",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Book_of_Job_Plate_20.jpg",
+      "title": "Job and His Daughters, from the Book of Job",
+      "artist": "William Blake",
+      "year": "1825",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slips back under $50,000 as Russia's Sberbank opens crypto",
+     "d": "The Christmas rally faded within hours, while a sanctioned Russian state lender opened bitcoin and ether trading to all of its customers.",
+     "b": [
+      "Bitcoin's climb above $50,000, reported in the Pax morning edition, did not last the day. On the Coinbase exchange the price reached an hourly high of about $50,681 in the 10:00 UTC hour on Friday, then fell back below $50,000 three hours later, according to exchange data compiled by MLQ.ai. By 14:38 UTC, 9:38 a.m. in New York, bitcoin traded at about $49,433 on Coinbase, still up 2.4 percent over 24 hours on Bitstamp.",
+      "Ether moved less. It stood at about $1,576 on Coinbase at the same time, within a 24-hour range of roughly $1,525 to $1,624, and was up about 1 percent on Bitstamp over the day.",
+      "Even after the bounce, bitcoin remains roughly 60 percent below its record of just over $126,000, set in October 2025, according to Cryptoticker.",
+      "The rise had been fuelled partly by traders forced out of bets on falling prices. CoinGlass data cited by NewsBTC showed about $375 million of crypto positions liquidated in the 24 hours to 08:39 UTC, nearly 70 percent of them short positions. CoinDesk linked the broader mood to falling oil prices and gains in technology shares. The market's own sentiment gauge, the Crypto Fear and Greed Index, stood at 15, deep in what it calls extreme fear, The Cryptonomist reported.",
+      "## Moscow's state bank opens the door",
+      "The policy news of the day came from Russia. Sberbank, a state-controlled lender under Western sanctions, has made bitcoin and ether trading available to all of its customers through its Android app and website, CoinDesk reported, citing Interfax. Phased access began on December 1 and drew more than 40,000 applications for wallets.",
+      "Buyers must first pass an eight-question test and answer at least seven correctly, a requirement the Bank of Russia made mandatory on November 26, according to CoinDesk and The Cryptonomist.",
+      "US spot bitcoin and ether funds, which drew inflows on Christmas Eve, reopen on Monday, December 28."
+     ],
+     "w": "A sanctioned Russian state bank offering bitcoin and ether to ordinary customers brings crypto further into the mainstream of a financial system cut off from much of the West, under rules set by the central bank.",
+     "x": "Watch US fund flows when markets reopen on Monday, December 28, and whether other Russian banks follow Sberbank's lead.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+      },
+      {
+       "n": "MLQ.ai (Coinbase data)",
+       "u": "https://mlq.ai/news/bitcoin-tops-50000-on-christmas-day-then-slips-back-below-it"
+      },
+      {
+       "n": "NewsBTC",
+       "u": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas"
+      },
+      {
+       "n": "The Cryptonomist",
+       "u": "https://en.cryptonomist.ch/2026/12/25/ethereum-price-gains-week-but-daily-trend-december-25-2026/"
+      },
+      {
+       "n": "Cryptoticker",
+       "u": "https://cryptoticker.io/en/crypto-market-december-25-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-72",
+      "src": "https://api.nga.gov/iiif/7c06df7a-06da-47fc-93e4-fc35ff83fc50/full/!1280,1280/0/default.jpg",
+      "title": "Sir Brian Tuke",
+      "artist": "Hans Holbein the Younger",
+      "year": "c. 1527/1528 or c. 1532/1534",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+     "m": 1
+    },
+    {
+     "k": "Culture · Monarchy",
+     "h": "King Charles warns that technology must not eclipse human compassion",
+     "d": "In his first Christmas broadcast from Highgrove, the King said new technologies could do great good or great harm, and held up selflessness as their counterweight.",
+     "b": [
+      "King Charles III used his Christmas broadcast on Friday to reflect on the speed of technological change, saying it carried both promise and danger, according to the Associated Press and The Independent. The message, his fifth as king, was recorded earlier in December at Highgrove House, his country home in Gloucestershire, the first time a royal Christmas message has been filmed there. It aired at 3 p.m. in Britain.",
+      "\"Their potential is almost limitless – both for tremendous good and also for great harm,\" the King said of new technologies, according to the full text published by The Independent. He argued that the selflessness people show one another cannot be reduced to computer code or built into a microchip, calling it what sets humans apart from machines, and urged that technology never be allowed to overshadow that light.",
+      "The AP noted that the King did not refer directly to artificial intelligence, but said he has made its responsible development a priority this year, convening meetings in September and again this month with executives from Google DeepMind, Nvidia, OpenAI and Anthropic. The speech also looked back to King George V's first royal broadcast nearly a century ago, and recalled the King and Queen's visit to the United States for the 250th anniversary of independence, The Independent reported.",
+      "## A service without the Queen",
+      "Earlier on Friday, Queen Camilla missed the royal family's Christmas morning service at St. Mary Magdalene Church on the Sandringham estate in Norfolk because she is recovering from flu, CBS News and the AP reported. Buckingham Palace said she was greatly disappointed and hoped to join the family for private celebrations later.",
+      "The King attended with Prince William, Catherine, Princess of Wales, and their three children. He also unveiled a bronze memorial inside the church to his late mother, Queen Elizabeth II, and his father, Prince Philip, designed by the sculptor Ian Rank-Broadley, the AP said. Prince Harry and Meghan spent the holiday in Los Angeles, according to both outlets."
+     ],
+     "w": "The King has made the safe development of AI a personal cause this year, and his Christmas message placed that concern at the centre of the year's most personal royal address.",
+     "x": "Watch for any further meetings the King convenes with technology leaders, and for updates on Queen Camilla's recovery.",
+     "src": [
+      {
+       "n": "Associated Press (CP24)",
+       "u": "https://www.cp24.com/news/world/2026/12/25/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances/"
+      },
+      {
+       "n": "The Independent",
+       "u": "https://uk.news.yahoo.com/king-speech-read-charles-2026-151036588.html"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/"
+      }
+     ],
+     "art": {
+      "id": "vitruvian",
+      "src": "art/vitruvian.jpg",
+      "title": "Vitruvian Man",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1490",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cp24.com/news/world/2026/12/25/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances/",
+     "m": 1
+    }
+   ],
+   "id": "20261225-pm",
+   "label": "Friday, December 25, 2026",
+   "published": "2026-12-25T17:44:36+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-25",
@@ -2560,256 +2806,6 @@
    "id": "20261222-ev",
    "label": "Tuesday, December 22, 2026",
    "published": "2026-12-22T21:44:16+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-22",
-   "plate": {
-    "id": "bruegel-hunters",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
-    "title": "Hunters in the Snow",
-    "artist": "Pieter Bruegel the Elder",
-    "year": "1565",
-    "pos": "50% 45%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · Gulf",
-     "h": "Gulf states rebuke Iran as the US clears a $12bn Saudi warning system",
-     "d": "Kuwait and Saudi Arabia condemned the latest Iranian fire on Kuwaiti soil while Washington approved satellites to give Riyadh earlier notice of incoming missiles.",
-     "b": [
-      "Kuwait's Foreign Ministry on Tuesday, December 22, denounced what it called repeated Iranian attacks on the country, hours after its army said air defences were engaging hostile missiles and drones. Iran's Revolutionary Guards had said they aimed at an American Patriot battery at Ali Al Salem Air Base, as Pax reported on Tuesday morning.",
-      "According to Times Kuwait, the ministry called the attack a flagrant breach of Kuwaiti sovereignty and a dangerous escalation, and said it violated international law, the UN Charter and Security Council Resolution 2817. Kuwait said it reserves the full right to take whatever measures it needs to defend its territory and vital facilities, citing the right of self-defence in Article 51 of the Charter.",
-      "Kuwait reported no damage or casualties and did not confirm that a Patriot system was hit, Al Jazeera and The Defense Post reported. Al Jazeera counted this as the fourth attack on Kuwait since mid-November. Saudi Arabia's Foreign Ministry also condemned the strikes as a threat to Kuwait's security and stability and declared its solidarity, Arab News reported.",
-      "## A warning system for Riyadh",
-      "Separately, the State Department announced late on Monday that it had approved a possible $12 billion sale to Saudi Arabia of ballistic missile warning satellites, satellite ground control stations, encryption and communications gear, and training and support, according to Al Jazeera and Agence France-Presse. The department said the package would improve the security of a major non-NATO ally. Congress has 30 days to raise objections once notified.",
-      "The kingdom is under near-daily attack from Yemen's Houthis, who have targeted tankers, energy sites, airports and buildings in Riyadh, AFP reported. Al Jazeera noted that a ceasefire with the Houthis collapsed in July, and that Washington this year has already approved a $9 billion Patriot sale and $24 billion for 48 F-35 fighters.",
-      "Tension is also rising over Iraq. A drone strike on a highway in southern Iraq on Monday killed four fighters, three of them Iranian, and a senior American official told Axios that the United States had struck Iranian elements there, The Defense Post reported. Mohsen Rezaei, described by Al Jazeera as Iran's security chief, promised \"painful revenge\" for the killings."
-     ],
-     "w": "The Gulf monarchies that host American forces are being pulled deeper into the war with Iran, and Washington is answering with long-term hardware that ties Riyadh's defence more closely to its own.",
-     "x": "Watch for any American response to the Kuwait claim, for objections in Congress during the 30-day review of the Saudi sale, and for Tuesday evening's talks between President Trump and Israel's prime minister.",
-     "src": [
-      {
-       "n": "Times Kuwait",
-       "u": "https://timeskuwait.com/kuwait-condemns-repeated-iranian-attacks-reserves-right-to-self-defence/"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia"
-      },
-      {
-       "n": "Gulf News (AFP)",
-       "u": "https://gulfnews.com/world/gulf/saudi/us-approves-possible-defence-package-sale-to-saudi-arabia-1.500792165"
-      },
-      {
-       "n": "Arab News",
-       "u": "https://www.arabnews.com/saudi-arabia/saudi-arabia-condemns-renewed-iranian-attacks-on-kuwait-3017382"
-      },
-      {
-       "n": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/22/iran-us-patriot-kuwait/"
-      }
-     ],
-     "art": {
-      "id": "redon-eyeballoon",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg/1280px-Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg",
-      "title": "The Eye, Like a Strange Balloon",
-      "artist": "Odilon Redon",
-      "year": "1878",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://timeskuwait.com/kuwait-condemns-repeated-iranian-attacks-reserves-right-to-self-defence/",
-     "m": 2
-    },
-    {
-     "k": "Diplomacy · Ukraine",
-     "h": "EU pays Ukraine €9.8bn for drones and air defence before the truce",
-     "d": "The year's last big transfer under Europe's €90bn loan funds weapons, including American interceptors, as Russia's promised holiday ceasefire windows approach.",
-     "b": [
-      "The European Commission paid Ukraine €9.82 billion on Tuesday, December 22, the final large instalment of 2026 under its Ukraine Support Loan of up to €90 billion, the Commission said. The Kyiv Independent put the sum at about $10.5 billion.",
-      "Most of it, €8.37 billion, is the tenth and last 2026 payment from the loan's defence strand. The Commission said it would cover drones, ammunition and air and missile defence, bought mainly from Ukrainian companies, with some purchases made through NATO's list of priority requirements. Brussels allowed exceptions for American-made equipment, in particular PAC-3 interceptors for Patriot systems.",
-      "The remaining €1.45 billion is budget support. The Commission said Ukraine had met 13 policy conditions to unlock it, including tax changes, a new customs code and reforms to public procurement.",
-      "With this transfer, payments in 2026 exceed €44.7 billion of the €45 billion planned. About €256 million was held back because Kyiv did not complete some steps in its reform plan, the Commission said, though it stressed the money is not lost. The Kyiv Independent reported that laws on the merit-based hiring of senior prosecutors and on the independence of the energy regulator are still outstanding.",
-      "## Pauses on the calendar",
-      "The money lands just before the first of three 48-hour pauses that Russia's Defense Ministry announced on December 14, after a call between Presidents Trump and Putin. The first runs from 11:01 p.m. Kyiv time on December 23, with the others starting on December 30 and January 5, the Kyiv Independent reported. Moscow said it would halt artillery, missile, air and drone strikes across Ukraine during those windows. Dates Mr Trump gave earlier did not fully match the ministry's.",
-      "Ursula von der Leyen, the Commission president, said news of a Christmas ceasefire \"sparks a hope for the beginning of lasting peace.\" President Volodymyr Zelenskyy was more guarded. After a call with NATO's secretary general on Monday, he warned that Russia was preparing new missile strikes and said Ukraine needed larger and more regular air defence deliveries, Euromaidan Press reported.",
-      "The loan provides another €45 billion in 2027, including €31.7 billion for defence, according to the Commission."
-     ],
-     "w": "Europe has become Ukraine's main paymaster for weapons, including American interceptors, and the money keeps air defences stocked whether or not the holiday pauses hold.",
-     "x": "Watch whether the first pause begins as announced on the night of Wednesday, December 23, and whether Ukraine passes the reform laws needed to release the withheld funds.",
-     "src": [
-      {
-       "n": "European Commission",
-       "u": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en"
-      },
-      {
-       "n": "The Kyiv Independent",
-       "u": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/"
-      },
-      {
-       "n": "The Kyiv Independent",
-       "u": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/"
-      },
-      {
-       "n": "Euromaidan Press",
-       "u": "https://euromaidanpress.com/2026/12/22/a-christmas-truce-is-meant-to-stop-the-missiles-zelenskyy-says-russia-is-preparing-new-strikes/"
-      },
-      {
-       "n": "Eunews",
-       "u": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/"
-      }
-     ],
-     "art": {
-      "id": "velazquez-breda",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1280px-Velazquez-The_Surrender_of_Breda.jpg",
-      "title": "The Surrender of Breda",
-      "artist": "Diego Velázquez",
-      "year": "c. 1635",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en",
-     "m": 2
-    },
-    {
-     "k": "Economy · Consumers",
-     "h": "US consumer confidence tumbles as chip stocks drag on the Nasdaq",
-     "d": "Americans grew sharply gloomier about jobs and the year ahead in December, while the chip export bill pulled technology shares lower.",
-     "b": [
-      "The Conference Board's index of American consumer confidence fell 10.2 points to 92.2 in December, from a revised 102.4 in November, the group reported on Tuesday, December 22. Economists polled by Reuters had expected about 102, Quartz reported. Advisor Perspectives called it the steepest drop since April 2020.",
-      "The gauge of current conditions fell to 119.9 from 131.3. The expectations index, which tracks the outlook for the next six months, dropped to 73.8 from 83.0. That puts it back below 80, a level the Conference Board associates with a risk of recession, StockAnalysis noted.",
-      "Views of the job market soured. The share of people saying jobs were plentiful fell to 26.3 percent from 30.1 percent, while those saying jobs were hard to get rose to 20.4 percent from 17.9 percent. Inflation expected over the next 12 months eased for a third month, to 5.4 percent, but stayed high.",
-      "\"Consumer confidence nearly reversed the upswing seen in November,\" said Fergus McCormick, a senior economist at the Conference Board. He pointed to stock market losses, the higher interest rates the Federal Reserve has signalled, stubborn inflation and a sense that hiring is slowing. Falling gasoline prices offered some relief. The survey closed on December 16.",
-      "## Chips weigh on the Nasdaq",
-      "Stocks were mixed by mid-morning. The Nasdaq Composite was down about 1 percent and the S&P 500 about 0.5 percent, while the Dow Jones Industrial Average was little changed, according to Investrade. Chipmakers led the fall after the House passed export curbs on advanced semiconductors on Monday. At the open, AMD was down more than 7 percent, Micron about 6 percent and Nvidia nearly 5 percent, Oninvest reported. An analyst at Vital Knowledge said the bill could shrink the market for American chip suppliers.",
-      "The 10-year Treasury yield held near 5.01 percent. Oil rose, with Brent crude above $90 a barrel according to both Investrade and Oninvest. Investrade linked the gain to continued attacks on shipping near the Strait of Hormuz."
-     ],
-     "w": "Consumer spending drives most of the American economy, and a sharp fall in expectations alongside 5 percent bond yields raises the risk that households pull back in the new year.",
-     "x": "Watch November's personal consumption expenditures inflation figures on Wednesday, December 23, and whether President Trump signs the chip export bill.",
-     "src": [
-      {
-       "n": "Advisor Perspectives",
-       "u": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
-      },
-      {
-       "n": "Quartz",
-       "u": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
-      },
-      {
-       "n": "StockAnalysis",
-       "u": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
-      },
-      {
-       "n": "Investrade",
-       "u": "https://investrade.com/mid-morning-look-december-22-2026/"
-      },
-      {
-       "n": "Oninvest",
-       "u": "https://en.oninvest.com/article/u-s-stocks-fell-for-the-first-time-after-four-days-of-gains-congress-dealt-a-blow-to-chipmakers"
-      }
-     ],
-     "art": {
-      "id": "daumier-thirdclass",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Honor%C3%A9_Daumier_%28French%2C_Marseilles_1808%E2%80%931879_Valmondois%29_-_The_Third-Class_Carriage_-_Google_Art_Project.jpg/1280px-Honor%C3%A9_Daumier_%28French%2C_Marseilles_1808%E2%80%931879_Valmondois%29_-_The_Third-Class_Carriage_-_Google_Art_Project.jpg",
-      "title": "The Third-Class Carriage",
-      "artist": "Honoré Daumier",
-      "year": "c. 1862–64",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026",
-     "m": 1
-    },
-    {
-     "k": "Health · Cancer",
-     "h": "FDA approves a new one-time cell therapy for hard-to-treat myeloma",
-     "d": "Gilead's anito-cel cleared people with relapsed blood cancer for a single infusion that produced responses in nearly all trial patients.",
-     "b": [
-      "The Food and Drug Administration on Tuesday, December 22, granted accelerated approval to Zenddmya, known as anito-cel, a CAR-T cell therapy from Gilead and its Kite unit, the company said. Reuters also reported the decision. It is cleared for adults with multiple myeloma that has returned or stopped responding after at least three earlier lines of treatment, including the three main drug classes used against the disease.",
-      "CAR-T therapy takes a patient's own immune T cells, engineers them to recognise a marker on cancer cells and returns them in a single infusion. Anito-cel targets a protein called BCMA. Myeloma is the second most common blood cancer in the United States and Europe, accounting for about a tenth of blood cancers and a fifth of deaths from them, according to Gilead.",
-      "In the iMMagine-1 trial, 117 patients received the recommended dose. By independent review, 96 percent responded at 12 months, CancerNetwork reported, and 76 percent had a complete response or better, according to AJMC. Responses lasted a median of 29.5 months. The results were published in the New England Journal of Medicine this month. \"Many patients achieved deep responses,\" said Ciara Freeman, the trial's lead investigator.",
-      "## A different design",
-      "Gilead says the therapy is the first approved cell treatment built on a small, stable binding component it calls the D-Domain. Among more than 400 patients dosed so far, the company said, there were no reports of parkinsonism, cranial nerve palsies or Guillain-Barré syndrome, forms of nerve damage that can follow cell therapies.",
-      "The risks are still serious. In the label's safety group of 124 patients, 86 percent had cytokine release syndrome, an inflammatory reaction, though only 1 percent had severe cases. Fourteen percent had immune-related neurotoxicity, and 5 percent developed mild delayed problems with memory or attention. Two patients with a rare inflammatory syndrome died, one of bleeding and one of a fungal infection. The drug carries a boxed warning that includes secondary blood cancers.",
-      "Because the approval is accelerated, it may depend on a confirmatory trial showing clinical benefit. Gilead said the therapy will be offered at about 200 authorised treatment centres."
-     ],
-     "w": "People whose myeloma has outlasted the standard drugs gain another single-treatment option with very high response rates and a long median duration of response.",
-     "x": "Watch for the confirmatory trial that full approval depends on, and for how quickly treatment centres can begin scheduling patients.",
-     "src": [
-      {
-       "n": "Gilead Sciences",
-       "u": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma"
-      },
-      {
-       "n": "CancerNetwork",
-       "u": "https://www.cancernetwork.com/view/anito-cel-earns-fda-accelerated-approval-in-r-r-multiple-myeloma"
-      },
-      {
-       "n": "AJMC",
-       "u": "https://www.ajmc.com/view/fda-grants-accelerated-approval-to-anito-cel-for-r-r-multiple-myeloma"
-      },
-      {
-       "n": "Reuters via KELO",
-       "u": "https://kelo.com/2026/12/22/us-fda-approves-gileads-blood-cancer-cell-therapy/"
-      }
-     ],
-     "art": {
-      "id": "rembrandt-tulp",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg/1280px-Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg",
-      "title": "The Anatomy Lesson of Dr. Nicolaes Tulp",
-      "artist": "Rembrandt",
-      "year": "1632",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Bitcoin stalls near $45,000 as chip curbs sap appetite for risk",
-     "d": "Prices barely moved after the morning, but bitcoin funds kept losing money while ether funds drew a third straight day of inflows.",
-     "b": [
-      "Bitcoin traded around $45,000 to $45,500 on Tuesday, December 22, little changed from Pax's morning edition. CoinDesk data showed it just above $45,500 in Asian hours with almost no move over 24 hours, and Coinbase prices cited by The Company Chronicle had it at $45,207 shortly after 8 a.m. Eastern time, up 0.2 percent. Ether was weaker, at $1,464 and down 1.8 percent on Coinbase, while CoinGecko data reported by FinFly put it near $1,488, down 1.2 percent.",
-      "CoinDesk tied the stall to the Congressional vote to tighten limits on China's access to advanced chips. An MSCI index of Asian chip shares fell 3 percent, with Samsung Electronics, SK Hynix and TSMC each down more than 2 percent, as money rotated away from technology. Alex Kuptsikevich of FxPro noted that bitcoin's rallies keep fading, saying, \"This is the third lower local high since 9 December.\"",
-      "Fund flows told a split story. American spot bitcoin exchange-traded funds lost $216.7 million on Monday, according to SoSoValue data cited by The Company Chronicle, after about $902 million left them the previous week, CoinDesk reported. Spot ether funds took in $26.6 million on Monday, their third day of inflows in a row.",
-      "## Policy and pressure",
-      "Russia's State Duma passed a bill adding criminal penalties of up to five years for illegal crypto mining in the most serious cases, The Company Chronicle reported. It still needs approval from the upper house and the president.",
-      "Sentiment is fragile. The Fear and Greed Index compiled by Alternative.me fell to 12 from 14, deep in extreme fear, The Company Chronicle reported. Higher borrowing costs add pressure: the 10-year Treasury yield closed Monday at 5.02 percent. Traders are also watching a large Christmas Day options expiry, worth about $9.9 billion by CoinDesk's count, where Jeff Ko of ViaBTC said the biggest put position sits at $40,000."
-     ],
-     "w": "Bitcoin is trading like a technology stock rather than a haven, and steady outflows from its funds show that institutional demand has not returned.",
-     "x": "Watch Wednesday's inflation data and the Christmas Day options expiry, where heavy bets on a fall cluster at $40,000.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
-      },
-      {
-       "n": "The Company Chronicle",
-       "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
-      },
-      {
-       "n": "FinFly",
-       "u": "https://finfly.news/en/crypto/crypto-prices-2026-12-22"
-      }
-     ],
-     "art": {
-      "id": "durer-nemesis",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg/1280px-Albrecht_D%C3%BCrer%2C_Nemesis_%28The_Great_Fortune%29%2C_c._1501-1502%2C_NGA_6603.jpg",
-      "title": "Nemesis (The Great Fortune)",
-      "artist": "Albrecht Dürer",
-      "year": "c. 1502",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-     "m": 1
-    }
-   ],
-   "id": "20261222-pm",
-   "label": "Tuesday, December 22, 2026",
-   "published": "2026-12-22T17:38:08+00:00"
   }
  ]
 }

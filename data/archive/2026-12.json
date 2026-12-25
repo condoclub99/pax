@@ -1,6 +1,252 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-25",
+   "plate": {
+    "id": "nga-12207",
+    "src": "https://api.nga.gov/iiif/e01097e5-8831-47bf-be73-941c4e20f549/full/!1280,1280/0/default.jpg",
+    "title": "Head of One of the Three Kings: Melchior, The Assyrian King",
+    "artist": "Sir Peter Paul Rubens",
+    "year": "c. 1618",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Iran threatens US AI hubs in the Gulf if American strikes resume",
+     "d": "The Revolutionary Guards widened their list of potential targets to the data centres behind America's AI expansion, as Tehran raised its count of tankers hit by mines.",
+     "b": [
+      "Iran's Islamic Revolutionary Guard Corps has warned that it would destroy American artificial intelligence infrastructure in the Middle East if US air strikes on Iran resume, according to Al Jazeera, Middle East Eye and Türkiye Today. The warning came from the corps' spokesman, Brigadier General Hossein Mohebbi, at a news conference in Tehran that Türkiye Today said was framed as a Christmas and New Year message to the American people.",
+      "\"We will turn America's artificial intelligence center in the region into ashes!\" Mr. Mohebbi said, as quoted by Türkiye Today. Middle East Eye reported that he spoke of striking US investments worth hundreds of billions of dollars, as well as American aircraft carriers in the region. None of the outlets said he named a specific facility. Türkiye Today noted that three Amazon Web Services sites in the United Arab Emirates and Bahrain were hit earlier in the conflict.",
+      "Mr. Mohebbi also threatened the region's energy exports. He said that if attacks resumed, some 25 million barrels of oil a day and around 2 billion cubic metres of gas would stop flowing, and that Middle Eastern production could be paralysed for two to three years, according to Türkiye Today and Gulf News. He added that American farmers would lose about 75 million tonnes of chemical fertiliser a year from the region, Middle East Eye reported.",
+      "## Rival claims at sea",
+      "Iran's tally of ships damaged by mines in the Strait of Hormuz kept rising on Friday. Iran's military said 14 vessels had struck mines over two days, up from 11, while a separate count from Iran's army carried by the state agency IRNA put the figure at 12, Gulf News reported. The Pax morning edition noted Washington's denial of earlier claims; on Friday, Treasury Secretary Scott Bessent again rejected them, saying the strait remained open to ships not linked to the Revolutionary Guards.",
+      "Iran also said its air defences shot down an American MQ-9 Reaper drone south of the port of Jask on Thursday, and that its army destroyed a smaller target drone near Qeshm Island. Gulf News said the US military had not confirmed either loss.",
+      "President Donald Trump, for his part, repeated that the United States controlled Iran's oil and the Strait of Hormuz, Gulf News reported. Iran's parliament speaker and chief negotiator, Mohammad Bagher Ghalibaf, said Iran had arranged safe passage through the strait for Chinese ships."
+     ],
+     "w": "The threat stretches the war's potential reach from oil tankers to the computing centres that the United States and Gulf states have been building, raising the cost of any return to US strikes.",
+     "x": "Watch for a US response to the threats, for independent confirmation of the mine and drone claims, and for whether the lull in American strikes holds into the new year.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+      },
+      {
+       "n": "Middle East Eye",
+       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-threatens-turn-us-ai-infrastructure-ashes-if-war-resumes"
+      },
+      {
+       "n": "Türkiye Today",
+       "u": "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+      }
+     ],
+     "art": {
+      "id": "melencolia",
+      "src": "art/melencolia.jpg",
+      "title": "Melencolia I",
+      "artist": "Albrecht Dürer",
+      "year": "1514",
+      "pos": "50% 34%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+     "m": 2
+    },
+    {
+     "k": "War · Sudan",
+     "h": "Sudan says RSF fighters attacked from Ethiopia and blames Addis Ababa",
+     "d": "Fighting at a key border crossing in Gedaref state risks drawing Ethiopia into Sudan's civil war and widening a conflict that has already displaced millions.",
+     "b": [
+      "Sudan's army said on Friday that fighters from the paramilitary Rapid Support Forces crossed the border from Ethiopia at dawn and attacked its positions in Gedaref state, in the country's east, according to Al Jazeera and Reuters. The fighting centred on the border town of Gallabat, where a major crossing was closed.",
+      "\"Our forces responded decisively to the attack,\" the army said in a statement. Army sources said the assault had been repelled and the attackers had pulled back into Ethiopia, and the military said its troops had killed and wounded dozens of RSF fighters. Reuters said it could not independently confirm the army's account.",
+      "The effects were felt across the frontier. Artillery fire struck houses and petrol stations inside Ethiopia, a local administrator and two residents told Reuters, and one resident said he saw about 50 wounded civilians at a hospital in the Ethiopian town of Genda Wuha. On the Ethiopian side of the crossing, at Metema, activity came to a halt and residents began moving to nearby towns as gunfire carried on into midday, the Ethiopia Observer reported, citing residents who spoke to the BBC.",
+      "## A diplomatic offensive",
+      "Sudan's foreign ministry held Ethiopia responsible for the attack and demanded that it stop providing military and logistical support to the RSF, Reuters reported. Khartoum called for emergency meetings of the African Union's Peace and Security Council and the Arab League, and Sudan's UN envoy, Al-Harith Idriss, wrote to the president of the Security Council on Thursday urging action against what he called Ethiopian military intervention, according to Al Jazeera.",
+      "Ethiopia's prime minister, Abiy Ahmed, said on Thursday that RSF elements had been told to move away from the border and that no attacks would be launched from Ethiopian territory, Reuters reported. Ethiopian spokespeople did not respond to Reuters' questions about Friday's fighting.",
+      "The clash follows a series of drone strikes in Gedaref that Sudan's army says were launched from Ethiopia, including attacks on the towns of Basinda and Doka earlier in the week, according to the Sudan Tribune. Sudan's war between the army and the RSF began in April 2023 and has killed tens of thousands of people and displaced nearly 14 million, Al Jazeera said. Each government accuses the other of backing rebels on its soil, and both deny it."
+     ],
+     "w": "Open fighting along the Sudan–Ethiopia border would turn Sudan's civil war into a confrontation between two neighbouring states in the Horn of Africa.",
+     "x": "Watch whether the African Union, the Arab League or the UN Security Council convenes on Sudan's complaint, and whether Ethiopia responds formally.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+      },
+      {
+       "n": "Arab News (Reuters)",
+       "u": "https://www.arabnews.com/middle-east/sudan-repels-rsf-cross-border-attack-from-ethiopia-military-says-3017734"
+      },
+      {
+       "n": "Ethiopia Observer",
+       "u": "https://www.ethiopiaobserver.com/2026/12/25/sudan-fighting-prompts-halt-in-activity-in-metema/"
+      },
+      {
+       "n": "Sudan Tribune",
+       "u": "https://sudantribune.com/article/322695"
+      }
+     ],
+     "art": {
+      "id": "nga-38874",
+      "src": "https://api.nga.gov/iiif/dc224216-88aa-47e3-8db7-a47dc3da6056/full/!1280,1280/0/default.jpg",
+      "title": "William, Count of Nassau, Prince of Orange",
+      "artist": "Hendrick Goltzius",
+      "year": "1581",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "Ukraine's truce nears its end as a large prisoner swap takes shape",
+     "d": "Moscow has declined to discuss extending the Christmas pause, but US mediators say another exchange could bring 1,400 prisoners of war home for the holidays.",
+     "b": [
+      "The 48-hour Christmas ceasefire between Russia and Ukraine was due to end at 11:01 p.m. Kyiv time on Friday, 4:01 p.m. in New York, with no sign that it would be extended, according to NBC News and the Associated Press. As the Pax morning edition reported, the pause has largely spared cities from missile and drone barrages, although both sides have reported breaches along the front.",
+      "The Kremlin has held to the schedule agreed with Washington. Its spokesman, Dmitry Peskov, said on Thursday that an extension had not been discussed and that the three agreed 48-hour truces remained in force, the German agency DPA reported, citing Interfax. President Vladimir Putin told state television that extending or linking the pauses was not part of his understandings with President Donald Trump, DPA said.",
+      "President Volodymyr Zelensky has asked for the ceasefire to run without a break through the two weeks to Orthodox Christmas. The leaders of Britain, France, Germany, Italy and Poland, together with the heads of the European Commission and European Council, have backed a full ceasefire from December 24 to January 8, the AP reported. The next two pauses are planned for New Year and Orthodox Christmas in early January, though DPA and the AP give slightly different end dates.",
+      "## A larger exchange",
+      "The more hopeful news concerns prisoners. Jared Kushner, Mr. Trump's special envoy, said in a post on X reported on December 24 that the United States was working to arrange a 700-for-700 exchange over Christmas and New Year, which he said would \"bring another 1,400 prisoners of war home to their families for the holidays\", Ukrainska Pravda reported.",
+      "Russia's human rights commissioner, Yana Lantratova, said on December 22 that the next swap would likely follow that formula and take place before the new year, while describing the talks as difficult, according to Censor.NET. In mid-December the two countries exchanged 1,002 prisoners of war each, the AP has reported. On Thursday Ukraine also received the remains of 251 soldiers and Russia the remains of 22, DPA said.",
+      "The front was not silent. Ukrainian police said Russian attacks on Christmas Eve killed two people and wounded six in the Donetsk region, the AP reported, while Russia's defence ministry claimed thousands of Ukrainian violations, a figure the AP could not verify."
+     ],
+     "w": "A truce that holds and a large prisoner exchange would be the clearest signs in months that US-brokered talks can deliver results on the ground.",
+     "x": "Watch whether fighting resumes after the truce expires late on Friday, whether the New Year pause begins on December 31, and when the 700-for-700 exchange takes place.",
+     "src": [
+      {
+       "n": "NBC News",
+       "u": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html"
+      },
+      {
+       "n": "Associated Press",
+       "u": "https://www.wsls.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
+      },
+      {
+       "n": "The Korea Times (DPA)",
+       "u": "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches"
+      },
+      {
+       "n": "Ukrainska Pravda",
+       "u": "https://www.yahoo.com/news/world/articles/us-envoy-kushner-kushner-working-060400970.html"
+      },
+      {
+       "n": "Censor.NET",
+       "u": "https://censor.net/en/news/4039910/russia-has-announced-new-prisoner-exchange-on-700-for-700-basis-before-new-year-s-eve"
+      }
+     ],
+     "art": {
+      "id": "blake-job",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Book_of_Job_Plate_20.jpg",
+      "title": "Job and His Daughters, from the Book of Job",
+      "artist": "William Blake",
+      "year": "1825",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin slips back under $50,000 as Russia's Sberbank opens crypto",
+     "d": "The Christmas rally faded within hours, while a sanctioned Russian state lender opened bitcoin and ether trading to all of its customers.",
+     "b": [
+      "Bitcoin's climb above $50,000, reported in the Pax morning edition, did not last the day. On the Coinbase exchange the price reached an hourly high of about $50,681 in the 10:00 UTC hour on Friday, then fell back below $50,000 three hours later, according to exchange data compiled by MLQ.ai. By 14:38 UTC, 9:38 a.m. in New York, bitcoin traded at about $49,433 on Coinbase, still up 2.4 percent over 24 hours on Bitstamp.",
+      "Ether moved less. It stood at about $1,576 on Coinbase at the same time, within a 24-hour range of roughly $1,525 to $1,624, and was up about 1 percent on Bitstamp over the day.",
+      "Even after the bounce, bitcoin remains roughly 60 percent below its record of just over $126,000, set in October 2025, according to Cryptoticker.",
+      "The rise had been fuelled partly by traders forced out of bets on falling prices. CoinGlass data cited by NewsBTC showed about $375 million of crypto positions liquidated in the 24 hours to 08:39 UTC, nearly 70 percent of them short positions. CoinDesk linked the broader mood to falling oil prices and gains in technology shares. The market's own sentiment gauge, the Crypto Fear and Greed Index, stood at 15, deep in what it calls extreme fear, The Cryptonomist reported.",
+      "## Moscow's state bank opens the door",
+      "The policy news of the day came from Russia. Sberbank, a state-controlled lender under Western sanctions, has made bitcoin and ether trading available to all of its customers through its Android app and website, CoinDesk reported, citing Interfax. Phased access began on December 1 and drew more than 40,000 applications for wallets.",
+      "Buyers must first pass an eight-question test and answer at least seven correctly, a requirement the Bank of Russia made mandatory on November 26, according to CoinDesk and The Cryptonomist.",
+      "US spot bitcoin and ether funds, which drew inflows on Christmas Eve, reopen on Monday, December 28."
+     ],
+     "w": "A sanctioned Russian state bank offering bitcoin and ether to ordinary customers brings crypto further into the mainstream of a financial system cut off from much of the West, under rules set by the central bank.",
+     "x": "Watch US fund flows when markets reopen on Monday, December 28, and whether other Russian banks follow Sberbank's lead.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+      },
+      {
+       "n": "MLQ.ai (Coinbase data)",
+       "u": "https://mlq.ai/news/bitcoin-tops-50000-on-christmas-day-then-slips-back-below-it"
+      },
+      {
+       "n": "NewsBTC",
+       "u": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas"
+      },
+      {
+       "n": "The Cryptonomist",
+       "u": "https://en.cryptonomist.ch/2026/12/25/ethereum-price-gains-week-but-daily-trend-december-25-2026/"
+      },
+      {
+       "n": "Cryptoticker",
+       "u": "https://cryptoticker.io/en/crypto-market-december-25-2026/"
+      }
+     ],
+     "art": {
+      "id": "nga-72",
+      "src": "https://api.nga.gov/iiif/7c06df7a-06da-47fc-93e4-fc35ff83fc50/full/!1280,1280/0/default.jpg",
+      "title": "Sir Brian Tuke",
+      "artist": "Hans Holbein the Younger",
+      "year": "c. 1527/1528 or c. 1532/1534",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+     "m": 1
+    },
+    {
+     "k": "Culture · Monarchy",
+     "h": "King Charles warns that technology must not eclipse human compassion",
+     "d": "In his first Christmas broadcast from Highgrove, the King said new technologies could do great good or great harm, and held up selflessness as their counterweight.",
+     "b": [
+      "King Charles III used his Christmas broadcast on Friday to reflect on the speed of technological change, saying it carried both promise and danger, according to the Associated Press and The Independent. The message, his fifth as king, was recorded earlier in December at Highgrove House, his country home in Gloucestershire, the first time a royal Christmas message has been filmed there. It aired at 3 p.m. in Britain.",
+      "\"Their potential is almost limitless – both for tremendous good and also for great harm,\" the King said of new technologies, according to the full text published by The Independent. He argued that the selflessness people show one another cannot be reduced to computer code or built into a microchip, calling it what sets humans apart from machines, and urged that technology never be allowed to overshadow that light.",
+      "The AP noted that the King did not refer directly to artificial intelligence, but said he has made its responsible development a priority this year, convening meetings in September and again this month with executives from Google DeepMind, Nvidia, OpenAI and Anthropic. The speech also looked back to King George V's first royal broadcast nearly a century ago, and recalled the King and Queen's visit to the United States for the 250th anniversary of independence, The Independent reported.",
+      "## A service without the Queen",
+      "Earlier on Friday, Queen Camilla missed the royal family's Christmas morning service at St. Mary Magdalene Church on the Sandringham estate in Norfolk because she is recovering from flu, CBS News and the AP reported. Buckingham Palace said she was greatly disappointed and hoped to join the family for private celebrations later.",
+      "The King attended with Prince William, Catherine, Princess of Wales, and their three children. He also unveiled a bronze memorial inside the church to his late mother, Queen Elizabeth II, and his father, Prince Philip, designed by the sculptor Ian Rank-Broadley, the AP said. Prince Harry and Meghan spent the holiday in Los Angeles, according to both outlets."
+     ],
+     "w": "The King has made the safe development of AI a personal cause this year, and his Christmas message placed that concern at the centre of the year's most personal royal address.",
+     "x": "Watch for any further meetings the King convenes with technology leaders, and for updates on Queen Camilla's recovery.",
+     "src": [
+      {
+       "n": "Associated Press (CP24)",
+       "u": "https://www.cp24.com/news/world/2026/12/25/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances/"
+      },
+      {
+       "n": "The Independent",
+       "u": "https://uk.news.yahoo.com/king-speech-read-charles-2026-151036588.html"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/"
+      }
+     ],
+     "art": {
+      "id": "vitruvian",
+      "src": "art/vitruvian.jpg",
+      "title": "Vitruvian Man",
+      "artist": "Leonardo da Vinci",
+      "year": "c. 1490",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cp24.com/news/world/2026/12/25/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances/",
+     "m": 1
+    }
+   ],
+   "id": "20261225-pm",
+   "label": "Friday, December 25, 2026",
+   "published": "2026-12-25T17:44:36+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-25",
    "plate": {
