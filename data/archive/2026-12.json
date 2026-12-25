@@ -1,6 +1,336 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-25",
+   "plate": {
+    "id": "leyden-magi",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%27The_Adoration_of_the_Magi%27%2C_engraving_by_Lucas_van_Leyden%2C_Honolulu_Museum_of_Art.jpg/1280px-%27The_Adoration_of_the_Magi%27%2C_engraving_by_Lucas_van_Leyden%2C_Honolulu_Museum_of_Art.jpg",
+    "title": "The Adoration of the Magi",
+    "artist": "Lucas van Leyden",
+    "year": "1513",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Ukraine's Christmas truce expires with no agreement to extend it",
+     "d": "The first of three holiday pauses ended late on Friday, leaving the question of whether the long-range air war resumes until the New Year pause.",
+     "b": [
+      "The 48-hour Christmas ceasefire between Russia and Ukraine officially ended at 11:01 p.m. Kyiv time on Friday, December 25, according to the German news agency dpa and Fox News, which drew on reporting by the Associated Press. As Pax reported in its morning and afternoon editions, Moscow had declined to discuss keeping the guns quiet beyond the agreed schedule. Kremlin spokesman Dmitry Peskov said on Friday that Russia had received no concrete proposals to extend it, Fox News reported.",
+      "The pause, brokered by the United States, did what its backers hoped in one important respect. The US military's European Command said on X that no major long-range strikes had been reported by either side since it began, according to dpa. Before it took hold, Russian missiles had killed at least 20 people across Kyiv, Zaporizhzhia and Dnipro, Ukrainian officials told Radio Free Europe/Radio Liberty.",
+      "Along the front line, the fighting never fully stopped. At least three civilians died on the Ukrainian side on Friday and about 15 were injured in artillery and drone attacks, dpa said, citing official figures. Ukraine's General Staff counted 38 Russian assault attempts on Friday and said Russian forces had used 2,949 small attack drones, compared with about 4,000 the day before. Russia's defence ministry accused Ukraine of thousands of violations; RFE/RL cited a figure of 3,556 and Fox News one of 3,210, and neither could be independently verified.",
+      "## The next two pauses",
+      "Under the arrangement Mr. Trump reached with President Vladimir Putin, two more 48-hour truces are planned, for the New Year and for Orthodox Christmas. Fox News gave the dates as December 31 to January 2 and January 6 to 8, while RFE/RL described them as December 31 to January 1 and January 6 to 7. Moscow rejected Kyiv's proposal for an unbroken ceasefire across the whole period, and the Black Sea was excluded from all three pauses, dpa reported.",
+      "President Volodymyr Zelensky has argued that it would be better not to return to war after the holiday pauses at all. A monitoring group run through US European Command, with Ukrainian and Russian military intelligence officers taking part, is meant to report on compliance several times a day, the Ukrainian negotiator Davyd Arakhamia said, according to RFE/RL. Moscow said it knew nothing of the mechanism. Mr. Trump said of the truce, \"Everybody's happy with the cease-fire,\" RFE/RL reported."
+     ],
+     "w": "The truce showed that both sides can stop the long-range bombardment of cities when they choose to, which is the strongest argument Kyiv and Washington have for making the next pauses longer.",
+     "x": "Watch for whether missile and drone barrages return in the days before the New Year pause, due to begin on December 31, and for whether the US-run monitoring group makes its reports public.",
+     "src": [
+      {
+       "n": "dpa via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/christmas-ceasefire-ukraine-ends-211829766.html"
+      },
+      {
+       "n": "Radio Free Europe/Radio Liberty",
+       "u": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+      },
+      {
+       "n": "Fox News (with AP)",
+       "u": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire"
+      }
+     ],
+     "art": {
+      "id": "homer-sleeve",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg/1280px-Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg",
+      "title": "The Empty Sleeve at Newport",
+      "artist": "Winslow Homer",
+      "year": "1865",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/world/articles/christmas-ceasefire-ukraine-ends-211829766.html",
+     "m": 2
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran war passes 300 days in stalemate as Trump tells Tehran to behave",
+     "d": "With diplomacy stalled since July and shipping through Hormuz still falling, analysts are divided over whether 2027 brings a settlement or more escalation.",
+     "b": [
+      "President Donald Trump marked Christmas Eve with a fresh warning to Iran. Speaking at his Mar-a-Lago estate in Florida on Thursday, he said Iran had been crushed and claimed that its navy and air force had been destroyed, according to Al Jazeera and Outlook India. \"If they don't behave, they're not going to be around too long,\" he said. Days earlier he had said the United States had no immediate plan for further military action, Al Jazeera reported.",
+      "Tehran answered in kind. Ebrahim Azizi, who heads the Iranian parliament's national security committee, said any renewed attack would bring a painful and devastating response, Al Jazeera reported. As the Pax afternoon edition noted, the Revolutionary Guards have threatened Gulf energy production and American AI infrastructure if strikes resume.",
+      "The war, which began on February 28, has now run for some 300 days, Gulf News noted. Al Jazeera described it as effectively a stalemate: the United States carries out low-level attacks inside Iran, while Iran strikes American bases and assets in Gulf states. Kuwait said its air defences responded to hostile drones on Friday, Gulf News reported. Iraq reported drone attacks on three oil tankers in its territorial waters on Thursday, which analysts blamed on Iran, and Iran accused the United States of a drone strike in southern Iraq that killed three Iranians and a commander of the Kataib Hezbollah militia, according to Al Jazeera.",
+      "## Shipping and oil",
+      "Traffic through the Strait of Hormuz keeps shrinking. Gulf News counted 126 crossings in the latest reported week, down 41.4 percent from 215 the week before. The International Maritime Organization has confirmed 183 incidents across Hormuz and nearby waters, with 30 seafarers killed, Outlook India reported. Brent crude settled at $90.80 a barrel on Thursday, according to Gulf News, against about $60 a year ago and a peak above $110 in March, Al Jazeera said.",
+      "Diplomacy has largely stalled since the Islamabad Memorandum was abandoned in July, Al Jazeera said. Analysts it interviewed disagreed about what comes next. Alam Saleh of the Australian National University said he expected a diplomatic breakthrough, with China, Russia and regional powers more involved, while Simon Mabon of Lancaster University predicted a bumpy year of further attacks and sanctions."
+     ],
+     "w": "A war that has cut traffic through the world's most important oil chokepoint and drawn in half the Gulf has no working negotiating track, so each threat carries the risk of a wider round of fighting.",
+     "x": "Watch for any resumption of US air strikes, which Iran says would trigger attacks on regional energy output, and for Qatari mediation, which Al Jazeera said was reported in October but has produced no announcement.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+      },
+      {
+       "n": "Outlook India",
+       "u": "https://www.outlookindia.com/international/trump-christmas-warning-iran-irgc-strait-hormuz-energy-threat"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
+      }
+     ],
+     "art": {
+      "id": "matejko-stanczyk",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jan_Matejko%2C_Sta%C5%84czyk.jpg/1280px-Jan_Matejko%2C_Sta%C5%84czyk.jpg",
+      "title": "Stańczyk",
+      "artist": "Jan Matejko",
+      "year": "1862",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+     "m": 2
+    },
+    {
+     "k": "World · Bangladesh",
+     "h": "Bangladesh fortifies its border as Hasina vows to come home Monday",
+     "d": "The ousted prime minister, sentenced to death in absentia, says she will cross from India, and Dhaka says it will carry out the sentence if she does.",
+     "b": [
+      "Sheikh Hasina, the former prime minister of Bangladesh who has lived in India since she was overthrown in August 2024, will return through the Benapole land port on the morning of Monday, December 28, her Awami League party said in a statement on Friday, according to the Press Trust of India and The Week. Supporters were told to gather in Sharsha, in Jashore district near the border. It was not clear how she would travel without a passport, PTI noted; her passport and national identity card were revoked after her fall, The Week reported.",
+      "The date has shifted several times. A political aide, Abu Obaidha Arin, told AFP and the Associated Press earlier in the week that she would cross on Saturday, but her spokesman said that did not reflect her official position, Al Jazeera reported. An earlier plan for December 16 was abandoned.",
+      "Ms. Hasina, 79, ruled for 15 years before a student-led uprising forced her out. A Bangladeshi court sentenced her to death in absentia in November 2025 for crimes against humanity over the crackdown on the 2024 protests, in which the UN estimates up to 1,400 people were killed. She denies the charges and has dismissed the tribunal as a sham, the AP reported. Her party is banned and did not contest the February election won by the Bangladesh Nationalist Party of Prime Minister Tarique Rahman.",
+      "## Sandbags at the crossing",
+      "The government has made clear she would not be welcomed. Saidur Rahman, press minister at Bangladesh's High Commission in New Delhi, told Reuters that all measures would be taken to carry out her sentence, The Week reported. Border guards have deployed 135 platoons across 11 districts with drones and thermal scanners, about 10,000 personnel in all, according to PTI, and a wall of sandbags now blocks the road to the Benapole crossing, Al Jazeera reported. Bamboo poles have been planted in school fields to stop helicopters landing.",
+      "Dhaka has also turned to India, which has not granted repeated requests to extradite her. \"The question is for the Indian government to answer: What does it want?\" said Shama Obaed Islam, a junior foreign minister, according to Al Jazeera. India's foreign ministry has said she would need Bangladeshi travel documents to return. Political violence has killed at least 26 people since November, AFP reported, citing police and rights groups."
+     ],
+     "w": "A forced crossing by a condemned former leader could set off clashes inside Bangladesh and strain relations with India, its largest neighbour, at a fragile moment for the new government.",
+     "x": "Watch the Benapole crossing on Monday, December 28, and the Awami League's 48-hour shutdown called for Saturday and Sunday, as well as any statement from New Delhi.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
+      },
+      {
+       "n": "Business Standard (PTI)",
+       "u": "https://www.business-standard.com/amp/world-news/bangladesh-on-high-alert-as-hasina-plans-return-govt-warns-of-firm-action-126122500673_1.html"
+      },
+      {
+       "n": "The Week",
+       "u": "https://www.theweek.in/news/world/2026/12/25/sheikh-hasina-to-be-executed-upon-return-bangladesh-govt-defiant-despite-security-concerns.html"
+      },
+      {
+       "n": "Business Standard (AP)",
+       "u": "https://www.business-standard.com/world-news/bangladesh-s-ousted-leader-sheikh-hasina-plans-to-return-home-by-dec-26-126122400170_1.html"
+      },
+      {
+       "n": "India TV (AFP)",
+       "u": "https://www.indiatvnews.com/news/world/sheikh-hasina-plans-comeback-in-bangladesh-on-december-26-after-two-years-in-exile-says-aide-2026-12-23-1062676"
+      }
+     ],
+     "art": {
+      "id": "titian-gritti",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Titian_-_Portrait_of_Doge_Andrea_Gritti_%28detail%29_-_WGA22957.jpg",
+      "title": "Doge Andrea Gritti",
+      "artist": "Titian",
+      "year": "c. 1546",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
+     "m": 2
+    },
+    {
+     "k": "War · Gaza",
+     "h": "Gaza's Christians pray for peace as strikes land near their church",
+     "d": "A fourth Christmas under bombardment was confined to prayers inside Gaza City's only Catholic parish, more than a year into a ceasefire that has not stopped the killing.",
+     "b": [
+      "Dozens of members of Gaza's small Christian community gathered at the Holy Family Church in Gaza City's Zaytoun neighbourhood for Christmas, Al Jazeera reported. Celebrations were limited to prayers inside the church and the lighting of a tree outside on Christmas Eve. It was their fourth Christmas under Israeli attack. The parish priest, Father Gabriel Romanelli, led the prayers, and Al Jazeera's correspondent said the church still shelters at least 300 Christians who have been unable to return home.",
+      "The war came close. On Christmas Eve an Israeli air strike destroyed a residential building near the church as worshippers were gathering for Mass, and people in the area fled into the church for shelter, Middle East Eye reported. It gave no casualty figures.",
+      "Overnight into Friday, Israeli aircraft struck three locations in Gaza after residents had been warned to leave, the Associated Press and Asharq Al-Awsat reported. No casualties were reported, but in Jabaliya, in the north, nearly ten families lost their homes, residents said. The Israeli military said it had hit facilities used by Hamas to make and store weapons.",
+      "## A ceasefire in name",
+      "The US-brokered ceasefire reached in October 2025 halted the heaviest fighting, but Israel continues near-daily strikes that it says target militants. More than 1,800 Palestinians have been killed since the ceasefire began, according to Gaza's health ministry. The two agencies gave different tolls for the period since Prime Minister Gadi Eisenkot took office on December 10: the AP reported at least 70 deaths and Asharq Al-Awsat at least 40, both citing the ministry.",
+      "In Bethlehem, Cardinal Pierbattista Pizzaballa, the Latin Patriarch of Jerusalem, described conditions in the territory at Midnight Mass. \"There is no water, no electricity, no schools, no food,\" he said, according to Al Jazeera. On Friday Israel's military also said that Staff Sergeant Tamir Nimrodi, an 18-year-old soldier taken hostage on October 7, 2023, was most likely killed by an Israeli air strike two days after his abduction, Asharq Al-Awsat reported."
+     ],
+     "w": "The steady toll more than a year after the ceasefire shows how far Gaza remains from peace, and the new Israeli government's approach will shape whether reconstruction can begin.",
+     "x": "Watch whether Mr. Eisenkot follows through on his warning, reported by Al Jazeera, that Israel would dismantle Hamas within months if it does not disarm.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty"
+      },
+      {
+       "n": "Arab News (AP)",
+       "u": "https://www.arabnews.pk/middle-east/israeli-strikes-hit-across-gaza-3011040"
+      },
+      {
+       "n": "Asharq Al-Awsat",
+       "u": "https://english.aawsat.com/arab-world/5356773-israeli-strikes-hit-across-gaza"
+      },
+      {
+       "n": "Middle East Eye",
+       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-bombardment-gaza-targeted-area-near-church-christian-worshippers"
+      },
+      {
+       "n": "Al Jazeera (analysis)",
+       "u": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+      }
+     ],
+     "art": {
+      "id": "millet-angelus",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jean-Fran%C3%A7ois_Millet_%28II%29_001.jpg/1280px-Jean-Fran%C3%A7ois_Millet_%28II%29_001.jpg",
+      "title": "The Angelus",
+      "artist": "Jean-François Millet",
+      "year": "1857–59",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+     "m": 1
+    },
+    {
+     "k": "Health · Cancer",
+     "h": "A personalised mRNA melanoma vaccine wins a fast FDA review",
+     "d": "If approved by June, the Merck and Moderna treatment, built from each patient's own tumour, would be the first mRNA medicine for cancer in the United States.",
+     "b": [
+      "The US Food and Drug Administration has accepted Merck and Moderna's application for intismeran autogene, a personalised cancer vaccine, and granted it priority review, the companies announced on December 22, according to Becker's Hospital Review, OncoDaily and BioSpace. The agency has set a target date of June 28, 2027, for its decision.",
+      "The treatment is meant for adults whose high-risk melanoma, at stage IIB to IV, has been completely removed by surgery, and it is given alongside Merck's immunotherapy drug Keytruda. If approved, it would be the first individualised neoantigen therapy and the first mRNA-based cancer treatment cleared by the FDA, the companies said, according to Becker's.",
+      "## Built for one patient",
+      "Each course is designed from a sample of the patient's own tumour. Scientists identify mutations unique to that cancer, and the vaccine encodes up to 34 of these targets in synthetic messenger RNA, the same kind of genetic instruction used in some COVID-19 vaccines, so that the immune system learns to hunt down any cancer cells that remain. Patients receive up to nine doses, three weeks apart, along with about a year of Keytruda, Becker's reported.",
+      "The application rests on a large phase 3 trial called INTerpath-001, which enrolled 1,137 patients. After a median follow-up of about two years, the combination cut the risk of the cancer returning or of death by 42 percent compared with Keytruda alone, and the risk of distant spread or death by 38 percent, OncoDaily and PharmExec reported. Two years in, 82.2 percent of patients on the combination were free of recurrence, against 70.0 percent on Keytruda alone, OncoDaily said. No new safety concerns emerged, though data on overall survival are not yet mature.",
+      "Questions remain about cost and logistics. The companies have not disclosed a price, and hospitals would have to coordinate tumour sequencing and manufacture with surgery schedules, Becker's noted. BioSpace cited analysts at Jefferies who expect a launch in the second half of 2027. The partners are testing the approach in nine trials covering melanoma, lung, bladder and kidney cancers."
+     ],
+     "w": "A personalised vaccine that cuts the chance of melanoma returning by about two-fifths would open a new class of cancer treatment, and the same method is already being tested against other common cancers.",
+     "x": "The FDA's decision is due by June 28, 2027. Watch for overall-survival data from INTerpath-001 and for results from the lung cancer trials.",
+     "src": [
+      {
+       "n": "Becker's Hospital Review",
+       "u": "https://beckershospitalreview.com/pharmacy/1st-personalized-mrna-cancer-vaccine-gets-fda-priority-review"
+      },
+      {
+       "n": "OncoDaily",
+       "u": "https://oncodaily.com/not-to-miss/fda-mrna-cancer-vaccine-658398"
+      },
+      {
+       "n": "Pharmaceutical Executive",
+       "u": "https://pharmexec.com/view/daily-fda-grants-priority-review-intismeran-plus-keytruda"
+      },
+      {
+       "n": "BioSpace",
+       "u": "https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment"
+      }
+     ],
+     "art": {
+      "id": "wright-alchemist",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Joseph_Wright_of_Derby_The_Alchemist.jpg/1280px-Joseph_Wright_of_Derby_The_Alchemist.jpg",
+      "title": "The Alchemist Discovering Phosphorus",
+      "artist": "Joseph Wright of Derby",
+      "year": "1771",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://beckershospitalreview.com/pharmacy/1st-personalized-mrna-cancer-vaccine-gets-fda-priority-review",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin ends Christmas Day below $50,000 as its holiday rally fades",
+     "d": "The year's biggest crypto assets kept modest gains in thin trading, but bitcoin's brief return above $50,000 did not survive the afternoon.",
+     "b": [
+      "Bitcoin spent most of Christmas Day giving back its early gains. CoinGecko data read by Pax on Friday afternoon, New York time, showed bitcoin at about $49,390, up roughly 1.9 percent over 24 hours, after trading between about $48,400 and $50,630. As the Pax morning edition reported, bitcoin climbed above $50,000 early on Friday for the first time in about two weeks.",
+      "Ether moved less. CoinGecko showed it at about $1,576 at 18:29 UTC, 1:29 p.m. in New York, up 1.4 percent over 24 hours, within a range of roughly $1,529 to $1,623. Five hours earlier, at about 14:32 UTC, DailyCoin's price tracker had shown ether near $1,586, so the second-largest cryptocurrency also drifted lower through the day.",
+      "Holiday conditions magnified the swings. Stock markets in the United States and Europe were closed, and the US spot bitcoin funds that have driven much of this year's buying and selling do not trade again until Monday. Christmas Eve brought about $281.7 million of inflows into those funds, but that left them only $7.6 million up for the shortened week, PreMarket Daily reported.",
+      "## A hard year in perspective",
+      "Even with this week's bounce, bitcoin remains about 45 percent lower than at the start of the year, according to PreMarket Daily. The Crypto Basic noted that the price on Christmas morning was roughly 43.5 percent below its level on Christmas Day 2025, when it traded near $87,235.",
+      "The policy news of the day has already been covered in earlier Pax editions: China's draft rule to outlaw the making, sale and storage of bitcoin mining machines, and the decision by Russia's sanctioned state lender Sberbank to open bitcoin and ether trading to all of its customers. Both point to the same tension, as governments move to control the industry and its hardware even as their own banks bring the assets closer to ordinary savers."
+     ],
+     "w": "Without the US funds trading, holiday prices say little about real demand, which makes Monday's fund flows the first proper test of whether the late-December recovery has support.",
+     "x": "Watch US spot bitcoin and ether fund flows when trading resumes on Monday, December 28, and the final text of China's mining-equipment rule.",
+     "src": [
+      {
+       "n": "CoinGecko (bitcoin)",
+       "u": "https://www.coingecko.com/en/coins/bitcoin/usd"
+      },
+      {
+       "n": "CoinGecko (ether)",
+       "u": "https://www.coingecko.com/en/coins/ethereum"
+      },
+      {
+       "n": "DailyCoin",
+       "u": "https://dailycoin.com/ethereum-price/"
+      },
+      {
+       "n": "PreMarket Daily",
+       "u": "https://premarketdaily.com/2026/12/25/can-bitcoin-hold-near-50000-while-wall-street-is-closed-for-christmas/"
+      },
+      {
+       "n": "The Crypto Basic",
+       "u": "https://thecryptobasic.com/2026/12/25/bitcoin-trades-near-49300-on-christmas-day-down-43-5-from-last-christmas-and-50-from-2024/"
+      }
+     ],
+     "art": {
+      "id": "hogarth-southsea",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/William_Hogarth%2C_The_South_Sea_Scheme%2C_1721%2C_NGA_30435.jpg/1280px-William_Hogarth%2C_The_South_Sea_Scheme%2C_1721%2C_NGA_30435.jpg",
+      "title": "The South Sea Scheme",
+      "artist": "William Hogarth",
+      "year": "1721",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coingecko.com/en/coins/bitcoin/usd",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Truce",
+    "h": "Forty-eight hours of quiet",
+    "d": "A holiday truce in Ukraine ran out late on Christmas night, and with it an old question: is a pause in war a step toward peace or only a rest before the next round?",
+    "b": [
+     "At one minute past eleven on Friday night, Kyiv time, the Christmas truce between Russia and Ukraine ran out. For two days, the long-range missiles and drones that have made Ukrainian cities a nightly target had largely stayed on the ground, according to the US military command that helped monitor the pause. Along the front, people still died: at least three civilians on Friday alone, Ukrainian officials said. In Gaza, a few dozen Christians prayed inside their church while an air strike destroyed a building nearby. A truce, it turns out, is rarely as quiet as the word suggests.",
+     "Still, it is worth noticing what happened. Two governments that agree on almost nothing agreed, for forty-eight hours, to hold back their heaviest weapons, and they largely kept their word. The pause did not end the war, and no one claimed it would. But it showed, in the plainest terms, that the bombardment of cities is a choice that can be unmade.",
+     "## The Truce of God",
+     "The idea is very old. In the eleventh century, bishops in France and later across much of Europe proclaimed what they called the Truce of God, forbidding private warfare on certain days of the week and in holy seasons such as Advent and Lent. Knights and lords were asked to swear to it. It was broken constantly, and yet it lasted for generations, because it gave people a vocabulary for saying that violence had limits and that some days belonged to something other than killing.",
+     "The most famous holiday truce came without any proclamation at all. In December 1914, in parts of the Western Front, British and German soldiers stopped firing on their own initiative. They sang carols across the lines, met in the ground between the trenches, exchanged small gifts and buried their dead. Their commanders disapproved, and the war went on for four more years. But the men who climbed out of the trenches that winter never forgot that the enemy had a face.",
+     "Philosophers have long warned against mistaking such moments for peace itself. Immanuel Kant, in his essay Perpetual Peace, argued that a treaty signed while secretly planning the next war is no peace at all, only a ceasefire. Augustine, in The City of God, made a gentler point: even those who make war, he wrote, do it in the hope of some peace they prefer, so the longing for peace is universal, even when people pursue it by terrible means. And the author of Ecclesiastes, writing long before either of them, set war and peace side by side in the rhythm of human life: \"a time of war, and a time of peace.\"",
+     "## The finger at the lips",
+     "Odilon Redon's Silence shows a pale face emerging from shadow, a finger raised to the lips. It is not quite a command to be quiet; it reads more like an invitation to listen. Redon, who worked in a dreamlike, Symbolist style, often painted faces that seem to be attending to something just beyond the frame. The gesture captures what a truce offers at its best: a pause long enough to hear what the noise usually drowns out, including the voices of the people on the other side. Redon gives no clue to who the figure is or what it has heard, and that restraint is part of the point: silence here is not emptiness but attention.",
+     "For people living under bombardment, a pause means things that no tally of violations records: a night without sirens, a market that stays open, a journey to see relatives that suddenly seems possible. During these two days each side published its own count of the other's breaches, Russia's running into the thousands. The arithmetic of a truce is always disputed. Its human value is easier to see.",
+     "The next pauses are planned for the New Year and for Orthodox Christmas in early January. They may be broken, and they may change nothing. Yet each one makes a small argument that the guns can be stilled when leaders choose to still them. The test is whether anyone can turn three short silences into a longer one, and whether the habit of quiet can outlast the calendar that made room for it."
+    ],
+    "q": "When a war pauses for a holiday, what would it take for the quiet to become the rule rather than the exception?",
+    "art": {
+     "id": "redon-silence",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Odilon_Redon%2C_Le_Silence.jpg/1280px-Odilon_Redon%2C_Le_Silence.jpg",
+     "title": "Silence",
+     "artist": "Odilon Redon",
+     "year": "c. 1900",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "dpa via Yahoo News",
+      "u": "https://www.yahoo.com/news/world/articles/christmas-ceasefire-ukraine-ends-211829766.html"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty"
+     },
+     {
+      "n": "Middle East Eye",
+      "u": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-bombardment-gaza-targeted-area-near-church-christian-worshippers"
+     },
+     {
+      "n": "Radio Free Europe/Radio Liberty",
+      "u": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261225-ev",
+   "label": "Friday, December 25, 2026",
+   "published": "2026-12-25T21:42:52+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-25",
    "plate": {
