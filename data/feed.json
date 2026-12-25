@@ -1,6 +1,401 @@
 {
- "updated": "2026-12-24T21:46:25+00:00",
+ "updated": "2026-12-25T12:46:24+00:00",
  "editions": [
+  {
+   "edition": "Morning",
+   "date": "2026-12-25",
+   "plate": {
+    "id": "nga-140821",
+    "src": "https://api.nga.gov/iiif/bb2cfe3e-170d-4118-b942-57610470f952/full/!1280,1280/0/default.jpg",
+    "title": "The Holy Family with Saint John the Baptist",
+    "artist": "Annibale Carracci",
+    "year": "1590",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Gulf",
+     "h": "Iran ties reopening Hormuz to an end of the war as mine claims mount",
+     "d": "Tehran's foreign minister set out his price for reopening the world's busiest oil chokepoint while Washington accused Iran of inventing mine strikes.",
+     "b": [
+      "Iran's foreign minister, Abbas Araghchi, said on Friday that the Strait of Hormuz would reopen only once the United States stopped attacking Iran and the war came to an end, according to Al Jazeera, Iran International and Türkiye Today. He was speaking in Tashkent, the capital of Uzbekistan, at a press briefing held at the Iranian embassy, Iran's state broadcaster Press TV reported.",
+      "Mr. Araghchi said the war would end if Washington accepted the conditions Iran had already laid out, and he described Iran's military actions as lawful self-defence. He insisted that his country could not be besieged or isolated, pointing to a recent regional summit held in Tehran. Iran International said he also discussed sanctions and economic pressure with Uzbekistan's president, Shavkat Mirziyoyev.",
+      "Iran has spelled out those terms in more detail elsewhere. In an interview with Al Jazeera, reported by Middle East Eye, Mr. Araghchi listed six demands: formal recognition of a shipping route designated by Iran and Oman, the lifting of US sanctions imposed after the collapse of a memorandum agreed in Islamabad in July, a smaller American military presence in the region, the return of oil waivers granted in June, the release of frozen Iranian funds, including money held in Qatar, and an end to fighting on all fronts, including Israel's attacks on Lebanon. He said that, at Qatar's urging, Iran had shortened its proposed timetable so that the strait could reopen on the second day after the United States acted.",
+      "## A dispute over mines",
+      "The two sides are also arguing over what is actually damaging ships. Late on Thursday, Iran's navy said another tanker had caught fire after striking a mine, and that 12 vessels it accused of violating its rules had hit mines east of the strait in two days, Türkiye Today reported, citing the Tasnim news agency. Early on Friday, Iran's army said two more tankers had exploded and burned after hitting mines east of the strait, north of Ghanem Island, Al Jazeera reported. None of the ships was named, and none of the claims has been independently verified.",
+      "Washington rejected the account. Treasury Secretary Scott Bessent wrote on X on Thursday that Iran's Revolutionary Guards were lying. \"The only mines in Iran are the underground ones,\" he added, according to Türkiye Today. Industry sources and an analysis by Agence France-Presse have pointed to drone and missile strikes, rather than mines, as the cause of recent tanker incidents. AFP found that attacks on ships since October have averaged about one a day, up from one every three days.",
+      "The toll is spreading beyond Iran's own waters. Two Indian sailors from the tanker MT Al Tarf, struck off Oman on Thursday, were still missing in the latest reports, as Pax reported on Thursday. In Iraq, government spokesman Haider al-Aboudi put losses from attacks on tankers near Basra at about $700 million, and said a delegation led by Hadi al-Amiri would travel to Iran within two days, according to Iran International. The outlet also said US Central Command reported on Tuesday that American forces had redirected 175 commercial vessels and disabled eight others since the US naval blockade resumed in July.",
+      "Iran's army separately said its air defences had destroyed a US MQM-170 drone south of Qeshm Island, a claim that could not be confirmed."
+     ],
+     "w": "Iran is using the strait as leverage for a political settlement, and as long as its demands and Washington's position stay far apart, shipping and energy prices across the Gulf remain hostage to the war.",
+     "x": "Watch for any US reply to Iran's terms, for the Iraqi delegation's visit to Tehran in the coming days, and for new shipping alerts from the British maritime agency UKMTO.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+      },
+      {
+       "n": "Iran International",
+       "u": "https://www.iranintl.com/en/202612259263"
+      },
+      {
+       "n": "Türkiye Today",
+       "u": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209"
+      },
+      {
+       "n": "Middle East Eye",
+       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-hormuz-could-be-reopened-two-days-if-conditions-met"
+      },
+      {
+       "n": "Press TV",
+       "u": "https://www.presstv.co.uk/Detail/2026/12/25/784029/iran-cannot-be-besieged-or-isolated-fm-araghchi"
+      }
+     ],
+     "art": {
+      "id": "raphael-castiglione",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg/1280px-Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg",
+      "title": "Portrait of Baldassare Castiglione",
+      "artist": "Raphael",
+      "year": "1514–15",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Ukraine's Christmas truce nears its end without long-range strikes",
+     "d": "Both sides report breaches along the front, but the first of three holiday pauses has spared cities from missile and drone barrages for two days.",
+     "b": [
+      "The 48-hour Christmas ceasefire between Russia and Ukraine was due to end at 11:01 p.m. Kyiv time on Friday, December 25, having largely held against the long-range missile and drone attacks that have battered Ukrainian cities, according to the Associated Press, Euronews and AFP. The pause, requested by President Donald Trump and brokered by the United States, began late on Wednesday.",
+      "President Vladimir Putin said on Thursday that both sides were observing the truce and that no strikes had been made deep inside Russian or Ukrainian territory, Euronews reported. \"If there are any minor violations, they are of no significant consequence,\" he said. President Volodymyr Zelensky said no Russian missile strikes, aerial bombs or mass drone attacks had been recorded, while adding that Russian violations were still being logged, AFP reported via TheJournal.ie.",
+      "The front line was not quiet. Ukrainian police said on Friday that Russian attacks on Christmas Eve killed two people and wounded six in the eastern Donetsk region, the AP reported. A drone hit a residential building in Kherson, wounding two people, according to Ukraine's emergency service, and the Moscow-installed head of occupied Zaporizhzhia, Yevgeny Balitsky, said a Ukrainian drone had wounded a 15-year-old boy.",
+      "## Rival tallies",
+      "Russia's defence ministry said on Friday that Ukrainian forces had broken the ceasefire 3,210 times in 24 hours, the state news agency TASS reported, a figure neither the AP nor Euronews could verify. A day earlier, the ministry had cited 346 violations. Ukraine's army said Russian forces had committed more than 100 violations and attacks on Thursday, mostly along the front, according to AFP.",
+      "Washington is watching more closely than in past truces. Davyd Arakhamia, who leads the ruling party's faction in Ukraine's parliament, said the United States was monitoring the pause through a system run from US European Command, with Ukrainian and Russian intelligence officers reporting to it several times a day, PBS NewsHour reported. His account has not been independently confirmed.",
+      "There were small humanitarian gestures. On Thursday, Ukraine received the bodies of 251 soldiers and Russia 22, according to the Russian military journalist Alexander Kots, cited by AFP. The truce also followed a mid-December exchange of 1,002 prisoners of war on each side, and Mr. Zelensky said his teams were working on another.",
+      "The pause began after a heavy Russian barrage that killed 17 people, as Pax reported on Wednesday. Two more 48-hour truces are planned, from December 31 to January 2 and from January 6 to 8, around Orthodox Christmas. Kyiv has asked for the guns to stay silent for two weeks, and the leaders of Britain, France, Germany, Italy and Poland, with the heads of the European Commission and European Council, have called for a full ceasefire from December 24 to January 8. Mr. Putin said Russia had received no other requests, and Moscow has not agreed to an extension. AFP said US-led talks on a permanent settlement have made little progress."
+     ],
+     "w": "Two days without missile and drone barrages on cities give Ukrainians rare relief in winter, and a working monitoring channel could become the basis for a longer ceasefire if both sides choose to use it.",
+     "x": "Watch whether fighting resumes after the truce expires late on Friday, and whether the New Year pause begins on December 31 as planned.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+      },
+      {
+       "n": "Associated Press (via ClickOrlando)",
+       "u": "https://www.clickorlando.com/news/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
+      },
+      {
+       "n": "TheJournal.ie (AFP)",
+       "u": "https://www.thejournal.ie/ukraine-russia-christmas-truce-7268946-Dec2026/"
+      },
+      {
+       "n": "PBS NewsHour",
+       "u": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
+      }
+     ],
+     "art": {
+      "id": "hasui-inokashira",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Remaining_Snow_at_Inokashira.jpg/1280px-Remaining_Snow_at_Inokashira.jpg",
+      "title": "Remaining Snow at Inokashira",
+      "artist": "Kawase Hasui",
+      "year": "1920",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+     "m": 2
+    },
+    {
+     "k": "World · Vatican",
+     "h": "Pope Leo turns his Christmas message to the children of war",
+     "d": "In his blessing to the city and the world, the pope singled out Gaza, Ukraine and Sudan and condemned violations of humanitarian law.",
+     "b": [
+      "Pope Leo XIV used his Christmas Day message on Friday to speak for children caught in war, naming the young people of Gaza, Ukraine and Sudan, according to the Associated Press and EWTN News. He spoke from the central balcony of St. Peter's Basilica after celebrating Christmas morning Mass, giving the traditional Urbi et Orbi blessing, Latin for \"to the city and to the world\". The AP said about 25,000 people filled St. Peter's Square.",
+      "The pope described the darkness and cold suffered by children in Gaza, whose hardship he said had worsened because of insufficient humanitarian aid and recent rains. He spoke of the darkness and cold faced by children in Ukraine and decried civilian casualties there. Of Sudan, he spoke of children going hungry in what the AP reported he called a \"seemingly endless war\" that has left millions without food or medicine.",
+      "EWTN News said he chose to single out only those three places, while referring more broadly to the many conflicts under way around the world, in which he said grave violations of international humanitarian law were also taking place. He did not mention the war involving Iran and the Gulf states by name in the accounts Pax reviewed.",
+      "## Beyond the battlefields",
+      "Pope Leo also turned to children far from front lines: abandoned children and orphans, children forced to grow up on the streets or to work, and children denied the right to be born, according to EWTN News. He criticised societies driven more by the pursuit of profit and success than by care for people, and thanked those who look after the sick, the poor, the marginalised and migrants. He called for what EWTN translated as a renewed awakening of conscience.",
+      "In his homily at the morning Mass, delivered from the basilica's central altar, he warned against putting economic interests ahead of human life and raised the challenges posed by artificial intelligence, the AP reported. Before the blessing, he rode through the square in the popemobile to greet people who had not fitted inside the basilica and had followed the Mass on large screens, EWTN said. He then offered Christmas greetings in a series of languages; the AP counted 10 including Latin, while EWTN listed nine.",
+      "The day before, at Christmas Night Mass in St. Peter's, he urged Catholics to serve humanity especially where it is wounded and humiliated, Euronews reported. Drawing on the prophet Isaiah and on Pope Paul VI's idea of universal fraternity, he said humanity has often been unable to heal wounds it caused itself, and he stressed justice, moderation and solidarity.",
+      "The message came as Christians in Bethlehem marked a subdued but more hopeful Christmas, as Pax reported on Thursday, and as a ceasefire in Gaza that began in October 2025 remained fragile. The Gaza health ministry says at least 1,820 people have been killed in the territory since that truce began, The New Arab reported."
+     ],
+     "w": "The Christmas address is one of the most widely heard moral statements of the year, and by choosing Gaza, Ukraine and Sudan the pope put three of the world's worst humanitarian crises in front of a global audience.",
+     "x": "Watch whether the Ukraine truce is extended when it expires late on Friday, and whether more aid reaches Gaza as winter rains continue.",
+     "src": [
+      {
+       "n": "Associated Press (via WGCU)",
+       "u": "https://www.wgcu.org/2026-12-25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message"
+      },
+      {
+       "n": "EWTN News",
+       "u": "https://www.ewtnnews.com/vatican/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/25/pope-leo-xiv-urges-service-to-a-wounded-and-humiliated-humanity-at-christmas-night-mass"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/mixed-christmas-hormuz-tensions-strikes-yemen-and-gaza"
+      }
+     ],
+     "art": {
+      "id": "nga-213210",
+      "src": "https://api.nga.gov/iiif/94c9a0c9-8954-4bb0-85a2-6fd2c9e70ea9/full/!1280,1280/0/default.jpg",
+      "title": "Rest on the Flight into Egypt",
+      "artist": "Simone Cantarini",
+      "year": "1640s",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.wgcu.org/2026-12-25/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message",
+     "m": 2
+    },
+    {
+     "k": "Politics · Cuba",
+     "h": "Trump calls Cuba a 'failed nation' and won't rule out regime change",
+     "d": "The president's Christmas Eve remarks, alongside new US military drills in the Caribbean, deepen fears in Havana of American military action.",
+     "b": [
+      "President Donald Trump called Cuba a \"failed nation\" on Thursday and declined to rule out seeking the end of its government, according to Al Jazeera and Fox News. Speaking to reporters at his Mar-a-Lago estate in Florida on Christmas Eve, after his annual calls with children through NORAD's Santa tracker, he was asked whether regime change in Havana was his goal. \"We'll see what happens,\" he replied.",
+      "Mr. Trump said the island was in a very weakened state and tied that to his administration's actions in Venezuela. \"We've taken over Venezuela,\" he said, adding that Venezuela no longer supports Cuba, Al Jazeera reported. The United States captured Venezuela's president, Nicolás Maduro, in January, and Mr. Trump said then that Cuba's oil supply from Venezuela would be cut off, Al Jazeera reported in March.",
+      "He said Secretary of State Marco Rubio had been speaking with Cuban officials a great deal, and that Washington would not accept a Cuban military that posed even a small threat to the United States. Earlier on Thursday, Mr. Trump told NBC News he would decide within the next couple of weeks whether military operations were necessary, according to Al Jazeera.",
+      "## Drills near Guantanamo",
+      "The remarks came as US Southern Command announced maritime and amphibious training in the Caribbean, including near Cuba and the US naval base at Guantanamo Bay, Al Jazeera reported. Fox News said the president was questioned amid reports that troop numbers at Guantanamo were growing. Neither outlet gave figures.",
+      "Havana has tried to lower the temperature. Cuba's top diplomat in Washington, Lianys Torres Rivera, told Al Jazeera this week that her country was not a threat to the United States and remained open to dialogue despite sanctions and what she called a fuel blockade. The United Nations has warned of a fuel emergency in Cuba that is straining its health system amid nationwide blackouts, according to Al Jazeera.",
+      "Mr. Trump also turned to Iran. \"They better behave,\" he said of Tehran, warning that otherwise its leaders would not be around much longer, Fox News reported. Asked about a New York Times report that Iranian drones contained Nvidia chips, he dismissed it by saying the chips could not be very good because the drones were doing little damage. He also said Iran's navy and air force were gone.",
+      "On Venezuela, Fox reported, he said major oil companies including Chevron and ExxonMobil were moving in and claimed that the United States was earning billions of dollars every week. He also said he had spoken to the leaders of Ukraine and Russia about the holiday ceasefires.",
+      "The president has linked Cuba to the Iran war for months. In March, he said he wanted to finish with Iran first and that change in Cuba would be just a question of time, while praising Mr. Rubio's handling of the island, Al Jazeera reported at the time."
+     ],
+     "w": "A US move against Cuba, coming on top of the takeover in Venezuela and the war with Iran, would stretch American forces further and raise the stakes for a country already short of fuel and power.",
+     "x": "Watch for Mr. Trump's decision on military action within the \"couple of weeks\" he described, and for the scale of the Southern Command exercises near Cuba.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation"
+      },
+      {
+       "n": "Fox News (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/politics/articles/trump-weighs-iran-cuba-during-235905283.html"
+      },
+      {
+       "n": "Al Jazeera (via Yahoo News), March 2026",
+       "u": "https://www.yahoo.com/news/articles/trump-says-regime-change-cuba-223741778.html"
+      }
+     ],
+     "art": {
+      "id": "david-tuileries",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+      "title": "The Emperor Napoleon in His Study",
+      "artist": "Jacques-Louis David",
+      "year": "1812",
+      "pos": "50% 25%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+     "m": 2
+    },
+    {
+     "k": "Markets · Asia",
+     "h": "Asian shares slip in thin Christmas trade as chip stocks weigh",
+     "d": "With Wall Street, Europe and oil trading shut, the few markets open on Friday paused after US stocks' second straight weekly gain.",
+     "b": [
+      "Stocks in Tokyo and Shanghai edged lower on Friday in light Christmas trading, with most of the world's big markets closed for the holiday, the Associated Press reported. Markets in the United States and Europe were shut, and so was trading in oil.",
+      "Japan's Nikkei 225 index fell about 0.6 percent to close near 60,245. Ad-hoc News put the decline at 370.35 points, to 60,245.04, while the AP gave a closing level of 60,247.34. Chipmaking and technology shares led the fall, including Advantest, Tokyo Electron, the memory maker Kioxia and SoftBank Group, according to Ad-hoc News. Losers narrowly outnumbered gainers on the Tokyo exchange's Prime market, by 776 to 708. The Shanghai Composite index slipped 0.4 percent to 3,568.51, and shares in Thailand edged higher, the AP said.",
+      "## Wall Street's holiday finish",
+      "The pause followed a firm close in New York. In Thursday's shortened Christmas Eve session, the S&P 500 rose 0.7 percent, the Dow Jones Industrial Average 0.9 percent and the Nasdaq composite 0.6 percent, giving US stocks a second straight winning week, the AP reported. The S&P 500 is now within 5 percent of its record high, after falling nearly 12 percent below it the week before.",
+      "Two forces from Washington and Beijing are pulling in different directions. The United States and China have agreed to extend their trade truce into July, which has lifted sentiment. But President Donald Trump has said he will sign a bill tightening limits on Chinese access to advanced chip technology, and Beijing has protested and could retaliate, possibly through its control of rare earths, the AP said. Investing.com also cited the chip bill as a weight on Japanese chip stocks.",
+      "Oil has eased from its recent highs. Brent crude, the international benchmark, last traded at $88.22 a barrel, down 0.3 percent, after reaching nearly $94 two days earlier, according to the AP. It was around $72 in February, before the United States and Israel attacked Iran. The US benchmark closed at $80.23. CoinDesk said crude fell for a second day on Thursday after Mr. Trump said he had no immediate plans to resume strikes on Iran.",
+      "Borrowing costs remain a concern for investors. The yield on the 10-year US Treasury note held at 5.03 percent, unchanged from late Wednesday, the AP said. High interest rates and the prospect of tougher regulation have kept shares in artificial intelligence and chip companies volatile.",
+      "In currency markets, the dollar was little changed at 161.90 Japanese yen, from 161.97, and the euro was steady at $1.0703, according to the AP.",
+      "Trading volumes are likely to stay low until the new year. US markets reopen on Monday, December 28."
+     ],
+     "w": "US stocks have climbed back to within 5 percent of their record, but the recovery rests on a fragile US-China truce, oil prices that still depend on the war with Iran, and Treasury yields above 5 percent.",
+     "x": "Watch whether Mr. Trump signs the chip bill and how China responds, and how oil trades when markets reopen on Monday, December 28.",
+     "src": [
+      {
+       "n": "Associated Press (via ClickOnDetroit)",
+       "u": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+      },
+      {
+       "n": "Ad-hoc News",
+       "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-0-61-prozent-lower-at-60-245-04-on-friday/70701163"
+      },
+      {
+       "n": "Investing.com",
+       "u": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+      }
+     ],
+     "art": {
+      "id": "nga-54946",
+      "src": "https://api.nga.gov/iiif/e53de9e6-93b7-4992-bc12-d51def477309/full/!1280,1280/0/default.jpg",
+      "title": "A Grain Merchant",
+      "artist": "Guercino",
+      "year": "c. 1620",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+     "m": 2
+    },
+    {
+     "k": "Health · COVID-19",
+     "h": "WHO says COVID vaccines still guard against severe illness and death",
+     "d": "The agency's advisers kept the current vaccine recipe as a new variant spreads, saying existing shots remain highly protective for those most at risk.",
+     "b": [
+      "COVID-19 vaccines now in use continue to provide a high level of protection against severe disease and death, including against the variants currently circulating, the World Health Organization said this week, according to Euronews and AFP. The finding came from WHO's Technical Advisory Group on COVID-19 Vaccine Composition, which reconvened on December 7 for its twice-yearly decision on the vaccine recipe, according to the text of the statement published by Mirage News.",
+      "The advisers left their recommendation unchanged: vaccines based on a single antigen from the LP.8.1 strain remain the preferred choice. Other versions, such as those based on the XFG or NB.1.8.1 strains, or other approaches that produce broad and strong antibody responses, could also be used, the statement said. Several manufacturers using mRNA or protein-based technology have already updated their shots to LP.8.1 or XFG.",
+      "The group urged countries to consider routine vaccination for the people at highest risk of severe disease, whether or not they had been vaccinated before. It said vaccination should not be delayed while waiting for vaccines with an updated recipe.",
+      "## A shifting variant picture",
+      "The virus continues to change. XFG remains the most common variant worldwide, but its share is falling as a newer one, PJ.2.1, grows, according to Euronews. Several countries in Europe and the Americas have reported a rising share of PJ.2.1 alongside more positive tests, hospital admissions and detections in wastewater, AFP reported via Malay Mail. NB.1.8.1 and its descendant PQ.16.1.1 dominate in Southeast Asia and the Western Pacific.",
+      "There was also reassurance in the wider data. All WHO regions recorded lower test positivity than at the same point in previous years, the agency said, though it noted that a consistent seasonal pattern for the virus has not yet emerged.",
+      "WHO's initial risk evaluation of PJ.2.1, dated November 19, rated the variant's overall risk as low, with low confidence. The document says PJ.2.1 descends from the JN.1 family and carries 24 changes in its spike protein compared with the lineage it came from. Its share of sequenced samples worldwide rose from 1.0 percent to 11.6 percent over about two months, reaching 25.7 percent in Canada and 13.8 percent in the United States. Blood from people given LP.8.1-based vaccines showed no greater antibody evasion against PJ.2.1 than against most other variants tested, and WHO said protection against severe disease is expected to hold up better than protection against infection. It cautioned that reporting of hospital admissions and deaths to the agency has fallen sharply, which limits what can be known.",
+      "WHO advisers are also tracking a separate coronavirus. In a statement on December 24, the agency's virus evolution group said a near-complete genome from one of three MERS cases reported in Urumqi, China, was 99.87 percent identical to a sequence taken from a camel in Kazakhstan. The group said genetic similarity alone does not prove how the patients were infected, and the source remains under investigation."
+     ],
+     "w": "Vaccines remain the main defence for older and vulnerable people, and WHO's verdict means countries can keep vaccinating with the shots they already have rather than waiting for a new formula.",
+     "x": "Watch whether PJ.2.1 keeps spreading through the northern winter, and for the advisers' next twice-yearly review of the vaccine recipe.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://euronews.com/2026/12/23/covid-19-vaccines-remain-effective-against-severe-illness-and-death"
+      },
+      {
+       "n": "Malay Mail (AFP)",
+       "u": "https://www.malaymail.com/news/world/2026/12/24/covid-19-vaccines-still-protect-against-severe-disease-despite-evolving-variants-who-says/248277"
+      },
+      {
+       "n": "WHO statement (via Mirage News)",
+       "u": "https://www.miragenews.com/covid-19-vaccine-antigen-composition-statement-1798924/"
+      },
+      {
+       "n": "World Health Organization: PJ.2.1 risk evaluation",
+       "u": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/19112026_pj.2.1_initial_risk_evaluation.pdf"
+      },
+      {
+       "n": "World Health Organization: TAG-VE statement on MERS",
+       "u": "https://who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus"
+      }
+     ],
+     "art": {
+      "id": "nga-53459",
+      "src": "https://api.nga.gov/iiif/33dc1ce1-17a0-4e6b-baea-c37aedeae777/full/!1280,1280/0/default.jpg",
+      "title": "The Young Mother",
+      "artist": "Cornelis Bega",
+      "year": "1631",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://euronews.com/2026/12/23/covid-19-vaccines-remain-effective-against-severe-illness-and-death",
+     "m": 2
+    },
+    {
+     "k": "Space · Station",
+     "h": "A stuck clamp slows the Christmas Eve repair of the station's cooling",
+     "d": "Astronauts got partway through swapping a failed ammonia pump, leaving the International Space Station on one cooling loop for longer than planned.",
+     "b": [
+      "Two astronauts spent six hours and 20 minutes outside the International Space Station on Thursday, December 24, beginning the replacement of a failed cooling pump, but a jammed part kept them from finishing the first stage of the job, NASA said.",
+      "NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk switched their suits to battery power at 7:22 a.m. Eastern time, CBS News reported, and the spacewalk ended at 1:42 p.m. It was the 287th spacewalk in support of the station's assembly and upkeep, the sixth for Mr. Menon and the third for Mr. Kutryk, according to NASA.",
+      "## What got done",
+      "The pair removed two of the four quick-disconnect lines that carry ammonia coolant to the failed pump module and unplugged three of its five electrical connectors, NASA said. They also loosened bolts on both the broken module and the spare that will replace it, and moved a grapple bar that will help shift both units around the station's truss.",
+      "The trouble came with a clamp-like spool positioning device that has to be taken off before a disconnect line can be removed. It stuck, and the astronauts did not attempt the fourth line. Flight controllers gave them other tasks instead. Engineers will study photographs the spacewalkers took of the device to work out a new way to remove the remaining lines, which must come off before the old pump can be exchanged, NASA said.",
+      "NASA had planned a second spacewalk for Saturday, December 26, to install the spare, with a third possible on Tuesday, December 29. The agency now says one or more further spacewalks will be needed and that their dates are being re-evaluated.",
+      "The station has been running on a single external cooling loop since Monday, December 21, when the pump on Loop B stopped and a circuit breaker upstream of it tripped, according to CBS News. Attempts to restart it failed. The other loop, Loop A, is working normally, and NASA has said the station remains in a stable configuration. To limit heat, controllers have powered down equipment in several modules. CBS said that if both loops failed, most operations on the American side of the station could have to stop, possibly forcing the crew home early. The replacement pump weighs about 780 pounds and is one of three spares kept on the station.",
+      "The mood on the radio stayed light. \"All we want for Christmas is a new pump module,\" astronaut Luke Delaney told the spacewalkers as they set out, according to CBS. He and NASA's Jessica Watkins were to operate the station's robotic arm. Seven people are aboard: Mr. Menon, Mr. Kutryk, Ms. Watkins and Mr. Delaney, and the Russian cosmonauts Pyotr Dubrov, the station commander, Anna Kikina and Sergey Teteryatnikov. All will spend Christmas and New Year's Day in orbit."
+     ],
+     "w": "Cooling is essential to the station's electronics and experiments, and while one loop can keep the crew safe, a long delay leaves the outpost with no backup if the second loop falters.",
+     "x": "Watch for NASA's new date for the next spacewalk and its plan for freeing the stuck clamp.",
+     "src": [
+      {
+       "n": "NASA",
+       "u": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair/"
+      },
+      {
+       "n": "NASA",
+       "u": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/"
+      }
+     ],
+     "art": {
+      "id": "galileo-moon",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Galileos_Original_Moon_Drawings_%283053656871%29.jpg",
+      "title": "Drawings of the Moon",
+      "artist": "Galileo Galilei",
+      "year": "1609",
+      "pos": "50% 50%"
+     },
+     "good": false,
+     "u": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin tops $50,000 as China moves to outlaw mining machines",
+     "d": "A Christmas rally through a large options expiry coincided with a Chinese draft rule that could reach the factories supplying most of the world's miners.",
+     "b": [
+      "Bitcoin climbed above $50,000 on Christmas morning for the first time in about two weeks. CoinDesk said it rose almost 5 percent over 24 hours to more than $50,600 by around 6 a.m. Eastern time on Friday, while ether gained about 3 percent to roughly $1,611. CoinGape put bitcoin at about $50,007 roughly an hour after a large batch of options expired. Even after the bounce, bitcoin remained down about 18 percent for December, CoinDesk reported on Thursday.",
+      "The rise came through the year's last quarterly options expiry on the Deribit exchange at 8 a.m. UTC. CoinGape put the total at about $10.83 billion, with $9.49 billion in bitcoin contracts and $1.34 billion in ether; TokenPost's earlier snapshot was close to $11 billion. Traders who had bet on falling prices were forced to buy back: CoinGape counted $147.9 million in liquidations over a day, about $105 million of them from short positions.",
+      "CoinDesk attributed the move to easing caution across markets, with oil falling for a second day on Thursday after President Donald Trump said he had no immediate plans to resume attacks on Iran, and technology shares rising. Thin holiday trading can magnify such swings. US spot bitcoin funds took in about $282 million on Thursday, and ether funds about $36 million, according to SoSoValue data cited by CoinGape. The funds reopen on Monday.",
+      "## Beijing targets the hardware",
+      "The bigger policy news came from China. Its economic planning agency, the National Development and Reform Commission, has proposed widening the country's ban on cryptocurrency mining to cover the machines themselves, according to CoinDesk, Cointelegraph and crypto.news. A draft notice published on December 22 defines mining to include importing, transferring, producing, selling, using, storing, repairing and modifying mining machines, as well as running mining pools and software. Public comments are open until January 21, 2027.",
+      "The rule could reach far beyond China's borders. Three China-founded companies, Bitmain, MicroBT and Canaan, make most of the world's bitcoin mining machines; crypto.news cited a 2023 Frost & Sullivan estimate that put their combined market share at 95.4 percent. CoinDesk noted that Canaan earned 59 percent of its 2025 revenue outside China, and crypto.news said the draft does not say how machines built only for foreign customers would be treated.",
+      "China already lists crypto mining as an industry to be eliminated under a 2024 government catalogue, according to crypto.news, yet it still accounts for about 11.7 percent of bitcoin's computing power, third behind the United States at 35.6 percent and Russia at 18.1 percent, according to Hashrate Index figures cited by crypto.news. In February, the People's Bank of China and seven other agencies barred equipment makers from selling machines inside mainland China.",
+      "Separately, CoinDesk reported that research notes published on Tuesday by Anthropic, credited to its AI model Claude, found a couple of flaws in a proposed bitcoin upgrade meant to guard against future quantum computers, while judging its backup cryptography sound."
+     ],
+     "w": "If Beijing enforces the draft, it could disrupt the supply of mining hardware worldwide, pushing more of a strategic industry toward the United States and Russia, which already host most of the network's computing power.",
+     "x": "Watch US fund flows when markets reopen on Monday, December 28, and any changes to China's draft before comments close on January 21.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
+      },
+      {
+       "n": "CoinGape",
+       "u": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/china-bitcoin-mining-ban-hardware-manufacturers/"
+      },
+      {
+       "n": "Cointelegraph",
+       "u": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban"
+      }
+     ],
+     "art": {
+      "id": "ramelli-machine",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Le_diverse_et_artificiose_machine_del_capitano_Agostino_Ramelli_-_DPLA_-_f72dca1da89b6190a6eb63e11b9ab8ae_%28page_607%29.jpg/1280px-Le_diverse_et_artificiose_machine_del_capitano_Agostino_Ramelli_-_DPLA_-_f72dca1da89b6190a6eb63e11b9ab8ae_%28page_607%29.jpg",
+      "title": "A Machine, from Le diverse et artificiose machine",
+      "artist": "Agostino Ramelli",
+      "year": "1588",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+     "m": 2
+    }
+   ],
+   "id": "20261225-am",
+   "label": "Friday, December 25, 2026",
+   "published": "2026-12-25T12:46:24+00:00"
+  },
   {
    "edition": "Evening",
    "date": "2026-12-24",
@@ -2415,369 +2810,6 @@
    "id": "20261222-pm",
    "label": "Tuesday, December 22, 2026",
    "published": "2026-12-22T17:38:08+00:00"
-  },
-  {
-   "edition": "Morning",
-   "date": "2026-12-22",
-   "plate": {
-    "id": "holbein-henry",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Portrait_of_King_Henry_VIII.jpg",
-    "title": "Portrait of King Henry VIII, after Holbein",
-    "artist": "Hans Holbein the Younger (follower)",
-    "year": "16th century",
-    "pos": "50% 30%"
-   },
-   "stories": [
-    {
-     "k": "War · Gulf",
-     "h": "Iran says it fired missiles at a U.S. Patriot battery in Kuwait",
-     "d": "The Revolutionary Guards framed the strike as payback for an American move near Jask, widening a Gulf war that keeps pulling in America's hosts.",
-     "b": [
-      "Iran's Revolutionary Guards said they launched surface-to-surface missiles at an American Patriot air defence battery at Ali Al Salem Air Base in Kuwait, according to statements carried by Iranian state media and reported by Agence France-Presse and The National. Gulf News, citing Reuters, said the Guards put the launch on Monday, December 21, with their statement and Kuwait's response following early on Tuesday.",
-      "The Guards described the attack as retaliation for what they called a violation of Iranian airspace and a failed American attack on sites near Jask, a coastal district of Hormozgan province that faces the Gulf of Oman. There was no independent account of any American operation near Jask, and U.S. Central Command did not immediately comment, The National reported.",
-      "## What Kuwait said",
-      "Kuwait's armed forces said on social media early on Tuesday that the country's air defences were engaging hostile missiles and drones. \"Kuwaiti Air Defenses are currently responding to hostile missile and drone threats,\" the army said, as quoted by AFP. Sirens sounded across the country, according to the Kuwaiti state news agency, cited by The Times of Israel. The army said explosions heard by residents came from interceptions.",
-      "Kuwait did not say where the attack came from and gave no details of damage or casualties. Its statement did not confirm the Guards' claim that the Patriot site was hit, and Gulf News noted that any damage to the battery had not been independently established.",
-      "Ali Al Salem has been targeted before. On December 14 the Guards struck a communications centre at the base that Iran said was used to guide American drones, The National reported. In late November a drone attack in Kuwait killed two Italians working for the German arms maker Rheinmetall. Italy and Kuwait blamed Iran, which denied involvement, and Kuwait summoned Iran's ambassador, according to AFP.",
-      "The war began with American and Israeli strikes on Iran on February 28. Direct fighting between Iran and Israel largely stopped in April, but Tehran has kept striking Gulf states that host American forces, The Times of Israel noted. At sea the contest continues: Britain's maritime trade agency said three vessels were hit by unidentified projectiles in or near the Strait of Hormuz on Monday, two of them catching fire. Since October, attacks in the strait have averaged about one a day, up from about one every three days, while the United States keeps up its own blockade of Iranian ports.",
-      "The claimed strike came a day after an American strike in Iraq that Iraqi officials condemned, as Pax reported on Monday evening."
-     ],
-     "w": "Each Iranian strike on a host country raises the cost for Gulf governments of having American forces on their soil, and tests whether Washington will answer with strikes inside Iran.",
-     "x": "Watch for a U.S. Central Command statement on Jask and the Kuwait claim, and for any American response before Israel's prime minister meets President Trump on Tuesday.",
-     "src": [
-      {
-       "n": "The National",
-       "u": "https://www.thenationalnews.com/news/gulf/2026/12/22/kuwait-attack-iran-drones/"
-      },
-      {
-       "n": "The Times of Israel",
-       "u": "https://www.timesofisrael.com/irans-irgc-says-it-struck-us-patriot-missile-defense-system-at-kuwait-airbase/"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
-      },
-      {
-       "n": "AFP via Free Malaysia Today",
-       "u": "https://www.freemalaysiatoday.com/category/world/2026/12/22/kuwait-intercepts-missile-attack-as-iran-s-guards-say-targeted-us-patriot-system"
-      }
-     ],
-     "art": {
-      "id": "rembrandt-storm",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Rembrandt_van_Rijn_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_P21s24_-_private_collection.jpg/1280px-Rembrandt_van_Rijn_-_Christ_in_the_Storm_on_the_Sea_of_Galilee_-_P21s24_-_private_collection.jpg",
-      "title": "The Storm on the Sea of Galilee",
-      "artist": "Rembrandt",
-      "year": "1633",
-      "pos": "50% 35%"
-     },
-     "good": false,
-     "u": "https://www.thenationalnews.com/news/gulf/2026/12/22/kuwait-attack-iran-drones/",
-     "m": 2
-    },
-    {
-     "k": "Diplomacy · Israel",
-     "h": "Eisenkot meets Trump at Mar-a-Lago with Iran at the top of the list",
-     "d": "Israel's new prime minister has his first face-to-face test with Trump as the White House weighs fresh strikes on Iran and Gaza's next phase.",
-     "b": [
-      "Israel's prime minister, Gadi Eisenkot, is due to meet President Donald Trump at Mar-a-Lago in Palm Beach, Florida, on Tuesday, December 22. The White House schedule set the talks for 5 p.m. and about an hour and a quarter, and Mr Eisenkot is expected to fly home the same day, according to The Forward.",
-      "The meeting was originally pencilled in for January, but Mr Trump asked for it to be brought forward, Israel Hayom reported. Axios noted that it will be Mr Trump's first meeting as president with an Israeli leader other than Benjamin Netanyahu. Mr Eisenkot, a former army chief of staff, took office earlier this month after an October 27 election left the Knesset without a clear majority. He governs with Avigdor Lieberman as defence minister.",
-      "## Iran first",
-      "Iran dominates the agenda. Mr Trump has said he will decide on next steps after the new year and is weighing strikes on Iran's nuclear programme and other strategic targets, Axios reported. Israel Hayom said the talks would also cover coordination on defending Gulf states and a tighter economic squeeze on Tehran. The open question, it said, is whether Mr Eisenkot shares his predecessor's aim of toppling the Iranian government or only of weakening it. According to Axios, he wants to counter Iran without pursuing regime change and will argue that any new offensive should aim at a lasting settlement.",
-      "The issue has already split Israeli politics. Mr Netanyahu said that on December 9, his last full day in office, he ordered preparations for a large strike, and he has accused Mr Eisenkot and Mr Lieberman of calling it off, The Forward reported. Mr Trump has been warm in public. \"I believe that Gadi is a great warrior,\" he told reporters last week.",
-      "## Gaza, the Saudis and aid",
-      "Gaza is the second item. Israel Hayom said the two leaders would discuss the 20-point plan, including an agreement between the Board of Peace and Egypt to train thousands of Palestinian police, whose recruits Israel's Shin Bet is vetting. Saudi normalisation is also on the table: American deals to supply F-35 jets and nuclear research to Riyadh are linked to the kingdom joining the Abraham Accords, though a Gulf source told the paper it would happen only once Iran can no longer threaten Gulf states directly.",
-      "Money matters too. The current American military aid agreement, worth $3.8 billion a year, runs to September 2028, and Mr Eisenkot is expected to ask for a ten-year extension, or at least five years, The Forward reported. Mr Trump said last month that the United States would stop providing that aid at the end of this year."
-     ],
-     "w": "The meeting will show whether Washington and Israel's new government agree on the goal of any renewed war with Iran, a choice that shapes oil markets, Gulf security and Gaza's fragile ceasefire.",
-     "x": "Watch for statements after the talks on Tuesday evening and for any signal on Iran strikes, which Mr Trump has said he will decide after the new year.",
-     "src": [
-      {
-       "n": "Axios",
-       "u": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
-      },
-      {
-       "n": "Israel Hayom",
-       "u": "https://www.israelhayom.com/2026/12/20/trump-eisenkot-meeting-mar-a-lago-iran-saudi-gaza/"
-      },
-      {
-       "n": "The Forward",
-       "u": "https://forward.com/news/869931/eisenkot-trump-mar-a-lago-israel-us"
-      }
-     ],
-     "art": {
-      "id": "terborch-munster",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Suyderhoef-nachTerborch-Frieden_von_M%C3%BCnster-1648_%28sw%29.jpg/1280px-Suyderhoef-nachTerborch-Frieden_von_M%C3%BCnster-1648_%28sw%29.jpg",
-      "title": "The Peace of Münster, 1648",
-      "artist": "Jonas Suyderhoef after Gerard ter Borch",
-      "year": "1650",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
-     "m": 2
-    },
-    {
-     "k": "World · Malaysia",
-     "h": "Malaysia's Barisan Nasional quits Anwar's government",
-     "d": "The coalition's exit strips Anwar Ibrahim of his two-thirds majority, rattles the ringgit and puts Malaysia's four-year experiment in unity government at risk.",
-     "b": [
-      "Barisan Nasional, the coalition led by the United Malays National Organisation, withdrew its support for Prime Minister Anwar Ibrahim on Monday, December 21, saying it had lost confidence in his leadership, Al Jazeera reported. The coalition's chairman, Ahmad Zahid Hamidi, who was also deputy prime minister, said all of its ministers and deputy ministers would resign.",
-      "Mr Zahid said the break followed Mr Anwar's plan to replace him as deputy prime minister with another senior UMNO figure, which he said breached the November 2022 agreement that created the unity government, according to Nation Thailand, citing Reuters. UMNO wants parliament dissolved at once so voters can give a fresh mandate. Mr Zahid also rejected Mr Anwar's claim the previous week that there had been attempts to topple the government, calling it a distraction from that demand.",
-      "## Anwar's numbers",
-      "Mr Anwar said in a televised address that his government still commands a comfortable majority and can govern to the end of the parliamentary term, Al Jazeera reported. Barisan Nasional holds 30 seats. Mr Anwar also has the backing of 13 opposition and independent lawmakers who signed a support agreement earlier this year, and on Tuesday he said he had assurances from 126 of the 218 sitting members of parliament, according to Malaysian outlets compiled by MustShareNews.",
-      "Losing the coalition does cost him the two-thirds majority needed to change the constitution, which could stall reforms such as a proposed limit of two terms for prime ministers, Al Jazeera and Reuters noted. The ringgit fell to 4.194 to the dollar after the announcement, its weakest level in more than a year, Nation Thailand reported.",
-      "## A reshuffle on hold",
-      "Mr Anwar moved quickly to reshape his cabinet. Al Jazeera reported that Defence Minister Mohamed Khaled Nordin of UMNO would become deputy prime minister. But UMNO's supreme council then rejected all cabinet posts, and Mr Khaled did not attend his swearing-in on Tuesday, according to MustShareNews, citing The Star and Bernama. On the king's advice, Mr Anwar has put further appointments on hold until formal resignation letters arrive. Some Barisan Nasional ministers have told the king they want to stay.",
-      "The unity government was formed after the November 2022 election produced a hung parliament. The next general election must be held by February 2028, though Mr Anwar can call one sooner."
-     ],
-     "w": "Malaysia is a major trading economy on the Strait of Malacca, and a prolonged political fight could unsettle investors and slow the reforms Mr Anwar has promised.",
-     "x": "Watch whether the remaining UMNO ministers resign formally, whether Mr Anwar fills the posts, and whether pressure builds for an early election.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
-      },
-      {
-       "n": "Nation Thailand",
-       "u": "https://www.nationthailand.com/news/asean/40074868"
-      },
-      {
-       "n": "MustShareNews",
-       "u": "https://mustsharenews.com/barisan-nasional-ministers-withdrawal/"
-      }
-     ],
-     "art": {
-      "id": "nga-43665",
-      "src": "https://api.nga.gov/iiif/04f70c24-26e2-4ba1-b6c4-a1018dfa0b89/full/!1280,1280/0/default.jpg",
-      "title": "Thomas Carlyle",
-      "artist": "Alphonse Legros",
-      "year": "1837",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
-     "m": 2
-    },
-    {
-     "k": "Politics · Congress",
-     "h": "House sends AI chip export curbs to Trump on a 331-0 vote",
-     "d": "A unanimous Congress, stung by the Nvidia smuggling scandal, wants tracking built into advanced chips and a firm ban on top-tier sales to China.",
-     "b": [
-      "The House of Representatives voted 331 to 0 on Monday, December 21, to pass a package of export controls on advanced semiconductors, sending it to President Donald Trump, ABC News and the Associated Press reported. The Senate had passed the measure unanimously in a rare weekend session on Sunday, as Pax reported on Monday morning.",
-      "The vote came on the last day the House was expected to sit before the new Congress convenes on January 3. The 98-page bill was carved out of the annual defence policy bill, which stalled over Iran funding and other disputes, according to the AP.",
-      "## What the bill does",
-      "ABC News identified the measure as the Export Controls Modernization Act. It sorts chips into two tiers based on performance: a restricted tier that includes Nvidia's Blackwell processors and a covered tier that includes the older H200. Exported chips would have to carry location-verification technology or other safeguards against diversion. The bill raises penalties for violations, lengthens the time prosecutors have to bring cases, and directs agencies to work more closely with allies on chipmaking equipment, the AP reported.",
-      "Representative Gregory Meeks, the top Democrat on the Foreign Affairs Committee, said it would require the administration to tell Congress when certain chips are cleared for sale to China and would ban sales of Blackwell chips there. The committee's Republican chairman, Brian Mast, called it the most comprehensive set of export controls Congress had ever passed.",
-      "## The Nvidia backdrop",
-      "Lawmakers in both parties have been investigating how Nvidia's most advanced chips reached China. Commerce Secretary Howard Lutnick faced a sharp Senate hearing last week over whether he had been too lax, and told senators the administration was working on a rule to improve chip tracking, the AP reported. Mr Meeks accused the administration of weakening export controls; Representative Bill Foster, an Illinois Democrat, described the bill as a first step toward making sure chips sent abroad cannot be smuggled or diverted to China, Russia, North Korea or Iran. Lawmakers from both parties had complained that the administration was slow to respond as Nvidia's technology turned up in China, the AP said.",
-      "Neither ABC nor the AP reported whether Mr Trump intends to sign. China said the measure undermines the sovereignty of other countries, Anadolu Agency reported, and the AP noted that tighter controls raise the risk of Chinese retaliation. The European Union also voiced regret over the restrictions and urged Washington to reconsider them, Euronews reported on Tuesday."
-     ],
-     "w": "The bill would put into law limits that have shifted with each administration, shaping who can build the most powerful AI systems and adding friction to U.S.-China relations.",
-     "x": "Watch for Mr Trump's decision to sign or veto, for the European Union's next step, and for any countermeasures from Beijing.",
-     "src": [
-      {
-       "n": "ABC News",
-       "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
-      },
-      {
-       "n": "PBS NewsHour (AP)",
-       "u": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
-      },
-      {
-       "n": "Anadolu Agency",
-       "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
-      },
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-morning"
-      }
-     ],
-     "art": {
-      "id": "nga-42407",
-      "src": "https://api.nga.gov/iiif/40f1138a-1954-43db-b6c6-24e14f0e7ece/full/!1280,1280/0/default.jpg",
-      "title": "Vermont Lawyer",
-      "artist": "Horace Bundy",
-      "year": "1841",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
-     "m": 2
-    },
-    {
-     "k": "Markets · Stocks",
-     "h": "Chip stocks slide before the bell as the 10-year yield holds above 5%",
-     "d": "The export bill and pricier money cool a holiday-week rally, with Nvidia sharply lower and investors bracing for possible Fed rate rises.",
-     "b": [
-      "Stock futures were mixed early on Tuesday, December 22, as semiconductor shares fell after Congress passed new limits on chip exports. Futures on the Dow Jones Industrial Average were up about 0.2 percent, while S&P 500 futures were down about 0.2 percent and Nasdaq-100 futures about 1 percent lower, Yahoo Finance reported. Nvidia fell roughly 4 percent in premarket trading.",
-      "The Indian brokerage news service Upstox said Nvidia, Micron, AMD, Intel and other chipmakers were down as much as 6 percent before the open, following a sell-off in Asian technology shares. South Korea's Kospi fell 2.2 percent, Japan's Nikkei 0.7 percent and Shanghai's composite index 0.6 percent, while Hong Kong's Hang Seng was flat. The Cboe volatility index, Wall Street's fear gauge, rose about 3.7 percent to near 17.6, according to Yahoo Finance's market data.",
-      "## A strong Monday",
-      "The drop follows a solid start to the holiday week. On Monday the S&P 500 rose 0.66 percent to about 7,349, the Dow gained 0.45 percent to about 49,799 and the Nasdaq-100 added 0.26 percent, according to Upstox. Yahoo Finance said chip shares were also unsettled by the export bill, which drew a sharp rebuke from China, and by a letter from Nvidia's chief executive, Jensen Huang, to employees amid scrutiny over smuggling of the company's chips.",
-      "Borrowing costs remain the market's main worry. The yield on the 10-year Treasury note stood a little above 5 percent. Traders see about an 85 percent chance that the Federal Reserve raises rates by a quarter point in January, according to CME FedWatch data cited by FXStreet, after the central bank's hawkish guidance. Brent crude was near $90 a barrel, up about 1.3 percent, as fighting in the Gulf continued, Upstox reported.",
-      "## The week's data",
-      "Investors will see the Conference Board's consumer confidence index for December on Tuesday, with economists expecting 101.5, down from 103.3 in November, along with the Richmond Fed's manufacturing survey, Yahoo Finance said. The more important release is Wednesday's reading of the personal consumption expenditures price index, the Fed's preferred inflation gauge, which Upstox said is due on Wednesday. Yahoo Finance said traders were also watching for the seasonal year-end gains known as the Santa Claus rally, with no notable company earnings scheduled for Tuesday."
-     ],
-     "w": "With yields above 5 percent and a rate rise priced in, the market's recent records rest on narrow ground, and chipmakers that led the rally are most exposed to the new export rules.",
-     "x": "Watch Wednesday's PCE inflation figure, which will shape expectations for a Fed rate rise at the central bank's January meeting.",
-     "src": [
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
-      },
-      {
-       "n": "Upstox",
-       "u": "https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-signal-mixed-open-on-dec-22-nvidia-micron-tech-other-stocks-to-watch/article-205471/"
-      },
-      {
-       "n": "FXStreet",
-       "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-and-xrp-lose-ground-amid-extended-range-trading-202612220948"
-      }
-     ],
-     "art": {
-      "id": "leger-contrast",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg/1280px-Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg",
-      "title": "Contrast of Forms",
-      "artist": "Fernand Léger",
-      "year": "1913",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-     "m": 2
-    },
-    {
-     "k": "Space · Starship",
-     "h": "SpaceX catches its first V3 booster and puts Starship in orbit",
-     "d": "Flight 16 brought the giant booster back to the tower and sent its ship into orbit, with a ship catch to follow for the first full recovery.",
-     "b": [
-      "SpaceX launched the 16th test flight of its Starship rocket from Starbase, Texas, on Monday, December 21, lifting off from the site's second launch pad at about 3:14 p.m. local time, and caught the Super Heavy booster in the arms of the launch tower minutes later, Engadget and Teslarati reported. The tower's arms grabbed Booster 23 roughly six and a half minutes after liftoff. It was the first catch of the larger third-generation, or V3, booster, and the first booster catch since Flight 8 in March 2025, according to Teslarati.",
-      "\"Super Heavy has been caught by Mechazilla!\" the company posted, using its nickname for the tower. The launch had been called off on Sunday about 21 minutes before liftoff because of what SpaceX described as a significant leak in its ground-side propellant loading system, Spaceflight Now reported.",
-      "## Into orbit",
-      "The upper stage, Ship 43, flew on after separating from Booster 23. After an initial path that stopped short of orbit, SpaceX gave a go for orbit and fired a single Raptor engine to settle into an orbit about 275 kilometres high, Teslarati reported. The ship then began releasing 24 of SpaceX's larger Starlink V3 internet satellites, three of them fitted with cameras to watch the heat shield. Engadget said all systems looked good.",
-      "The next step is the hardest. SpaceX plans to bring the ship home and catch it at the tower about 22 and a half hours after launch, which falls on Tuesday afternoon, but only if the systems needed for re-entry, the landing burn and the approach are healthy. Otherwise it can steer the ship to a splashdown in the Pacific. Success would make this the first full recovery of an orbital launch system, with both stages caught for reuse.",
-      "## Why NASA is watching",
-      "On Flight 15 in November, SpaceX caught a Starship upper stage for the first time but lost the booster after it ran low on fuel, and the company says it increased the propellant held in reserve for this flight. Starship is also NASA's lunar lander for the Artemis programme. SpaceX must still prove it can store and transfer super-cold propellant in orbit, a ship-to-ship transfer expected in 2027, and it is slated to fly an uncrewed lunar landing demonstration by the end of that year, Spaceflight Now reported. For the Artemis 3 mission, planned for no earlier than mid-2027, a Starship fitted with a docking adapter is due to link up with NASA's Orion capsule for about two hours. SpaceX has not said whether it will fly this booster or ship again."
-     ],
-     "w": "A rocket whose two stages can both be caught and flown again would cut the cost of reaching orbit dramatically and is central to America's plans to return to the Moon.",
-     "x": "Watch for the ship's return and tower catch attempt on Tuesday afternoon, Texas time, and for whether SpaceX tries the catch or steers the ship to a Pacific splashdown.",
-     "src": [
-      {
-       "n": "Engadget",
-       "u": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
-      },
-      {
-       "n": "Spaceflight Now",
-       "u": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
-      },
-      {
-       "n": "Teslarati",
-       "u": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
-      }
-     ],
-     "art": {
-      "id": "leonardo-flying",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Leonardo_da_vinci%2C_Drawing_of_a_flying_machine.jpg",
-      "title": "Drawing of a Flying Machine",
-      "artist": "Leonardo da Vinci",
-      "year": "c. 1485",
-      "pos": "50% 50%"
-     },
-     "good": true,
-     "u": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
-     "m": 2
-    },
-    {
-     "k": "Culture · Archaeology",
-     "h": "Egypt unveils a Saqqara burial shaft linked to Ramses II's scholar son",
-     "d": "Sarcophagi bearing the names of Prince Khaemwaset and his mother may help settle where the man often called the first Egyptologist was laid to rest.",
-     "b": [
-      "Egyptian archaeologists have uncovered a burial shaft in South Saqqara, near Cairo, holding sarcophagi inscribed with the names of Prince Khaemwaset, a son of Ramses II, and of his mother, Queen Isetnofret I, the country's antiquities authorities announced on Monday, December 21. Prime Minister Mostafa Madbouly toured the site, Daily News Egypt reported. Mr Madbouly called the find part of Egypt's civilisational treasures and urged that digging continue with the latest scientific methods.",
-      "The find was made by a joint team from Egypt's Supreme Council of Antiquities and Misr University for Science and Technology, in its fifth season at the East Tabbet el-Geish site. The shaft is about 11 metres deep and opens onto several chambers dating to the 19th Dynasty, roughly 3,200 years ago, according to TRT World and Greek Reporter. TRT said the team had worked at the site for five years and made the discovery about two months ago, and that Mr Fathy descended into the shaft on Sunday to see it.",
-      "## What the chambers held",
-      "In the main chamber the team found a pink granite sarcophagus carrying the queen's name and royal titles, and west of it a second pink granite sarcophagus bearing Khaemwaset's name. A third sarcophagus inscribed with the prince's name and titles lay in a sealed chamber found in its original condition, Daily News Egypt reported. Mr Madbouly called the find part of Egypt's civilisational treasures and urged that digging continue with the latest scientific methods. The excavators also recovered alabaster funerary vessels and amulets. Reports differed on the amulets' stones, with Daily News Egypt listing carnelian, turquoise and faience.",
-      "Tourism and Antiquities Minister Sherif Fathy said one of the prince's sarcophagi may have been made early in his life, but stressed that this remains a hypothesis until technical and textual studies are done. Hisham El-Leithy, acting secretary-general of the antiquities council, said the find would not by itself answer every question about where Khaemwaset was buried, or why there are two sarcophagi with his name.",
-      "## A prince who studied the past",
-      "Khaemwaset, Ramses II's fourth son, served as high priest of the god Ptah at Memphis and restored monuments that were already ancient in his day, which has led scholars to call him one of the first people to study Egypt's past. His burial place has long been uncertain; earlier proposals placed it at or near the Serapeum at Saqqara, without conclusive proof.",
-      "Not everyone is ready to celebrate. The archaeologist Monica Hanna told the Associated Press, as quoted by TRT World, that the discovery's importance would be judged by the peer-reviewed publication that follows rather than by the press conference."
-     ],
-     "w": "If confirmed, the find would shed light on one of ancient Egypt's most intriguing royals and on burial customs at the height of the New Kingdom, while giving Egypt's tourism drive a fresh draw.",
-     "x": "Watch for the team's scientific reports on the inscriptions and the sealed chamber; officials have not said when the shaft will open to visitors.",
-     "src": [
-      {
-       "n": "Daily News Egypt",
-       "u": "https://dailynewsegypt.com/2026/12/21/madbouly-visits-saqqara-dig-that-uncovered-burial-chambers-linked-to-ramses-iis-son/"
-      },
-      {
-       "n": "TRT World",
-       "u": "https://www.trtworld.com/article/1a58ac0e4eef"
-      },
-      {
-       "n": "Greek Reporter",
-       "u": "https://greekreporter.com/2026/12/21/burial-chamber-ramses-ii-son-egypt/"
-      }
-     ],
-     "art": {
-      "id": "nga-61322",
-      "src": "https://api.nga.gov/iiif/e1e16771-b3b2-48b0-9d0d-7ed0c68d2c39/full/!1280,1280/0/default.jpg",
-      "title": "Daniel Heinsius",
-      "artist": "Jan Lievens",
-      "year": "1607",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://dailynewsegypt.com/2026/12/21/madbouly-visits-saqqara-dig-that-uncovered-burial-chambers-linked-to-ramses-iis-son/",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Bitcoin holds near $45,000 as Stripe's Bridge wins a trust charter",
-     "d": "Prices sit in extreme fear, but the plumbing for regulated dollar stablecoins is being built ahead of the GENIUS Act taking effect in January.",
-     "b": [
-      "Bitcoin traded around $45,000 early on Tuesday, December 22, after two days of losses, and ether was near $1,450, FXStreet reported. The Block's price data showed bitcoin at about $44,860, little changed over 24 hours, and ether down about 1.8 percent. On Monday afternoon CoinMarketCap had bitcoin at $44,974, down 3.9 percent over a day, and ether at $1,478, down 4.5 percent.",
-      "Sentiment is grim. FXStreet put a widely watched fear and greed index at 12, which counts as extreme fear, and Blockhead said bitcoin had fallen about 24 percent so far in December, its worst December since 2013. The total value of all cryptocurrencies stood near $1.67 trillion, CoinMarketCap said. Pax reported on Monday evening that bitcoin had slipped below $45,000 as investment funds kept selling.",
-      "## Money, not hype",
-      "Analysts point to tight money as the main drag. Traders see about an 85 percent chance that the Federal Reserve will raise rates in January, according to CME FedWatch data cited by FXStreet. U.S. spot bitcoin exchange-traded funds lost about $902 million in the week to December 18, though a small inflow on Friday ended a six-day run of withdrawals, CoinMarketCap reported, citing SoSoValue. James Butterfill of the asset manager CoinShares linked the weakness to tighter monetary conditions.",
-      "## Rules for digital dollars",
-      "Policy is moving faster than prices. Bridge, a stablecoin company owned by the payments firm Stripe, said on Monday that the Office of the Comptroller of the Currency had given final approval for Bridge National Trust Bank, Blockhead reported. The charter lets it issue dollar-backed stablecoins and hold customers' digital assets, but not take deposits. Circle won a similar approval in July. In Asia, the South Korean payments firm Kakao Pay said on Monday it would work with Coinbase on a stablecoin tied to the won, though it named no issuer or launch date.",
-      "The approvals come as federal agencies race to finish rules for the GENIUS Act, the 2025 stablecoin law, which takes effect on January 18. The OCC began accepting licence applications on December 14 and the FDIC approved its final rule on December 10, but the Fed's top supervisor, Michelle Bowman, has said finishing the central bank's rule before the deadline will be difficult, according to Blockhead.",
-      "In the courts, a Delaware judge ruled on Monday that the crypto firm Galaxy Digital wrongfully walked away from its $1.2 billion merger with the custodian BitGo and must pay $100 million plus interest, The Block reported. BitGo shares rose about 8 percent after hours."
-     ],
-     "w": "Federal charters and the GENIUS Act are pulling stablecoins inside the banking system, a shift that could outlast this winter's price slump and extend the dollar's reach into digital payments.",
-     "x": "Watch Wednesday's PCE inflation data, the large Christmas options expiry, and whether the Fed finishes its stablecoin rule before January 18.",
-     "src": [
-      {
-       "n": "FXStreet",
-       "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-and-xrp-lose-ground-amid-extended-range-trading-202612220948"
-      },
-      {
-       "n": "CoinMarketCap",
-       "u": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-21-2026"
-      },
-      {
-       "n": "Blockhead",
-       "u": "https://www.blockhead.co/2026/12/22/27-days-to-genius-bridge-wins-its-charter-asia-moves/"
-      },
-      {
-       "n": "The Block",
-       "u": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
-      }
-     ],
-     "art": {
-      "id": "caravaggio-matthew",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_Calling_of_Saint_Matthew_by_Carvaggio.jpg",
-      "title": "The Calling of Saint Matthew",
-      "artist": "Caravaggio",
-      "year": "1599–1600",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-and-xrp-lose-ground-amid-extended-range-trading-202612220948",
-     "m": 2
-    }
-   ],
-   "id": "20261222-am",
-   "label": "Tuesday, December 22, 2026",
-   "published": "2026-12-22T12:46:25+00:00"
   }
  ]
 }
