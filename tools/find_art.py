@@ -17,7 +17,17 @@ PORT = re.compile(r"portrait|head of|bust of")
 HUMAN = re.compile(r"portrait|head of|bust of|young (man|woman)|\bwoman\b|\bman\b|girl|boy|lady|gentleman|mother|seated figure|female|male")
 words = [a.lower() for a in args if not a.startswith("--")]
 lib = json.load(open(os.path.join(root, "art-library.json")))["art"]
-recent = set(json.load(open(os.path.join(root, "data/art-used.json"))).get("recent", [])[:150])
+import datetime
+from zoneinfo import ZoneInfo
+sys.path.insert(0, os.path.join(root, "tools"))
+from publish import blocked_art
+log = json.load(open(os.path.join(root, "data/art-used.json")))
+today = datetime.datetime.now(ZoneInfo("America/New_York")).date()
+recent = blocked_art(log, today.isoformat())[0]
+launched, last = log.get("launched"), log.get("last", {})
+live = bool(launched) and today.isoformat() >= launched
+soon = (today - datetime.timedelta(days=90)).isoformat()   # ran 2 to 3 months ago: allowed, but listed after everything else
+def tier(a): d = last.get(a["id"], ""); return 1 if live and d >= launched and d > soon else 0
 hits = []
 for a in lib:
     if a["id"] in recent or a.get("tone") == "graphic": continue
@@ -28,7 +38,7 @@ for a in lib:
     score = sum(w in hay for w in words) if words else 1
     if people and score and PORT.search(hay): score += 0.5
     if score: hits.append((score, a))
-hits.sort(key=lambda x: -x[0])
+hits.sort(key=lambda x: (tier(x[1]), -x[0]))
 for s, a in hits[:n]:
     print(f'{a["id"]:<22} {a["artist"]}, "{a["title"][:60]}" ({a["year"]}) [{", ".join(a.get("tags", [])[:6])}]{" tone=battle" if a.get("tone") else ""}')
 print(f"-- {len(hits)} matches", file=sys.stderr)

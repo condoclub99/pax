@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Pax</title>
+<meta name="description" content="The day's news in three free editions, set against great art. 8 AM, 1 PM and 5 PM ET.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pax">
+<meta property="og:title" content="Pax">
+<meta property="og:description" content="The day's news in three free editions, set against great art.">
+<meta property="og:url" content="https://pax.99thcondo.workers.dev/">
+<meta property="og:image" content="https://pax.99thcondo.workers.dev/art/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pax, over Melencolia I by Albrecht Dürer">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
@@ -117,6 +128,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--lapis);outline-offs
   <ol class="list" id="list"></ol>
   <div class="otd" id="otd" hidden></div>
   <p class="note" id="srcNote"></p>
+  <div id="frontSign"></div>
 </main>
 
 <style>
@@ -136,7 +148,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--lapis);outline-offs
 .srcs b{font-weight:500;color:var(--ink)}
 .srcs a{color:var(--lapis)}
 .body p:first-child::first-letter{font-family:"Cormorant Garamond",serif;float:left;font-size:62px;line-height:.82;padding:6px 8px 0 0;color:var(--lapis)}
-.psign .prow{display:flex;gap:8px;margin:8px 0}.psign input[type=email]{flex:1;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}.psign button{min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:6px;background:var(--ink);color:var(--bg);font:inherit;cursor:pointer}.pchk{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--soft);margin:0 0 8px}
+.pnote{font-size:13px;color:var(--soft);margin-top:6px}.psign .prow{display:flex;gap:8px;margin:8px 0}.psign input[type=email]{flex:1;min-width:0;min-height:44px;padding:0 12px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}.psign button{min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:6px;background:var(--ink);color:var(--bg);font:inherit;cursor:pointer}.pchk{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--soft);margin:0 0 8px}
 .box{margin:26px 0 0;padding:14px 18px 2px;border-left:2px solid var(--gold);background:var(--paper)}
 .box h3{font-size:20px;font-style:italic;font-weight:500}
 .box p{margin:4px 0 14px}
@@ -241,5 +253,6 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--lapis);outline-offs
 </div>
 
 <script src="app.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a494c7d2597e44c4a420bea7af2d61eb"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

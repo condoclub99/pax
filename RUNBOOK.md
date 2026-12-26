@@ -82,7 +82,7 @@ Pax reads like a calm, literate newspaper.
 
 ## 4. Choose the art
 
-The library has about 4,000 works: the original hand-picked set plus about 3,600 from the National Gallery of Art in Washington (ids `nga-…`). **Don't read the whole file.** Search it with `python3 tools/find_art.py WORD WORD … [--deaths] [--reflection] [-n 25]`, which hides graphic works and anything recently used. Add `--deaths` for any story that reports deaths, strikes or casualties. Pick one artwork per story by its tags. The art should echo the story's theme without being literal or crass. Favor the great names and spread picks across eras, media and artists.
+The library has about 4,000 works: the original hand-picked set plus about 3,600 from the National Gallery of Art in Washington (ids `nga-…`). **Don't read the whole file.** Search it with `python3 tools/find_art.py WORD WORD … [--deaths] [--reflection] [-n 25]`, which hides graphic works and anything that can't run yet. Add `--deaths` for any story that reports deaths, strikes or casualties. Pick one artwork per story by its tags. The art should echo the story's theme without being literal or crass. Favor the great names and spread picks across eras, media and artists.
 
 - **Fits:** a war story gets Goya, Callot or Uccello. A summit gets The Ambassadors or The Surrender of Breda. Medicine gets Rembrandt's Anatomy Lesson or Vesalius. AI gets Dürer's Draughtsman, Melencolia or The Creation of Adam. A flood gets Doré's Deluge.
 - **Never** use religious or death imagery for a light story.
@@ -92,7 +92,10 @@ The library has about 4,000 works: the original hand-picked set plus about 3,600
   - For killings, strikes, wars and disasters, use restrained, symbolic works: ruins (Hubert Robert, Piranesi), empty or stormy landscapes (Friedrich, Turner, Cézanne), diplomacy (The Ambassadors, The Surrender of Breda, The Peace of Münster), solitary or grieving figures drawn with restraint (Van Gogh's Sorrow, Munch), or abstraction (Malevich, Mondrian, Klee, Kandinsky, Delaunay).
   - `publish.py` refuses graphic works and battle scenes next to reports of deaths.
 - **Range:** the library covers the Renaissance through early modern art. That includes engravings, woodcuts, Japanese prints, Cubism (Gris, Delaunay, Popova, Gleizes), abstraction (Malevich, Mondrian, Kandinsky, Klee, Lissitzky), and Klimt, Munch and Redon. It all has to read as high art, and the site shows everything in black and white. Mix the eras across an edition so it doesn't feel repetitive.
-- **No repeats, ever close together.** Every image in an edition must be different: the plate, each story and the Reflection. None may appear in the first 150 entries of `data/art-used.json` "recent", about a week of editions. `publish.py` refuses any repeat, so check that list before choosing.
+- **No repeats, ever close together.** Every image in an edition must be different: the plate, each story and the Reflection. `data/art-used.json` tracks every use, and `publish.py` refuses a repeat that's too soon:
+  - **Before launch** (`"launched": null`): nothing from the last 150 uses, about a week.
+  - **After launch** (`"launched": "YYYY-MM-DD"`, set by the owner's go-ahead only): a picture may run again only once every 2 to 3 months. Under 60 days is refused; `find_art.py` lists anything 60 to 90 days old last, so prefer the rest. Pictures used before launch count as unused.
+  - `python3 tools/art_count.py` shows how many pictures are used and left.
 - **Plate:** the edition's "plate", its big top image, must be its **own** artwork. Never reuse the lead story's art. Choose a work that sums up the whole edition's mood.
 - **Favor portraits of people.** About two of every three images in an edition (plate, stories and Reflection together) should be portraits or works whose subject is a person. Search with `--people` first, e.g. `python3 tools/find_art.py leader power --people`, and only fall back to landscapes, cities or abstraction when no human subject fits the story. War and disaster stories still need dignified art: a solemn portrait, never suffering bodies.
 - **Use the library only.** Never invent an art id or image URL.

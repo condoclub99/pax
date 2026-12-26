@@ -41,6 +41,22 @@ def save(p, obj):
         f.write("\n")
     os.replace(tmp, p)
 
+RECENT = 150      # before launch: no artwork returns within about a week of editions
+REUSE_DAYS = 60   # after launch: a picture may return only after 2 months; find_art.py prefers 3
+
+def blocked_art(log, date):
+    """Art ids that can't run on this date, and the reason. log["launched"] is the public launch date
+    (YYYY-MM-DD) or null. Uses before launch never count once Pax is live."""
+    launched = log.get("launched")
+    if not launched or str(date) < launched:
+        return set(log.get("recent", [])[:RECENT]), f"ran in the last {RECENT} uses"
+    try:
+        cut = (datetime.date.fromisoformat(str(date)) - datetime.timedelta(days=REUSE_DAYS)).isoformat()
+    except ValueError:
+        return set(), ""
+    return ({k for k, d in log.get("last", {}).items() if d >= launched and d > cut},
+            f"ran in the last {REUSE_DAYS} days")
+
 def words(s):
     return len(re.findall(r"[\w'’-]+", " ".join(p for p in s.get("b", []) if not p.startswith("## "))))
 
@@ -77,8 +93,7 @@ def main():
     elif t in COUNT and not (COUNT[t][0] <= len(stories) <= COUNT[t][1]):
         errs.append(f"{t} editions need {COUNT[t][0]}–{COUNT[t][1]} stories (got {len(stories)})")
 
-    RECENT = 150   # no artwork may return until about a week of editions has passed
-    recent = set(x for x in used_log.get("recent", [])[:RECENT])
+    recent, why = blocked_art(used_log, date)   # before launch: about a week. After launch: 60 days
     seen_art, seen_head = set(), set()
 
     DEATH = re.compile(r"\b(killed|kills|killing|dead|deaths?|died|casualt|massacre|civilians?|bodies|wounded|injured|funeral|bomb(ed|ing)?|strike[sd]?)\b", re.I)
@@ -126,7 +141,7 @@ def main():
             if a["id"] in seen_art:
                 errs.append(f"{w}: art {a['id']} is already used in this edition")
             if a["id"] in recent:
-                errs.append(f"{w}: art {a['id']} ran in the last {RECENT} uses; pick a different artwork")
+                errs.append(f"{w}: art {a['id']} {why}; pick a different artwork")
             seen_art.add(a["id"]); s["art"] = a
         s["m"] = max(1, round(n / 230))
         s.pop("a", None)
@@ -174,7 +189,7 @@ def main():
             if ra["id"] in seen_art:
                 errs.append(f"reflection: art {ra['id']} is already used in this edition")
             if ra["id"] in recent:
-                errs.append(f"reflection: art {ra['id']} ran in the last {RECENT} uses; pick a different artwork")
+                errs.append(f"reflection: art {ra['id']} {why}; pick a different artwork")
             seen_art.add(ra["id"]); r["art"] = ra
 
     plate = ed.get("plate")
@@ -186,7 +201,7 @@ def main():
         if p["id"] in seen_art:
             errs.append(f"plate: art {p['id']} is already used by a story; the plate must be a different artwork")
         if p["id"] in recent:
-            errs.append(f"plate: art {p['id']} ran in the last {RECENT} uses; pick a different artwork")
+            errs.append(f"plate: art {p['id']} {why}; pick a different artwork")
         seen_art.add(p["id"]); ed["plate"] = p
     if ed.get("otd") is not None and not isinstance(ed.get("otd"), str):
         errs.append("otd must be a short string or left out")
@@ -225,6 +240,10 @@ def main():
     if isinstance(ed.get("plate"), dict) and ed["plate"].get("id"):
         used.append(ed["plate"]["id"])
     used_log["recent"] = (used + [x for x in used_log.get("recent", []) if x not in used])[:400]
+    last = used_log.setdefault("last", {})   # the date each artwork last ran
+    for x in used:
+        last[x] = max(ed["date"], last.get(x, ""))
+    used_log.setdefault("launched", None)
     save(os.path.join(DATA, "art-used.json"), used_log)
     print(f"PUBLISHED {ed['id']} · {len(stories)} stories · {sum(s['m'] for s in stories)} min. Now commit and push.")
 

@@ -44,7 +44,7 @@ const saveKept=()=>{try{localStorage.setItem("pax-kept",JSON.stringify(kept))}ca
 const row=(ed,i)=>{const s=ed.stories[i],a=artOf(s);return `<li><a class="row" href="#s-${esc(ed.id)}-${i+1}"><span class="rn">${RN[i]||i+1}</span><span><span class="kick">${esc(s.k)}${s.m?" · "+esc(s.m)+" min":""}${voiced[ed.id+"_"+(i+1)]?" · Listen":""}</span><h3>${esc(s.h)}</h3><p>${esc(s.d)}</p></span><img src="${esc(a.src)}" alt="" data-t="${esc(a.title)}" data-by="${esc(a.by)}" style="object-position:${esc(a.pos)}" loading="lazy" referrerpolicy="no-referrer"></a></li>`};
 const CC="https://condoclub.pages.dev/";
 const WING=`<img class="logo" src="${CC}images/ANGEL_LOGO_WING.jpg" alt="" width="30" height="30">`;
-const SPON=`<li style="border:0"><a class="ad" href="${CC}#p-overcomer-tracksuit" target="_blank" rel="noopener sponsored"><img src="${CC}images/IMG_1451.jpg" alt="Model wearing the Overcomer tracksuit by a window" loading="lazy"><span><span class="lbl">Presented by</span><span class="wm">${WING}CONDO CLUB</span><em>Come on up.</em><p>The Overcomer set: heavyweight brushed fleece, cut, washed and finished by hand in limited runs. $295.</p><span class="cta">Shop the collection →</span></span></a></li>`;
+const SPON=`<li style="border:0"><a class="ad" href="${CC}#p-overcomer-tracksuit" target="_blank" rel="noopener sponsored"><img src="${CC}images/overcomer-tracksuit-wall.jpg" alt="Model wearing the Overcomer tracksuit" loading="lazy"><span><span class="lbl">Presented by</span><span class="wm">${WING}CONDO CLUB</span><em>Come on up.</em><p>The Overcomer set: heavyweight brushed fleece, cut, washed and finished by hand in limited runs.</p><span class="cta">Shop the collection →</span></span></a></li>`;
 const SPON_S=`<a class="ad small" href="${CC}" target="_blank" rel="noopener sponsored"><img src="${CC}images/IMG_1452.jpg" alt="Model in the Overcomer hoodie" loading="lazy"><span><span class="lbl">Pax is presented by</span><span class="wm">${WING}CONDO CLUB</span><p>Luxury streetwear made by hand in small runs. <span class="cta">Shop now →</span></p></span></a>`;
 
 /* ---- front page: one edition ---- */
@@ -72,11 +72,11 @@ const backOf=ed=>isToday(ed)?{h:TYPES[ed.edition]?TYPES[ed.edition].key:"front",
 
 
 /* ---------- Email sign-ups (Klaviyo). Pax list ID: Klaviyo > Lists & segments > Pax > Settings ---------- */
-const MAIL={key:"YAcQ2V",paxList:"",condoList:"R8X9EF"};
+const MAIL={key:"YAcQ2V",paxList:"U8JEnN",condoList:"R8X9EF"};
 async function kSub(email,list,src){if(!list)return false;const r=await fetch("https://a.klaviyo.com/client/subscriptions/?company_id="+MAIL.key,{method:"POST",headers:{"Content-Type":"application/vnd.api+json",revision:"2024-10-15"},body:JSON.stringify({data:{type:"subscription",attributes:{custom_source:src,profile:{data:{type:"profile",attributes:{email,subscriptions:{email:{marketing:{consent:"SUBSCRIBED"}}}}}}},relationships:{list:{data:{type:"list",id:list}}}}})});return r.ok}
 async function joinPax(email,condo,src){if(!MAIL.paxList)throw 0;const ok=await kSub(email,MAIL.paxList,src);if(ok&&condo)await kSub(email,MAIL.condoList,"Pax → Condo Club").catch(()=>0);if(ok)lsSet("pax-email",true);return ok}
-const signupForm=(id,title,btn)=>`<form class="box psign" id="${id}" novalidate><h3>${title}</h3><div class="prow"><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Email"><button type="submit">${btn}</button></div><label class="pchk"><input type="checkbox" name="condo"> Also get first access to Condo Club drops</label><p class="lsmsg" role="status"></p></form>`;
-function wireSignup(id,src,done){const f=$(id);if(!f)return;f.onsubmit=async e=>{e.preventDefault();const em=f.email.value.trim(),m=f.querySelector(".lsmsg");if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent="Enter a valid email.";return}m.textContent="Signing you up…";try{if(!await joinPax(em,f.condo.checked,src))throw 0;m.textContent="You're in. Pax arrives every morning.";if(done)done()}catch(_){m.textContent="Couldn't sign you up. Try again in a moment."}}}
+const signupForm=(id,title,btn)=>`<form class="box psign" id="${id}" novalidate><h3>${title}</h3><div class="prow"><input type="email" name="email" placeholder="you@email.com" autocomplete="email" required aria-label="Email"><button type="submit">${btn}</button></div><label class="pchk"><input type="checkbox" name="condo"> Also get first access to Condo Club drops</label><p class="pnote">Occasional Pax news by email. Unsubscribe anytime.</p><p class="lsmsg" role="status"></p></form>`;
+function wireSignup(id,src,done){const f=$(id);if(!f)return;f.onsubmit=async e=>{e.preventDefault();const em=f.email.value.trim(),m=f.querySelector(".lsmsg");if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent="Enter a valid email.";return}m.textContent="Signing you up…";try{if(!await joinPax(em,f.condo.checked,src))throw 0;m.textContent="Almost done. Check your email and tap the link to confirm.";if(done)done()}catch(_){m.textContent="Couldn't sign you up. Try again in a moment."}}}
 
 /* ---------- Pax Listen: natural AI recordings made by tools/voice.py. Only stories in the audio index get a Listen button ---------- */
 const AUDIO="https://raw.githubusercontent.com/condoclub99/pax/audio/";
@@ -110,7 +110,7 @@ function story(ed,i){const s=ed.stories[i],a=artOf(s),key=ed.id+"-"+(i+1),on=kep
  <span class="kick">${RN[i]||i+1} · ${esc(s.k)}</span><h2>${esc(s.h)}</h2><p class="dek">${esc(s.d)}</p>
  <div class="meta"><span>${esc(ed.edition)} Edition · ${esc(ed.label)}${s.m?" · "+esc(s.m)+" min read":""}</span><button id="keep" aria-pressed="${on}">${on?"Kept":"Keep"}</button></div>
  ${listenBar(ed.id,i+1)}
- <div class="body">${(s.b||[]).map((p,j)=>(String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`)+(j===1&&MAIL.paxList&&!lsGet("pax-email",false)?signupForm("inSign","Get Pax every morning, free","Sign up"):"")).join("")}</div>
+ <div class="body">${(s.b||[]).map((p,j)=>(String(p).startsWith("## ")?`<h3>${esc(String(p).slice(3))}</h3>`:`<p>${esc(p)}</p>`)+(j===1&&MAIL.paxList&&!lsGet("pax-email",false)?signupForm("inSign","Join the Pax list, free","Sign up"):"")).join("")}</div>
  ${s.w||s.x?`<div class="box">${s.w?`<h3>Why it matters</h3><p>${esc(s.w)}</p>`:""}${s.x?`<h3>What to watch</h3><p>${esc(s.x)}</p>`:""}</div>`:""}
  <p class="srcs"><b>Sources</b><br>${(s.src&&s.src.length?s.src:[{n:"Source",u:s.u}]).map(x=>`<a href="${esc(safeUrl(x.u))}" target="_blank" rel="noopener">${esc(x.n)}</a>`).join(" · ")}</p>
  ${SPON_S}
@@ -239,5 +239,6 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(
 $("sheetX").onclick=()=>sheet.hidden=true;
 /* pick up a new edition if the page stays open */
 setInterval(async()=>{if(document.hidden||(lsAudio&&!lsAudio.paused)||!zv.hidden)return;const f=await getJSON([REPO+"data/feed.json"+bust()]);if(f&&f.editions&&f.editions[0]&&latest&&f.editions[0].id!==latest.id)location.reload()},10*60*1000);
+if(MAIL.paxList&&!lsGet("pax-email",false)){$("frontSign").innerHTML=signupForm("fSign","Join the Pax list, free","Sign up");wireSignup("fSign","Pax front page")}
 window.addEventListener("hashchange",route);saveKept();route();
 })();
