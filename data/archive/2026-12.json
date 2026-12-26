@@ -1,6 +1,220 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-26",
+   "plate": {
+    "id": "nga-50257",
+    "src": "https://api.nga.gov/iiif/24f75bef-6596-4eac-8470-719b2f9876ec/full/!1280,1280/0/default.jpg",
+    "title": "Winter Harmony",
+    "artist": "John Henry Twachtman",
+    "year": "c. 1890/1900",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Kyiv faces days without heat as Ukraine warns of a New Year strike",
+     "d": "Russia's first attack after the Christmas truce left thousands of buildings cold, and Ukrainian intelligence expects a larger barrage before the next pause.",
+     "b": [
+      "Repair crews in Kyiv face days of work after Russia's first strikes following the Christmas truce. More than 3,000 apartment buildings in the capital were without heating after the latest attack and an earlier one, Interfax-Ukraine reported on Saturday, December 26. City officials said restoring heat would take five to seven days, while energy officials expected electricity supplies to improve within three to four days, according to the agency.",
+      "President Volodymyr Zelensky said Russia fired 11 ballistic missiles, some of them made in North Korea, along with dozens of jet-powered drones. The attack began less than an hour after the 48-hour truce expired late on Friday. Zelensky said hundreds of thousands of people lost electricity and water, LB.ua reported. A pumping station that supplies Kyiv was among the sites hit, and the government said power plants and high-voltage substations in the Kyiv, Zhytomyr and Volyn regions were attacked.",
+      "Pax reported on Saturday morning that one person was killed and 13 were wounded in Kyiv. Euronews, citing local authorities, said an elderly woman was also killed in the Zaporizhzhia region. Russia's defence ministry confirmed the strikes on the capital and said it had targeted a power plant that, it claimed, served military production.",
+      "## A warning before the next pause",
+      "Zelensky said Ukraine's military intelligence agency believes Russia is preparing another large-scale attack that could come in the final days of the year, shortly before the next truce is due to begin. He said Ukraine is still short of air-defence interceptors, in particular the PAC-3 and PAC-2 missiles fired by its Patriot systems, according to LB.ua.",
+      "He also accused Moscow of trying to undermine Washington's mediation. \"Putin is deliberately doing everything to discredit the diplomatic efforts of the American side,\" he said, according to Interfax-Ukraine. Zelensky thanked the US president's team for brokering the three 48-hour pauses and said he had coordinated with the European Union on emergency generators and diesel.",
+      "Each side accuses the other of breaking the first truce. Ukraine's General Staff counted more than 7,380 Russian violations over the two days, most of them drone strikes, while Russia said Ukraine committed more than 3,000 breaches, Euronews reported. The Kremlin said on Friday that President Vladimir Putin had not received any concrete proposal to extend the pause."
+     ],
+     "w": "Ukraine's winter energy system is the main target of Russia's long-range campaign. A heavy strike just before the New Year truce would test whether the US-brokered pauses offer relief beyond the days they cover.",
+     "x": "The next 48-hour pause is due to start at 11:01 p.m. Kyiv time on December 30, and the last one late on January 5, according to Interfax-Ukraine. Watch whether Russia launches the large attack Ukrainian intelligence expects before then.",
+     "src": [
+      {
+       "n": "Interfax-Ukraine",
+       "u": "https://en.interfax.com.ua/news/general/1258228.html"
+      },
+      {
+       "n": "LB.ua",
+       "u": "https://en.lb.ua/news/2026/12/26/56348_zelenskyy_ukraine_still_short.html"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"
+      }
+     ],
+     "art": {
+      "id": "nga-4110",
+      "src": "https://api.nga.gov/iiif/72691daf-7bc2-44f1-afd2-2a98c82ae9f5/full/!1280,1280/0/default.jpg",
+      "title": "Bust of an Old Woman",
+      "artist": "Cornelis Bega",
+      "year": "1631",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://en.interfax.com.ua/news/general/1258228.html",
+     "m": 2
+    },
+    {
+     "k": "World · Bangladesh",
+     "h": "Hasina sets a Monday return as unrest in Bangladesh turns deadly",
+     "d": "Bangladesh's ousted leader, sentenced to death in absentia, says she will come home from India, testing a new government and a tense border.",
+     "b": [
+      "Sheikh Hasina, Bangladesh's ousted prime minister, said on Saturday, December 26, that she would return from exile in India, as her supporters blocked highways and clashed with security forces during a two-day shutdown called by her Awami League party. In a statement the party described as an address to the nation, posted on its website and social media, she said a death sentence would not deter her, according to The Wire and Business Standard.",
+      "The party said she would cross on the morning of Monday, December 28, through the Benapole land port in Jashore district, the busiest crossing between the two countries, The Wire and Al Jazeera reported. Business Standard noted that it was unclear how she would travel without valid travel documents. Pax reported on Friday that Bangladesh had reinforced the border ahead of the planned return.",
+      "Hasina fled to India on August 5, 2024, after a student-led uprising ended her 15 years in power. A Bangladeshi court sentenced her to death in absentia in November 2025 for crimes against humanity over the deadly crackdown on those protests, a charge she denies, Al Jazeera reported. Her party is now banned, and the Bangladesh Nationalist Party governs.",
+      "## Clashes on the roads to Dhaka",
+      "Police said about 15,000 people gathered in Faridpur district on Saturday, where protesters threw petrol bombs, set tyres alight and damaged toll booths, Al Jazeera reported, citing AFP. Sandbags and felled trees on highways cut road links between Dhaka and the south-west. In Bhanga, a key junction in Faridpur, a 22-year-old man died after being shot during a procession and others were treated for gunshot wounds, The Wire reported, citing local media. It was not clear who fired. Clashes have killed at least 26 people since November, according to police and rights groups cited by Al Jazeera.",
+      "The government has dismissed the plan. Home Minister Salahuddin Ahmed said the borders, border guards and public were all on alert. \"There will be no push-in,\" he told reporters, according to The Wire. Dhaka's position is that Hasina can return only through extradition from India to face the charges against her. India has said the extradition request is being examined through a legal process, Business Standard reported.",
+      "Bus and train services from Benapole have been suspended, and hundreds of armed guards are patrolling the crossing, where supporters of the governing party and student activists have gathered to confront Hasina's backers, according to Al Jazeera and The Wire."
+     ],
+     "w": "A return would force Bangladesh's new government to choose between arresting a leader who still commands a mass following and letting her rally it, while India's handling of its guest comes under close watch.",
+     "x": "Watch the Benapole crossing on the morning of Monday, December 28, where the Awami League has also called a march, and whether India allows Hasina to travel to the border at all.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+      },
+      {
+       "n": "The Wire",
+       "u": "https://m.thewire.in/article/south-asia/i-am-returning-says-hasina-but-when-and-how-remain-unclear"
+      },
+      {
+       "n": "Business Standard",
+       "u": "https://www.business-standard.com/world-news/sheikh-hasina-vows-to-return-to-bangladesh-awami-league-126122600463_1.html"
+      }
+     ],
+     "art": {
+      "id": "nga-46473",
+      "src": "https://api.nga.gov/iiif/0fc702fd-1631-4ced-9f60-cb88f28feda2/full/!1280,1280/0/default.jpg",
+      "title": "Agrippina and Germanicus",
+      "artist": "Sir Peter Paul Rubens",
+      "year": "c. 1614",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+     "m": 2
+    },
+    {
+     "k": "War · Chad",
+     "h": "Boko Haram kills 56 Chadian soldiers in a raid near Lake Chad",
+     "d": "One of the deadliest attacks on Chad's army in recent years comes as jihadist violence rises around the lake and regional cooperation against it frays.",
+     "b": [
+      "Fighters from the jihadist group Boko Haram killed 56 Chadian soldiers and wounded 145 in an attack on an army patrol in the Lake Chad region on Thursday, December 24, Chad's army said. The army spokesman, Gen. Chanane Issakha Acheikh, gave the toll in a statement broadcast late on Friday, according to the Associated Press and Al Jazeera.",
+      "The fighting, near the border with Niger, lasted nearly five hours, Al Jazeera reported. The wounded include the area's commander, Gen. Baradine Souleymane Ahmat, and the AP reported that three soldiers are in critical condition. Al Jazeera described the death toll as a minimum.",
+      "The army said more than 200 Boko Haram fighters were killed, including four senior commanders. Accounts of wounded militants differ: the AP said dozens, while Al Jazeera cited a figure of 79. All of the casualty figures come from the army.",
+      "## A long fight around the lake",
+      "Lake Chad is shared by Nigeria, Chad, Cameroon and Niger, and armed groups based in Nigeria have long attacked across its shores. In October 2024, an attack on a Chadian military base killed at least 40 soldiers, the AP said. Chad's president then launched a counteroffensive that ended in February 2025, after which the army said Boko Haram had no sanctuary left on Chadian soil, Al Jazeera reported. In May, an attack on an army outpost in the same region killed 23 soldiers.",
+      "The regional effort against the group has weakened. A Multinational Joint Task Force was created in 2015 to fight Boko Haram, but Niger announced in March 2025 that it was leaving. Al Jazeera reported a surge in attacks in recent months, especially on the Niger side, by Boko Haram's JAS faction and by its rival, the Islamic State West Africa Province.",
+      "France's president, Emmanuel Macron, condemned the attack. \"Terrorism strikes Chad once again,\" he wrote on X, adding that France stood with the Chadian people. The chair of the African Union Commission, Mahmoud Ali Youssouf, called for a stronger, coordinated regional response and more international support, Al Jazeera reported."
+     ],
+     "w": "The toll is higher than that of the October 2024 attack that prompted Chad's last major offensive, and it suggests the Lake Chad insurgency is gaining ground just as the joint force meant to contain it loses members.",
+     "x": "Watch for a Chadian counteroffensive like the one that followed the 2024 attack, and for any move by Lake Chad states to revive joint operations.",
+     "src": [
+      {
+       "n": "AP via ABC News",
+       "u": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059"
+      },
+      {
+       "n": "Al Jazeera via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/chad-says-56-soldiers-killed-090828702.html"
+      }
+     ],
+     "art": {
+      "id": "bocklin-isle",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Island_of_the_Dead_MET_DP-14201-003.jpg/1280px-Island_of_the_Dead_MET_DP-14201-003.jpg",
+      "title": "Isle of the Dead",
+      "artist": "Arnold Böcklin",
+      "year": "1880",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
+     "m": 1
+    },
+    {
+     "k": "Health · Infectious disease",
+     "h": "Deaths from infections have fallen worldwide since 1990, study finds",
+     "d": "A global analysis credits vaccines for steep drops in killers such as measles, even as staph infections claim more lives in an ageing world.",
+     "b": [
+      "Fewer people now die from infections each year than in 1990, even though the world's population has grown by more than half, according to a global analysis published in The Lancet Infectious Diseases. Researchers at the University of Washington's Institute for Health Metrics and Evaluation estimated that deaths linked to more than 100 bacteria, viruses, fungi and parasites fell from 20.5 million in 1990 to 18.3 million in 2023, STAT reported on December 22.",
+      "The study covers 204 countries and territories and is part of the Global Burden of Disease project, which tracks what people die of around the world. Over the same period the global population rose from about 5.3 billion to 8.1 billion, according to CIDRAP, the University of Minnesota's infectious disease research center.",
+      "Vaccines account for much of the progress. Deaths from measles fell 87% and deaths from rotavirus, a common cause of severe diarrhoea in small children, fell 77.5%, STAT reported. Deaths from pathogens that vaccines can prevent dropped from 9.53 million in 1990 to 5.40 million in 2023, according to an accompanying commentary described by CIDRAP.",
+      "## Staph rises to the top",
+      "The picture is not uniformly bright. Staphylococcus aureus, a common bacterium that can cause dangerous blood and wound infections, is now the deadliest pathogen in the world, linked to 1.57 million deaths in 2023, up from 833,000 in 1990. Tuberculosis, with 1.16 million deaths, and E. coli, with 1.03 million, came next, followed by the virus that causes COVID-19, pneumococcus and HIV, CIDRAP reported.",
+      "The authors attribute most of the rise in staph deaths to ageing populations rather than to drug resistance, according to STAT, although CIDRAP noted that resistant microbes are a growing cause of death. Deaths from pathogens with no available vaccine rose from 11 million to 11.9 million over the period.",
+      "The commentary's authors, Evelina Tacconelli and Eli Perencevich, called that increase disappointing and argued that a large share of deaths from infection can still be prevented with vaccination. \"Mortality associated with vaccine-avertable pathogens has diminished substantially since 1990,\" the study's authors wrote."
+     ],
+     "w": "Vaccines and better care have cut deaths from infection even as the world added nearly three billion people, and the rising toll from pathogens without vaccines shows where the next gains could come from.",
+     "x": "Watch how health agencies and funders use the estimates to set vaccine and antibiotic priorities in 2027, as pathogens without vaccines make up a growing share of deaths from infection.",
+     "src": [
+      {
+       "n": "STAT",
+       "u": "https://statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports"
+      },
+      {
+       "n": "CIDRAP",
+       "u": "https://www.cidrap.umn.edu/antimicrobial-stewardship/deaths-pathogens-have-fallen-1990-global-analysis-finds"
+      }
+     ],
+     "art": {
+      "id": "nga-143824",
+      "src": "https://api.nga.gov/iiif/8defe799-192d-44f7-b149-2133383e77bd/full/!1280,1280/0/default.jpg",
+      "title": "Two Studies for a Portrait of the Warren Family",
+      "artist": "George Romney",
+      "year": "c. 1768",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Ethereum",
+     "h": "A Lido operator pulls $289 million in staked ether after a breach",
+     "d": "A breach at a firm that runs validators for the staking service Lido adds to a week of holiday hacks, as bitcoin holds below $50,000.",
+     "b": [
+      "Launchnodes, one of the companies that operates Ethereum validators for the staking service Lido, has begun withdrawing every validator it runs for Lido after a breach of its infrastructure, Lido disclosed on Friday, December 25, according to Cointelegraph and Crypto.news.",
+      "Ethereum is secured by validators, computers that lock up ether as a deposit and earn rewards for confirming transactions. Lido pools ether from users, who receive a token called stETH in return, and spreads that stake across professional operators such as Launchnodes.",
+      "Lido did not say how much stake was affected or which systems the intruder reached. An analysis of public blockchain data by BlockPinned, posted to Lido's governance forum, counted 1,164 validators holding 185,305 ether, worth about $289 million, that stopped working on Wednesday, December 23, two days before the disclosure, Cointelegraph reported. Lido has not confirmed those figures.",
+      "Lido said investigators had found no sign that anyone accessed the validators' signing keys and no increased risk of slashing, the penalty that destroys part of a validator's deposit for misbehaviour, Crypto.news reported. \"No action is required from stETH holders,\" Lido said. BlockPinned put penalties and missed rewards at about 48 ether by Friday afternoon, rising by roughly 19 ether a day while the validators stay offline. Moving most of the stake to new operators could take about 20 days because of a backlog in Ethereum's queue, Lido said.",
+      "## Prices steady after a rough month",
+      "The breach came the same day Coinbase said attackers had used a deposit bug to drain company funds, as Pax reported on Saturday morning. Launchnodes reimbursed Lido for lost rewards after a data-centre outage in February, Cointelegraph noted, but it is not yet clear whether it will cover losses this time.",
+      "Markets were calm. Bitcoin traded near $49,430 and ether near $1,579 around midday on Saturday, New York time, with bitcoin up less than 0.1% and ether up 0.5% over 24 hours, according to CoinDesk market data. That was a little above bitcoin's early-morning level of about $49,160. Bitcoin briefly crossed $50,000 on Christmas Day, but a CoinDesk review of Kaiko data found its median holiday-season return since 2015 has been just 0.2%."
+     ],
+     "w": "Large staking services hold much of the ether that secures Ethereum, so a breach at one of their operators tests how safely that stake can be moved, even when no user funds are lost.",
+     "x": "Watch the migration over roughly the next 20 days, whether Launchnodes covers the penalties, and US spot bitcoin fund flows when markets reopen on Monday, December 28.",
+     "src": [
+      {
+       "n": "Cointelegraph",
+       "u": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+      },
+      {
+       "n": "Crypto.news",
+       "u": "https://crypto.news/launchnodes-validator-exits-lido-security-breach/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets"
+      }
+     ],
+     "art": {
+      "id": "nga-59",
+      "src": "https://api.nga.gov/iiif/2b2c95ba-68bc-4a33-a23e-878bc480e874/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Gentleman",
+      "artist": "Antonis Mor",
+      "year": "1569",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+     "m": 2
+    }
+   ],
+   "id": "20261226-pm",
+   "label": "Saturday, December 26, 2026",
+   "published": "2026-12-26T17:39:48+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-26",
    "plate": {

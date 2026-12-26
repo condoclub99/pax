@@ -1,6 +1,220 @@
 {
- "updated": "2026-12-26T12:48:12+00:00",
+ "updated": "2026-12-26T17:39:48+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2026-12-26",
+   "plate": {
+    "id": "nga-50257",
+    "src": "https://api.nga.gov/iiif/24f75bef-6596-4eac-8470-719b2f9876ec/full/!1280,1280/0/default.jpg",
+    "title": "Winter Harmony",
+    "artist": "John Henry Twachtman",
+    "year": "c. 1890/1900",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Kyiv faces days without heat as Ukraine warns of a New Year strike",
+     "d": "Russia's first attack after the Christmas truce left thousands of buildings cold, and Ukrainian intelligence expects a larger barrage before the next pause.",
+     "b": [
+      "Repair crews in Kyiv face days of work after Russia's first strikes following the Christmas truce. More than 3,000 apartment buildings in the capital were without heating after the latest attack and an earlier one, Interfax-Ukraine reported on Saturday, December 26. City officials said restoring heat would take five to seven days, while energy officials expected electricity supplies to improve within three to four days, according to the agency.",
+      "President Volodymyr Zelensky said Russia fired 11 ballistic missiles, some of them made in North Korea, along with dozens of jet-powered drones. The attack began less than an hour after the 48-hour truce expired late on Friday. Zelensky said hundreds of thousands of people lost electricity and water, LB.ua reported. A pumping station that supplies Kyiv was among the sites hit, and the government said power plants and high-voltage substations in the Kyiv, Zhytomyr and Volyn regions were attacked.",
+      "Pax reported on Saturday morning that one person was killed and 13 were wounded in Kyiv. Euronews, citing local authorities, said an elderly woman was also killed in the Zaporizhzhia region. Russia's defence ministry confirmed the strikes on the capital and said it had targeted a power plant that, it claimed, served military production.",
+      "## A warning before the next pause",
+      "Zelensky said Ukraine's military intelligence agency believes Russia is preparing another large-scale attack that could come in the final days of the year, shortly before the next truce is due to begin. He said Ukraine is still short of air-defence interceptors, in particular the PAC-3 and PAC-2 missiles fired by its Patriot systems, according to LB.ua.",
+      "He also accused Moscow of trying to undermine Washington's mediation. \"Putin is deliberately doing everything to discredit the diplomatic efforts of the American side,\" he said, according to Interfax-Ukraine. Zelensky thanked the US president's team for brokering the three 48-hour pauses and said he had coordinated with the European Union on emergency generators and diesel.",
+      "Each side accuses the other of breaking the first truce. Ukraine's General Staff counted more than 7,380 Russian violations over the two days, most of them drone strikes, while Russia said Ukraine committed more than 3,000 breaches, Euronews reported. The Kremlin said on Friday that President Vladimir Putin had not received any concrete proposal to extend the pause."
+     ],
+     "w": "Ukraine's winter energy system is the main target of Russia's long-range campaign. A heavy strike just before the New Year truce would test whether the US-brokered pauses offer relief beyond the days they cover.",
+     "x": "The next 48-hour pause is due to start at 11:01 p.m. Kyiv time on December 30, and the last one late on January 5, according to Interfax-Ukraine. Watch whether Russia launches the large attack Ukrainian intelligence expects before then.",
+     "src": [
+      {
+       "n": "Interfax-Ukraine",
+       "u": "https://en.interfax.com.ua/news/general/1258228.html"
+      },
+      {
+       "n": "LB.ua",
+       "u": "https://en.lb.ua/news/2026/12/26/56348_zelenskyy_ukraine_still_short.html"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"
+      }
+     ],
+     "art": {
+      "id": "nga-4110",
+      "src": "https://api.nga.gov/iiif/72691daf-7bc2-44f1-afd2-2a98c82ae9f5/full/!1280,1280/0/default.jpg",
+      "title": "Bust of an Old Woman",
+      "artist": "Cornelis Bega",
+      "year": "1631",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://en.interfax.com.ua/news/general/1258228.html",
+     "m": 2
+    },
+    {
+     "k": "World · Bangladesh",
+     "h": "Hasina sets a Monday return as unrest in Bangladesh turns deadly",
+     "d": "Bangladesh's ousted leader, sentenced to death in absentia, says she will come home from India, testing a new government and a tense border.",
+     "b": [
+      "Sheikh Hasina, Bangladesh's ousted prime minister, said on Saturday, December 26, that she would return from exile in India, as her supporters blocked highways and clashed with security forces during a two-day shutdown called by her Awami League party. In a statement the party described as an address to the nation, posted on its website and social media, she said a death sentence would not deter her, according to The Wire and Business Standard.",
+      "The party said she would cross on the morning of Monday, December 28, through the Benapole land port in Jashore district, the busiest crossing between the two countries, The Wire and Al Jazeera reported. Business Standard noted that it was unclear how she would travel without valid travel documents. Pax reported on Friday that Bangladesh had reinforced the border ahead of the planned return.",
+      "Hasina fled to India on August 5, 2024, after a student-led uprising ended her 15 years in power. A Bangladeshi court sentenced her to death in absentia in November 2025 for crimes against humanity over the deadly crackdown on those protests, a charge she denies, Al Jazeera reported. Her party is now banned, and the Bangladesh Nationalist Party governs.",
+      "## Clashes on the roads to Dhaka",
+      "Police said about 15,000 people gathered in Faridpur district on Saturday, where protesters threw petrol bombs, set tyres alight and damaged toll booths, Al Jazeera reported, citing AFP. Sandbags and felled trees on highways cut road links between Dhaka and the south-west. In Bhanga, a key junction in Faridpur, a 22-year-old man died after being shot during a procession and others were treated for gunshot wounds, The Wire reported, citing local media. It was not clear who fired. Clashes have killed at least 26 people since November, according to police and rights groups cited by Al Jazeera.",
+      "The government has dismissed the plan. Home Minister Salahuddin Ahmed said the borders, border guards and public were all on alert. \"There will be no push-in,\" he told reporters, according to The Wire. Dhaka's position is that Hasina can return only through extradition from India to face the charges against her. India has said the extradition request is being examined through a legal process, Business Standard reported.",
+      "Bus and train services from Benapole have been suspended, and hundreds of armed guards are patrolling the crossing, where supporters of the governing party and student activists have gathered to confront Hasina's backers, according to Al Jazeera and The Wire."
+     ],
+     "w": "A return would force Bangladesh's new government to choose between arresting a leader who still commands a mass following and letting her rally it, while India's handling of its guest comes under close watch.",
+     "x": "Watch the Benapole crossing on the morning of Monday, December 28, where the Awami League has also called a march, and whether India allows Hasina to travel to the border at all.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+      },
+      {
+       "n": "The Wire",
+       "u": "https://m.thewire.in/article/south-asia/i-am-returning-says-hasina-but-when-and-how-remain-unclear"
+      },
+      {
+       "n": "Business Standard",
+       "u": "https://www.business-standard.com/world-news/sheikh-hasina-vows-to-return-to-bangladesh-awami-league-126122600463_1.html"
+      }
+     ],
+     "art": {
+      "id": "nga-46473",
+      "src": "https://api.nga.gov/iiif/0fc702fd-1631-4ced-9f60-cb88f28feda2/full/!1280,1280/0/default.jpg",
+      "title": "Agrippina and Germanicus",
+      "artist": "Sir Peter Paul Rubens",
+      "year": "c. 1614",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+     "m": 2
+    },
+    {
+     "k": "War · Chad",
+     "h": "Boko Haram kills 56 Chadian soldiers in a raid near Lake Chad",
+     "d": "One of the deadliest attacks on Chad's army in recent years comes as jihadist violence rises around the lake and regional cooperation against it frays.",
+     "b": [
+      "Fighters from the jihadist group Boko Haram killed 56 Chadian soldiers and wounded 145 in an attack on an army patrol in the Lake Chad region on Thursday, December 24, Chad's army said. The army spokesman, Gen. Chanane Issakha Acheikh, gave the toll in a statement broadcast late on Friday, according to the Associated Press and Al Jazeera.",
+      "The fighting, near the border with Niger, lasted nearly five hours, Al Jazeera reported. The wounded include the area's commander, Gen. Baradine Souleymane Ahmat, and the AP reported that three soldiers are in critical condition. Al Jazeera described the death toll as a minimum.",
+      "The army said more than 200 Boko Haram fighters were killed, including four senior commanders. Accounts of wounded militants differ: the AP said dozens, while Al Jazeera cited a figure of 79. All of the casualty figures come from the army.",
+      "## A long fight around the lake",
+      "Lake Chad is shared by Nigeria, Chad, Cameroon and Niger, and armed groups based in Nigeria have long attacked across its shores. In October 2024, an attack on a Chadian military base killed at least 40 soldiers, the AP said. Chad's president then launched a counteroffensive that ended in February 2025, after which the army said Boko Haram had no sanctuary left on Chadian soil, Al Jazeera reported. In May, an attack on an army outpost in the same region killed 23 soldiers.",
+      "The regional effort against the group has weakened. A Multinational Joint Task Force was created in 2015 to fight Boko Haram, but Niger announced in March 2025 that it was leaving. Al Jazeera reported a surge in attacks in recent months, especially on the Niger side, by Boko Haram's JAS faction and by its rival, the Islamic State West Africa Province.",
+      "France's president, Emmanuel Macron, condemned the attack. \"Terrorism strikes Chad once again,\" he wrote on X, adding that France stood with the Chadian people. The chair of the African Union Commission, Mahmoud Ali Youssouf, called for a stronger, coordinated regional response and more international support, Al Jazeera reported."
+     ],
+     "w": "The toll is higher than that of the October 2024 attack that prompted Chad's last major offensive, and it suggests the Lake Chad insurgency is gaining ground just as the joint force meant to contain it loses members.",
+     "x": "Watch for a Chadian counteroffensive like the one that followed the 2024 attack, and for any move by Lake Chad states to revive joint operations.",
+     "src": [
+      {
+       "n": "AP via ABC News",
+       "u": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059"
+      },
+      {
+       "n": "Al Jazeera via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/chad-says-56-soldiers-killed-090828702.html"
+      }
+     ],
+     "art": {
+      "id": "bocklin-isle",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Island_of_the_Dead_MET_DP-14201-003.jpg/1280px-Island_of_the_Dead_MET_DP-14201-003.jpg",
+      "title": "Isle of the Dead",
+      "artist": "Arnold Böcklin",
+      "year": "1880",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
+     "m": 1
+    },
+    {
+     "k": "Health · Infectious disease",
+     "h": "Deaths from infections have fallen worldwide since 1990, study finds",
+     "d": "A global analysis credits vaccines for steep drops in killers such as measles, even as staph infections claim more lives in an ageing world.",
+     "b": [
+      "Fewer people now die from infections each year than in 1990, even though the world's population has grown by more than half, according to a global analysis published in The Lancet Infectious Diseases. Researchers at the University of Washington's Institute for Health Metrics and Evaluation estimated that deaths linked to more than 100 bacteria, viruses, fungi and parasites fell from 20.5 million in 1990 to 18.3 million in 2023, STAT reported on December 22.",
+      "The study covers 204 countries and territories and is part of the Global Burden of Disease project, which tracks what people die of around the world. Over the same period the global population rose from about 5.3 billion to 8.1 billion, according to CIDRAP, the University of Minnesota's infectious disease research center.",
+      "Vaccines account for much of the progress. Deaths from measles fell 87% and deaths from rotavirus, a common cause of severe diarrhoea in small children, fell 77.5%, STAT reported. Deaths from pathogens that vaccines can prevent dropped from 9.53 million in 1990 to 5.40 million in 2023, according to an accompanying commentary described by CIDRAP.",
+      "## Staph rises to the top",
+      "The picture is not uniformly bright. Staphylococcus aureus, a common bacterium that can cause dangerous blood and wound infections, is now the deadliest pathogen in the world, linked to 1.57 million deaths in 2023, up from 833,000 in 1990. Tuberculosis, with 1.16 million deaths, and E. coli, with 1.03 million, came next, followed by the virus that causes COVID-19, pneumococcus and HIV, CIDRAP reported.",
+      "The authors attribute most of the rise in staph deaths to ageing populations rather than to drug resistance, according to STAT, although CIDRAP noted that resistant microbes are a growing cause of death. Deaths from pathogens with no available vaccine rose from 11 million to 11.9 million over the period.",
+      "The commentary's authors, Evelina Tacconelli and Eli Perencevich, called that increase disappointing and argued that a large share of deaths from infection can still be prevented with vaccination. \"Mortality associated with vaccine-avertable pathogens has diminished substantially since 1990,\" the study's authors wrote."
+     ],
+     "w": "Vaccines and better care have cut deaths from infection even as the world added nearly three billion people, and the rising toll from pathogens without vaccines shows where the next gains could come from.",
+     "x": "Watch how health agencies and funders use the estimates to set vaccine and antibiotic priorities in 2027, as pathogens without vaccines make up a growing share of deaths from infection.",
+     "src": [
+      {
+       "n": "STAT",
+       "u": "https://statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports"
+      },
+      {
+       "n": "CIDRAP",
+       "u": "https://www.cidrap.umn.edu/antimicrobial-stewardship/deaths-pathogens-have-fallen-1990-global-analysis-finds"
+      }
+     ],
+     "art": {
+      "id": "nga-143824",
+      "src": "https://api.nga.gov/iiif/8defe799-192d-44f7-b149-2133383e77bd/full/!1280,1280/0/default.jpg",
+      "title": "Two Studies for a Portrait of the Warren Family",
+      "artist": "George Romney",
+      "year": "c. 1768",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Ethereum",
+     "h": "A Lido operator pulls $289 million in staked ether after a breach",
+     "d": "A breach at a firm that runs validators for the staking service Lido adds to a week of holiday hacks, as bitcoin holds below $50,000.",
+     "b": [
+      "Launchnodes, one of the companies that operates Ethereum validators for the staking service Lido, has begun withdrawing every validator it runs for Lido after a breach of its infrastructure, Lido disclosed on Friday, December 25, according to Cointelegraph and Crypto.news.",
+      "Ethereum is secured by validators, computers that lock up ether as a deposit and earn rewards for confirming transactions. Lido pools ether from users, who receive a token called stETH in return, and spreads that stake across professional operators such as Launchnodes.",
+      "Lido did not say how much stake was affected or which systems the intruder reached. An analysis of public blockchain data by BlockPinned, posted to Lido's governance forum, counted 1,164 validators holding 185,305 ether, worth about $289 million, that stopped working on Wednesday, December 23, two days before the disclosure, Cointelegraph reported. Lido has not confirmed those figures.",
+      "Lido said investigators had found no sign that anyone accessed the validators' signing keys and no increased risk of slashing, the penalty that destroys part of a validator's deposit for misbehaviour, Crypto.news reported. \"No action is required from stETH holders,\" Lido said. BlockPinned put penalties and missed rewards at about 48 ether by Friday afternoon, rising by roughly 19 ether a day while the validators stay offline. Moving most of the stake to new operators could take about 20 days because of a backlog in Ethereum's queue, Lido said.",
+      "## Prices steady after a rough month",
+      "The breach came the same day Coinbase said attackers had used a deposit bug to drain company funds, as Pax reported on Saturday morning. Launchnodes reimbursed Lido for lost rewards after a data-centre outage in February, Cointelegraph noted, but it is not yet clear whether it will cover losses this time.",
+      "Markets were calm. Bitcoin traded near $49,430 and ether near $1,579 around midday on Saturday, New York time, with bitcoin up less than 0.1% and ether up 0.5% over 24 hours, according to CoinDesk market data. That was a little above bitcoin's early-morning level of about $49,160. Bitcoin briefly crossed $50,000 on Christmas Day, but a CoinDesk review of Kaiko data found its median holiday-season return since 2015 has been just 0.2%."
+     ],
+     "w": "Large staking services hold much of the ether that secures Ethereum, so a breach at one of their operators tests how safely that stake can be moved, even when no user funds are lost.",
+     "x": "Watch the migration over roughly the next 20 days, whether Launchnodes covers the penalties, and US spot bitcoin fund flows when markets reopen on Monday, December 28.",
+     "src": [
+      {
+       "n": "Cointelegraph",
+       "u": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach"
+      },
+      {
+       "n": "Crypto.news",
+       "u": "https://crypto.news/launchnodes-validator-exits-lido-security-breach/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets"
+      }
+     ],
+     "art": {
+      "id": "nga-59",
+      "src": "https://api.nga.gov/iiif/2b2c95ba-68bc-4a33-a23e-878bc480e874/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Gentleman",
+      "artist": "Antonis Mor",
+      "year": "1569",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+     "m": 2
+    }
+   ],
+   "id": "20261226-pm",
+   "label": "Saturday, December 26, 2026",
+   "published": "2026-12-26T17:39:48+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2026-12-26",
@@ -2565,238 +2779,6 @@
    "id": "20261223-ev",
    "label": "Wednesday, December 23, 2026",
    "published": "2026-12-23T21:43:49+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-23",
-   "plate": {
-    "id": "vangogh-zouave",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG/1280px-The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG",
-    "title": "The Zouave (drawing)",
-    "artist": "Vincent van Gogh",
-    "year": "1888",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "World · Finland",
-     "h": "Finnish jets shoot down a suspected drone over central Finland",
-     "d": "Finland's air force fired on an intruder inside its own borders, a step its commander described as the first of its kind since the Second World War.",
-     "b": [
-      "Finnish fighter jets shot down an unmanned object over central Finland shortly before noon on Wednesday, December 23, after tracking it for an extended period. Reuters put the moment of firing at 11:55 a.m. local time, over a sparsely populated area near Havukkamäki, roughly 20 kilometres northeast of Pihtipudas. No injuries were reported.",
-      "The air force first described the object as a suspected drone and later said it could also have been a missile, according to the Associated Press. It was not clear whether it carried explosives. AP reported that the air force said the object had flown in from Russia, but officials did not say which country launched it. Reuters, citing a photo caption, said F/A-18 Hornets followed the aircraft.",
-      "## A line crossed",
-      "At a news conference, air force commander Timo Herranen said the shootdown is believed to be the first time Finland has fired on a hostile target inside its borders since the Second World War, AP reported. Defence Minister Antti Häkkänen had authorised the jets to fire once the object was over a safe area, according to Reuters.",
-      "Aerial images showed fire and smoke in a forest, and the authorities asked the public to stay away while they search for wreckage. The Finnish Border Guard said it was treating the case as a suspected airspace violation and was in contact with Russia's border service. Russia's embassy in Helsinki did not respond to Reuters.",
-      "President Alexander Stubb wrote on X that Finns were feeling the effects of a war being fought near their borders, adding: \"we remain alert and prepared at all times.\" Sweden's prime minister, Ulf Kristersson, said his country stood ready to help its neighbour.",
-      "Finland shares a 1,340-kilometre border with Russia and joined NATO in 2023. The incident is the latest in a run of stray drones across the Nordic and Baltic region this year. Italian jets under NATO command shot down drones over Latvia and Lithuania in August and September, Reuters noted, and Ukrainian drones knocked off course while heading for targets in Russia have crashed in Finland, Estonia and Latvia. Kyiv has blamed Russian electronic jamming for those strays. Poland has urged NATO to consider shooting down more missiles and drones after three Russian missiles landed on Polish soil in November."
-     ],
-     "w": "Firing on an intruder over its own territory marks a new threshold for a frontline NATO member and shows how the war in Ukraine keeps spilling into neighbouring airspace.",
-     "x": "Investigators are recovering the wreckage, which should show what the object was and where it came from; watch for any NATO response or Russian comment.",
-     "src": [
-      {
-       "n": "AP via ABC News",
-       "u": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095"
-      },
-      {
-       "n": "Reuters via Yahoo News",
-       "u": "https://www.yahoo.com/news/articles/finlands-air-force-intercepts-suspected-112831950.html"
-      },
-      {
-       "n": "AP via WSLS",
-       "u": "https://www.wsls.com/news/world/2026/12/23/finnish-fighter-jets-shoot-down-suspected-drone-or-missile-in-countrys-airspace/"
-      }
-     ],
-     "art": {
-      "id": "brueghel-birdtrap",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg/1280px-Pieter_Brueghel_%28II%29_-_Winter_Landscape_with_Bird_Trap.jpg",
-      "title": "Winter Landscape with a Bird Trap",
-      "artist": "Pieter Brueghel the Younger",
-      "year": "1630s",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
-     "m": 2
-    },
-    {
-     "k": "War · Gulf",
-     "h": "Iran says three tankers hit mines as the UN pushes a Hormuz corridor",
-     "d": "Tehran's claims of new explosions in the strait came as UN envoys reported progress on a plan to move fertiliser ships safely through it.",
-     "b": [
-      "Iranian forces said early on Wednesday, December 23, that three oil tankers had caught fire after striking sea mines in and near the Strait of Hormuz. According to Xinhua, the Revolutionary Guards' navy said two tankers it accused of violating its rules exploded, one north of Oman's port of Khasab and one east of the Musandam peninsula, while Iran's regular navy said a third burned east of the strait shortly before 1 a.m. local time. Euronews reported the Guards' statement as covering all three.",
-      "None of the vessels was named, and there was no independent confirmation. Neither U.S. Central Command nor the British maritime agency UKMTO had commented, Euronews said. The Guards said the ships used unauthorised routes even though U.S. aircraft were escorting them, and claimed to have shot down another American MQM-170 drone.",
-      "## A sharper week",
-      "The claims capped days of escalation. A strike on Monday on a car in Iraq's Dhi Qar province killed three Iranians and an Iraqi; Washington has not claimed it, but Tehran blamed the United States and promised revenge, and Iran has launched missile and drone attacks on U.S. targets in Kuwait and Bahrain, Euronews reported. On Tuesday an LNG carrier part-owned by Qatar's Gas Transport Company, the Al Shamal, was damaged by an unidentified object in the Gulf without injuries. Central Command said the same day that a U.S. aircraft disabled the Panama-flagged Ken G after it left Bandar Abbas, and that 175 ships had been turned back from the blockade of Iranian ports since July. The State Department urged Americans in the region to stay vigilant.",
-      "Diplomacy moved in parallel. Jorge Moreira da Silva, head of the UN Office for Project Services, met Foreign Minister Abbas Araghchi in Tehran on Tuesday about a corridor for fertiliser cargoes. A UN spokesman called the talks \"very productive,\" Gulf News reported, while stressing that Washington and Tehran still need a political agreement. Moreira da Silva told Euronews the scheme could begin with five ships a day and warned that a prolonged crisis could push 45 million people toward hunger.",
-      "Oil eased on Wednesday after Donald Trump said he had no plan for imminent military action against Iran. Euronews put Brent down 2 percent near $92 a barrel."
-     ],
-     "w": "The strait carries a large share of the world's oil and fertiliser trade, so each new incident feeds prices, inflation and food security far from the Gulf.",
-     "x": "Watch whether Washington and Tehran sign off on the UN fertiliser corridor, and whether Iran follows through on its promised retaliation for the Iraq strike.",
-     "src": [
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz"
-      },
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
-      },
-      {
-       "n": "Xinhua",
-       "u": "https://english.news.cn/20261223/a2e5aa6da2e340cdb97b77ac0cc5ffae/c.html"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266"
-      }
-     ],
-     "art": {
-      "id": "turner-snowstorm",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg/1280px-Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
-      "title": "Snow Storm: Steam-Boat off a Harbour’s Mouth",
-      "artist": "J. M. W. Turner",
-      "year": "1842",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
-     "m": 2
-    },
-    {
-     "k": "Economy · Inflation",
-     "h": "Inflation stays at 3.8% as new home sales sink to a three-year low",
-     "d": "The Fed's preferred price gauge refused to cool in November, keeping a January rate rise firmly in view as the housing market weakens.",
-     "b": [
-      "Prices paid by American consumers rose 3.8 percent in the year to November, the Commerce Department reported on Wednesday, the same pace as October and a touch above the 3.7 percent economists had expected, according to Yahoo Finance and CoinDesk. The personal consumption expenditures index, which the Federal Reserve watches most closely, rose 0.1 percent from the month before.",
-      "The core measure, which leaves out food and energy, climbed 3.4 percent from a year earlier, up from 3.3 percent. Yahoo Finance, citing Schwab strategist Kevin Gordon, said that was the highest reading since November 2023. Its monthly gain slowed to 0.2 percent. Forecasters had disagreed about the core number, so some called it in line and others called it hot.",
-      "## More bad news for housing",
-      "Other figures were mixed. Sales of new homes fell to an annual rate of 562,000 in November, the weakest since September 2022 and well short of forecasts near 650,000, Yahoo Finance reported. A third estimate left growth in the third quarter unchanged at a 4.3 percent annual rate.",
-      "Traders read the data as keeping the central bank on course to keep raising rates. CoinDesk said futures markets put the chance of a rise at the Fed's late-January meeting at 85 percent, up from 63 percent a month earlier. Raphael Bostic, the former Atlanta Fed president, told Bloomberg: \"We have an inflation problem, and we don't have an employment problem.\" The 10-year Treasury yield held just above 5 percent.",
-      "Stocks shrugged it off. Around midday, the S&P 500 was up about 0.3 percent at roughly 7,337, the Dow was up 0.2 percent near 49,880 and the Nasdaq had gained about 0.4 percent, according to Yahoo Finance. Rare-earth miners rallied on reports that Beijing is weighing new export curbs, while chipmakers including Nvidia, Broadcom and AMD stayed under pressure, Invezz reported. The S&P 500 had gained about 6 percent in the five sessions before Wednesday, Invezz noted, after flirting with an eight-month low in mid-December."
-     ],
-     "w": "Inflation running near 4 percent, with the core rate still rising, leaves the Fed little room to stop raising borrowing costs, which is already weighing on housing.",
-     "x": "U.S. markets close early on Thursday, December 24, and stay shut for Christmas; the Fed's next decision comes at its late-January meeting.",
-     "src": [
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-      },
-      {
-       "n": "Invezz",
-       "u": "https://invezz.com/news/2026/12/23/dow-jones-opens-higher-as-us-inflation-data-clouds-santa-claus-rally-outlook/"
-      }
-     ],
-     "art": {
-      "id": "bruegel-carnival",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Fight_Between_Carnival_and_Lent.jpg/1280px-The_Fight_Between_Carnival_and_Lent.jpg",
-      "title": "The Fight Between Carnival and Lent",
-      "artist": "Pieter Bruegel the Elder",
-      "year": "1559",
-      "pos": "50% 45%"
-     },
-     "good": false,
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-     "m": 1
-    },
-    {
-     "k": "Diplomacy · United Nations",
-     "h": "A Guyanese veteran is set to become the first woman to lead the UN",
-     "d": "Catherine Pollard will serve as caretaker secretary-general after the Security Council failed, in eleven rounds, to agree on a permanent successor to Guterres.",
-     "b": [
-      "The UN Security Council has recommended Catherine Pollard, a career official from Guyana, as interim secretary-general. The 15 members agreed by acclamation, without a formal vote, at a private meeting on Monday, December 21, Al Jazeera reported. If the 193-member General Assembly endorses the choice, which AP called certain, she will become the first woman to run the organisation in its 81-year history.",
-      "Pollard, 66, joined the UN in 1989 and now serves as under-secretary-general for management strategy, policy and compliance, a post that oversees the budget. She would take over on January 1, when António Guterres's second term ends, and serve until February 28. The Council's resolution states that she cannot be considered for the permanent job.",
-      "## Why a caretaker",
-      "The stopgap reflects a deadlock. Since July the Council has held eleven secret straw polls, and none of the seven finalists won the backing of all five veto-holding members: Britain, China, France, Russia and the United States. Al Jazeera reported that Britain objected to the UAE's Lana Nusseibeh over Abu Dhabi's alleged role in Sudan's war, and the Council on Foreign Relations said Washington and Moscow reportedly opposed Costa Rica's Rebeca Grynspan. Four of the seven come from Latin America, whose turn it is under the informal regional rotation.",
-      "The Council on Foreign Relations points to 1961 as the nearest precedent: after Dag Hammarskjöld died in a plane crash, the UN went 46 days without a secretary-general before U Thant was chosen to finish his term. AP noted that Pollard is not expected to make appointments or launch diplomatic initiatives, and the resolution says nothing about her powers.",
-      "Few expect the search to end quickly. Richard Gowan of the International Crisis Group said a two-month window \"seems distinctly optimistic,\" according to AP. The new leader will also inherit a cash squeeze: Al Jazeera reported that the United States owes the UN more than $3 billion."
-     ],
-     "w": "After eight decades of male secretaries-general, a woman will run the UN, even briefly, while the institution keeps working through a leadership standoff among the great powers.",
-     "x": "Pollard is due to take office on January 1; the Council must find a permanent choice before her term ends on February 28 or extend it.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
-      },
-      {
-       "n": "AP via ABC News (Australia)",
-       "u": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"
-      },
-      {
-       "n": "Council on Foreign Relations",
-       "u": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
-      }
-     ],
-     "art": {
-      "id": "leonardo-womanhead",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Leonardo_da_Vinci_-_study_of_a_woman%27s_head.jpg",
-      "title": "Study of a Woman’s Head",
-      "artist": "Leonardo da Vinci",
-      "year": "c. 1490",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Bitcoin slips after inflation data as a $10.6bn options expiry nears",
-     "d": "The token slipped after U.S. price data raised the odds of a January Fed hike, while traders braced for a $10.6 billion options expiry on Christmas Day.",
-     "b": [
-      "Bitcoin slipped after the release of U.S. inflation figures on Wednesday, December 23, trimming part of the rebound it staged earlier in the week. CoinDesk said the price fell about 1 percent, to roughly $46,800, minutes after the report showed consumer prices still rising 3.8 percent a year.",
-      "Around midday in New York, bitcoin was near $46,900 and ether near $1,510, according to price data from Yahoo Finance and CoinDesk. Both were still about 3 to 4 percent higher than a day earlier, but below the roughly $47,200 and $1,525 they fetched early in the day, according to CoinReporter.",
-      "## Rates take over",
-      "The inflation data pushed futures markets to price an 85 percent chance that the Federal Reserve raises rates again at its late-January meeting, up from 63 percent a month ago, CoinDesk reported. Bond yields and the dollar rose. Higher interest rates tend to weigh on assets that pay no income. The analyst Will Clemente argued on X that recent weakness in bitcoin owed more to tight liquidity than to fears about quantum computing, CoinDesk said.",
-      "New figures also showed how forced the earlier rally was. CoinReporter, citing CoinGlass, said more than $612 million of leveraged positions were wiped out over 24 hours, about 69 percent of them bets on falling prices. CoinDesk noted that open interest in bitcoin futures fell during the jump, a sign that short sellers were closing out rather than new buyers piling in.",
-      "## A big Christmas expiry",
-      "About $10.6 billion of bitcoin and ether options on the Deribit exchange settle on Friday, December 25, CoinDesk reported, roughly 44 percent of the open contracts on the two coins there. Bitcoin positions are heavy with protective puts at $45,000, $40,000 and $35,000. Jean-David Péquignot, Deribit's chief commercial officer, said many older bullish bets between $60,000 and $120,000 are set to expire worthless.",
-      "Settlements of that size, landing in thin holiday trading, can amplify price swings as traders roll or close their hedges."
-     ],
-     "w": "With the Fed still raising rates into 2027, crypto prices are taking their cue from inflation data more than from technology headlines.",
-     "x": "The Deribit quarterly settlement on Friday, December 25, falls in thin holiday trading; the Fed's next rate decision comes in late January.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story"
-      },
-      {
-       "n": "CoinReporter",
-       "u": "https://www.coinreporter.io/2026/12/bitcoin-price-jumps-49500-short-squeeze-ether-etfs/"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-      }
-     ],
-     "art": {
-      "id": "nga-9974",
-      "src": "https://api.nga.gov/iiif/2e4fc8bc-1b26-4929-986a-37cfd7d965b0/full/!1280,1280/0/default.jpg",
-      "title": "Student at a Table by Candlelight",
-      "artist": "Rembrandt van Rijn",
-      "year": "c. 1642",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-     "m": 1
-    }
-   ],
-   "id": "20261223-pm",
-   "label": "Wednesday, December 23, 2026",
-   "published": "2026-12-23T17:43:10+00:00"
   }
  ]
 }
