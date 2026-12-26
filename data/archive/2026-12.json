@@ -1,6 +1,313 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-26",
+   "plate": {
+    "id": "holbein-more",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg/1280px-Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg",
+    "title": "Sir Thomas More",
+    "artist": "Hans Holbein the Younger",
+    "year": "1527",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Iraq",
+     "h": "Iraq sends a top envoy to Tehran over drone attacks on its tankers",
+     "d": "Baghdad's mission to Iran, led by one of Tehran's closest Iraqi allies, tests whether Iraq can stop attacks that threaten its oil lifeline.",
+     "b": [
+      "A senior Iraqi delegation arrived in Tehran on Saturday, December 26, to press Iran over a string of drone attacks on oil tankers off Iraq's southern coast. It is led by Hadi al-Amiri, head of the Badr Organisation, an armed group and political party; AFP described Amiri as one of Iran's closest allies in Iraq.",
+      "Amiri travelled on the instruction of Prime Minister Ali al-Zaidi, according to The National. The group includes Falih al-Fayyadh, who chairs the Popular Mobilisation Forces, an umbrella of mostly Shia armed factions, along with the deputy prime minister for energy, Mohsen al-Mandalawi, and the national security adviser, Qasim al-Aboudi.",
+      "Zaidi earlier set up a committee to establish the motives behind the attacks, a step AFP called an implicit accusation against Tehran. Iran has not claimed responsibility. An Iraqi security source told AFP the talks would cover the tanker strikes and bringing the weapons of pro-Iran factions under state control.",
+      "A government spokesman said on Thursday that the attacks had caused more than $700 million in damage and that 13 drones were involved, The National reported. Counts of the ships hit vary: The National tallied seven vessels, while Baghdad has announced attacks on more than 10 tankers in recent days, according to AFP. Pax reported on December 23 that Iraq had halted oil exports after drones struck three tankers near Basra.",
+      "## Pressure on the militias",
+      "Iran's foreign minister, Abbas Araghchi, telephoned his Iraqi counterpart on Saturday and urged all sides to avoid escalation and settle disputes through dialogue, Gulf News reported.",
+      "Inside Iraq, tension with the Iran-aligned Kataib Hezbollah is rising. The group told Baghdad residents to stay at least 250 metres from the US embassy from 6 p.m. on Saturday, after Iraqi authorities detained some of its members, according to Gulf News. Iraq's counter-terrorism service promised an \"iron fist\" response.",
+      "On Friday, Kataib Hezbollah claimed a drone attack on Kuwait, which it called retaliation for a strike earlier in the week, blamed on the United States, that killed one of its commanders and three Iranians, AFP reported. Political sources told the agency that Iran will not accept the disarming of its allied factions while its war continues."
+     ],
+     "w": "Iraq depends on oil sold through its southern ports, and the attacks pull it deeper into the Iran war just as it tries to rein in armed groups loyal to Tehran.",
+     "x": "Watch what Amiri brings back from Tehran, whether the attacks off Basra stop, and whether Kataib Hezbollah follows through on its warning around the US embassy.",
+     "src": [
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/"
+      },
+      {
+       "n": "Arab News / AFP",
+       "u": "https://www.arabnews.pk/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3011115"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
+      }
+     ],
+     "art": {
+      "id": "nga-43722",
+      "src": "https://api.nga.gov/iiif/41d63b2f-972c-4ed9-9c28-b3d8b3d260d5/full/!1280,1280/0/default.jpg",
+      "title": "Vincenzo Cappello",
+      "artist": "Titian",
+      "year": "c. 1550/1560",
+      "pos": "50% 40%"
+     },
+     "u": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
+     "m": 2
+    },
+    {
+     "k": "World · Lebanon",
+     "h": "Hezbollah blockade shuts Beirut airport to flights on Sunday morning",
+     "d": "Protests against Lebanon's push to rein in Hezbollah have reached the country's only international airport, raising the stakes for a government that says it will not back down.",
+     "b": [
+      "Beirut's airport suspended flights for Sunday, December 27, from 6 a.m. to noon, after Hezbollah supporters blocked the roads leading to it for hours on Saturday, AFP reported via Arab News. Airport authorities said staff could not reach work through the blockades.",
+      "The protesters returned to the streets from about midday on Saturday after a two-day pause for Christmas. They set tyres alight at the main entrance and trucks dumped rubble across the approach roads, according to AFP and The New Arab. Gulf News reported that some travellers walked to the terminal on foot.",
+      "The national carrier, Middle East Airlines, cancelled some Saturday evening flights, including one to Doha, The New Arab reported. The airport's website was also hacked to display a Hezbollah logo. Protest organisers urged Lebanese to put off non-essential travel, the first such warning since the protests began on December 1, and said any escalation would be met with a response.",
+      "## Why they are protesting",
+      "The demonstrations target government decisions against Hezbollah, the Iran-backed movement that kept its own armed force after Lebanon's civil war. In March the cabinet banned the group's military and security activities. This month it sent the case of half a tonne of seized explosives to a special national security court, according to The New Arab.",
+      "Hezbollah says the explosives were meant for its fight against Israel and wants the people detained in the case released and the ban reversed. Its opponents say the material may have been intended for political assassinations. Pax reported on December 11 that the prime minister, Nawaf Salam, was refusing to yield.",
+      "President Joseph Aoun hardened that line on Friday. \"These decisions are irreversible,\" he said, according to Arab News. The protests have not been peaceful throughout: earlier in the campaign one person was killed when shots were fired at supporters returning from a rally, and on Saturday security forces moved in after heavy gunfire in Khaldeh, near the airport, the state news agency said, as reported by The New Arab."
+     ],
+     "w": "The standoff is the sharpest test yet of whether Lebanon's state can impose its authority on Hezbollah without tipping the country into street violence.",
+     "x": "Watch whether flights resume as planned at noon on Sunday, and whether the army moves to reopen the airport roads by force, as some officials have urged.",
+     "src": [
+      {
+       "n": "Arab News / AFP",
+       "u": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/hezbollah-blocks-beirut-airport-roads-protests-resume"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/hezbollah-supporters-block-beirut-airport-roads-as-anti-govt-protests-resume-1.500796891"
+      }
+     ],
+     "art": {
+      "id": "gleizes-balcony",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Albert_Gleizes%2C_l%27Homme_au_Balcon%2C_1912%2C_oil_on_canvas%2C_195.6_x_114.9_cm%2C_Philadelphia_Museum_of_Art.jpg",
+      "title": "Man on a Balcony",
+      "artist": "Albert Gleizes",
+      "year": "1912",
+      "pos": "50% 40%"
+     },
+     "u": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849",
+     "m": 1
+    },
+    {
+     "k": "War · Gaza",
+     "h": "Four killed in Gaza as the clock runs on a plan to disarm Hamas",
+     "d": "Deadly incidents near Israel's line in Gaza continue under a fragile ceasefire, while a 90-day window for disarming Hamas through diplomacy narrows.",
+     "b": [
+      "At least four Palestinians were killed by Israeli gunfire and strikes in Gaza on Saturday, December 26, health officials said, according to Asharq Al-Awsat. Gulf News also reported four deaths.",
+      "Two men, aged 19 and 21, were shot dead in Beit Lahiya in northern Gaza, and a 12-year-old girl was wounded in the same shooting, officials at al-Shifa Hospital said. Two more people were killed in a strike on the al-Shati refugee camp in western Gaza City.",
+      "The Israeli military said it had struck a gunman and killed two others who crossed the \"yellow line\", the boundary behind which its troops have pulled back, and approached its forces in a way that posed an immediate threat. It identified one of the dead as a member of Islamic Jihad's rocket unit. Those accounts have not been independently confirmed.",
+      "Gaza's health ministry says at least 70 Palestinians have been killed since Gadi Eisenkot became Israel's prime minister on December 10, and at least 1,820 since the ceasefire with Hamas took effect in October 2025, according to Asharq Al-Awsat. Pax reported on Friday on strikes near Gaza's Christian community over Christmas.",
+      "## A deadline for disarmament",
+      "The killings come as an international body overseeing the peace plan, the Board of Peace, tries to persuade Hamas to give up its weapons. On December 21 the board said diplomacy would get a genuine but time-limited chance, and that reconstruction and further Israeli withdrawals depend on verified demilitarisation, according to FDD's Long War Journal, which tracks the conflict.",
+      "Israel's defence minister, Avigdor Liberman, said on December 20 that Israel would disarm Hamas by any means if the effort fails within 90 days, a deadline that falls in late March. The two sides also disagree on what disarmament means: Hamas says the deal requires only that weapons be decommissioned and stored, while the board's envoy, Nickolay Mladenov, has told the UN Security Council they would be permanently disabled.",
+      "Work on a new security order is moving slowly. Egypt and the board signed an agreement in Cairo on December 17 to train a Gaza police force, with a first group of 400 to 500 recruits due to begin training in mid-January. Morocco, Albania and Kosovo have agreed to send troops to an international stabilisation force."
+     ],
+     "w": "Steady casualties under the ceasefire wear down trust on both sides just as the hardest step in the plan, disarming Hamas, comes due.",
+     "x": "Gaza's first police recruits are due to start training in mid-January, and the 90-day window Israel has set for disarmament runs to late March.",
+     "src": [
+      {
+       "n": "Asharq Al-Awsat",
+       "u": "https://english.aawsat.com/arab-world/5357070-israeli-fire-kills-least-four-people-gaza"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
+      },
+      {
+       "n": "FDD's Long War Journal",
+       "u": "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php"
+      }
+     ],
+     "art": {
+      "id": "robert-aqueduct",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Aqueduct_in_Ruins_MET_DP230529.jpg/1280px-Aqueduct_in_Ruins_MET_DP230529.jpg",
+      "title": "Aqueduct in Ruins",
+      "artist": "Hubert Robert",
+      "year": "18th century",
+      "pos": "50% 40%"
+     },
+     "u": "https://english.aawsat.com/arab-world/5357070-israeli-fire-kills-least-four-people-gaza",
+     "m": 2
+    },
+    {
+     "k": "Economy · China",
+     "h": "China says it will rein in solar and battery capacity in 2027",
+     "d": "Beijing's pledge to curb factory overbuilding in two industries it dominates could ripple through world prices and trade disputes, though it gave no numbers.",
+     "b": [
+      "China's industry ministry said on Saturday, December 26, that it would tackle \"disorderly and irrational competition\" and manage production capacity in solar, lithium batteries and other sectors next year. The pledge came in a statement after a two-day national work conference of the Ministry of Industry and Information Technology in Beijing, according to The Next Web and a summary of the ministry's statement carried by Longbridge.",
+      "The commitment was short on detail. It was a single line, the ninth of ten priorities for 2027, The Next Web reported, with no targets, quotas or timetable and no companies named. Other priorities listed in the summary include tighter industry governance, better follow-through on planning policies, a unified national technology market and upgraded industrial standards.",
+      "## A glut with global reach",
+      "The scale explains why the words matter. China holds roughly 85% of the world's solar manufacturing capacity and about 80% of lithium-ion battery capacity, the latter according to the International Energy Agency, The Next Web reported. Years of rapid building have left more factories than buyers, driving down prices and squeezing profits.",
+      "Beijing has tried before. In September it temporarily halted construction of new battery projects pending a capacity review at the end of the year, according to the business magazine Caixin, as cited by The Next Web. In January, a plan by six polysilicon makers to buy and idle about a third of the country's output was stopped by China's antitrust regulator, which told them not to coordinate on output or prices.",
+      "Tax changes are also shifting incentives. Solar exporters lost a value-added tax rebate in April, and the rebate for batteries, cut from 9% to 6% this year, ends on January 1.",
+      "The issue has become a trade fight. In November the United States proposed new tariffs on China and 13 other partners over what it called structural excess capacity. China's foreign ministry has rejected the charge, calling overcapacity a false issue."
+     ],
+     "w": "Cheap Chinese panels and batteries have sped the world's shift to clean energy while hurting rival manufacturers, so any real curbs would affect prices, jobs and trade talks far beyond China.",
+     "x": "Watch for detailed rules, the outcome of the year-end battery capacity review, and the end of the battery export rebate on January 1.",
+     "src": [
+      {
+       "n": "The Next Web",
+       "u": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027"
+      },
+      {
+       "n": "Longbridge / Wallstreetcn",
+       "u": "https://longbridge.com/en/news/309764678"
+      }
+     ],
+     "art": {
+      "id": "nga-42925",
+      "src": "https://api.nga.gov/iiif/2bab2cfc-3cb6-45e5-a030-1779aedb5981/full/!1280,1280/0/default.jpg",
+      "title": "The Fire Boss",
+      "artist": "George Luks",
+      "year": "1925",
+      "pos": "50% 40%"
+     },
+     "u": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027",
+     "m": 1
+    },
+    {
+     "k": "Climate · Fires",
+     "h": "The world's fires released the least carbon in 24 years of records",
+     "d": "Fewer savanna fires in Africa pushed global wildfire emissions to a record low in 2026, even as Indonesia, Spain and Canada endured severe seasons.",
+     "b": [
+      "Wildfires around the world released less carbon in 2026 than in any year since satellite records kept by Europe's Copernicus programme began in 2003, according to the Copernicus Atmosphere Monitoring Service (CAMS).",
+      "Global fire emissions reached about 1,320 megatonnes of carbon up to December 12, down from roughly 1,400 megatonnes over the same period of 2025, the European Centre for Medium-Range Weather Forecasts (ECMWF), which runs the service, said in its annual review published on December 16. That is the lowest level in the 24-year dataset.",
+      "The main reason was a drop in the fires that sweep tropical Africa's savannas and grasslands each dry season, according to CAMS and AFP. Those recurring fires make up a large share of the world's burning in a typical year, so a quieter season there moves the global total. Burning for farming and cooking, and forest fires, still make the region a major source of emissions, AFP noted.",
+      "## Severe seasons in some regions",
+      "The low total does not mean a calm year everywhere. Indonesia's fires produced 125 megatonnes of carbon by the end of September, the country's third-highest total on record, behind 2015 and 2006, both years shaped by El Niño, AFP reported. A developing El Niño brought drought to Southeast Asia from late July, and West Kalimantan had its worst year in the dataset.",
+      "In Europe, Spain's fires released 3.5 megatonnes, second only to 2025, and France had its third-highest total, with evacuations in Gironde and Landes. In Canada, fires mostly started by lightning gave northwest Ontario its highest annual total, sending smoke to the Great Lakes and the northeastern United States, according to ECMWF. South America was generally below average.",
+      "\"It has been another busy year in monitoring large-scale fires,\" said Mark Parrington, a senior scientist at CAMS. The estimates come from satellites that measure the heat given off by fires, combined with ECMWF's forecast model."
+     ],
+     "w": "Fires release carbon and smoke that harm health far from the flames, so a smaller global total is a real, if partial, gain; it came mainly from Africa rather than from better control of fires everywhere.",
+     "x": "ECMWF expects the El Niño that is now developing to affect fire emissions in other regions in 2027.",
+     "src": [
+      {
+       "n": "ECMWF",
+       "u": "https://www.ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026"
+      },
+      {
+       "n": "Arab News / AFP",
+       "u": "https://www.arabnews.pk/world/annual-wildfire-emissions-lowest-in-24-years-monitor-3010126"
+      },
+      {
+       "n": "Down To Earth",
+       "u": "https://www.downtoearth.org.in/climate-change/global-wildfire-emissions-hit-24-year-low-in-2026-despite-intense-fires-across-asia-europe-and-north-america"
+      }
+     ],
+     "art": {
+      "id": "nga-46653",
+      "src": "https://api.nga.gov/iiif/7dbe4a11-dbd7-404a-a199-dfb5c5ddc802/full/!1280,1280/0/default.jpg",
+      "title": "Woman Seated under the Willows",
+      "artist": "Claude Monet",
+      "year": "1880",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin drifts near $49,000 as Treasury sets stablecoin ground rules",
+     "d": "A quiet holiday market masks a significant regulatory step: Washington has defined how states may license dollar-backed stablecoins before a new federal law takes effect.",
+     "b": [
+      "Bitcoin traded close to $49,000 on Saturday, December 26, in thin holiday trading. It stood at $49,278, down 0.2% over 24 hours, and ether was at $1,571, up 0.3%, according to CoinGecko data cited by CryptoTicker early on Saturday. On the Coinbase exchange bitcoin later slipped to $48,900, 2% below Friday's close, FinanceFeeds reported, adding that no news report explained the dip. A widely watched gauge of market sentiment stood at 15, a reading of extreme fear.",
+      "## Rules for the states",
+      "The more lasting news of the week came from Washington. The Treasury Department issued a final rule on December 23 setting out how it will judge whether a state's regime for stablecoins, cryptocurrencies designed to hold a steady value against the dollar, is \"substantially similar\" to the federal one created by the GENIUS Act.",
+      "Under the law, issuers with up to $10 billion in stablecoins outstanding may choose state oversight if their state's rules are certified, the Treasury said. A committee of the Treasury, the Federal Reserve and the FDIC will decide. Payment Expert reported that states cannot relax three core protections, one-to-one reserve backing, redemption within two business days and a ban on paying yield to holders, though they may be stricter. Non-bank issuers that grow past $10 billion must move under federal supervision by the Office of the Comptroller of the Currency or stop issuing new coins.",
+      "The rule also gives issuers already licensed by a state a transitional safe harbour of up to 12 months while certification goes ahead, with limits on how fast they can grow, according to Cointelegraph and Payment Expert. That relief was not in the original proposal. It followed requests from the industry and from Congress, including a November letter from six senators led by Cynthia Lummis and Kirsten Gillibrand, Payment Expert reported.",
+      "The GENIUS Act, signed in July 2025, takes effect on January 18, 2027, Cointelegraph reported. Treasury's own analysis puts the global stablecoin market at about $300 billion, nearly two-thirds of it from a single foreign issuer, according to Payment Expert."
+     ],
+     "w": "Stablecoins spread the dollar's reach into global payments, and these rules decide who supervises them and how much room states have to compete with federal regulators.",
+     "x": "US spot bitcoin funds reopen on Monday, December 28, and minutes of the Federal Reserve's December meeting are due on Wednesday, December 30. The GENIUS Act takes effect on January 18.",
+     "src": [
+      {
+       "n": "U.S. Treasury",
+       "u": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4377ee9"
+      },
+      {
+       "n": "Cointelegraph",
+       "u": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
+      },
+      {
+       "n": "Payment Expert",
+       "u": "https://paymentexpert.com/2026/12/24/us-treasury-stablecoin-rules-states/"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+      },
+      {
+       "n": "FinanceFeeds",
+       "u": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
+      }
+     ],
+     "art": {
+      "id": "nga-106596",
+      "src": "https://api.nga.gov/iiif/51c6780f-3539-4db4-8b7c-07bcf64da194/full/!1280,1280/0/default.jpg",
+      "title": "Imitation",
+      "artist": "John Haberle",
+      "year": "1887",
+      "pos": "50% 40%"
+     },
+     "u": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4377ee9",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Restraint",
+    "h": "A time to refrain",
+    "d": "On a day of blockades, warnings and envoys, an old question returns: how do people and nations learn to stop before it is too late?",
+    "b": [
+     "On Saturday an Iraqi delegation landed in Tehran with a request that, stripped of diplomatic language, came down to one word: stop. Drones had been striking tankers off Basra, and Baghdad wanted them to end. The same day Iran's foreign minister telephoned his Iraqi counterpart to urge everyone to avoid escalation. In Beirut, protest organisers warned that any escalation would be answered, while Lebanon's president insisted that his government's decisions could not be reversed. And in Beijing, China's industry ministry promised to curb the building of yet more solar and battery factories in a market already full of them.",
+     "Each of these is a story about stopping, or about the difficulty of it. A drone campaign, a street blockade and a building boom have little else in common. Yet in each case the hard question is not how to begin something but how to bring it to an end before its momentum carries everyone further than they meant to go.",
+     "## The old wisdom of limits",
+     "The writers of the ancient world thought hard about this. Seneca, in his treatise On Anger, argued that anger is easiest to master at its first stirring and nearly impossible once it has taken hold, because it feeds on its own heat. His advice was not to suppress feeling but to delay action, to let the first hot moment pass before deciding anything. He wrote with the cruelties of Caligula's reign fresh in memory, when an emperor's temper could decide who lived.",
+     "Marcus Aurelius, ruling an empire at war on its northern frontier, wrote in his Meditations that most of what people say and do is unnecessary, and that asking of each act whether it is needed would bring both calm and fewer mistakes. It was a strange counsel for an emperor, whose office existed to act. But he seems to have understood that power left unchecked by its own judgment tends to expand simply because it can.",
+     "Montaigne, in his essay Of Moderation, went further. He suggested that one can be excessive even in pursuit of a virtue, that a just cause pressed without measure can become its own kind of injustice. Every faction in the day's news believes its cause is just. Montaigne's warning was that this belief, however sincere, is no guarantee against going too far.",
+     "The Book of Ecclesiastes offers the most famous version of the thought. \"To every thing there is a season,\" its author writes, and he lists the pairs: a time to plant and a time to pluck up, a time to embrace and a time to refrain from embracing, a time for war and a time for peace. The passage is often read as comfort, but it is also a demand. It asks the reader to recognise which season has arrived, and to accept that the season for one kind of action has ended.",
+     "## The dance of the seasons",
+     "Claude Lorrain's etching Time, Apollo and the Seasons, made in 1662, gives that idea a gentle form. In a broad landscape of tall trees and open distance, the small figures of myth gather: Apollo, god of light and measure, with the Seasons, and Time himself. The figures are modest against the land around them. Nothing in the scene is rushed. Lorrain, who spent his life painting the slow movement of light across the Roman countryside, seems to suggest that the seasons turn whether or not anyone wills them to, and that wisdom lies in moving with that turning rather than against it.",
+     "There is a lesson in the scale of the picture. Human ambitions, whether a government's resolve, a movement's anger or an industry's appetite for growth, can feel overwhelming from inside. Set against a longer view of time, they look smaller and more provisional, and the case for knowing when to pause becomes easier to see.",
+     "## Learning to stop",
+     "None of this makes stopping simple. Restraint by one side can be read by another as weakness. A government that pauses may lose authority; a factory that slows may lose market share; an armed group that halts may lose leverage. The ancient writers did not pretend otherwise. Seneca's own life ended badly despite his counsel of calm. What they offered was not a guarantee but a habit of mind: the willingness to ask, before the next step, whether it is needed at all.",
+     "The envoys in Tehran, the protesters on the roads to Beirut's airport and the planners in Beijing are all, in their different ways, facing that question this weekend. Their answers will shape the new year more than any declaration of resolve."
+    ],
+    "q": "In your own life, what have you kept doing long after its season ended, and what would it take to stop?",
+    "art": {
+     "id": "nga-56697",
+     "src": "https://api.nga.gov/iiif/044fb731-8eb0-4eb0-ae35-8d30e3d9d754/full/!1280,1280/0/default.jpg",
+     "title": "Time, Apollo, and the Seasons (Le Temps, Apollon et les Saisons)",
+     "artist": "Claude Lorrain",
+     "year": "1662",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Gulf News",
+      "u": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
+     },
+     {
+      "n": "Arab News / AFP",
+      "u": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849"
+     },
+     {
+      "n": "The Next Web",
+      "u": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261226-ev",
+   "label": "Saturday, December 26, 2026",
+   "published": "2026-12-26T21:44:59+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-26",
    "plate": {
