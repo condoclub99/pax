@@ -1,6 +1,383 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-26",
+   "plate": {
+    "id": "rembrandt-nightwatch",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/1280px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+    "title": "The Night Watch",
+    "artist": "Rembrandt",
+    "year": "1642",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Russia hits Kyiv within hours of the Christmas truce running out",
+     "d": "A missile and drone attack on the capital ended a two-day pause in long-range strikes and leaves two more holiday truces looking fragile.",
+     "b": [
+      "Russian missiles and drones struck Kyiv in the first hours of Saturday, December 26, shortly after the 48-hour Christmas ceasefire between Russia and Ukraine expired late on Friday. One person was killed and 13 were wounded in the capital, Reuters reported, as the attack also cut electricity in parts of the city.",
+      "Reporters for the French news agency AFP in Kyiv heard an alert for an incoming missile and then at least two explosions, about an hour after the truce ended. Kyiv’s mayor, Vitali Klitschko, told residents to stay in shelters. Ukrainian outlets reported blackouts and disruption to the water supply.",
+      "Ukraine’s air force said Russia used an unspecified number of ballistic missiles and 73 drones in the overnight wave, of which 56 were brought down, and that more drones followed after its first statement. Officials in the Vinnytsia region reported two people wounded. The state grid operator said power was also cut in the Volyn, Zhytomyr and Zaporizhzhia regions, according to Reuters.",
+      "## A pause on the long-range war only",
+      "The truce, brokered by the United States, did change one thing while it lasted. The US military said both countries halted major long-range attacks, and no strikes on cities far from the front were reported during the two days, Reuters said. Pax reported on Wednesday that Russia had pounded Kyiv in the final hours before the pause began.",
+      "That final barrage was heavy. From the evening of December 22 to the afternoon of December 23, Russia launched 243 attack drones, 40 cruise missiles and an undisclosed number of ballistic missiles at Ukraine, the air force said, and city authorities said seven people were killed in Kyiv. Bridges across the Dnipro were closed after a ballistic missile hit one in the south of the city, the Kyiv Independent reported, and the outlet noted that Ukraine’s stocks of Patriot interceptors often run dry.",
+      "Fighting along the front line did not stop. Ukraine’s General Staff said Russia had broken the ceasefire 7,383 times since it began, while Russia’s defence ministry accused Ukraine of 3,210 violations in a single day. In its Christmas Day report, the General Staff said Russian troops kept up assaults on Ukrainian positions, according to the Kyiv Independent. “Even under the declared ceasefire, the enemy continues its assaults,” the General Staff said.",
+      "The arrangement is monitored through a mechanism run by US European Command with representatives of Ukrainian and Russian military intelligence, the Kyiv Independent reported. It covers three separate 48-hour periods rather than a continuous halt.",
+      "Moscow has shown no interest in stretching it. The Kremlin on Thursday rejected President Volodymyr Zelensky’s proposal to keep the guns quiet through January 8, and President Vladimir Putin told a television interviewer that Russia had received no proposal beyond the three two-day windows, Reuters reported. The wider US-backed peace effort has so far produced few concrete results apart from prisoner exchanges."
+     ],
+     "w": "The quick return of missiles to Kyiv shows how thin the holiday arrangement is: it pauses the air war over cities for days at a time but leaves the front line, and the larger dispute, untouched.",
+     "x": "The next 48-hour pause is due to run from December 31 to January 2, followed by one for Orthodox Christmas from January 6 to 8. Whether Russia observes them after this attack is the immediate test.",
+     "src": [
+      {
+       "n": "ABC News (Australia) / Reuters",
+       "u": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+      },
+      {
+       "n": "ABC News (Australia) / AFP",
+       "u": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/the-opposite-of-what-christmas-should-be-a-day-of-death-and-darkness-in-kyiv/"
+      }
+     ],
+     "art": {
+      "id": "hasui-yanagibashi",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg/1280px-In_de_sneeuw_op_Yanagibashi%2C_RP-P-1980-13.jpg",
+      "title": "Snow at Yanagibashi",
+      "artist": "Kawase Hasui",
+      "year": "1927",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Finland",
+     "h": "Finland says the object it downed was likely an armed Russian missile",
+     "d": "A NATO member shooting down a Russian cruise missile over its own forests marks a new and dangerous spillover from the war in Ukraine.",
+     "b": [
+      "Finland’s president, Alexander Stubb, said on Friday, December 25, that the object Finnish fighter jets shot down two days earlier was “highly likely” an armed Russian air-launched cruise missile. He identified it as a Kh-101, a weapon fired from strategic bombers that flies low to avoid radar and can carry a warhead of about 450 kilograms (1,000 pounds), according to CBS News and Al Jazeera.",
+      "The Kh-101 was developed by the Russian design bureau MKB Raduga and entered service in 2012, the Kyiv Independent reported. It is designed to fly low and evade radar.",
+      "Pax reported on Wednesday that Finnish jets had brought down what was then described as a suspected drone over central Finland. The new assessment turns a puzzling intrusion into a far more serious incident: an armed Russian missile brought down inside a NATO country.",
+      "## What happened on Wednesday",
+      "The object entered Finnish airspace from Russia on December 23 and stayed for about 35 minutes before F/A-18 Hornet jets shot it down shortly before noon over a remote forested area, according to the Finnish Border Guard and air force. No one was hurt. Finnish officials said Russian air traffic controllers in St Petersburg had warned that an object was approaching. The air force commander, Timo Herranen, said it was believed to be Finland’s first military engagement with a hostile target on its own soil since the Second World War.",
+      "Stubb was careful about intent. He said there was no reason so far to think the missile had been deliberately aimed at Finland, and he played down any wider danger to the country. “Finland is not facing a direct military threat,” he said, while calling the incident very serious and exceptional. Prime Minister Petteri Orpo called it reckless and warned that the risk of escalation is real, CBS reported.",
+      "Foreign Minister Elina Valtonen said her ministry summoned the Russian ambassador on December 25 to demand an explanation. NATO Secretary General Mark Rutte called it another dangerous incident caused by Russia’s war on Ukraine, and the EU’s foreign policy chief, Kaja Kallas, said Helsinki could count on Europe’s full support. Kremlin spokesman Dmitry Peskov told AFP that Moscow would wait for the results of an investigation before commenting.",
+      "European Council President António Costa praised what he called the Finnish authorities’ swift and decisive response, and Kallas accused Moscow of reckless provocations. Finnish border officials have contacted their Russian counterparts, with further exchanges expected, according to the Kyiv Independent.",
+      "Finland shares a 1,340-kilometre border with Russia and joined NATO in 2023 after decades of military non-alignment. Stray Ukrainian drones have crashed in Finland and the Baltic states before, and CBS noted that Poland has urged NATO to consider intercepting threats beyond its borders after three Russian missiles came down on Polish soil last month."
+     ],
+     "w": "A live Russian missile over NATO territory raises the stakes of every long-range barrage aimed at Ukraine, and tests how far the alliance will go to defend its airspace without widening the war.",
+     "x": "Finland’s investigation into how the missile strayed, and Moscow’s answer to the summoned ambassador, will shape whether NATO allies push for tougher air-defence rules along the eastern flank.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+      }
+     ],
+     "art": {
+      "id": "nga-205411",
+      "src": "https://api.nga.gov/iiif/34e5e933-22a6-4c4a-8e69-98c5011f97a6/full/!1280,1280/0/default.jpg",
+      "title": "Woods in Winter",
+      "artist": "Charles Warren Eaton",
+      "year": "1886",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+     "m": 2
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran claims new tanker mine blasts as Qatar takes its case to the UN",
+     "d": "Disputed claims of mined tankers and a fresh attack off Saudi Arabia keep Gulf energy shipping under threat as the Iran war drags on.",
+     "b": [
+      "Iran said more oil tankers hit naval mines around the Strait of Hormuz overnight into Saturday, December 26, though accounts of how many differ and none could be independently confirmed. Iran International reported that the Revolutionary Guards said two tankers carrying what they called smuggled oil exploded west of the strait, while Iran’s regular navy said a third caught fire to the east. Gulf News reported a Guards claim of four tankers hit on Friday, two on each side.",
+      "Those claims are contested. Washington has disputed earlier Iranian reports of mine strikes, and an AFP analysis published on December 19 found no evidence of mines in roughly 200 attacks on commercial shipping during the war, according to Iran International.",
+      "Separately, the British military’s maritime agency, UKMTO, said a tanker was hit by a projectile on Friday about 66 nautical miles northeast of Al Jubail, on Saudi Arabia’s Gulf coast. A fire on board was put out and all the crew were safe, Gulf News reported.",
+      "## Pressure spreads across the region",
+      "Qatar has written to the UN Security Council over an attack on its liquefied natural gas carrier Al Shamal. Before the war Qatar supplied nearly a fifth of the world’s LNG; its exports are now running at about half their prewar level, The New York Times reported, as cited by Iran International. Iranian missile attacks on Qatari energy sites in March knocked out about 17% of production, QatarEnergy officials have said.",
+      "In Kuwait, the Iraqi militia Kataib Hezbollah claimed a drone attack on Friday on a base used by US forces, saying it was retaliating for an earlier attack in southern Iraq. Kuwait’s foreign ministry said drones launched on Thursday came from Iraqi territory. The UAE, Saudi Arabia, Bahrain, Egypt and Jordan condemned the attacks. Iraq, which says attacks on tankers have cost it $700 million, sent a delegation led by Hadi al-Amiri to Tehran on Saturday.",
+      "There is little sign of diplomacy. Foreign Minister Abbas Araghchi said last week that messages had passed between Iran and the United States but that no serious negotiation was under way, Reuters reported, and Tehran insists Washington meet seven conditions from a June interim deal before Hormuz reopens. On Saturday an Iranian lawmaker called hopes of talks an illusion, and a deputy speaker said the strait was under blockade.",
+      "Tehran is also leaning on Beijing. Parliament Speaker Mohammad Bagher Ghalibaf, who serves as Iran’s chief negotiator, told China’s Phoenix TV that the two countries share interests, friends and enemies, Iran International reported. China bought about nine in every ten barrels of Iran’s seaborne oil before the war. In Lebanon, supporters of Hezbollah clashed with security forces in central Beirut on Friday night.",
+      "Iran’s own seaborne crude exports, about 1.7 to 1.8 million barrels a day before the war, have effectively stopped, the IMF said this month. Brent crude stood at about $88 a barrel before the Christmas break, down from nearly $94 earlier in the week but well above the $72 it traded at before February, AP reported."
+     ],
+     "w": "Each tanker attack, real or claimed, adds risk to the sea lanes that carry Gulf oil and gas to the world, and the absence of talks means no end to the war is in view.",
+     "x": "Watch whether the Security Council takes up Qatar’s complaint, and whether the Iraqi delegation in Tehran wins any easing of attacks on ships carrying Iraqi oil.",
+     "src": [
+      {
+       "n": "Iran International",
+       "u": "https://www.iranintl.com/en/liveblog/202612267802"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
+      },
+      {
+       "n": "Khaleej Times / Reuters",
+       "u": "https://www.khaleejtimes.com/mena/us-iran-war-no-negotiations-underway-abbas-araghchi"
+      },
+      {
+       "n": "AP via WSB-TV",
+       "u": "https://www.wsbtv.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
+      }
+     ],
+     "art": {
+      "id": "nga-54128",
+      "src": "https://api.nga.gov/iiif/b6e9cf0e-fa83-4507-8f96-4199e3d85af5/full/!1280,1280/0/default.jpg",
+      "title": "Threatening Sky, Bay of New York",
+      "artist": "Thomas Chambers",
+      "year": "mid 19th century",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.iranintl.com/en/liveblog/202612267802",
+     "m": 2
+    },
+    {
+     "k": "Politics · Cuba",
+     "h": "A US warship is filmed off Cuba as Trump weighs military action",
+     "d": "Video of an American naval base ship near Cuba’s coast, and Trump’s talk of deciding within weeks, deepen fears of a confrontation 90 miles from Florida.",
+     "b": [
+      "Passengers on a cruise ship filmed a large US Navy vessel, its deck carrying helicopters, off the north coast of eastern Cuba this week, adding to tension after President Donald Trump said he would decide soon whether military operations against the island were needed. The videos spread on social media on Thursday, December 24, Al Jazeera reported.",
+      "The ship was the USS Hershel “Woody” Williams, an expeditionary mobile base, seen about 12 kilometres off Playa Covarrubias, according to Reuters reporting cited by The Times of Israel. Reuters confirmed the ship’s identity by matching its stern and deck to archive images.",
+      "The Times of Israel described it as a Lewis B. Puller-class vessel, a type of floating base that can carry helicopters, positioned about a ten-hour drive from Havana. Cuba lies about 145 kilometres (90 miles) from Key West, Florida.",
+      "Speaking on Thursday, Trump said he would decide in the next couple of weeks whether military action was necessary. He told NBC News that the United States did not know whether Cuba was making weapons but would find out, and said nobody knows whether US action would change Cuba’s leadership. He added that Secretary of State Marco Rubio had been speaking to Cuba a lot, and predicted something very dramatic and positive within about two years. Pax reported on Friday that Trump had called Cuba a failed nation.",
+      "## Havana prepares, and the region reacts",
+      "Cuba’s president, Miguel Díaz-Canel, posted photos of himself in military fatigues with the National Defence Council and wrote that the country had reached high levels of combat readiness. On December 19 he warned of hell on Earth if Cuba were attacked, while telling the National Assembly the government was genuinely willing to talk. “No one in Cuba is thinking to surrender,” Cuba’s UN ambassador, Ernesto Soberón Guzmán, told CBS News.",
+      "The sighting follows US maritime and amphibious training in the Caribbean, including near the Guantánamo Bay naval base, which US Southern Command confirmed on December 21, Reuters reported. A Cuban general, Roberto Legra, told lawmakers that US reconnaissance flights around the island had increased from February to mid-December.",
+      "The pressure is also economic. The United States cut off Cuba’s fuel supply this year as part of what Trump calls a maximum pressure campaign, deepening shortages and blackouts. Last week Washington sanctioned two Chinese solar companies it accused of helping Cuba get around sanctions, and restricted visas for nine people, Al Jazeera reported.",
+      "Other governments are taking sides. Trinidad and Tobago withdrew its diplomats from Havana and downgraded relations on Thursday, a move Cuba’s foreign ministry called unwarranted. Russia’s deputy foreign minister Sergei Ryabkov called the blockade unlawful, China urged Washington to heed the international community, and Mexico’s president, Claudia Sheinbaum, warned against intervention. UN Secretary-General António Guterres voiced deep concern about the heightened rhetoric."
+     ],
+     "w": "Open talk in Washington of military options against Cuba, backed by visible naval movements, marks a sharp escalation in the long US-Cuban standoff and draws in China, Russia and the Caribbean.",
+     "x": "Trump’s self-imposed window of a couple of weeks points to a decision around early January. Watch for any US-Cuban contacts through Rubio and further moves by Caribbean governments.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog-december-26-2026/"
+      },
+      {
+       "n": "Honolulu Star-Advertiser / Reuters",
+       "u": "https://www.staradvertiser.com/2026/12/22/breaking-news/u-s-holds-drills-near-guantanamo-bay-as-cuba-tensions-rise/"
+      }
+     ],
+     "art": {
+      "id": "nga-75",
+      "src": "https://api.nga.gov/iiif/b808602f-f402-444c-93ec-90d1f414abd9/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Member of the Haarlem Civic Guard",
+      "artist": "Frans Hals",
+      "year": "c. 1636/1638",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+     "m": 2
+    },
+    {
+     "k": "Economy · Japan",
+     "h": "Tokyo inflation hits an 18-month high as the yen sits near 162",
+     "d": "Faster price rises in Japan’s capital strengthen the case for more Bank of Japan rate increases in a country that spent decades fighting deflation.",
+     "b": [
+      "Consumer prices in Tokyo rose at their fastest pace in a year and a half in December, adding to pressure on the Bank of Japan to keep raising interest rates. Core prices in the capital, which leave out fresh food, were 3.1% higher than a year earlier, up from 2.9% in November, according to figures released on Friday and reported by Reuters. Economists had expected 3.2%.",
+      "It was the fastest rise since June 2025 and the fourth month in a row above the central bank’s 2% target. A narrower gauge that strips out more volatile items rose to 2.6% from 2.5%, Investing.com reported. Tokyo’s figures come out weeks before the national numbers and are watched as an early guide to prices across Japan.",
+      "Food and fuel led the increase as businesses passed higher costs on to customers, while government subsidies for electricity and other utilities softened the blow. Masato Koike, an economist at Sompo Institute Plus, pointed to rising wages, the weak yen and the conflict in the Middle East, which has kept the cost of imported fuel high.",
+      "## A central bank that is still raising rates",
+      "The Bank of Japan raised its policy rate again in December and has signalled that stubborn inflation strengthens the case for more increases, with the timing depending on wages and the economy. For most of the past three decades Japan’s problem was the opposite: prices that barely rose, or fell, which kept rates at or below zero.",
+      "The yen has stayed weak despite the increases, trading at about 161.8 to the dollar early on Friday, AP reported. A weak currency makes imports such as oil and food more expensive in yen, feeding the inflation the central bank is trying to cool.",
+      "Most Asian markets were shut for Christmas on Friday. Japan’s Nikkei 225 fell 0.6% to 60,245.04 and the Shanghai Composite lost 0.8%, as investors watched the dispute over a US bill tightening limits on China’s access to advanced chip technology, which Trump has said he will sign. US and European markets were closed. On Thursday the S&P 500 rose 0.7% in a shortened session, leaving it within 5% of its record high after a sharp drop the week before.",
+      "The chip fight is the main cloud over Asian markets. The United States and China agreed this month to extend their trade truce through July 2027, but Beijing is weighing broad new limits on exports of rare earths, possibly including an outright ban, in response to the chip bill, Reuters reported on December 23, citing two people familiar with the matter. China produced 91% of the refined rare earths used in magnets in 2024, according to the International Energy Agency, and a suspension of its sweeping October 2025 export rules expires on January 10.",
+      "Borrowing costs remain high: the yield on the 10-year US Treasury stood at 5.03%. Brent crude was at about $88 a barrel, AP said."
+     ],
+     "w": "Japan’s shift from deflation to persistent inflation is changing one of the world’s largest pools of savings, and higher Japanese rates can pull money back home from global markets.",
+     "x": "Markets reopen on Monday, December 28, in a thin holiday week. Japan’s national December inflation figures and the Bank of Japan’s next policy meeting in the new year are the next tests.",
+     "src": [
+      {
+       "n": "Investing.com / Reuters",
+       "u": "https://ca.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5029156"
+      },
+      {
+       "n": "Alo Japan / Reuters",
+       "u": "https://www.alojapan.com/1581207/tokyo-core-inflation-rises-to-3-1-keeping-pressure-on-bank-of-japan/"
+      },
+      {
+       "n": "AP via WSB-TV",
+       "u": "https://www.wsbtv.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
+      },
+      {
+       "n": "BNN Bloomberg / Reuters",
+       "u": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+      }
+     ],
+     "art": {
+      "id": "utamaro-woman",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ase_o_fuku_onna2.jpg/1280px-Ase_o_fuku_onna2.jpg",
+      "title": "Woman Wiping Sweat",
+      "artist": "Kitagawa Utamaro",
+      "year": "1798",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://ca.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5029156",
+     "m": 2
+    },
+    {
+     "k": "Climate · Energy",
+     "h": "A hard climate year still brought record clean energy gains",
+     "d": "Despite a failed climate summit and a war-driven oil shock, 2026 saw falling fossil emissions, booming batteries and Brazil’s lowest deforestation on record.",
+     "b": [
+      "For all its setbacks, 2026 delivered measurable progress against climate change, according to a year-end review by Bloomberg News published on Saturday, December 26. Global carbon dioxide emissions from fossil fuels are expected to fall 0.4% this year to 38.2 billion metric tons, after growing more than 1% in 2025, according to the Global Carbon Budget, the annual scientific tally released in November.",
+      "The reasons for that dip are mixed, and scientists have been frank about it. Much of the fall came from oil, whose emissions dropped nearly 2% as the Iran war and the near-closure of the Strait of Hormuz drove fuel prices up, AP reported when the figures came out. “A little bit of good news, but for the wrong reasons,” said Glen Peters, a co-author of the study. Coal emissions still rose 0.6%, and India’s fossil emissions rose 4.4%, while China, the United States, Europe and Japan each fell by about 1%.",
+      "Clean technology is doing real work underneath the headline. Growth in solar, wind and electric vehicles met about two-thirds of the rise in global energy demand this year, according to the researchers, as summarised by the science publisher CSIRO’s ConnectSci.",
+      "## Batteries, cars and forests",
+      "New battery installations worldwide are expected to rise 45% over 2025, according to the research firm BloombergNEF, and nearly 20 million new electric cars took to the roads this year, Benchmark Mineral Intelligence reported. In the European Union, electric cars outsold petrol-only cars over a 12-month period for the first time, according to the think tank Ember. US clean energy installations were on track for a record year.",
+      "Brazil recorded its lowest deforestation since tracking began four decades ago. The EU approved a binding target to cut emissions 90% by 2040 from 1990 levels, and the UK’s emissions are now about half what they were in 1990. China’s State Council set a goal of cutting carbon dioxide per unit of economic output by 17% by 2030.",
+      "Courts also mattered. South Africa’s Constitutional Court blocked Shell’s oil exploration off the Wild Coast in August, and Norway’s Supreme Court found approvals for three North Sea oil and gas fields invalid, Bloomberg reported.",
+      "Money kept flowing too. Climate-technology companies recorded a record 153 public listings and acquisitions in the first half of 2026, up 70%, and private investment reached as much as $14.3 billion over the same period, according to BloombergNEF. In the United States, eleven states now allow small plug-in solar panels to be used without a utility’s permission.",
+      "The setbacks are real. The COP31 summit in Antalya, Turkey, ended without a formal headline agreement for the first time since 2009, though more than 80 countries pledged to speed up electrification. Emissions from deforestation and peat fires rose, pushing total carbon dioxide emissions up, and the world has fewer than four years of emissions left at this year’s pace before the budget for limiting warming to 1.5C is used up, the Global Carbon Project estimated."
+     ],
+     "w": "The gains show the energy transition advancing on its own momentum in cars, batteries and forests, even in a year when diplomacy stalled and war, not policy, drove the emissions dip.",
+     "x": "Watch whether emissions rebound if oil prices fall after the Iran war, and whether the EU’s 2040 target and China’s new goals hold through 2027.",
+     "src": [
+      {
+       "n": "Bloomberg News via Hawaii Tribune-Herald",
+       "u": "https://www.hawaiitribune-herald.com/2026/12/26/nation-world-news/the-good-climate-news-that-happened-in-2026/"
+      },
+      {
+       "n": "AP via NY1",
+       "u": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/10/heat-trapping-carbon-pollution-drops-but-scientists-cite-the-iran-war-rather-than-energy-progress"
+      },
+      {
+       "n": "ConnectSci (CSIRO Publishing)",
+       "u": "https://connectsci.au/news/news-parent/10389/Emissions-from-fossil-fuels-decrease-in-2026-but"
+      }
+     ],
+     "art": {
+      "id": "nga-164952",
+      "src": "https://api.nga.gov/iiif/f722edfb-50df-4e71-8e89-a2ad2a7f524d/full/!1280,1280/0/default.jpg",
+      "title": "Young Peasant Girls Resting in the Fields near Pontoise",
+      "artist": "Camille Pissarro",
+      "year": "1882",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.hawaiitribune-herald.com/2026/12/26/nation-world-news/the-good-climate-news-that-happened-in-2026/",
+     "m": 2
+    },
+    {
+     "k": "Health · Prosthetics",
+     "h": "A muscle surgery lets amputees feel a prosthetic leg as their own",
+     "d": "A small MIT study suggests that rejoining muscles cut during amputation can restore a sense of the missing limb, years after the original operation.",
+     "b": [
+      "Two people who lost a leg above the knee began to feel their prosthetic limb as part of their own body after a small operation to reconnect muscles severed during their amputations, researchers at the Massachusetts Institute of Technology reported in the journal Science Translational Medicine. The work, led by Hugh Herr of the MIT Media Lab, was reported by STAT on December 23.",
+      "Muscles that move a joint usually work in pairs: as one contracts, its partner stretches, and the nervous system reads that push and pull to know where the limb is. A standard amputation cuts those pairs apart, which is one reason many amputees experience a prosthesis as a tool they operate rather than a leg they feel.",
+      "Many amputees continue to sense the missing limb, a phenomenon known as phantom limb sensation. The MIT team wanted to know whether restoring the paired muscle signals could sharpen that sense and help it carry over to the artificial leg.",
+      "Herr’s group began reconnecting such muscle pairs during first-time amputations about a decade ago. The new study tested whether the same idea could help people long after an ordinary amputation, as a revision surgery. Surgeons at Brigham and Women’s Hospital in Boston rejoined the pair of muscles that had once bent and straightened each patient’s knee. The team tracked the patients with brain MRI scans, questionnaires and interviews before and after the surgery, according to STAT and the MIT Media Lab.",
+      "## What changed for the patients",
+      "After six months of recovery and a week of training with a prosthesis, both participants reported stronger sensation in their phantom limb, according to STAT. They could describe its position, shape and movement more clearly, mentally move the missing joints and feel their toes and feet. “I can close my eyes and feel my whole leg,” one of them said.",
+      "Brain scans before and after the surgery showed increased activity in areas linked to the missing limb, and questionnaires and interviews showed the participants shifting from treating the prosthesis as an external device to experiencing it as an extension of themselves. The operation also helped them stand up from a chair and climb stairs, the researchers said.",
+      "The authors were clear about the limits. With only two participants, it is difficult to draw broad conclusions, they wrote, though the pilot suggests the procedure could help some people seeking a revision of a past amputation. Science Translational Medicine is a peer-reviewed journal published by the American Association for the Advancement of Science, which also publishes Science. Neither participant was named in the published reports.",
+      "Nearly 200,000 amputations are performed in the United States each year, STAT reported. Herr, who lost both legs at 17 after a climbing accident, now leads the Media Lab’s biomechatronics group, which carried out the work."
+     ],
+     "w": "If larger trials confirm it, a relatively small operation could improve the daily lives of many people who already live with an amputation, not only those facing surgery in the future.",
+     "x": "The next step is larger studies with more patients, to test how reliable the effect is and who benefits most.",
+     "src": [
+      {
+       "n": "STAT",
+       "u": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/"
+      },
+      {
+       "n": "MIT Media Lab",
+       "u": "https://www.media.mit.edu/articles/scientists-show-a-surgery-could-help-prosthetics-feel-like-a-natural-extension-of-the-body/"
+      },
+      {
+       "n": "The Boston Globe",
+       "u": "https://www.bostonglobe.com/2026/12/24/business/mit-study-prosthetics-robotics/"
+      }
+     ],
+     "art": {
+      "id": "michelangelo-knee",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Anatomical_Study_of_a_Knee_MET_DP810666.jpg/1280px-Anatomical_Study_of_a_Knee_MET_DP810666.jpg",
+      "title": "Anatomical Study of a Knee",
+      "artist": "Michelangelo",
+      "year": "16th century",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin slips toward $49,000 as Coinbase reports a deposit-bug theft",
+     "d": "A security lapse at the largest US crypto exchange and a 17% December slide put pressure on a market already braced for tougher conditions in 2027.",
+     "b": [
+      "Bitcoin fell back toward $49,000 early on Saturday, December 26, in thin holiday trading, as Coinbase, the largest US cryptocurrency exchange, said attackers had used a software bug to take money from its corporate accounts on Christmas Day.",
+      "Bitcoin was down 1.9% at about $49,160 in the early hours of Saturday, New York time, according to Investing.com, and was heading for a fall of about 17.5% in December, its third monthly decline in a row. Ether fell 1.6% to about $1,567, leaving it down 5.9% for the month. Figures from the data provider CoinGecko, cited by CryptoTicker, showed smaller moves a few hours earlier, with bitcoin near $49,280 and ether near $1,571.",
+      "## What happened at Coinbase",
+      "Coinbase said on Friday that a bug in the way it processes deposits had allowed unknown attackers to drain what it called a small amount of corporate cash. The company said customer funds and accounts were not affected and that there was no access to its systems. Its chief security officer, Jeff Lunglhofer, said the bug had been fixed, and Coinbase said it was pursuing those responsible and trying to recover the money, according to Finance Magnates and The Hacker News.",
+      "Coinbase did not say how much was taken. Blockchain analysts who track public transaction records put the figure much higher. One, MLM Onchain, counted about $80 million withdrawn over several hours, mostly in the dollar-linked stablecoin USDC, and later swapped into about 38,000 ether and 18.7 million of another stablecoin, DAI. The tracking service Lookonchain counted about $85.6 million. Coinbase has not confirmed that those withdrawals were linked to the bug.",
+      "Lookonchain’s first estimate spread the withdrawals across 40 wallets that it said might be controlled by one person or group, and included 115.5 units of Coinbase’s wrapped bitcoin token as well as more than 80 million USDC, Finance Magnates reported. Coinbase’s statement came in reply to posts circulating those figures, and Lunglhofer followed up about an hour later.",
+      "The company’s most recent quarterly filing listed $8.6 billion in cash, held separately from $4.46 billion in customer funds, The Hacker News reported, which suggests the loss is small relative to its balance sheet even at the analysts’ estimate.",
+      "Broader forces weigh on prices. Investing.com pointed to rising US interest rates, investors’ preference for AI stocks and fears of a less friendly US regulatory climate in 2027 as pressures through the last quarter. Worries that quantum computing could one day break the cryptography securing blockchains have also hurt sentiment, and developers of both bitcoin and ether have proposed moving to quantum-resistant standards in 2027.",
+      "A widely watched gauge of market mood, the Crypto Fear and Greed Index, stood at 15, in extreme fear, CryptoTicker reported."
+     ],
+     "w": "A theft at a regulated, publicly listed exchange, even one that spared customers, is a reminder of the operational risks regulators weigh as they write new rules for crypto platforms.",
+     "x": "US spot bitcoin funds resume reporting flows on Monday, December 28. Watch for Coinbase to disclose the size of the loss and whether any funds are recovered.",
+     "src": [
+      {
+       "n": "Investing.com",
+       "u": "https://ca.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5029165"
+      },
+      {
+       "n": "Finance Magnates",
+       "u": "https://www.financemagnates.com/cryptocurrency/exchange/coinbase-confirms-theft-of-corporate-funds-after-analysts-flag-80-million-in-withdrawals/"
+      },
+      {
+       "n": "The Hacker News",
+       "u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+      }
+     ],
+     "art": {
+      "id": "hogarth-rake",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A_Rake%27s_Progress%2C_Plate_1_MET_DP827003.jpg/1280px-A_Rake%27s_Progress%2C_Plate_1_MET_DP827003.jpg",
+      "title": "A Rake’s Progress, Plate 1",
+      "artist": "William Hogarth",
+      "year": "1735",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://ca.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5029165",
+     "m": 2
+    }
+   ],
+   "id": "20261226-am",
+   "label": "Saturday, December 26, 2026",
+   "published": "2026-12-26T12:48:12+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-25",
    "plate": {
