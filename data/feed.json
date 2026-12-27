@@ -1,6 +1,381 @@
 {
- "updated": "2026-12-26T21:44:59+00:00",
+ "updated": "2026-12-27T12:51:15+00:00",
  "editions": [
+  {
+   "edition": "Morning",
+   "date": "2026-12-27",
+   "plate": {
+    "id": "leonardo-selfportrait",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Leonardo_da_Vinci_-_presumed_self-portrait_-_lossless.png/1280px-Leonardo_da_Vinci_-_presumed_self-portrait_-_lossless.png",
+    "title": "Presumed Self-Portrait",
+    "artist": "Leonardo da Vinci",
+    "year": "c. 1512",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Lebanon",
+     "h": "Israel kills Hezbollah's military chief as Beirut airport reopens",
+     "d": "The strike, the closest to Lebanon's capital since a June ceasefire, lands as Hezbollah supporters end a blockade that shut Beirut's airport.",
+     "b": [
+      "An Israeli air strike south of Beirut on Saturday night, December 26, killed the head of Hezbollah's armed wing, the group confirmed on Sunday. It named him as Mohammad Ali Sharaf, known as Hajj Abu Issa, and called him a senior commander, according to AFP and Ynet.",
+      "The strike hit a low-rise apartment building in the Doha al-Hoss area of Mount Lebanon, Ynet reported. Reuters witnesses quoted by ABC News saw civil defence workers searching the damaged upper floors for bodies. It was the closest Israeli strike to the capital since a US-brokered ceasefire took hold in June, ABC reported.",
+      "There was no official casualty count. An unofficial report cited by Ynet said four people were killed, among them a woman and an infant, while the Lebanese channel NBN put the toll at three.",
+      "## Who he was",
+      "Sharaf joined Hezbollah in the early 1990s and had led its military for about a year, succeeding Haytham Ali Tabatabai, according to Ynet. The Israeli military described him as a former deputy commander of the Radwan Force, Hezbollah's elite unit, and said he was responsible for approving military plans and for rebuilding the group's forces. He is the third Hezbollah military chief Israel has killed since 2024, after Fuad Shukr and Tabatabai.",
+      "An Israeli military official told reporters that Hezbollah had repeatedly tried to rebuild its capabilities in recent months. “His activities pose a direct threat to Israeli civilians,” the official said, according to ABC. Ynet reported that Washington was told in advance; a US source told the Saudi outlet Al-Hadath that the United States had neither opposed nor endorsed the strike. Israel says it remains committed to the ceasefire framework but has warned Lebanon of possible escalation if the agreement is not carried out by February, Ynet reported.",
+      "Hezbollah said the killing would strengthen its fighters' resolve and vowed to keep up its campaign against Israel and the United States. The war that preceded the June truce began when Hezbollah fired on Israel two days into the US-Israeli war with Iran; Israeli troops still hold part of southern Lebanon, ABC noted.",
+      "## The airport blockade ends",
+      "In Beirut, Hezbollah supporters said on Sunday morning that they were suspending a sit-in on the roads to Rafic Hariri International Airport, partly so that mourners could attend the commander's funeral, AFP reported via Al-Monitor. Aviation authorities announced the resumption of air traffic after a blockade of about 18 hours, Gulf News reported. Flights had been suspended from 6 a.m. to noon on Sunday, and the national carrier, Middle East Airlines, cancelled 36 flights, according to AFP and Al Jazeera.",
+      "The protests began on December 1, after the government sent a case over half a tonne of seized Hezbollah explosives to the Judicial Council, Lebanon's top court for national security crimes. Hezbollah wants the detainees freed and a March ban on its military activity reversed. One of its MPs, Ali Ammar, warned that the protests would escalate stage by stage if the detainees were not released, AFP reported. Pax reported on Saturday evening that the blockade had closed the airport."
+     ],
+     "w": "The killing tests a fragile ceasefire at the moment Lebanon's government is trying to disarm Hezbollah, a confrontation now being fought both on the border and in Beirut's streets.",
+     "x": "Watch for Hezbollah's response after the funeral, whether the airport protests resume, and Israel's February deadline for Lebanon to implement the ceasefire agreement.",
+     "src": [
+      {
+       "n": "Ynet News",
+       "u": "https://www.ynetnews.com/article/rkrwvz0z7x"
+      },
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"
+      },
+      {
+       "n": "Al-Monitor (AFP)",
+       "u": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-suspend-beirut-airport-road-blockade"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/beirut-airport-reopens-after-hezbollah-protesters-lift-road-blockade-1.500797035"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+      }
+     ],
+     "art": {
+      "id": "nga-82649",
+      "src": "https://api.nga.gov/iiif/f93ecc14-9d5e-40db-937a-cd477eb0ca2c/full/!1280,1280/0/default.jpg",
+      "title": "Italian Coast Scene with Ruined Tower",
+      "artist": "Thomas Cole",
+      "year": "1838",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.ynetnews.com/article/rkrwvz0z7x",
+     "m": 2
+    },
+    {
+     "k": "World · Serbia",
+     "h": "Serbia votes for a president as a student movement eyes the top job",
+     "d": "Two months after students ousted Aleksandar Vucic's party from power, Serbians choose a head of state in the shadow of a deadly explosives-factory blast.",
+     "b": [
+      "Serbians voted on Sunday, December 27, in a presidential election widely expected to extend the rise of the student-led movement that defeated Aleksandar Vucic's party in October, according to the Associated Press. Polls opened at 7 a.m. and close at 8 p.m. local time (19:00 GMT), Al Jazeera reported. More than 6.4 million people are registered to vote at 8,307 polling stations, 81 of them abroad.",
+      "The front-runner is Radomir Saicic, 65, a professor of organic chemistry at the University of Belgrade who stands for the Students List. AP describes him as a conservative who backs the reforms needed for European Union membership but opposes sanctions on Russia over its war in Ukraine. He faces Ivica Dacic, 60, the Socialist Party leader, former prime minister and outgoing interior minister, and Bogoljub Karic, 72, a businessman whom the EU sanctioned in 2022 over his ties to Belarus, according to Al Jazeera.",
+      "Vucic's Serbian Progressive Party is boycotting the vote. It cites a wave of arrests and corruption investigations against its members, which it describes as revolutionary terror, Euronews reported. A former prime minister, Milos Vucevic, and Belgrade's mayor have been detained this month.",
+      "## How Serbia got here",
+      "The upheaval began in November 2024, when a concrete canopy at Novi Sad railway station collapsed and killed 16 people. Students then led two years of protests against the government. In September Vucic, barred from a third presidential term, resigned to run for prime minister, Al Jazeera reported. In the parliamentary election on October 25 the Students List won 140 of 250 seats, against 103 for Vucic's alliance.",
+      "The students' choice for prime minister, Dejan Soskic, a former central bank governor, is not expected to take office before mid-January, so Vucic's party still runs the government until then, AP reported. A winner on Sunday needs more than half of all ballots cast, including invalid ones. Otherwise the top two meet in a runoff within 15 days, likely on January 10, according to Al Jazeera.",
+      "## The shadow of Baric",
+      "The campaign was overshadowed by explosions on December 12 at the Prva Iskra plant in Baric, near Belgrade, one of Europe's few makers of TNT. They killed 20 people and injured more than 1,700, AP reported. A Western official told AP that US and allied intelligence agencies suspect Russian sabotage; Moscow denies it, and Serbian prosecutors have published no findings. Saicic told Reuters that speculating early was irresponsible, according to Euronews. Pax reported on December 22 on the Kremlin's denial.",
+      "“The tragedy in Baric additionally pushed the election aside,” said Bojan Vranic, a political scientist in Belgrade, as quoted by Euronews. He expects turnout to fall well below October's level of about 70%."
+     ],
+     "w": "A Saicic victory would complete the transfer of power away from Vucic's camp after 14 years, and the new leadership's balance between Moscow and Brussels matters for EU enlargement and for Europe's ammunition supply.",
+     "x": "The electoral commission has up to 96 hours to publish results. A runoff, if needed, would probably fall on January 10, and Soskic's government could take office in mid-January.",
+     "src": [
+      {
+       "n": "AP (via KSAT)",
+       "u": "https://www.ksat.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"
+      }
+     ],
+     "art": {
+      "id": "nga-39762",
+      "src": "https://api.nga.gov/iiif/ab3fda0a-1bc8-4fe0-a3af-841862b622f4/full/!1280,1280/0/default.jpg",
+      "title": "A Graduate of Merton College, Oxford",
+      "artist": "George Knapton",
+      "year": "c. 1754/1755",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.ksat.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/",
+     "m": 2
+    },
+    {
+     "k": "Health · Ebola",
+     "h": "Congo's Ebola deaths pass 7,000 as violence hampers the response",
+     "d": "The second-deadliest Ebola epidemic on record is spreading fastest where fighting keeps health workers out, and documents suggest official counts miss cases in rebel-held areas.",
+     "b": [
+      "The Ebola epidemic in the Democratic Republic of Congo has now killed 7,021 people, the country's health ministry said on Saturday, December 26, according to the Associated Press. It counted 13,946 confirmed cases and 3,921 recoveries. More than 870 patients were in isolation or under treatment, the German agency dpa reported.",
+      "The outbreak, declared in May, is caused by the Bundibugyo species of the virus, for which there is no approved vaccine or specific treatment. Trials of experimental shots and drugs are under way. It is the largest outbreak in Congo's history and the second-deadliest ever recorded, after the West African epidemic of 2014 to 2016, which killed more than 11,000 people, AP and dpa reported. Dpa noted that officially recorded cases have never risen so quickly in any earlier outbreak.",
+      "## Fighting in the hot zones",
+      "Violence is the main obstacle. More than 130 attacks on health facilities have been reported since May, and four of the eight affected provinces are caught up in fighting between government forces and rebel groups, AP reported. Ituri and North Kivu, in the east, are the worst hit, and patients have repeatedly fled clinics during attacks, according to dpa. The World Health Organization's chief, Tedros Adhanom Ghebreyesus, visited Bunia and other hot spots last weekend and called for a ceasefire so health workers can operate safely, AP said. Pax reported on December 20 on his warning that the surge was following the fighting.",
+      "The true toll is probably higher. Many patients die at home or in hospital without being tested, dpa reported. A Reuters investigation published on Thursday found that health authorities in areas held by Rwanda-backed rebels had recorded about four times as many cases as national figures show for those areas: 44 cases and 24 deaths, against 11 cases and 7 deaths in the government's statistics.",
+      "Most of those cases were documented in late November and shared with aid agencies in early December, Reuters reported, but three weeks later they were still missing from the national count. The higher figures appear in a December 13 situation report from the rebel-run response team and were validated by two WHO staff members. The rebels, who run a response largely separate from Kinshasa, say they share test results as soon as they come in. The WHO said it was aware of the discrepancy and was working with the government to reconcile the data; Congo's health ministry did not respond to Reuters.",
+      "## Signs of containment elsewhere",
+      "There is progress away from the front lines. Four Congolese provinces, South Kivu, Nord-Ubangi, Sud-Ubangi and Bas-Uélé, have gone 42 days without a new confirmed case, a step toward being declared free of the disease, AP reported. Kenya, Nigeria and Uganda, which all recorded imported cases, have since been declared Ebola-free; Pax reported on December 24 that Kenya had ended its outbreak."
+     ],
+     "w": "An epidemic this large, concentrated in a war zone on the borders of Uganda and Rwanda, threatens the wider region, and gaps in the official count make it harder to send help where it is needed.",
+     "x": "Watch whether Kinshasa folds the rebel-held figures into its count, for results from the vaccine and treatment trials, and for formal declarations in the four quiet provinces.",
+     "src": [
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
+      },
+      {
+       "n": "Yahoo News (dpa)",
+       "u": "https://www.yahoo.com/news/world/articles/ebola-death-toll-congo-surpasses-111824912.html"
+      },
+      {
+       "n": "Reuters (via KFGO)",
+       "u": "https://kfgo.com/2026/12/24/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/"
+      }
+     ],
+     "art": {
+      "id": "dore-raven",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/The_Raven_MET_DP318411.jpg/1280px-The_Raven_MET_DP318411.jpg",
+      "title": "The Raven",
+      "artist": "Gustave Doré",
+      "year": "1884",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+     "m": 2
+    },
+    {
+     "k": "Politics · Cuba",
+     "h": "Republican senators join warnings against military action in Cuba",
+     "d": "Resistance in Congress is widening across party lines as President Trump weighs force against Cuba and US forces train near Guantánamo Bay.",
+     "b": [
+      "A growing number of lawmakers, including several Republicans, are warning President Donald Trump not to take military action against Cuba without approval from Congress, CBS News and Al Jazeera reported on Saturday, December 26.",
+      "Senator Bill Cassidy of Louisiana, an outgoing Republican who lost his re-election bid to a Trump-backed rival, wrote on Christmas Day that a pre-emptive attack should be authorised by Congress unless the United States faces an imminent threat. He said the administration had made no effort to show that Cuba poses a significant national security risk, according to CBS. On Saturday Senator Rand Paul of Kentucky added his voice: “Can we not start a new war please,” he wrote, noting that some lawmakers were still trying to stop the last one.",
+      "They follow Senator Jerry Moran of Kansas, who said last Tuesday that there should be no military action without congressional authorisation until a case is made that Cuba threatens Americans, ABC News reported.",
+      "Democrats have been blunter. Representative Jim Himes, the incoming chair of the House Intelligence Committee, said Cuba was no security threat and that an attack would be plainly illegal, Al Jazeera reported. Representative Pramila Jayapal called unauthorised action unconstitutional, and Senator Jack Reed, due to lead the Senate Armed Services Committee in January, warned on December 21 of a possible humanitarian disaster. Not every Republican agrees: Representative Carlos Gimenez of Florida, a Cuban American, called the island a terrorist dictatorship and said whatever needs to happen should happen.",
+      "## The question of war powers",
+      "Senators Tim Kaine, Adam Schiff and Ruben Gallego introduced a resolution in March that would require explicit congressional approval for any US hostilities against Cuba. Under Senate rules it can be forced to a vote. Congress has already passed war powers resolutions over the war with Iran, CBS reported, but the administration argues that the 1973 War Powers Resolution is unconstitutional.",
+      "## Signals from the administration",
+      "Mr. Trump has given mixed signals. He told Politico last week that there was no immediate situation calling for military action, though that could change if Cuba were found to be making weapons, ABC reported. On Christmas Eve, asked whether he sought a change of government in Havana, he would only say that he would wait and see. He has said he will decide within a couple of weeks whether force is needed.",
+      "Military preparations continue. US Southern Command told CBS on Saturday that it is running maritime and amphibious training in the Caribbean, including near the naval station at Guantánamo Bay. Several hundred troops, mostly Marines, were sent to the base, ABC reported, citing sources, and Pentagon officials met on December 22 to discuss options, though one official said this did not signal imminent action. Pax reported on Saturday that a US warship had been filmed off Cuba's coast."
+     ],
+     "w": "The debate tests who decides when the United States goes to war, and Republican defections make it harder for the White House to argue that Congress has no say.",
+     "x": "Mr. Trump's own timetable points to a decision in early January, when the new Congress, with Democrats taking key committee chairs, may push the Cuba war powers resolution to a vote.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685"
+      },
+      {
+       "n": "Office of Sen. Tim Kaine",
+       "u": "https://www.kaine.senate.gov/press-releases/kaine-schiff-and-gallego-introduce-war-powers-resolution-for-cuba"
+      }
+     ],
+     "art": {
+      "id": "holbein-moredrawing",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Thomas_More%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
+      "title": "Thomas More (drawing)",
+      "artist": "Hans Holbein the Younger",
+      "year": "1526–27",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "m": 2
+    },
+    {
+     "k": "Markets · Federal Reserve",
+     "h": "Fed minutes cap a volatile year as markets brace for more rate hikes",
+     "d": "Investors end 2026 looking for clues on how far the Federal Reserve will raise rates next year to fight inflation that remains stuck above 3%.",
+     "b": [
+      "Wall Street's final, holiday-shortened week of 2026 turns on one release: the minutes of the Federal Reserve's December 8–9 meeting, due on Wednesday, December 30. At that meeting the central bank raised its benchmark interest rate, in a unanimous vote, and signalled that more increases could follow in the new year, the Associated Press reported.",
+      "It was the second quarter-point increase of the year, according to Reuters. Policymakers' forecasts showed a split over how many hikes 2027 will require, and investors hope the minutes will reveal more about the debate inside the Fed under its new chair, Kevin Warsh. Traders are pricing in at least two more quarter-point rises next year, including one at the end of January, Reuters reported, citing LSEG data.",
+      "## Inflation after the Iran war",
+      "The reason is stubborn inflation. Every measure of it is above 3%, AP reported, well above the Fed's 2% target. Prices heated up through 2026 after the US war with Iran began in February and choked oil shipments through the Strait of Hormuz, pushing up petrol prices on top of the costs of the trade war. The core personal consumption expenditures index, the Fed's preferred gauge, rose 3.4% in the year to November, according to Reuters.",
+      "The rest of the economy sends mixed signals. Employers cut 6,000 jobs in November and payroll figures for September and October were revised down, though layoffs remain low and wage growth has been weak all year, AP reported. Growth has been supported by spending on artificial intelligence infrastructure and by high-income households.",
+      "## Stocks and the AI trade",
+      "Stocks are ending a turbulent year with a gain. The S&P 500 is on course to rise nearly 8% in 2026, but it remains more than 5% below its record high of October 6, Reuters reported, after a steep fourth-quarter slide driven by doubts over whether the huge spending on AI data centres will pay off. “In what should be a sleepy week for markets, the AI trade is 24-7,” said Matthew Miskin, co-chief investment strategist at Manulife John Hancock Investments.",
+      "Chuck Carlson, chief executive of Horizon Investment Services, told Reuters that investors would be watching above all whether the latest rally can last. Art Hogan of B. Riley Wealth noted how precipitous the falls in technology shares had been. Trading volumes are expected to be thin.",
+      "Beyond the minutes, the week brings weekly jobless claims on Thursday, December 31. US markets are closed on Friday for New Year's Day, AP reported. In January, fresh jobs and inflation data and the start of fourth-quarter earnings season in mid-month will shape expectations before the Fed's late-January meeting, according to Reuters."
+     ],
+     "w": "Rising rates alongside weak hiring point to a difficult 2027 for borrowers and workers, and the Fed's course will set the tone for markets worldwide, including crypto.",
+     "x": "The Fed minutes come out on Wednesday, December 30, and jobless claims on Thursday. Markets close on January 1, and the Fed's next decision is due at its late-January meeting.",
+     "src": [
+      {
+       "n": "Reuters (via Marianas Variety)",
+       "u": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html"
+      },
+      {
+       "n": "AP (via The Boston Globe)",
+       "u": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"
+      }
+     ],
+     "art": {
+      "id": "nga-12208",
+      "src": "https://api.nga.gov/iiif/397974ff-59f9-4a8a-a7af-daa99832b756/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Man with a Landscape View",
+      "artist": "Jacopo Tintoretto",
+      "year": "1552/1556",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html",
+     "m": 2
+    },
+    {
+     "k": "Health · Polio",
+     "h": "Sudan vaccinates millions of children against polio despite the war",
+     "d": "A second nationwide round aimed at about 6.6 million young children is also bringing measles shots to districts that had been cut off for years.",
+     "b": [
+      "Health workers in Sudan carried out a second round of polio vaccination from Monday to Thursday, December 21 to 24, aiming to protect about 6.6 million children under the age of five, UNICEF said. The campaign, run by Sudan's health ministry with support from the World Health Organization, UNICEF and other partners, covered 11 states, with Blue Nile state to follow once supplies arrive.",
+      "The states named by UNICEF are Aj Jazirah, Gedaref, Kassala, Khartoum, Northern, North Kordofan, Red Sea, River Nile, Sennar, South Kordofan and White Nile. Teams used the novel oral polio vaccine type 2, known as nOPV2. The first round, in October, reached about 6.6 million young children, according to UNICEF and UN News.",
+      "The work was organised through the federal health ministry together with state and locality health authorities, UN News reported, and the rounds are also being used to bring other vaccines to vulnerable and hard-to-reach communities.",
+      "## Why now",
+      "Polio is a highly infectious virus that mainly strikes children under five and can cause permanent paralysis; there is no cure, so vaccination is the only protection. Polio has paralysed six children in Sudan this year, said Dr Abdinasir Abubakar, the WHO representative in the country. Frontline workers have been searching for the virus both in sick children and in wastewater across 12 states, UN News reported. Children living along the border with South Sudan, where a different variant of the poliovirus is circulating, are receiving a second type of oral vaccine, bivalent OPV, aimed at that strain.",
+      "The campaign took place under extremely difficult conditions. Sudan's war between rival military forces began in April 2023, and after three and a half years of fighting, essential services, including routine immunisation, remain badly disrupted, according to UNICEF. “Sudan is facing multiple challenges, including the world's largest humanitarian crisis,” Dr Abubakar said.",
+      "## Reaching cut-off districts",
+      "The drive is also used to reach children who have missed other vaccines. More than 120,000 children aged nine months to 15 years in five localities of South Kordofan that had been inaccessible, Ar Reif Ash Shargi, Dilling, Delami, Habila and Kadugli, are receiving the combined measles and rubella vaccine, UNICEF said. The aim is to add that vaccine to routine immunisation in those areas, where conflict has limited access to health care.",
+      "Sudan's health minister, Dr Heitham Mohammed Ibrahim, said protecting children from preventable diseases remained a national priority even in the hardest circumstances. UNICEF's acting representative, Jens Grimm, said the country's children had already lost a great deal to the conflict. The agencies stressed that keeping such campaigns going will depend on sustained humanitarian access."
+     ],
+     "w": "Repeated vaccination rounds are the main defence against a paralysing disease regaining ground in a country at war, and the campaign shows that large-scale public health work is still possible there.",
+     "x": "Watch for coverage results from the December round, the start of the campaign in Blue Nile state, and whether surveillance finds new cases in early 2027.",
+     "src": [
+      {
+       "n": "UNICEF Sudan",
+       "u": "https://www.unicef.org/sudan/press-releases/sudan-advances-nationwide-polio-outbreak-response-12-states"
+      },
+      {
+       "n": "UN News",
+       "u": "https://news.un.org/en/story/2026/12/1169070"
+      }
+     ],
+     "art": {
+      "id": "nga-5928",
+      "src": "https://api.nga.gov/iiif/a3c40063-1609-416f-a2b6-2db5009317fc/full/!1280,1280/0/default.jpg",
+      "title": "In the Omnibus",
+      "artist": "Mary Cassatt",
+      "year": "1890-1891",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.unicef.org/sudan/press-releases/sudan-advances-nationwide-polio-outbreak-response-12-states",
+     "m": 2
+    },
+    {
+     "k": "Climate · Energy",
+     "h": "India adds a record amount of renewable power in 2026",
+     "d": "Government figures show India installed more clean generating capacity this year than ever before, keeping it third in the world for installed renewable capacity.",
+     "b": [
+      "India added 51.69 gigawatts of renewable power capacity between January and November 2026, the most in any year on record, according to the Ministry of New and Renewable Energy's year-end review, published on December 25 and reported by the public broadcaster DD India and the news agency ANI. In the same months of 2025 the country added 44.58 gigawatts.",
+      "“Highest-ever annual renewable energy capacity addition has been made during 2026,” the ministry said, as quoted by ANI.",
+      "## Solar leads",
+      "Solar power did most of the work. India installed 44.73 gigawatts of solar capacity in the 11 months, up from 34.98 gigawatts a year earlier, taking its cumulative solar fleet to 180.54 gigawatts, against 132.85 gigawatts in November 2025. Wind added 5.26 gigawatts, for a total of 59.77 gigawatts, up from 53.99 gigawatts.",
+      "Total renewable capacity, including large hydropower, reached 309.70 gigawatts at the end of November, about 22% more than a year before. That is 54.4% of India's 569.35 gigawatts of installed generating capacity. Counting 8.78 gigawatts of nuclear power, non-fossil sources account for nearly 56%, while fossil-fuel thermal plants make up the remaining 44%, according to DD India.",
+      "The ministry says India now ranks third in the world for installed renewable capacity, having overtaken Brazil, and third for solar and fourth for wind in the International Renewable Energy Agency's 2026 statistics. The government's goal is 500 gigawatts of non-fossil capacity by 2030; India crossed 300 gigawatts of non-fossil capacity in July, the ministry said at the time.",
+      "The calendar-year record follows a similar jump in the financial year that ended in March, when India added a record 55.29 gigawatts of non-fossil capacity, including 44.6 gigawatts of solar and 6 gigawatts of wind, according to the ministry.",
+      "## Capacity is not yet generation",
+      "Installed capacity measures what plants can produce, not what they actually supply. Because solar and wind run only part of the time, their share of electricity generated is much smaller: non-fossil sources supplied 29.2% of India's power in the 2025–26 financial year, according to government figures reported in April.",
+      "Moving the new power to where it is needed is the next test. The first phase of India's Green Energy Corridor transmission programme has connected 26 gigawatts, beating its 24-gigawatt target, but the second phase has connected only about 6 of a planned 19 gigawatts and has had its deadline extended to February 2028, DD India reported. A third phase, approved on September 30, is meant to carry about 135 gigawatts.",
+      "More is coming. A further 162 gigawatts of renewable projects are under construction and 47 gigawatts have been put out to tender, the ministry said. Together with what is already built, that would bring the total to about 519 gigawatts, or nearly 543 gigawatts including nuclear power, according to DD India."
+     ],
+     "w": "With fossil-fuel plants still providing 44% of its generating capacity, the pace of India's clean-energy build-out matters for the world's climate goals as well as for its own energy security.",
+     "x": "Watch for full-year figures once December is counted, and for the pace of grid expansion, since transmission delays could leave new solar and wind capacity idle.",
+     "src": [
+      {
+       "n": "DD India",
+       "u": "https://ddindia.co.in/2026/12/new-renewable-capacity-reaches-309-70-gw-in-2026/"
+      },
+      {
+       "n": "Asianet Newsable (ANI)",
+       "u": "https://newsable.asianetnews.com/business/india-achieves-highest-ever-renewable-energy-capacity-in-november-2026-articleshow-6lirg86"
+      },
+      {
+       "n": "Press Information Bureau (MNRE)",
+       "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2296782"
+      },
+      {
+       "n": "Devdiscourse",
+       "u": "https://www.devdiscourse.com/article/law-order/3866684-india-emerges-as-global-renewable-energy-powerhouse-ranks-3rd-worldwide-pralhad-joshi"
+      }
+     ],
+     "art": {
+      "id": "nga-46573",
+      "src": "https://api.nga.gov/iiif/6ee124da-972a-4f02-83b8-7dc09c33f17c/full/!1280,1280/0/default.jpg",
+      "title": "Woman with a Sunflower",
+      "artist": "Mary Cassatt",
+      "year": "c. 1905",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://ddindia.co.in/2026/12/new-renewable-capacity-reaches-309-70-gw-in-2026/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin nears $50,000 as new report details North Korean hacking",
+     "d": "A thin holiday market edges higher while fresh reporting shows how deeply Pyongyang's hackers reached into Binance, the world's largest crypto exchange.",
+     "b": [
+      "Bitcoin edged back toward $50,000 on Sunday, December 27. It traded at $49,794, up 0.8%, at 05:34 ET, Investing.com reported, after dipping to about $48,600 on Saturday. Crypto.news put it at $49,680, up 1.8% over 24 hours. Ether rose about 1% to $1,594, according to Investing.com, while crypto.news reported a gain of more than 2%.",
+      "The bounce does little to change a bruising year. Bitcoin is down about 44% in 2026 and heading for a 17% loss in December, Investing.com reported. Markets increasingly expect the Federal Reserve to raise interest rates in January and two or three more times in 2027, which strengthens the dollar and weighs on assets that pay no yield. US spot bitcoin funds took in $281.7 million on Christmas Eve but only $7.6 million over the whole holiday week. A widely followed sentiment gauge sat at 13, a reading of extreme fear, crypto.news reported.",
+      "## North Korea inside Binance",
+      "The week's most consequential news concerned state hacking. North Korean hackers compromised the computers of at least five Binance employees, including two executives, in previously undisclosed intrusions going back nearly a year, The Wall Street Journal reported, according to The Block. One of the machines held keys to the platform Binance uses to manage institutional clients' crypto, and the hackers gained access to corporate documents, passports and passwords.",
+      "Binance said it dealt with the intrusions at the time and found “no evidence that institutional client assets were put at risk”, and that no funds were lost. The Journal found no sign that these hacks enabled the record theft of $6.3 billion from Binance on October 29, which was carried out by a different North Korean group known as TraderTraitor, though an FBI official said the groups may have shared information.",
+      "That October theft took about 20 minutes, according to the analytics firm TRM Labs, and about half the funds were later frozen as they moved between blockchains, TechCrunch reported. Researchers say North Korea, cut off from the global financial system by sanctions, steals crypto to pay for its weapons programmes. The Justice Department seized hacking infrastructure in November that the FBI said had netted more than $400 million over 18 months.",
+      "## AI as an accomplice",
+      "The Journal's review of a year of the hackers' browsing history found heavy use of AI chatbots: Google's Gemini on 121 days, ChatGPT on 107, Anthropic's Claude on 49 and Grok on 39, The Block reported. The security firm Symantec said the hackers used AI to build psychological profiles of targets before impersonating contacts on video calls.",
+      "Coinbase, meanwhile, said it was pursuing those responsible for a Christmas Day theft of company cash through a deposit bug, which Bloomberg estimated at more than $86 million, Investing.com reported. Pax reported the breach on Saturday."
+     ],
+     "w": "State-backed theft is now one of the largest risks in crypto and a route around sanctions for North Korea's weapons programmes, while rising interest rates keep pressure on prices.",
+     "x": "The Fed minutes are due on Wednesday, December 30, and US markets, including spot bitcoin funds, close on January 1.",
+     "src": [
+      {
+       "n": "Investing.com",
+       "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch"
+      },
+      {
+       "n": "The Block",
+       "u": "https://theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+      },
+      {
+       "n": "TechCrunch",
+       "u": "https://techcrunch.com/2026/10/30/north-korean-hackers-blamed-for-stealing-record-6-3b-in-binance-breach/"
+      }
+     ],
+     "art": {
+      "id": "klee-ghost",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Paul_Klee_-_Gespenst_eines_Genies_%28Ghost_of_a_Genius%29_-_Google_Art_Project.jpg/1280px-Paul_Klee_-_Gespenst_eines_Genies_%28Ghost_of_a_Genius%29_-_Google_Art_Project.jpg",
+      "title": "Ghost of a Genius",
+      "artist": "Paul Klee",
+      "year": "1922",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+     "m": 2
+    }
+   ],
+   "id": "20261227-am",
+   "label": "Sunday, December 27, 2026",
+   "published": "2026-12-27T12:51:15+00:00"
+  },
   {
    "edition": "Evening",
    "date": "2026-12-26",
@@ -2420,364 +2795,6 @@
    "id": "20261224-pm",
    "label": "Thursday, December 24, 2026",
    "published": "2026-12-24T17:39:22+00:00"
-  },
-  {
-   "edition": "Morning",
-   "date": "2026-12-24",
-   "plate": {
-    "id": "nga-255",
-    "src": "https://api.nga.gov/iiif/b6f187a4-7c28-4347-a465-f296cbe6b2c7/full/!1280,1280/0/default.jpg",
-    "title": "A Gentleman in Adoration before the Madonna",
-    "artist": "Giovanni Battista Moroni",
-    "year": "c. 1560",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "War · Gulf",
-     "h": "Iran says four more tankers hit mines as Houthis target Saudi energy",
-     "d": "Tehran's claims of a mined shipping lane and fresh Houthi strikes on Saudi plants widen a war that already threatens the world's most important oil corridor.",
-     "b": [
-      "Iran's army said four more oil tankers caught fire after striking sea mines in the eastern Strait of Hormuz between Wednesday evening and early Thursday, according to Euronews and Middle East Monitor, which cited the Iranian agencies ISNA and Anadolu. The army put the total at 11 tankers and other vessels damaged by mines over two days in the eastern strait and the western Gulf of Oman.",
-      "Iranian officials blamed the ships themselves. The army said the vessels had switched off their positioning systems, entered what it called a prohibited zone and ignored Iran's rules for passage. None of the reports named the tankers or their flags, and Euronews said it could not verify video of burning ships shown on Iranian television.",
-      "Accounts of the damage differ. An Al Jazeera live report quoted the Revolutionary Guards as saying three tankers suffered explosions and severe fires, one east of the strait and two to its west. Media close to the Guards reported at least one person killed and four injured on a tanker near the Omani coast, Euronews said. The British military's maritime agency, UKMTO, reported a tanker hit by an unknown projectile off Sohar in Oman, with multiple casualties reported, according to Al Jazeera, though another live report of a strike off Oman said the crew was safe.",
-      "## Claims against American drones",
-      "The Guards' navy said it destroyed an American autonomous surface vessel in the strait, the fourth US unmanned boat it says it has destroyed or seized. Its aerospace force separately claimed to have shot down a US MQ-9 Reaper drone south of the port of Jask. Al Jazeera reported no response from US Central Command to either claim.",
-      "The war is also spreading on the Arabian Peninsula. Yahya Saree, the military spokesman for Yemen's Houthi movement, said its forces struck a power station and a refinery in Riyadh, a distillation tower at the Yanbu refinery and Saudi Aramco's Shedgum gas plant in the Eastern Province, according to The Defense Post and Xinhua. Neither outlet could verify the claims. The Saudi-led coalition said it shot down a ballistic missile aimed at the east of the kingdom without injuries and intercepted four drones fired at Riyadh.",
-      "## A long squeeze on shipping",
-      "Iran restricted traffic through Hormuz after the war began in February, Middle East Monitor reported. The strait reopened in June under a framework deal and closed again on July 8, after American attacks resumed. Shipping data firm Kpler, cited by Euronews, said traffic has improved since June but remains below its level in January. On Wednesday, a drone attack on three tankers south of Basra left Iraq unable to export oil, as Pax reported in its evening edition. The Institute for the Study of War said Iranian officials had threatened further attacks on Iraqi oil cargoes unless Baghdad eased its curbs on Iranian influence.",
-      "Markets reacted calmly. Brent crude slipped 0.4% to about $88 a barrel in Asian trading on Thursday, the Associated Press reported, after President Trump said he and Israel's prime minister had no immediate plan for new military action against Iran."
-     ],
-     "w": "A mined strait and attacks on Saudi energy plants threaten oil supplies from both shores of the Gulf at once, and draw more countries into the war.",
-     "x": "Watch for any US response to the drone claims, for Saudi confirmation of damage at the named sites, and for whether Iraq can resume exports through Basra.",
-     "src": [
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
-      },
-      {
-       "n": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/24/houthis-strikes-saudi-refineries"
-      },
-      {
-       "n": "Middle East Monitor",
-       "u": "https://www.middleeastmonitor.com/20261224-iran-says-4-more-oil-tankers-caught-fire-after-striking-sea-mines-near-strait-of-hormuz/"
-      },
-      {
-       "n": "The New Arab",
-       "u": "https://www.newarab.com/news/mellow-christmas-hormuz-tensions-strikes-yemen-and-gaza"
-      }
-     ],
-     "art": {
-      "id": "nga-148426",
-      "src": "https://api.nga.gov/iiif/bfc889b9-de35-4116-9496-325fc76ff64c/full/!1280,1280/0/default.jpg",
-      "title": "The Signal of Distress",
-      "artist": "Winslow Homer",
-      "year": "1891",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
-     "m": 2
-    },
-    {
-     "k": "War · Ukraine",
-     "h": "Zelensky seeks a two-week truce as the Christmas pause takes hold",
-     "d": "The first US-brokered holiday ceasefire is largely holding, and Kyiv wants to stretch it into an unbroken pause through early January.",
-     "b": [
-      "A 48-hour ceasefire between Russia and Ukraine took effect at 21:01 GMT on Wednesday, 11:01 p.m. in Kyiv, and is due to run until the end of Christmas Day on Friday, according to the Associated Press and Al Jazeera. The truce was arranged by the United States at President Trump's request.",
-      "On Thursday, Volodymyr Zelensky said Ukraine had proposed keeping the guns silent from Christmas through a full two weeks, until January 7. \"It would be even better not to return to war after these ceasefires,\" he said, according to the AP. Kremlin spokesman Dmitry Peskov responded that there had so far been no talk of an extension, Al Jazeera reported.",
-      "## Three pauses, uneven dates",
-      "The current pause is the first of three. Moscow has agreed to further truces over the New Year and the Orthodox Christmas, but outlets give slightly different dates: the AP reported December 31 to January 2 and January 6 to 8, while Vatican News, citing Russia's defence ministry, gave December 31 to January 1 and January 6 to 7. A joint declaration from France, Germany, Italy, Poland, Britain and the EU's two main institutions called for a full ceasefire on land, in the air and at sea from December 24 to January 8.",
-      "The truce is being watched through a system run from US European Command, according to Davyd Arakhamia, who leads Mr. Zelensky's party in parliament. He said Ukrainian and Russian intelligence officials sit in the same monitoring group and report several times a day.",
-      "Both sides have promised to answer any breach. Russia's defence ministry said its forces had strictly observed the ceasefire while Ukraine kept up attacks, citing 337 drone launches, 80 munitions drops and nine artillery and mortar strikes. The AP said the claim could not be independently verified, and Ukraine did not immediately respond. Officials in Russia's Rostov region said a Ukrainian drone killed one person shortly after the truce began, though it was unclear whether the strike came before or after the deadline.",
-      "## A grim run-up",
-      "The pause followed one of the deadliest barrages of recent weeks. The AP said Russian missiles and drones killed 17 people before the deadline, while Al Jazeera counted at least five dead in Kyiv and 11 in Zaporizhzhia. Pax reported that attack in its Wednesday editions.",
-      "Mr. Trump wrote that he expected \"both sides to fully honor their commitments.\" The EU's foreign policy chief, Kaja Kallas, said the world would be watching how Russia behaves. Pope Leo XIV had welcomed the plan on Sunday, saying he hoped it could open the way to a lasting ceasefire. Mr. Zelensky said teams were preparing another prisoner exchange after a swap in mid-December returned 1,002 prisoners to each side.",
-      "Little else has moved. Al Jazeera noted that US-led talks have made scant progress toward ending the war, and that Vladimir Putin has hardened his demands for territorial and political concessions."
-     ],
-     "w": "A truce that holds for two days could become the template for a longer pause, and a shared monitoring system gives both sides a channel to settle disputes over violations.",
-     "x": "The pause is due to end late on Friday, December 25. Watch whether Moscow answers Kyiv's two-week proposal and whether the New Year truce begins on schedule.",
-     "src": [
-      {
-       "n": "Associated Press",
-       "u": "https://www.news4jax.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
-      },
-      {
-       "n": "Vatican News",
-       "u": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-christmas-truce-ukraine-russia-cuba-detainees-peace.html"
-      }
-     ],
-     "art": {
-      "id": "durer-hands",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project_%28cropped_4x5%29.jpg/1280px-Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project_%28cropped_4x5%29.jpg",
-      "title": "Praying Hands",
-      "artist": "Albrecht Dürer",
-      "year": "1508",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.news4jax.com/news/world/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
-     "m": 2
-    },
-    {
-     "k": "Diplomacy · China",
-     "h": "US and China extend trade truce to July, averting a January cliff",
-     "d": "The six-month extension keeps tariffs at reduced levels between the world's two largest economies, even as a fight over AI chips looms.",
-     "b": [
-      "The United States and China have agreed to extend their trade truce by six months, to July 10, 2027, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said in a joint statement on Wednesday. The pause had been due to expire on January 10, according to Al Jazeera and the Associated Press.",
-      "China's commerce ministry confirmed the extension on Thursday. \"The extension meets the expectations of the people of both countries,\" the ministry said, adding that the two sides would keep up what it called constructive communication and would announce details of how the extension will be carried out in due course.",
-      "The American statement said the move avoids unnecessary disruption to the economy while Washington works to rebuild critical industries. It said the administration's priority remained national security, resilient supply chains and prosperity for Americans.",
-      "## How the truce came about",
-      "The arrangement grew out of a 90-day pause agreed in Geneva in May 2025, at the height of a tariff war. That October, Presidents Trump and Xi Jinping agreed to a one-year truce on the sidelines of the Asia-Pacific summit in South Korea, Al Jazeera reported. Under it, Washington cut the combined new tariffs it had imposed on Chinese goods since Mr. Trump's return to office from 145% to 30%, and Beijing cut its retaliatory rate from 125% to 10%.",
-      "The two leaders last extended the deal in September, when Mr. Xi visited the White House. They left the Group of 20 summit in Florida last week without agreeing on another extension, which left businesses facing the prospect of sharply higher tariffs in the new year.",
-      "## The chip question",
-      "The extension does not settle the biggest open dispute. A bill that would tighten limits on China's access to advanced AI chips has cleared Congress but has not been signed by Mr. Trump, the AP reported. China has signalled that it would retaliate, possibly with new restrictions on exports of rare earth minerals.",
-      "Investors welcomed the news. Shares rose across Asia on Thursday, with Taiwan's main index up 2.1% and Japan's Nikkei up 0.7%, according to the AP. Al Jazeera noted that the two countries still head into 2027 at odds over technology and trade.",
-      "Experts quoted by the AP cautioned that tensions between the two powers could still rise in the coming months. Fortune described the extension as an announcement from the White House, while Beijing's statement said the move would bring greater certainty and stability to trade.",
-      "For importers and exporters, the immediate effect is certainty: tariff rates that would otherwise have jumped in January will stay where they are for at least another half-year. That matters for companies that had been weighing whether to rush shipments before the old deadline or to delay orders until the outlook cleared."
-     ],
-     "w": "A lapse in January would have reopened a tariff war between the world's two largest economies; the extension removes that risk until mid-2027.",
-     "x": "Watch whether Mr. Trump signs the AI chip bill and how Beijing responds; either could unsettle the truce well before its new July 10 deadline.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399"
-      }
-     ],
-     "art": {
-      "id": "charles-v",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_of_Emperor_Charles_V_MET_DP879923.jpg/1280px-Portrait_of_Emperor_Charles_V_MET_DP879923.jpg",
-      "title": "Portrait of Emperor Charles V",
-      "artist": "Lucas Vorsterman",
-      "year": "c. 1620–30",
-      "pos": "50% 30%"
-     },
-     "good": true,
-     "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
-     "m": 2
-    },
-    {
-     "k": "World · Poland",
-     "h": "Poland tells citizens to keep cash and fuel as cyberattacks surge",
-     "d": "A warning to households over the holidays shows how far digital attacks on energy and payment systems now reach into daily life in a frontline NATO state.",
-     "b": [
-      "Poland's government has told people to fill their cars and keep some cash at home over Christmas and the New Year, in case cyberattacks disrupt fuel and payment systems. Deputy Energy Minister Piotr Masłowski gave the advice in an interview with the broadcaster RMF on Tuesday, according to the Taipei Times and UNITED24 Media. \"Never in history have there been so many attacks,\" he said.",
-      "The warning follows a hack last week at Orlen, the state-controlled oil company and Poland's biggest fuel retailer. Orlen shut several operations to stop the attack spreading and briefly suspended fuel distribution and trading, according to reporting by Bloomberg cited by UNITED24 and Insider Paper. Some Polish stations accepted only cash, and stations in Slovakia and Lithuania closed. Orlen's chief executive, Ireneusz Fąfara, said operations were returning to normal but that a full recovery would take several weeks.",
-      "## A wider wave",
-      "Orlen was not alone. The power company Tauron reported a ransomware attack that encrypted some of its data, and the national grid operator briefly took its website offline after an attack, the same reports said. Government figures cited by Bloomberg put the number of cybersecurity incidents at about 900 a day in December, ranging from phishing to ransomware and intelligence operations.",
-      "The financial sector has been hit hard. Poland's financial regulator said attacks on financial institutions in November and early December exceeded the total for the previous two years combined, though it said Polish banks remained resilient, according to UNITED24. The regulator has told banks to put at least a tenth of their profits into cyber defence, the outlet reported.",
-      "Krzysztof Gawkowski, the digital affairs minister, told Bloomberg that hackers increasingly use artificial intelligence to find weak points and automate their operations. He named energy providers, banks and water suppliers as areas of concern. The Taipei Times reported that a watchdog had also warned payment companies about AI-assisted attacks. UNITED24 noted that Google said in November it had identified what it called the first fully automated AI cyberattack, aimed at French websites, though Google did not establish whether a state was behind it.",
-      "## No formal blame yet",
-      "Officials have not formally attributed the latest attacks while investigations continue. But Poland sits beside Russia and Belarus and is the main hub for Western military aid to Ukraine, and officials regard Kremlin-linked hacking groups as the chief threat, the Taipei Times reported. Britain sanctioned a unit of Russia's FSB security service on December 14 over attacks on British and Polish electricity infrastructure, UNITED24 said.",
-      "Mr. Masłowski said authorities had no specific sign of an imminent attack and that refineries were secure, according to Insider Paper. The government plans to bring its military cyber defence units and intelligence services into the protection of state-owned companies."
-     ],
-     "w": "When a NATO government asks households to prepare for digital disruption, it signals that hybrid attacks below the threshold of war have become a routine risk to essential services.",
-     "x": "Watch for the results of the Orlen investigation and any formal attribution, and for disruption to payments or fuel during the holiday period through the New Year.",
-     "src": [
-      {
-       "n": "Taipei Times",
-       "u": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040"
-      },
-      {
-       "n": "UNITED24 Media",
-       "u": "https://united24media.com/world/poland-warns-citizens-to-stock-up-on-cash-and-fuel-as-kremlin-linked-cyber-threats-grow-25505"
-      },
-      {
-       "n": "Insider Paper",
-       "u": "https://insiderpaper.com/poland-warns-of-ai-powered-cyberattacks-urges-citizens-to-keep-cash-and-fuel-ahead-of-holidays/"
-      }
-     ],
-     "art": {
-      "id": "piranesi-tower",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/The_Round_Tower%2C_from_%27Carceri_d%27invenzione%27_%28Imaginary_Prisons%29_MET_37.45.3.27.R.jpg",
-      "title": "The Round Tower, from the Imaginary Prisons",
-      "artist": "Giovanni Battista Piranesi",
-      "year": "c. 1749",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040",
-     "m": 2
-    },
-    {
-     "k": "Markets · Stocks",
-     "h": "Asian stocks rise on the trade truce before a short Wall Street day",
-     "d": "Relief over US-China trade and softer oil lifted shares worldwide, though Treasury yields near 5% are a reminder that the Federal Reserve may not be finished.",
-     "b": [
-      "Stocks rose across Asia on Thursday after Washington and Beijing extended their trade truce, and US futures pointed to further gains before an early close on Wall Street for Christmas Eve, according to the Associated Press and Fortune.",
-      "On Wednesday, the S&P 500 gained 0.8%, the Dow Jones Industrial Average 0.7% and the Nasdaq composite 1.1%, the AP reported, as chip stocks recovered from a slide earlier in the week that Pax reported on Tuesday. Nvidia rose 4.4%, Broadcom 2.8% and AMD 2.5%. Fortune reported a smaller gain for the S&P 500, and said the index is up nearly 8% for the year.",
-      "## Asia and Europe",
-      "In Tokyo, the Nikkei 225 closed 0.7% higher at 60,615.39. South Korea's Kospi rose 0.4% to 5,246.43, and Taiwan's main index jumped 2.1% as chipmaker TSMC gained 2.7%. Hong Kong's Hang Seng added 0.5% to 22,697.41 in a half-day session, and the Shanghai Composite edged up 0.1%, according to the AP. Chip and technology names led: Tokyo Electron gained 1.3%, SoftBank 2% and Samsung 1.6%. India's Nifty 50 lagged, down almost 1% in early trading, Fortune reported.",
-      "Europe was quieter. Germany's markets were closed, while Britain's FTSE 100 rose 0.4% and France's CAC 40 0.2% in shortened sessions. Europe's broad Stoxx 600 index also rose in early trading, Fortune said. Futures for the S&P 500 were up 0.2% and those for the Dow 0.3%.",
-      "Fortune said the seasonal \"Santa rally\" that traders look for at the turn of the year remains on track.",
-      "## Oil, rates and risks",
-      "Oil eased. Brent crude fell 0.4% to $88.08 a barrel, the AP said, after President Trump said he and Israel's prime minister, Gadi Eisenkot, had no immediate plan for new military action against Iran. Brent is still well above the roughly $72 it fetched in late February, before the Iran war began.",
-      "Borrowing costs remain high. The yield on the 10-year US Treasury held at about 5.02%, up from about 4.98% a week earlier. Economists at Goldman Sachs expect the Federal Reserve to raise interest rates by another quarter point in January, to a peak range of 4.25% to 4.5%, before cutting from November 2027, Fortune reported. In currency markets the dollar edged up to 161.94 yen, and the euro was little changed at $1.0675. Bitcoin rose to about $48,200, Fortune said.",
-      "Some analysts warn that the technology rally rests on shaky ground. \"The AI infrastructure buildout faces a range of challenges,\" said Jonas Goltermann of Capital Economics, according to the AP. The pending US bill to tighten AI chip exports to China remains a risk for chipmakers.",
-      "US stock markets close at 1 p.m. Eastern time on Thursday and stay shut on Friday for Christmas."
-     ],
-     "w": "The trade truce removed one of the biggest risks hanging over 2027, but a Fed that may still raise rates and oil prices tied to a Gulf war keep markets exposed.",
-     "x": "Trading resumes on Monday, December 28. The Fed's January meeting is the next big test for rate expectations.",
-     "src": [
-      {
-       "n": "Associated Press",
-       "u": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399"
-      },
-      {
-       "n": "Fortune",
-       "u": "https://fortune.com/2026/12/24/santa-rally-remains-on-track-as-china-trade-truce-boosts-stocks-globally/"
-      }
-     ],
-     "art": {
-      "id": "nga-48579",
-      "src": "https://api.nga.gov/iiif/e4ebe7a4-1966-4eed-8813-3194da4c072d/full/!1280,1280/0/default.jpg",
-      "title": "Clement de Jonghe",
-      "artist": "Rembrandt van Rijn",
-      "year": "1651",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399",
-     "m": 2
-    },
-    {
-     "k": "Health · Ebola",
-     "h": "Kenya declares its Ebola outbreak over after 42 days without a case",
-     "d": "Kenya contained a rare strain with no vaccine to nine cases, a rare success as Congo battles the second-largest Ebola epidemic on record.",
-     "b": [
-      "Kenya declared its Ebola outbreak over on Wednesday, after 42 consecutive days without a new confirmed case, the health ministry said. Health Cabinet Secretary Aden Duale made the declaration at the ministry's headquarters in Nairobi on behalf of President William Ruto, alongside representatives of the World Health Organization, the World Bank and UNICEF.",
-      "The 42-day mark is the standard WHO test for ending an Ebola outbreak: twice the virus's longest incubation period. Kenya's countdown began on November 11, when the last patient was discharged, according to the Associated Press.",
-      "## Nine cases, one chain",
-      "Kenya recorded nine confirmed cases, two deaths and seven recoveries, according to the ministry, the AP and USA Today. The first case, announced on October 6, was a Kenyan who lived in Congo and travelled home through Uganda, the AP reported. According to the CDC, cited by USA Today, he was taken to hospital in Nairobi and later died in an isolation unit. The other eight were close contacts: four health workers and four relatives. The ministry said all the cases were linked to a single chain of transmission and that it found no evidence of spread in the wider community.",
-      "The ministry said it traced all 135 identified contacts, screened more than 870,000 travellers, tested more than 800 samples and trained 7,300 health workers and 2,400 community health promoters. It also prepared 211 isolation and treatment beds and will keep up enhanced surveillance for 90 days. Jomo Kenyatta International Airport in Nairobi set aside a dedicated gate for passengers arriving from the countries at the centre of the epidemic, the AP reported.",
-      "The outbreak was caused by the Bundibugyo species of Ebola, which has no approved vaccine or treatment, though trials of both are under way, the AP said. That made fast isolation and contact tracing the main tools.",
-      "## The larger epidemic",
-      "Mr. Duale warned that the danger has not passed. \"Ending this Ebola outbreak does not mean the threat is over,\" he said, according to USA Today. He also called on other countries to lift remaining Ebola-related travel restrictions on Kenya. Saudi Arabia barred Kenyan travellers on October 30, affecting hundreds of domestic and hospitality workers, the AP said.",
-      "The wider epidemic in Congo continues. WHO figures as of December 15, cited by USA Today, put it at 13,392 cases and 6,710 deaths, and the US Centers for Disease Control and Prevention has called it the second-largest Ebola outbreak ever recorded. The AP, citing Congolese government data, said more than 13,000 people have been infected since May and about half have died. The CDC has also said it is spreading faster than previous outbreaks. Uganda and Congo both declared outbreaks in May, and USA Today reported that Uganda and Nigeria have since declared theirs over. The ministry stressed that Kenya remains open for tourism, trade and travel."
-     ],
-     "w": "Kenya showed that tracing, isolation and border screening can stop Ebola even without a vaccine, a lesson for neighbours of Congo's still-spreading epidemic.",
-     "x": "Kenya's 90-day enhanced surveillance runs into late March; watch whether Saudi Arabia and others lift travel bans, and for new WHO figures from Congo.",
-     "src": [
-      {
-       "n": "Kenya Ministry of Health",
-       "u": "https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"
-      },
-      {
-       "n": "Associated Press",
-       "u": "https://www.kiro7.com/news/health/kenya-declared-ebola/RMLH7FP5IY2GVLRVAD3S7DKYXU/"
-      },
-      {
-       "n": "USA Today",
-       "u": "https://www.yahoo.com/news/world/articles/kenya-declares-ebola-outbreak-over-140545567.html"
-      }
-     ],
-     "art": {
-      "id": "nga-5934",
-      "src": "https://api.nga.gov/iiif/bd0f243f-0e55-4843-aeeb-cfd1fb14ca86/full/!1280,1280/0/default.jpg",
-      "title": "Mother's Kiss",
-      "artist": "Mary Cassatt",
-      "year": "1890-1891",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
-     "m": 2
-    },
-    {
-     "k": "Health · Depression",
-     "h": "FDA sets a July decision on the first psychedelic depression drug",
-     "d": "A fast-tracked review of a psilocybin treatment could make it the first psychedelic medicine ever approved in the United States.",
-     "b": [
-      "The US Food and Drug Administration has accepted an application from Compass Pathways for COMP360, a synthetic form of psilocybin, the active ingredient in so-called magic mushrooms, the company said on Wednesday. The agency granted the drug priority review and is expected to decide by early July, according to the Associated Press and Reuters.",
-      "The drug is meant for treatment-resistant depression, a severe form of the illness that does not improve with standard antidepressants or talk therapy. The AP said an estimated 3 million to 4 million Americans have it. If approved, COMP360 would be the first psychedelic medicine endorsed by the FDA, and the first psychedelic treatment for this form of depression, Reuters noted.",
-      "## A faster review, but not the fastest",
-      "Priority review shortens the FDA's clock to six months from the usual ten. Compass said the agency's acceptance letter said it plans to act early, and that regulators had not flagged any potential review issues, according to the AP. Reuters reported that the FDA does not currently plan to convene an outside advisory panel. Compass shares rose 5% to $11.78 in premarket trading on Wednesday, Reuters said. The AP described the target as early July, while Reuters said a decision was expected by July 4.",
-      "The timeline disappointed some supporters. Compass is one of three psychedelic drugmakers that received FDA vouchers promising ultra-fast reviews of about one to two months, the AP reported, after President Trump signed an executive order directing agencies to speed research into psychedelics. Because Compass filed in early November, advocates had hoped for a decision as soon as December. The company said the six-month timetable reflects the agency's customary review for high-priority drugs.",
-      "## What the trials showed",
-      "Results from three Compass studies showed that patients given psilocybin improved on a 60-point depression scale, the AP said. Reuters recalled that the company reported in February that the drug had eased symptoms in a late-stage trial. Neither report gave detailed figures, and the FDA's review will weigh the full data on safety as well as benefit.",
-      "The application reaches the FDA amid strong political support. Health Secretary Robert F. Kennedy Jr. is among the cabinet members who have voiced enthusiasm for the field, according to the AP, and the podcaster Joe Rogan attended the White House signing of the executive order. Reuters dated that order to April. Psychedelics remain illegal under federal law. Researchers gave LSD experimentally in the 1950s and 1960s, but a national ban in 1970 halted most such research for decades.",
-      "Other psychedelic compounds, including MDMA for post-traumatic stress disorder, are also being studied for hard-to-treat conditions, the AP noted. The FDA grants priority review to drugs that could offer a significant improvement over existing treatments for serious conditions, and an approval for COMP360 would be the first test of how the agency handles a psychedelic from application to label."
-     ],
-     "w": "Approval would open a new class of treatment for millions of patients whom existing drugs fail, and would test how regulators handle medicines given under supervision.",
-     "x": "The FDA's decision is due by early July 2027; Reuters put the target at July 4. Watch for any request for more data or a change of plan on an advisory panel.",
-     "src": [
-      {
-       "n": "Associated Press",
-       "u": "https://www.hawaiinewsnow.com/2026/12/23/fda-will-decide-next-year-whether-approve-first-psychedelic-medicine-depression/"
-      },
-      {
-       "n": "Reuters",
-       "u": "https://finance.yahoo.com/healthcare/articles/us-fda-grants-priority-review-124748270.html"
-      }
-     ],
-     "art": {
-      "id": "munch-brain",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%27In_the_Man%27s_Brain%27_by_Edvard_Munch%2C_1897%2C_woodcut%2C_Bergen_Kunstmuseum.JPG/1280px-%27In_the_Man%27s_Brain%27_by_Edvard_Munch%2C_1897%2C_woodcut%2C_Bergen_Kunstmuseum.JPG",
-      "title": "In the Man’s Brain",
-      "artist": "Edvard Munch",
-      "year": "1897",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.hawaiinewsnow.com/2026/12/23/fda-will-decide-next-year-whether-approve-first-psychedelic-medicine-depression/",
-     "m": 2
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Bitcoin climbs back above $48,000 as the quantum-defence debate grows",
-     "d": "A modest rebound comes as developers weigh how to protect the network from future quantum computers, and a new review finds costly gaps in one leading plan.",
-     "b": [
-      "Bitcoin rose about 2% on Thursday to trade above $48,000, while ether gained nearly 3% to about $1,570, according to FXStreet at midday in Europe. CoinDesk's price data showed bitcoin at $48,347, up 2.4% over 24 hours, and ether at $1,565, up 2.9%. Both remain far below their peaks: FXStreet reported last week that bitcoin had lost more than 65% from its record high.",
-      "The bounce followed a dip on Wednesday, when bitcoin slipped back toward $47,000 after US inflation data pointed to further interest-rate rises, CoinDesk reported. Higher rates tend to weigh on assets such as crypto that pay no interest. FXStreet said US spot bitcoin funds took in about $20 million on Wednesday, a small sign of renewed institutional interest, and that on-chain data showed about 50,000 bitcoin leaving exchanges over the same period, which traders often read as holders moving coins into long-term storage.",
-      "## The quantum problem",
-      "Much of the recent movement has turned on a longer-term question: whether the encryption that protects bitcoin could one day be broken by quantum computers. On December 7, ten Bitcoin developers published a design on the Delving Bitcoin forum that would give new addresses two ways to authorise payments: a stronger everyday signature and a quantum-resistant backup that could take over if the everyday method were ever switched off.",
-      "A detailed review of that design, published by the AI company Anthropic and written by its Claude model, found significant gaps, CoinDesk reported on Wednesday. It said wallets could follow the proposed rules without giving users a working quantum-resistant backup, partly because the weaker path would be cheaper. It also found that backup signatures would be about 5,777 bytes, roughly 90 times the size of the 64-byte Schnorr signatures now in use. In a worst case, that could stretch the time needed to verify a block from about 3 seconds to 33 seconds on a single processor core, and cut the number of payments in a block from about 4,700 to just over 300.",
-      "## Sound maths, hard engineering",
-      "The review concluded that the underlying backup cryptography remains mathematically sound, CoinDesk said. Its concerns were about cost and implementation, including the changes hardware wallets and the Lightning payment network would need. According to CoinDesk, bitcoin rose above $48,000 on Tuesday as the research came out, a rally Pax reported that evening.",
-      "The debate matters beyond price. Changes to Bitcoin's rules require broad agreement among developers, miners and users, so the size and speed penalties identified in the review are likely to shape which design, if any, wins support.",
-      "Analysts at FXStreet put near-term resistance at about $48,865 and said a sustained move above $50,000 would be needed to signal a broader recovery, with the 50-day average near $55,939 as the next marker. XRP, another large token, traded near $0.80. Nothing here is investment advice."
-     ],
-     "w": "How Bitcoin prepares for quantum computing will shape whether institutions and states treat it as a durable reserve asset, and the trade-offs are now being measured in detail.",
-     "x": "Watch for developers' responses to the review on the Delving Bitcoin forum, and for ETF flows when US markets reopen on Monday, December 28.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
-      },
-      {
-       "n": "FXStreet",
-       "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-bitcoin-pi-crypto-european-wrap-24-december-202612241154"
-      }
-     ],
-     "art": {
-      "id": "nga-6672",
-      "src": "https://api.nga.gov/iiif/2cd6b88f-9bcf-488b-a305-8717eae8cba5/full/!1280,1280/0/default.jpg",
-      "title": "Erasmus of Rotterdam",
-      "artist": "Albrecht Dürer",
-      "year": "1526",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-     "m": 2
-    }
-   ],
-   "id": "20261224-am",
-   "label": "Thursday, December 24, 2026",
-   "published": "2026-12-24T12:45:24+00:00"
   }
  ]
 }
