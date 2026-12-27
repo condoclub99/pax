@@ -1,6 +1,220 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-27",
+   "plate": {
+    "id": "nga-195361",
+    "src": "https://api.nga.gov/iiif/945d69c3-149b-47e0-9b41-b4857c1aa5f2/full/!1280,1280/0/default.jpg",
+    "title": "The Flag of Truce",
+    "artist": "Alphonse de Neuville",
+    "year": "1884",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Lebanon",
+     "h": "Israel strikes the Bekaa after killing Hezbollah's military chief",
+     "d": "The raids, which began with the first Israeli evacuation warning in Lebanon since September, put the June ceasefire under its heaviest strain yet.",
+     "b": [
+      "Israeli warplanes carried out a wave of strikes across Lebanon's eastern Bekaa region on Sunday, December 27, a day after an Israeli attack south of Beirut killed Hezbollah's military commander. The Bekaa has long been a stronghold of the Iran-backed group, and Lebanon's president called the raids a dangerous escalation.",
+      "Two strikes hit a building in the village of Nabi Chit after the Israeli military told residents to move at least 300 metres away, Reuters reported. It was the first such evacuation warning in Lebanon since early September. Security officials and witnesses told the agency that eight fighter jets carried out more than 17 strikes on the nearby Shaara heights, and that two civil defence workers were wounded on their way to help a woman. Al Jazeera, citing Lebanon's National News Agency, reported further shelling and air raids in the southern districts of Tyre and Nabatieh. Israel said it had hit Hezbollah facilities but did not offer evidence.",
+      "The commander, Mohammed Ali Sharaf, known as Abu Issa, was killed with two other people late on Saturday. Israel described him as Hezbollah's chief of staff. According to Al Jazeera, he had once led operations for the group's elite Radwan Force and was named military commander in 2025. He is the most senior Hezbollah commander Israel has killed since it assassinated Abu Ali al-Tabatabai in 2025.",
+      "## A ceasefire under strain",
+      "Saturday's strike was the closest to the capital since a ceasefire between Israel and Hezbollah took effect in June. President Joseph Aoun said the attacks violated Lebanon's sovereignty and reaffirmed his commitment to diplomacy. Israel's prime minister, Gadi Eisenkot, signalled more military action in the coming period. \"We are strong and determined in facing our enemies,\" he said. Defence Minister Avigdor Lieberman said Israel would act on every front.",
+      "Hezbollah suspended its sit-in on the road to Beirut's airport so supporters could attend the commander's funeral, and the airport said flights would resume. The group said it would announce its next steps later. Al Jazeera reported that Israel's Channel 14 said troops had been ordered into an offensive posture.",
+      "The violence reached beyond Lebanon. Israel said it killed a gunman in southern Syria, and Syria's energy ministry said Israeli artillery damaged a water pumping station in Quneitra province. In Gaza, the Hamas-run health ministry said 10 Palestinians had been killed in 24 hours, according to Reuters."
+     ],
+     "w": "The killing and the raids that followed are the sharpest test yet of the June ceasefire, and a Hezbollah response could pull Lebanon back toward open war.",
+     "x": "Watch for the response Hezbollah has promised after the funeral, and whether Israel issues further evacuation warnings in the Bekaa or the south.",
+     "src": [
+      {
+       "n": "Reuters via Al-Monitor",
+       "u": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military"
+      },
+      {
+       "n": "Reuters via TimesLIVE",
+       "u": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+      }
+     ],
+     "art": {
+      "id": "munch-shore",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Girl%27s_Head_against_the_Shore_by_Edvard_Munch%2C_1899%2C_color_woodcut.jpg",
+      "title": "Girl’s Head against the Shore",
+      "artist": "Edvard Munch",
+      "year": "1899",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.al-monitor.com/originals/2026/12/israel-launches-wave-strikes-eastern-lebanon-after-killing-hezbollah-military",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russian attacks kill at least 12 in Ukraine after the holiday truce",
+     "d": "Strikes on homes and power sites resumed in force days after a 48-hour Christmas ceasefire, even as Vladimir Putin spoke of hoping for peace.",
+     "b": [
+      "Russian drone, missile and bomb attacks killed at least 12 people across Ukraine, regional officials said on Sunday, December 27, as Moscow kept up pressure on towns and the power grid only days after a 48-hour Christmas ceasefire expired.",
+      "According to a tally by Al Jazeera and the Associated Press, four people died in the Donetsk region, where strikes partly destroyed two high-rise apartment buildings and damaged ten more, and four in the Kharkiv region. One person was killed in Kremenchuk, where at least 26 were injured, and one each in the Kyiv, Zaporizhzhia and Ivano-Frankivsk regions.",
+      "Ukraine's air force said Russia launched 229 attack drones overnight into Sunday, 144 of them jet-powered, along with decoys, and that air defences downed or suppressed 192, the Kyiv outlet NV reported. Hits were recorded at 24 sites. In Kryvyi Rih, an energy facility was struck in two waves and a large part of the city lost power, said Oleksandr Vilkul, head of the city's defence council.",
+      "President Volodymyr Zelenskyy said Russia had fired more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, a period that included the truce. He said a drone partly destroyed a Red Cross warehouse in the Odesa region, and that repair crews were working almost around the clock.",
+      "## Strikes in both directions",
+      "Zelenskyy also said Ukraine had hit a Russian plant that makes parts for Iskander and Kinzhal missiles, using only Ukrainian-made missiles and ballistic systems for the first time. That claim came from Kyiv and was not independently confirmed in the reports.",
+      "In Moscow, Putin said on Sunday that he hoped peace would come to Ukraine \"the sooner the better\", and that he would like ties with Europe restored whenever Europeans want it. The war's edges kept touching neighbours: Moldovan police said a drone resembling a Russian Geran crashed in the north of the country, and Poland's defence minister said a drone that came down in the southeast was probably Russian and had been knocked off course by Ukrainian forces."
+     ],
+     "w": "The renewed strikes, aimed partly at power and heat in midwinter, show that the holiday truces have not changed the war's course, whatever both sides say about peace.",
+     "x": "Watch whether Russia widens its attacks on energy sites as temperatures fall, and whether Putin's talk of peace is followed by any new negotiating move.",
+     "src": [
+      {
+       "n": "Al Jazeera / AP",
+       "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+      },
+      {
+       "n": "NV (The New Voice of Ukraine)",
+       "u": "https://english.nv.ua/nation/russian-attacks-on-ukraine-overnight-into-dec-27-50671175.html"
+      }
+     ],
+     "art": {
+      "id": "marc-winter",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg/1280px-Franz_Marc_-_Frau_in_Winterlandschaft_-_14965_-_Bavarian_State_Painting_Collections.jpg",
+      "title": "Woman in a Winter Landscape",
+      "artist": "Franz Marc",
+      "year": "1906",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+     "m": 1
+    },
+    {
+     "k": "Economy · China",
+     "h": "China finishes its trade probes of the US but keeps the findings back",
+     "d": "Beijing has completed two investigations it could use against American trade practices, yet chose not to publish them days after a truce was extended.",
+     "b": [
+      "China's commerce ministry said on Sunday, December 27, that it had completed two investigations into American trade practices and reached final conclusions in accordance with the law, but it did not release them. The ministry said the results would be announced at a later date, Reuters reported.",
+      "The probes, opened on March 27, examined US measures that Beijing says disrupt global industrial and supply chains, such as limits on market access, export controls on high technology and restrictions on investment in both directions. The second looked at US actions that Beijing says hinder trade and technology cooperation in green products.",
+      "China launched the investigations as a reciprocal step after Washington opened two of its own that month under Section 301 of US trade law. One covered excess industrial capacity in 16 trading partners, China among them, and the other covered forced labour across 60 economies, according to The News. Beijing extended its probes by three months on September 27, setting the December 27 deadline it has now met.",
+      "## Timing after the truce",
+      "The announcement came three days after the United States and China agreed on Thursday, December 24, to extend their trade truce by six months, so that it now runs from January 10 to July 10, 2027. By keeping the conclusions to itself for now, Beijing adds no fresh friction to that pause while holding the results in reserve.",
+      "The truce has not removed the risk of new fights over technology and tariffs, Reuters noted. China is weighing how to respond to new American legislation that restricts its access to advanced AI chips, the agency reported. The News likewise pointed to continuing friction over tariffs as well as chips.",
+      "Neither report gave a date for publishing the findings or indicated what measures, if any, they might recommend."
+     ],
+     "w": "The unpublished findings give Beijing a ready instrument if relations with Washington deteriorate, while the extended truce keeps tariffs in check until July.",
+     "x": "Watch for the ministry to publish its conclusions and for China's answer to the US chip legislation. The truce now runs to July 10, 2027.",
+     "src": [
+      {
+       "n": "Reuters via The Business Standard",
+       "u": "https://www.tbsnews.net/world/china-completes-us-trade-barrier-probes-holds-back-findings-1644651"
+      },
+      {
+       "n": "The News International",
+       "u": "https://www.thenews.com.pk/latest/1429300-china-completes-us-trade-barrier-probes-without-findings-after-truce-extension"
+      }
+     ],
+     "art": {
+      "id": "piranesi-ripa",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Porto_di_Ripa_Grande_te_Rome_Veduta_del_Porto_di_Ripa_Grande_%28titel_op_object%29_Gezichten_op_Rome_%28serietitel%29_Vedute_di_Roma_disegnate_ed_incise_da_Giambattista_Piranesi_architetto_Ve%28nez%29iano_%28serietitel%29%2C_RP-P-1941-606.jpg/1280px-thumbnail.jpg",
+      "title": "The Port of Ripa Grande, Rome",
+      "artist": "Giovanni Battista Piranesi",
+      "year": "c. 1750",
+      "pos": "50% 50%"
+     },
+     "good": false,
+     "u": "https://www.tbsnews.net/world/china-completes-us-trade-barrier-probes-holds-back-findings-1644651",
+     "m": 1
+    },
+    {
+     "k": "Health · Cancer",
+     "h": "A personalized cancer vaccine ends 2026 with gains in two cancers",
+     "d": "Moderna and Merck's mRNA vaccine cut melanoma relapses in a large trial and has now shown early promise against bladder cancer, with approval sought in 2027.",
+     "b": [
+      "Personalized cancer vaccines had a landmark year in 2026, according to a year-end review by Axios published on Sunday, December 27. The most advanced candidate, developed by Moderna and Merck, has now shown benefits against two different cancers after surgery.",
+      "The vaccine, intismeran autogene, uses mRNA and is built for each patient from the features of their own tumour. It is given together with Merck's immunotherapy drug Keytruda, with the aim of training the immune system to hunt down cancer cells left behind after an operation.",
+      "In a Phase 3 trial of 1,137 patients whose stage IIB to IV melanoma had been surgically removed, the combination significantly improved survival without recurrence compared with Keytruda alone, BioPharm International reported. The results were presented at the ESMO congress in October. Axios said the combination cut the risk of the cancer returning or of death by 42%.",
+      "On December 17, the two companies said an interim look at a mid-stage trial in bladder cancer had met its preset efficacy threshold. The trial randomly assigned 210 patients with high-risk muscle-invasive urothelial cancer, whose tumours had been removed, to the vaccine plus Keytruda or to a placebo plus Keytruda. No new safety concerns were seen, the companies said.",
+      "## The caveats",
+      "The bladder finding came from an administrative interim analysis without formal statistical testing, and the companies did not publish survival figures. The trial's main goal, disease-free survival, will be formally tested only at its final analysis. BioPharm International noted that the data have not been peer reviewed and could change by then.",
+      "According to Axios, citing the Financial Times, the companies are aiming for regulatory approval of the melanoma vaccine in 2027, and Moderna shares rose as much as 24% after the bladder news. The vaccine is also being tested in lung and kidney cancer, across nine Phase 2 or Phase 3 trials, according to the companies."
+     ],
+     "w": "A vaccine tailored to each tumour could lower the odds of relapse after surgery in several common cancers, a long-sought goal of cancer immunotherapy.",
+     "x": "Watch for a filing for approval in melanoma in 2027 and for the final bladder analysis, where the benefit will be formally tested.",
+     "src": [
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/27/cancer-vaccines-2026"
+      },
+      {
+       "n": "BioPharm International",
+       "u": "https://www.biopharminternational.com/view/intismeran-pembrolizumab-bladder-cancer-merck-moderna"
+      },
+      {
+       "n": "Moderna and Merck",
+       "u": "https://news.modernatx.com/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with"
+      }
+     ],
+     "art": {
+      "id": "wright-airpump",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby%2C_1768.jpg/1280px-An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby%2C_1768.jpg",
+      "title": "An Experiment on a Bird in the Air Pump",
+      "artist": "Joseph Wright of Derby",
+      "year": "1768",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin funds head for their first losing year since launch",
+     "d": "US spot bitcoin ETFs have shed $7.45 billion in 2026, a reversal of the institutional buying that powered the previous two years.",
+     "b": [
+      "Bitcoin traded near $49,800 on Sunday, December 27, up about 0.8% over 24 hours, while ether gained about 1.1% to around $1,594, according to Coinbase exchange data compiled by The Company Chronicle early on Sunday morning, US Eastern time. Prices moved in a narrow range in thin holiday trading.",
+      "The larger story is in the funds. US spot bitcoin exchange-traded funds are on course for their first calendar year of net outflows since they launched in January 2024, according to Farside Investors data reported by Cryptonews. Investors pulled a net $7.45 billion from them in 2026 through Thursday, December 24, after inflows of $35.25 billion in 2024 and $21.35 billion in 2025.",
+      "November was the worst month on record, with $6.2 billion withdrawn, and about $1.7 billion had left in December. Christmas Eve brought a rebound of $281.7 million, the largest single day of inflows since December 8, leaving the holiday week roughly flat. Funds holding ether are also heading for a losing year, with $1.71 billion in net outflows.",
+      "## A year of retreat",
+      "The outflows track a steep fall in prices. Bitcoin began the year near $87,500 and has lost more than 40% since. Investing.com reported on Saturday that it was down about 17.5% for December, on course for a third straight monthly decline, and pointed to rising US interest rates, investor appetite for AI stocks and fears of a less friendly US regulatory climate in 2027.",
+      "Policy remains a central force. The GENIUS Act, the US law governing payment stablecoins, takes effect on January 18, 2027, and the Treasury has finalized standards for state oversight of stablecoin issuers, The Company Chronicle noted.",
+      "Four trading sessions remain in the year, from December 28 to 31. Erasing the deficit in that time would take more than five times the funds' record one-day inflow, according to Cryptonews."
+     ],
+     "w": "The first losing year for bitcoin funds suggests the institutional demand that drove the rallies of 2024 and 2025 has turned, at least for now.",
+     "x": "US funds trade again from Monday, December 28, to Thursday, December 31. The GENIUS Act takes effect on January 18.",
+     "src": [
+      {
+       "n": "Cryptonews via Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html"
+      },
+      {
+       "n": "The Company Chronicle",
+       "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
+      },
+      {
+       "n": "Investing.com",
+       "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071"
+      }
+     ],
+     "art": {
+      "id": "moneylender",
+      "src": "art/moneylender.jpg",
+      "title": "The Moneylender and His Wife",
+      "artist": "Quentin Matsys",
+      "year": "1514",
+      "pos": "50% 45%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html",
+     "m": 1
+    }
+   ],
+   "id": "20261227-pm",
+   "label": "Sunday, December 27, 2026",
+   "published": "2026-12-27T17:44:22+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-27",
    "plate": {
