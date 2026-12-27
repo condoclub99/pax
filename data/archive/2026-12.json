@@ -1,6 +1,325 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-27",
+   "plate": {
+    "id": "nga-46437",
+    "src": "https://api.nga.gov/iiif/ea55879e-57f1-494d-9043-6dedb384bdc8/full/!1280,1280/0/default.jpg",
+    "title": "A Lady Writing",
+    "artist": "Johannes Vermeer",
+    "year": "c. 1665",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Iran",
+     "h": "US pressed Iran for direct talks in a letter, Iranian official says",
+     "d": "A message signed by JD Vance and Scott Bessent told Tehran to talk without mediators within days, in a bid to head off renewed war.",
+     "b": [
+      "The United States has asked Iran to open direct negotiations and set aside the mediators who have carried messages between the two governments, a senior Iranian official told Reuters on Sunday, December 27. Tehran has not yet replied, the official said.",
+      "Axios, which first reported the overture, said the request came in a written message dated December 5 and signed by Vice President JD Vance and Treasury Secretary Scott Bessent. A source told Axios it was delivered around December 10. The Iranian official told Reuters that the invitation, sent about three weeks ago, included a WhatsApp number for making contact.",
+      "According to the text described by Axios, the two officials wrote that Washington would no longer communicate through intermediaries, and that direct contact was needed within days if the sides hoped to avoid escalation and move past the present state of \"neither peace nor war\". The letter warned that Iran would get no immediate relief from sanctions or from the naval blockade, and asked Tehran to say who would speak for its unified position.",
+      "## How the letter travelled",
+      "Axios reported that the message was drafted after two White House meetings on December 3: one with senior officials from the United Arab Emirates and Qatar, and another with Gaurav Srivastava, a businessman the outlet described as controversial, who has served as an informal conduit to Iranian officials. Qatar and other mediators had reservations and did not want to deliver the letter, Axios said, and it remains unclear which route it finally took.",
+      "The White House, the vice president's office and the Treasury did not comment to either outlet.",
+      "Diplomacy between the two countries has stalled, and the threat of renewed fighting hangs over the Strait of Hormuz, Reuters reported. Tehran has said it will neither lift its restrictions on the strait nor resume negotiations until seven conditions are met. Among them are an end to hostilities on all fronts, the lifting of the US naval blockade of Iranian ports and of sanctions on its oil exports, and the release of frozen Iranian assets. The two sides also remain divided over Iran's nuclear programme and over security guarantees.",
+      "President Donald Trump has said he will decide on the next steps in the war in the new year. Last week he said the United States had no immediate plans for further military action against Iran, according to Reuters."
+     ],
+     "w": "A direct channel could decide whether the standoff over Iran's nuclear programme and the Strait of Hormuz, a vital route for the world's oil, ends in a negotiated deal or a return to fighting.",
+     "x": "Watch whether Tehran answers before Mr. Trump makes his promised decision on the war in the new year, and whether Iran relaxes any of its seven conditions.",
+     "src": [
+      {
+       "n": "Reuters via Arab News",
+       "u": "https://www.arabnews.com/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official-3017976"
+      },
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+      },
+      {
+       "n": "Reuters via WSAU",
+       "u": "https://wsau.com/2026/12/27/us-asked-iran-for-direct-talks-says-senior-iranian-official/"
+      }
+     ],
+     "art": {
+      "id": "kandinsky-diagonal",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Kandinsky_-_Diagonal%2C_1923.jpg",
+      "title": "Diagonal",
+      "artist": "Wassily Kandinsky",
+      "year": "1923",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.arabnews.com/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official-3017976",
+     "m": 2
+    },
+    {
+     "k": "World · Serbia",
+     "h": "Student-backed professor Saicic claims a landslide in Serbia's election",
+     "d": "Radomir Saicic's apparent victory completes the protest movement's sweep of power, two months after it ousted Aleksandar Vucic's party from parliament.",
+     "b": [
+      "Radomir Saicic, a 65-year-old chemistry professor backed by Serbia's student protest movement, declared victory in the presidential election on Sunday, December 27, with preliminary figures pointing to a landslide that would make a runoff unnecessary.",
+      "The Students List, which nominated him, said he won 86.6% of the vote, against 9% for Ivica Dacic, the Socialist Party leader and outgoing interior minister, and 4.4% for the businessman Bogoljub Karic, AFP reported. The independent monitor Crta projected a somewhat lower share for Saicic, 83.7%, according to Al Jazeera. Either figure is far above the 50% needed to win outright. Official counting was still under way late on Sunday.",
+      "Turnout was low. The students put it at about 33%, against nearly 70% in October's parliamentary vote, AFP reported. Vucic's Serbian Progressive Party neither fielded nor endorsed a candidate, citing arrests and investigations of its members. Rasa Nedeljkov of Crta blamed the holidays, the boycott and the field of only three candidates, and told AFP it was the first election in a long time without incidents or serious irregularities.",
+      "## A limited office with symbolic weight",
+      "Serbia's president serves a five-year term, commands the armed forces and nominates prime ministers, while executive power lies mainly with the government, Al Jazeera and Euronews reported. Vucic resigned the presidency in September to seek the premiership, then lost the October 25 election, in which the Students List won 140 of 250 seats. The movement grew out of protests after a railway station disaster in November 2024 that killed 16 people.",
+      "Saicic, a member of the Serbian Academy of Sciences and Arts, describes himself as religious and is a conservative, according to AP. He supports the reforms needed to join the European Union but opposes sanctions on Russia over its war in Ukraine. In his victory remarks he promised the same attention to voters who had backed other candidates, saying all of them \"wanted a better and more beautiful Serbia.\"",
+      "The vote took place in the shadow of the December 12 explosions at the Prva Iskra explosives plant in Baric, near Belgrade, which killed at least 20 people. The cause has not been established, and Moscow denies Western reports of Russian sabotage. Saicic said every aspect of the disaster must be brought to light, including who was responsible.",
+      "The movement's choice for prime minister, the former central bank governor Dejan Soskic, is not expected to take office before mid-January, AP reported. Until then, ministers appointed under Vucic remain in charge. Pax reported on the vote in Sunday's Morning edition."
+     ],
+     "w": "Control of both parliament and the presidency hands Serbia's protest movement full responsibility for governing a country poised between the European Union and Russia.",
+     "x": "Watch for official results from the electoral commission, and for Dejan Soskic's government, which is expected to take office in mid-January.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+      },
+      {
+       "n": "AFP via Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/articles/student-backed-professor-radomir-saicic-210432064.html"
+      },
+      {
+       "n": "Euronews via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/serbias-student-backed-radomir-sai-210523896.html"
+      },
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+      }
+     ],
+     "art": {
+      "id": "nga-21",
+      "src": "https://api.nga.gov/iiif/fb441731-b7ea-4972-a1f4-51184adaddc9/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Youth",
+      "artist": "Sandro Botticelli",
+      "year": "c. 1482/1485",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+     "m": 2
+    },
+    {
+     "k": "World · Cuba",
+     "h": "US moves tanker planes to Florida as pressure on Cuba builds",
+     "d": "Refuelling aircraft, a warship near Guantanamo and a seized fuel cargo point to a widening campaign as President Trump weighs military action.",
+     "b": [
+      "The United States has shifted at least 19 aerial refuelling tankers to Florida in the space of a day, according to an AFP review of flight-tracking data, adding to signs that Washington is readying options for military action against Cuba. Al Jazeera, citing media reports on Saturday, December 26, put the number at 22.",
+      "The aircraft, including KC-135R and KC-46A tankers, landed at MacDill Air Force Base in Tampa and at Cecil Airport in Jacksonville after flying from bases in Washington state, Ohio, Kansas, California and New Jersey, ABC News in Australia reported, citing AFP.",
+      "US Southern Command said it would neither confirm nor deny the location or movements of its forces, for reasons of operational security. Earlier in the week it described maritime and amphibious training in the Caribbean, including near the US naval station at Guantanamo Bay. The Pentagon called the movements a routine part of readiness, but two US officials told ABC News in the United States that senior Pentagon officials had met to review plans for a possible operation. Other officials said no order had been given, Al Jazeera reported.",
+      "## Tightening the squeeze",
+      "Al Jazeera's fact-checking unit tracked a US Navy expeditionary sea base, the USS Hershel \"Woody\" Williams, as it rounded Cuba's eastern tip early on December 25; its signal disappeared about 90 kilometres from Guantanamo. On Saturday, authorities in the Dominican Republic, with US support, seized a ship carrying fuel bound for Cuba, AFP reported. On Friday the State Department sanctioned two Cuban firms that import Chinese solar panels, according to Al Jazeera.",
+      "Cuba already suffers daily blackouts and shortages of medicine after Washington cut off its oil from Venezuela, following the ouster of Nicolás Maduro, and threatened tariffs on other suppliers. President Miguel Díaz-Canel has said Cuba does not want a military confrontation but will defend itself. On Saturday he said there would be \"no surrender and no surprises,\" the state newspaper Granma reported.",
+      "Mr. Trump has said he will decide within weeks whether military operations are needed. China and Russia have warned against the use of force, and Iran's foreign minister phoned his Cuban counterpart on Saturday to offer solidarity. In Washington, Representative Gregory Meeks, the incoming chairman of the House Foreign Affairs Committee, has pledged legislation in the new Congress, which convenes on January 3, to block funding for what he called an illegal war. Pax reported on lawmakers' warnings in Sunday's Morning edition."
+     ],
+     "w": "Each step tightens the pressure on an island already short of fuel and power, and narrows the time left for a diplomatic way out.",
+     "x": "Mr. Trump's decision is expected within weeks; the new Congress meets on January 3, when Democrats plan measures to restrict any operation.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba"
+      },
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+      }
+     ],
+     "art": {
+      "id": "nga-10644",
+      "src": "https://api.nga.gov/iiif/028b247e-e634-42d5-9afc-4075f5a541c1/full/!1280,1280/0/default.jpg",
+      "title": "The Leader Sea Piece",
+      "artist": "Joseph Mallord William Turner",
+      "year": "published 1809",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba",
+     "m": 2
+    },
+    {
+     "k": "World · Bangladesh",
+     "h": "Bangladesh guards its border as Hasina plans a Monday return",
+     "d": "The ousted prime minister, sentenced to death in absentia, says she will cross from India, testing a country already shaken by deadly unrest.",
+     "b": [
+      "Bangladesh tightened security at its busiest land crossing with India on Sunday, December 27, a day before Sheikh Hasina, the prime minister ousted in 2024, says she will come home from exile through it.",
+      "Border Guard Bangladesh stepped up surveillance at major crossings, using drones, and police on both sides set up checkpoints around Benapole-Petrapole, the Kathmandu Post reported. AFP reporters saw special forces deployed, and police in Jessore placed four prison vans on standby and sent SWAT teams to prevent sabotage. Bus services were suspended and the road to Benapole was largely empty on Sunday morning, although immigration police said travellers with valid documents could still cross.",
+      "Bangladesh's chief prosecutor, Aminul Islam, warned on Sunday that Hasina would be arrested at once if she returned. She was sentenced to death in absentia last year for crimes against humanity over the 2024 crackdown on protests, in which the United Nations estimates about 1,400 people were killed. She denies the charges and has called the trial a \"jurisprudential joke.\"",
+      "## Rival crowds",
+      "Her Awami League called a 48-hour \"lockdown\" for Saturday and Sunday. In Faridpur, a stronghold, about 15,000 supporters gathered on Saturday, police said. Some threw petrol bombs, set vehicles alight, including three belonging to the border guard, and attacked a toll plaza; trains across the Padma Bridge were suspended until December 31. At least one person was killed and a dozen injured, police told the Kathmandu Post. Supporters also blocked highways in her home district of Gopalganj.",
+      "Activists of the Bangladesh Nationalist Party and the National Citizen Party have gathered to oppose her. At least 26 people have died in political unrest since November, according to police and rights groups cited by AFP; other reports put the toll at 27.",
+      "Hasina, 79, has said a death warrant does not frighten her. India, where she has lived in exile, has said her return is a matter between her and her country's government. Bangladesh's press minister in New Delhi said she would not be able to bypass court proceedings, arrest warrants or travel rules. Pax reported her announced return on December 26."
+     ],
+     "w": "Her attempt to return could either fizzle at the border or ignite wider street battles between her loyalists and their opponents, with relations between Dhaka and New Delhi caught in between.",
+     "x": "Watch the Benapole-Petrapole crossing on Monday, December 28, and whether Indian authorities let her travel to it.",
+     "src": [
+      {
+       "n": "The Kathmandu Post",
+       "u": "https://kathmandupost.com/world/2026/12/27/hasina-supporters-take-to-streets-as-bangladesh-tightens-border-security"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+      },
+      {
+       "n": "AFP via Business Recorder",
+       "u": "https://www.brecorder.com/news/40455399/thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile"
+      }
+     ],
+     "art": {
+      "id": "nga-10717",
+      "src": "https://api.nga.gov/iiif/8df790e2-9791-4da9-8e67-a861d497028a/full/!1280,1280/0/default.jpg",
+      "title": "Dr. Gachet (Man with a Pipe)",
+      "artist": "Vincent van Gogh",
+      "year": "1890",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://kathmandupost.com/world/2026/12/27/hasina-supporters-take-to-streets-as-bangladesh-tightens-border-security",
+     "m": 2
+    },
+    {
+     "k": "Space · Space station",
+     "h": "Spacewalkers free a jammed line and install a spare station pump",
+     "d": "Improvised tools let two astronauts replace a failed cooling pump on the International Space Station, bringing a vital backup close to restoration.",
+     "b": [
+      "Two astronauts outside the International Space Station removed a failed cooling pump and installed a spare on Sunday, December 27, after freeing a stuck coolant connector that had halted the repair on Christmas Eve.",
+      "NASA's Anil Menon and Joshua Kutryk of the Canadian Space Agency began the spacewalk at 7:14 a.m. Eastern time. Before they came back inside, flight controllers briefly spun up the new pump to test it, Spaceflight Now reported. NASA Watch put the outing at 6 hours and 9 minutes. The ammonia lines still have to be reconnected during a third spacewalk, planned for Tuesday, December 29.",
+      "## A stubborn clamp",
+      "The station sheds heat through two external loops that carry ammonia to radiators. The ammonia stays outside because it is toxic; inside, water collects heat from the electronics and passes it on. On Monday, December 21, the pump on one loop stopped and a circuit breaker tripped, CBS News reported. Controllers switched off various systems to prevent overheating, leaving the station on a single loop.",
+      "On December 24 the same pair disconnected most of the pump's lines but could not release one half-inch ammonia connector, even with hammering and a crowbar. Over the holiday, engineers worked out that the clamp's handle was holding it shut. On Sunday Menon removed two small nuts with a wrench and vise grips, took off the handle, used an L-shaped Allen wrench in its place and pressed the release button, according to Spaceflight Now. The freed lines were plugged into a \"jumper box\" so the ammonia could expand and contract safely.",
+      "Menon praised the ground teams afterward, calling it \"unbelievable to watch this NASA team come together\" so quickly. Kutryk said it felt good to have finished the job.",
+      "The 780-pound pump module has been replaced twice before, CBS reported: once in 2010 over three spacewalks and again in 2013 over two. Three spare modules were on hand for this repair."
+     ],
+     "w": "With only one loop working, the station was a single failure away from a near-total power-down, according to CBS; Sunday's work brings the backup within reach.",
+     "x": "The third spacewalk, set for no earlier than Tuesday, December 29, will reconnect four ammonia lines before controllers pressurise the loop and restart it.",
+     "src": [
+      {
+       "n": "Spaceflight Now",
+       "u": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
+      },
+      {
+       "n": "NASA Watch",
+       "u": "https://nasawatch.com/2026/12/27/spare-iss-cooling-pump-installed-spacewalk/"
+      }
+     ],
+     "art": {
+      "id": "wright-orrery",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wright_of_Derby%2C_The_Orrery.jpg/1280px-Wright_of_Derby%2C_The_Orrery.jpg",
+      "title": "A Philosopher Lecturing on the Orrery",
+      "artist": "Joseph Wright of Derby",
+      "year": "c. 1766",
+      "pos": "50% 45%"
+     },
+     "good": true,
+     "u": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin climbs back above $50,000 as ether funds draw new money",
+     "d": "A quiet holiday rally lifts both big coins, while fund flows show investors cautiously returning after a record autumn of withdrawals.",
+     "b": [
+      "Bitcoin moved back above $50,000 on Sunday, December 27, trading around $50,150 in the afternoon, up a little more than 1% over 24 hours and about 7% over the week, according to The Block's price data. Ether stood near $1,604, up about 1.6% on the day. Early on Sunday morning bitcoin had been at $49,814 on the Coinbase exchange, The Company Chronicle reported, so the gain since the morning was modest.",
+      "Holiday trading has been thin, and the exchange-traded funds do not trade again until Monday, December 28. No major regulatory news emerged on Sunday.",
+      "## Where the money went",
+      "US spot bitcoin funds took in a net $7.4 million over the four-day holiday week, after outflows of $902.3 million the week before, according to SoSoValue data compiled by The Block. Farside Investors' count, cited by The Company Chronicle, came to $7.6 million.",
+      "Ether funds did better, with $16.8 million in net inflows, their second positive week in a row. That follows a record 11-week run of withdrawals worth about $3.4 billion, and the funds are still about $1.72 billion in deficit for 2026, The Block reported.",
+      "The single biggest inflow by category went to Grayscale's Zcash fund, the only US-listed spot fund for that privacy-focused coin, which drew $20.5 million, all of it on Wednesday. The Block linked the interest to a 25% jump in Zcash on December 22, after Anthropic published research notes that included ideas on how the network could guard against future quantum computers. Across all US spot crypto funds, net inflows were about $54.7 million, against $846.3 million of outflows a week earlier.",
+      "The bounce leaves the year's damage largely intact. Bitcoin is about 16% below its November 30 close of $59,540 and about 43% below where it ended 2025, at $87,498, according to The Company Chronicle. The analytics firm Glassnode warned on December 22 that support near the recent low might not hold."
+     ],
+     "w": "The modest return of fund buyers after November's record withdrawals is the first sign in weeks that institutional investors are not simply heading for the exit.",
+     "x": "Four trading sessions remain in 2026, from December 28 to 31. The GENIUS Act's federal stablecoin rules take effect on January 18, 2027.",
+     "src": [
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+      },
+      {
+       "n": "The Company Chronicle",
+       "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
+      },
+      {
+       "n": "CoinGape",
+       "u": "https://coingape.com/markets/ethereum-price-tests-1600-can-bulls-defend-this-key-support/"
+      }
+     ],
+     "art": {
+      "id": "reymerswaele-banker",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Marinus_van_Reymerswale_-_The_Banker_and_His_Wife_-_WGA19323.jpg",
+      "title": "The Banker and His Wife",
+      "artist": "Marinus van Reymerswaele",
+      "year": "c. 1540",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Repair",
+    "h": "The patient work of mending",
+    "d": "A jammed clamp in orbit, a new president in Belgrade and an unanswered letter to Tehran all pose one question: who will do the slow work of repair?",
+    "b": [
+     "On Sunday morning two astronauts hung outside the International Space Station with a wrench and a pair of vise grips. For three days a single stubborn clamp had kept a broken cooling pump in place, and with it the station's backup against overheating. Engineers on the ground spent Christmas working out why. The answer turned out to be a small handle that was holding the clamp shut. Anil Menon removed two nuts, took the handle off, slid an Allen wrench into its place and pressed a button. The line came free, and a spare pump went in.",
+     "It is not the kind of event that fills history books. Nothing was discovered, conquered or proclaimed. Something that had broken was made to work again, by people who knew the machine closely, through patience and improvisation rather than force. Yet a great deal of what keeps any civilisation alive looks exactly like this.",
+     "## The obstacle and the way",
+     "Marcus Aurelius, who wrote his Meditations while campaigning as emperor on Rome's northern frontier, returned often to the thought that whatever blocks our work can become the material of the work itself. An impediment, he suggested, is not a wall but an occasion; what stands in the way becomes the way. He meant it as a discipline of the mind, but it reads almost like an engineer's notebook. The clamp that would not open became, once it was understood, the means of opening it.",
+     "Montaigne, in his essay Of Vanity, was wary of grand remedies for the ills of a state. He thought that public life was more often mended gradually than cured at a stroke, and that those in a hurry to remake everything tend to break more than they repair. Mending, in his view, begins with humility about what we do not yet understand, and with respect for the old structure that has carried people this far.",
+     "Abraham Lincoln struck a similar note at the end of his Second Inaugural Address in March 1865, with the Civil War nearly over. He asked his listeners to finish the work they were in and \"to bind up the nation's wounds.\" It is a surgeon's phrase, and a modest one. He did not promise a new country, only a mended one, and he tied the task to charity for all and malice toward none.",
+     "## The street pavers",
+     "Umberto Boccioni's painting The Street Pavers, from 1914, shows labourers at work on a road, their bodies and tools broken into the angular planes that the Italian Futurists borrowed from Cubism. Boccioni belonged to a movement that worshipped speed, machines and the new, and loved to imagine the old world swept away. Here, though, he turned to men bent over stones, doing one of the oldest kinds of city work. The forms seem to shudder with effort, and the road is being remade piece by piece. The picture gives that unglamorous labour the same energy his circle usually saved for racing cars and trains, as if the painter had noticed that the modern city runs on maintenance as much as on invention.",
+     "The day's other news carried the same question in larger form. In Serbia, a movement that began in protest after a deadly railway station disaster in 2024 now holds a majority in parliament and, by the preliminary count, the presidency. Protest is a kind of diagnosis; governing is the repair, and it will be judged by slower and less forgiving measures. Between Washington and Tehran, a letter dated December 5 asked for direct talks to move beyond a condition its authors described as neither peace nor war. No reply has been reported.",
+     "Repair rarely announces itself. It is slower than breaking and less thrilling than building from nothing, and it requires knowing a thing as it actually is rather than as one wishes it were. The astronauts did not redesign the station; they learned exactly why one handle would not move. Countries, too, are mended less by declarations than by people willing to study the stuck clamp, and to keep working when the first attempt fails.",
+     "A third spacewalk is planned for Tuesday to reconnect the lines. The job is not finished. Such jobs seldom are."
+    ],
+    "q": "What in your own life is waiting not for something new, but for patient repair?",
+    "art": {
+     "id": "boccioni-pavers",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Street_Pavers_MET_DT6415.jpg/1280px-The_Street_Pavers_MET_DT6415.jpg",
+     "title": "The Street Pavers",
+     "artist": "Umberto Boccioni",
+     "year": "1914",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Spaceflight Now",
+      "u": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+     },
+     {
+      "n": "Axios",
+      "u": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261227-ev",
+   "label": "Sunday, December 27, 2026",
+   "published": "2026-12-27T21:45:24+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-27",
    "plate": {
