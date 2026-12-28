@@ -1,6 +1,315 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-28",
+   "plate": {
+    "id": "nga-395",
+    "src": "https://api.nga.gov/iiif/7f89c7c7-a5cf-499d-a7ab-d2aa33e360d1/full/!1280,1280/0/default.jpg",
+    "title": "Portrait of a Venetian Gentleman",
+    "artist": "Giovanni Bellini",
+    "year": "c. 1500",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Taiwan",
+     "h": "Taiwan rebuffs Trump after he calls the island part of China",
+     "d": "A president's offhand words about chips have unsettled the democracy whose security depends most on Washington, and handed Beijing a talking point.",
+     "b": [
+      "Taiwan's government rejected on Monday, December 28, a claim by President Donald Trump that the island belongs to China. In a long Truth Social post on Sunday attacking a new law on chip exports, Mr. Trump wrote that almost all chips are made in China, adding \"Taiwan!\" in brackets, Al Jazeera and The New York Times reported.",
+      "The post was aimed at the Export Controls Modernization Act, which tightens limits on selling advanced chips and chipmaking equipment to China. Mr. Trump has said he will not sign it but will let it become law. Earlier in December he described chips as made in Taiwan and then corrected himself to say they were made in China, the Times reported. Axios reported that a message sent on his behalf to Republican lawmakers over Christmas called Taiwan part of China and warned that the bill would make a Chinese attack on the island inevitable, according to The Defense Post and Al Jazeera.",
+      "## Taipei answers without naming him",
+      "Taiwan's foreign ministry called the remarks erroneous and said they did nothing to help the two partners lead the world's supply of advanced chips. \"Taiwan is Taiwan,\" the ministry said, adding that the island and the People's Republic are not subordinate to each other. Its spokesman, Hsiao Kuang-wei, told TaiwanPlus that close ties with the United States remain a crucial deterrent. The Times noted that the ministry's statement did not mention Mr. Trump by name.",
+      "Beijing used the moment to restate its position. Foreign ministry spokeswoman Mao Ning said the Taiwan question is China's internal affair and urged Washington to keep to the one-China principle and the three joint communiqués that underpin relations, Al Jazeera reported. She also warned that China would take firm countermeasures if the chip law is carried out, according to the Times.",
+      "No White House or State Department comment had been reported by Monday evening. An unnamed American official told Taiwan's Central News Agency that US policy toward Taiwan had not changed, The Defense Post reported. Officially, Washington takes no position on the island's sovereignty, does not recognise it as a state, and is nonetheless its main arms supplier. Taiwan, governed separately since 1949, makes about 90 percent of the world's most advanced semiconductors, Al Jazeera noted.",
+      "William Yang, an analyst with the International Crisis Group in Taipei, told the Times that the remark suggested Chinese leader Xi Jinping's efforts to shape Mr. Trump's thinking had worked. A $14 billion arms package for Taiwan is still awaiting the president's approval, the paper reported."
+     ],
+     "w": "American ambiguity about Taiwan has helped keep the peace in the Taiwan Strait for decades. Words from a president that sound like Beijing's own can weaken deterrence even if formal policy stays the same.",
+     "x": "Watch for any clarification from the White House, for the chip law taking effect this week, and for whether the pending $14 billion arms sale goes ahead.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+      },
+      {
+       "n": "The New York Times (via GV Wire)",
+       "u": "https://gvwire.com/2026/12/28/taiwan-rejects-trumps-claim-that-island-is-part-of-china/"
+      },
+      {
+       "n": "TaiwanPlus",
+       "u": "https://www.taiwanplus.com/news/taiwan-news/taiwan-us-relations/261228007/taiwan-rejects-trumps-reported-claim-that-taiwan-is-part-of-china"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/28/taiwan-rejects-trump-china-claim/"
+      }
+     ],
+     "art": {
+      "id": "nga-46136",
+      "src": "https://api.nga.gov/iiif/f145e1fa-552c-4ffd-95a8-db12b700dae2/full/!1280,1280/0/default.jpg",
+      "title": "Cardinal Bandinello Sauli, His Secretary, and Two Geographers",
+      "artist": "Sebastiano del Piombo",
+      "year": "1516",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+     "m": 2
+    },
+    {
+     "k": "War · Cuba",
+     "h": "Trump says the US may go further in Cuba, offering no proof of threat",
+     "d": "The president hailed the Havana raid and left the door open to more, as allies questioned its legality and Democrats demanded a say.",
+     "b": [
+      "President Donald Trump said on Monday, December 28, that the United States might press further against Cuba, hours after American jets bombed targets in Havana. \"We may go all the way,\" he told reporters at Mar-a-Lago in Florida, where he appeared with Secretary of State Marco Rubio, Defense Secretary Pete Hegseth and General Dan Caine, ABC News reported. He called the operation a complete success.",
+      "Mr. Trump told Fox News that American aircraft dropped 32 precision-guided bombs, according to ABC. Mr. Hegseth said F-35 jets hit a naval shipyard where, he said, air and sea attack drones were being built, and warned that any Cuban retaliation would meet overwhelming force. Asked for evidence of an imminent threat, Mr. Trump acknowledged that no statement had been found showing Cuba planned an attack. ABC reported that officials had so far offered no proof of one, though the president posted images of what he said were drones.",
+      "## Mixed signals on what comes next",
+      "Other officials described a narrower aim. ABC's sources said the action was limited, at least for now. Senator Chris Coons said Mr. Rubio had told him there were no current plans for further strikes or for removing Cuba's leaders, Il Sole 24 Ore reported. Mr. Trump said talks with Havana were under way; Cuba's envoy to the United Nations denied any contact.",
+      "President Miguel Díaz-Canel said one person was wounded and a military facility damaged, and that Cuba would not hold talks under coercion, Al Jazeera reported. He said his country would do all it could to avoid escalation but that its forces were ready to repel any attack, according to ABC. Mr. Trump told NBC that nobody had been hit, a claim Cuba disputes.",
+      "In Washington, the eight congressional leaders who receive intelligence briefings were told shortly before the raid. Senate Democratic leader Chuck Schumer said Congress was not consulted, and House Democratic leader Hakeem Jeffries said the House would act, ABC reported. French President Emmanuel Macron said the strikes broke international law.",
+      "The UN Security Council could meet on Tuesday at the request of Russia and China, Il Sole reported, citing diplomats who spoke to Reuters. Europe's aviation safety agency advised airlines to stay out of Cuban airspace until January 4, and the US embassy in Havana told Americans to shelter in place."
+     ],
+     "w": "A US military strike on Cuba, justified by a threat that has not been shown in public, tests both the limits of presidential war powers and the rules on the use of force.",
+     "x": "A Security Council session is expected on Tuesday, December 29. Democrats take control of Congress on January 3 and have promised to challenge the strikes.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+      },
+      {
+       "n": "Il Sole 24 Ore",
+       "u": "https://en.ilsole24ore.com/art/trump-attacks-cuba-cbs-says-no-further-operations-are-planned-AJMYxeyC"
+      }
+     ],
+     "art": {
+      "id": "friedrich-wanderer",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg/1280px-Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+      "title": "Wanderer above the Sea of Fog",
+      "artist": "Caspar David Friedrich",
+      "year": "1817",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+     "m": 2
+    },
+    {
+     "k": "Economy · Federal Reserve",
+     "h": "Trump calls the Federal Reserve America's most dangerous enemy",
+     "d": "The president's attack on a central bank raising rates to fight inflation deepens doubts about its independence as markets await its minutes.",
+     "b": [
+      "President Donald Trump called the Federal Reserve the country's \"biggest and most dangerous enemy\" in a Truth Social post late on Sunday, December 27, ranking it above China and Russia, Euronews and the Deseret News reported. He demanded that the United States have the lowest interest rates in the world and warned that very bad things happen fast when the Fed destroys wealth.",
+      "He shared a chart claiming that America has the highest rates of any major economy. Euronews noted that the chart compared only a handful of countries and used outdated figures for the eurozone and Japan. Mr. Trump also argued that the government's interest bill now outpaces military spending; CoinDesk put annual interest payments at more than $1 trillion.",
+      "## A central bank moving the other way",
+      "The Fed, led since May by Kevin Warsh, voted unanimously in December to raise its benchmark rate by a quarter of a percentage point, to a range of 4 to 4.25 percent, its second increase of the year after a rise in September, according to the Deseret News. Inflation over the past 12 months stood at 3.7 percent and has been above the Fed's 2 percent target for six years. Mr. Warsh has said that underlying inflation is moving toward the goal but that more action was needed. CoinDesk reported that policymakers have signalled at least two more increases in 2027.",
+      "The attacks are not new. Mr. Trump said on December 10 that Mr. Warsh lacked the courage to push for cuts, and he has tried to fire Fed governor Lisa Cook, Euronews reported. Days before the December meeting, a White House aide emailed the Fed's board demanding a cut, the Deseret News reported; Mr. Warsh said he had not received one of the emails.",
+      "Markets took the words calmly. In afternoon trading on Monday the S&P 500 was down 0.2 percent and the Dow Jones Industrial Average was almost flat, the Associated Press reported, with chipmakers, cruise lines and airlines lower after the strike on Cuba and ahead of a law curbing chip sales to China. Retailers rose, led by Dollar Tree and Target. The 10-year Treasury yield stood at 5.03 percent."
+     ],
+     "w": "Central banks are kept at arm's length from politicians so that they can do unpopular things, like raising rates to fight inflation. Sustained pressure from the White House can make investors doubt that promise and push long-term borrowing costs up.",
+     "x": "Minutes of the Fed's December meeting are due on Wednesday, December 30. US markets close on Friday, January 1, for New Year's Day.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de"
+      },
+      {
+       "n": "Deseret News",
+       "u": "https://www.deseret.com/business/2026/12/28/donald-trump-federal-reserve-dangerous-enemy-interest-rates-inflation-kevin-warsh-jobs-employment-congressional-mandate/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
+      },
+      {
+       "n": "Associated Press (via WSAZ)",
+       "u": "https://www.wsaz.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/"
+      }
+     ],
+     "art": {
+      "id": "nga-76",
+      "src": "https://api.nga.gov/iiif/b82f01d7-de9a-4e6d-8b9a-9660e290d60d/full/!1280,1280/0/default.jpg",
+      "title": "Willem Coymans",
+      "artist": "Frans Hals",
+      "year": "1645",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de",
+     "m": 2
+    },
+    {
+     "k": "World · South Sudan",
+     "h": "Four days of clashes kill 120 in South Sudan's Warrap state",
+     "d": "Fighting over cattle and a local boundary name shows how quickly old rivalries turn deadly in a fragile country short of state protection.",
+     "b": [
+      "At least 120 people were killed in four days of fighting between rival communities in Tonj North County, in South Sudan's Warrap state, the state's caretaker information minister, William Wol Mayom, said on Sunday, December 27. He gave the figure to the Anadolu Agency and to Eye Radio, a South Sudanese broadcaster, and said it was based on local reports from both sides. The number of wounded has not been established.",
+      "The violence spread across three districts, Alabek, Akop and Aliek, Eye Radio reported. Alabek was hit hardest: several villages and the district headquarters were burned, and many families fled their homes.",
+      "## Cattle and a disputed name",
+      "The causes appear to be local and overlapping. In the Aliek area, Mr. Mayom told Anadolu, the fighting was suspected to be linked to cattle that had been stolen and later recovered by police. In Alabek, two subsections of the same community clashed over what to name a new administrative unit. Eye Radio identified the Apuk Padoc community of Akop and the Kongor community among those involved; the two reports differ somewhat on which groups took part.",
+      "The fighting also claimed lives far from the villages. A military helicopter sent to evacuate soldiers wounded in Alabek crashed in neighbouring Tonj East, killing all 15 people on board, among them seven security officers and four crew members, Anadolu reported. Six soldiers were among the wounded, according to Eye Radio.",
+      "National and state forces were deployed, and the fighting has since stopped, Eye Radio said. Majak, a nearby district that borders the Kongor community, is under the protection of security forces. \"Security forces are on the ground now, maintaining law and order,\" Mr. Mayom told Anadolu, while warning that tensions remain high. The state government promised an investigation and accountability for those responsible, appealed to aid groups for urgent help, and urged the communities to settle their differences through dialogue rather than revenge."
+     ],
+     "w": "Local violence on this scale, in a country with weak state institutions and a heavily armed population, can spread quickly through revenge attacks and strains already stretched humanitarian help.",
+     "x": "Watch for the state's promised inquiry, for aid reaching people displaced from Alabek, and for any renewed fighting as the truce between communities is tested.",
+     "src": [
+      {
+       "n": "Anadolu Agency",
+       "u": "https://www.aa.com.tr/en/africa/communal-clashes-leave-120-dead-in-south-sudans-warrap-state/4172704"
+      },
+      {
+       "n": "Eye Radio",
+       "u": "https://eyeradio.org/120-killed-in-four-days-of-inter-communal-violence-in-tonj-north-minister-says/"
+      }
+     ],
+     "art": {
+      "id": "nga-66",
+      "src": "https://api.nga.gov/iiif/e394bc24-b1d8-4358-92c1-0d78480b5473/full/!1280,1280/0/default.jpg",
+      "title": "Herdsmen Tending Cattle",
+      "artist": "Aelbert Cuyp",
+      "year": "1655/1660",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aa.com.tr/en/africa/communal-clashes-leave-120-dead-in-south-sudans-warrap-state/4172704",
+     "m": 1
+    },
+    {
+     "k": "Space · Artemis",
+     "h": "NASA rolls its Artemis III rocket to the pad for a fuelling test",
+     "d": "The Moon rocket's first trip to the pad opens a test meant to prove NASA has fixed the hydrogen leaks that dogged earlier flights.",
+     "b": [
+      "NASA's Space Launch System rocket for the Artemis III mission began crawling out of the Vehicle Assembly Building at Kennedy Space Center in Florida shortly after 7 a.m. on Monday, December 28, the Orlando Sentinel reported. It rode on a crawler-transporter moving at under one mile an hour along a route of about four miles to Launch Pad 39B, a trip NASA said could take up to 12 hours.",
+      "What rolled out is a partial rocket that NASA calls a short stack: the 212-foot core stage and its two solid rocket boosters, without the upper stage or the Orion capsule. Because Artemis III will stay in orbit around Earth rather than head for the Moon, NASA has dropped the usual upper stage for this flight, and engineers in Alabama are building a spacer of the same size to take its place, the Sentinel reported.",
+      "## A test aimed at an old problem",
+      "The main event is a fuelling rehearsal, with NASA coverage starting at 7 a.m. on Wednesday, January 6. Teams will load roughly 733,000 gallons of super-cold liquid hydrogen and oxygen into the core stage and run a countdown to just after 30 seconds before launch. The test is meant to check redesigned quick-disconnect fittings, the connections between the pad and the rocket that leaked hydrogen during the Artemis I and II campaigns, according to NASA.",
+      "Artemis III will carry four astronauts: NASA's Randy Bresnik, as commander, with Frank Rubio and Andre Douglas, and the European Space Agency's Luca Parmitano as pilot. In low Earth orbit, their Orion spacecraft is to practise meeting and docking with test versions of the lunar landers being built by SpaceX and Blue Origin. The Sentinel said the flight is aimed at summer 2027; NASA has set the next Moon landing, Artemis IV, for 2028.",
+      "Work on the spacecraft is moving too. NASA said on December 23 that Orion's final parachutes have been installed, along with two small laser terminals linking it to SpaceX's Starlink network."
+     ],
+     "w": "Hydrogen leaks delayed both earlier Artemis launches. A clean test would remove one of the program's most stubborn obstacles on the road back to the Moon.",
+     "x": "The fuelling test is set for January 6, with a NASA news conference on January 7. Orion faces vacuum and acoustic tests early in 2027.",
+     "src": [
+      {
+       "n": "NASA",
+       "u": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+      },
+      {
+       "n": "NASA",
+       "u": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/"
+      },
+      {
+       "n": "Orlando Sentinel (via The Spokesman-Review)",
+       "u": "https://spokesman.com/stories/2026/dec/28/nasas-big-rocket-begins-to-roll-artemis-iii-pushes"
+      }
+     ],
+     "art": {
+      "id": "trouvelot-humorum",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/%C3%89tienne_L%C3%A9opold_Trouvelot%2C_%E2%80%9CMare_Humorum%2C_from_The_Trouvelot_Astronomical_Drawings%E2%80%9D_2006_48_6v1.jpg",
+      "title": "Mare Humorum, the Moon",
+      "artist": "Étienne Léopold Trouvelot",
+      "year": "1881–82",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin holds near $48,500 as Trump turns his fire on the Fed",
+     "d": "Crypto steadied after a weak start to the week, caught between rate rises the president denounces and a security scare at an ether staking pool.",
+     "b": [
+      "Bitcoin traded between about $48,400 and $48,800 on Monday afternoon, December 28, down roughly 1.7 to 3.4 percent over 24 hours depending on the data provider, according to prices shown by Yahoo Finance and CoinDesk. Ether was near $1,560, down about 1.5 percent on CoinDesk's figures. Both were little changed from midday, after the American strike on Cuba and new US limits on chip sales to China pushed investors away from risk.",
+      "Bitcoin-linked shares fell before the opening bell. Strategy, the largest corporate holder of bitcoin, was down 3.6 percent and Coinbase 3.7 percent at 9 a.m. Eastern time, Bitcoin Magazine reported. It noted that bitcoin is down about 45 percent this year and on course for a second straight annual loss.",
+      "## The Fed in the frame",
+      "President Donald Trump's Sunday post calling the Federal Reserve the country's most dangerous enemy carried an irony for crypto, CoinDesk observed. Bitcoin was born in 2009 partly as a protest against central banks and their bailouts, yet many of its backers now want the same thing the president wants: lower rates. The Fed raised rates in December to a range of 4 to 4.25 percent and has signalled at least two more increases in 2027, CoinDesk reported, a backdrop that has weighed on bitcoin all year.",
+      "The chip law added a further risk. China's foreign ministry said Beijing would take firm countermeasures if the measure takes effect, Bitcoin Magazine reported.",
+      "In the ether market, the security scare at a contractor to Lido, a large ether staking service, has grown since Pax first reported it. Lido is now moving all of the roughly 260,000 ether, worth about $400 million, held by the 1,144 validators run by Launchnodes, a British firm that shut down affected computers on December 23 after a breach, CoinDesk reported. That is nearly 3 percent of Lido's stake. Lido said there was no sign that signing keys had been accessed and that the funds can only be withdrawn to its own contracts. It estimates missed rewards and penalties of about 421 ether while the move takes place."
+     ],
+     "w": "Crypto now trades like other risky assets, so it is exposed to the same forces as stocks: war, trade fights with China and the path of US interest rates.",
+     "x": "The Fed's December minutes on Wednesday, December 30, will show how firmly officials lean toward more rate rises. Watch whether Mt. Gox coins moved on Sunday reach exchanges.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+      },
+      {
+       "n": "Bitcoin Magazine",
+       "u": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+      }
+     ],
+     "art": {
+      "id": "nga-572",
+      "src": "https://api.nga.gov/iiif/a234bdbb-eac2-4a91-95f2-f62b2c859fd3/full/!1280,1280/0/default.jpg",
+      "title": "Man in Oriental Costume",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1635",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Names",
+    "h": "What a name can do, and what it cannot",
+    "d": "On a day when leaders fought over what to call an island, a bank and a district, an old question returned about words and the things they name.",
+    "b": [
+     "On Monday Taiwan's foreign ministry answered the most powerful man in the world with three words: Taiwan is Taiwan. The president of the United States had written, in a post about computer chips, that the chips were made in China, and had placed the island's name in brackets after it, as if one word were simply a nickname for the other. The ministry did not argue history or law. It insisted on a name.",
+     "The same weekend the president gave another institution a new name. The Federal Reserve, he wrote, is the country's most dangerous enemy. And far from either capital, in South Sudan's Warrap state, a local official said that one of the quarrels behind four days of killing had been a dispute between neighbours over what to call a new administrative district. Names, it seems, are rarely only names.",
+     "## The name and the thing",
+     "Montaigne opens his essay Of Glory with a distinction that sounds almost too simple to need saying. There is the name, he writes, and there is the thing. The name is a sound that points to the thing; it is not part of it. A man may gather praise to his name while his substance stays unchanged, and a reputation can swell or collapse while the person behind it remains exactly who he was. For Montaigne this was a warning against vanity: do not confuse what is said about you with what you are.",
+     "Yet the opposite warning is just as old. In the Analects, Confucius is asked what he would do first if he were entrusted with government, and his answer surprises his disciples: he would set the names right. If names do not match realities, he explains, speech loses its footing, affairs cannot be carried through, punishments go astray, and the people no longer know where to put hand or foot. Calling a thing by its proper name was for him the beginning of order, not a pedantic afterthought.",
+     "Thucydides watched the reverse happen. In his History of the Peloponnesian War, describing the civil strife on Corcyra, he observed that words themselves changed their meanings to suit what people were doing. Reckless daring came to be called loyal courage; prudent hesitation became cowardice. When the vocabulary of a city bends to serve its violence, he suggested, the violence has already won something.",
+     "Shakespeare gives the case for indifference its most famous voice. \"What's in a name?\" Juliet asks, wishing that the boy she loves were not a Montague. A rose would smell the same under any other word. She is right about the rose, and wrong about Verona. The names she wants to wave away are tied to two families, a feud and a set of loyalties, and the play ends in a tomb because those names could not be set aside by wishing.",
+     "## The translator in his study",
+     "Albrecht Dürer's engraving Saint Jerome in His Study, made in 1514, shows a man for whom words were a life's work. Jerome spent decades turning scripture into Latin, and the version he made shaped the language of Western Christianity for a thousand years. Dürer places him at a desk at the back of a quiet room, bent over his page, while sunlight falls through bull's-eye windows and lays soft patterns along the wall. A lion dozes on the floor beside a sleeping dog. Everything is in its place, and the stillness feels earned. The picture suggests that the right word is found slowly, by attention rather than by force, in a room where even the beasts are at peace.",
+     "That is the room our public language seldom inhabits. Leaders now name things at speed, and the names travel instantly to the people they describe, in Taipei, in a central bank, in a village where a boundary was being drawn. Some of these words will be forgotten by the end of the week. Others will be quoted back for years, by those who welcome them and by those they frighten.",
+     "Montaigne was right that a name cannot change what a thing is. Taiwan's mountains and factories, its elections and its fears, are not altered by a word in brackets. But Confucius was right too: when names drift away from realities, people stop knowing where to stand, and that uncertainty can do real harm. The task, then as now, is to say what things are, carefully, as the man in Dürer's study tried to do, and to resist the temptation to call them what we would like them to be."
+    ],
+    "q": "Is there something in your own life that you have been calling by a name it does not deserve, kinder or harsher than the truth?",
+    "art": {
+     "id": "jerome",
+     "src": "art/jerome.jpg",
+     "title": "Saint Jerome in His Study",
+     "artist": "Albrecht Dürer",
+     "year": "1514",
+     "pos": "50% 45%"
+    },
+    "src": [
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+     },
+     {
+      "n": "Euronews",
+      "u": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de"
+     },
+     {
+      "n": "Anadolu Agency",
+      "u": "https://www.aa.com.tr/en/africa/communal-clashes-leave-120-dead-in-south-sudans-warrap-state/4172704"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261228-ev",
+   "label": "Monday, December 28, 2026",
+   "published": "2026-12-28T21:41:09+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-28",
    "plate": {
