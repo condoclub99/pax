@@ -1,6 +1,447 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-28",
+   "plate": {
+    "id": "nga-46144",
+    "src": "https://api.nga.gov/iiif/63988a66-b4cb-44b5-9c07-4a28dfe9f426/full/!1280,1280/0/default.jpg",
+    "title": "Doge Andrea Gritti",
+    "artist": "Titian",
+    "year": "c. 1546/1550",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Cuba",
+     "h": "US warplanes strike Havana after months of pressure on Cuba",
+     "d": "Washington's attack on what it called a Cuban drone program turns a year of sanctions and threats into open force, in a region already strained by war.",
+     "b": [
+      "The United States bombed military sites in Havana early on Monday, December 28, a sharp escalation after months of sanctions, an oil blockade and warnings from the White House. CBS News reported that the operation began at about 2 a.m. Eastern time, and President Donald Trump announced it soon afterward on social media.",
+      "Trump said the attack destroyed a military facility and a naval shipyard in the Port of Havana, where he said Cuba had been building and testing attack drones. He described the aim as a strike to \"eliminate its offensive drone and missile program.\" He also warned that any hostile move by Cuba against the United States would bring a much heavier attack, according to the Associated Press.",
+      "## What was hit",
+      "Accounts of the targets differ. Two US officials told CBS that the strikes hit four warehouse units holding Cuban underwater and aerial drones, that the operation was limited, and that no further strikes were planned. Defense Secretary Pete Hegseth said the raid was run by US Southern Command and flown by F-35 fighters. Trump told Fox News that the jets dropped 32 guided bombs and met no resistance, CBS reported.",
+      "Cuban President Miguel Díaz-Canel said Cuba had neither built nor bought weapons to attack American territory, and he called the raid limited but unjustified. He said one person was injured. No deaths had been reported by Monday morning. AP journalists in Havana found the city calm before dawn and saw no smoke near the base, and the agency noted that US military officials had not publicly described a Cuban threat of this kind before.",
+      "The Federal Aviation Administration barred American airlines from Cuban airspace until Monday afternoon, citing ongoing military activity, according to the AP.",
+      "## Reaction at home and abroad",
+      "The strike drew immediate questions in Washington. Lawmakers from both parties had warned over the weekend that an attack without congressional approval would be unconstitutional. House Democratic leader Hakeem Jeffries had urged against any military action, and Republican Senator Mike Lee said he wanted to be briefed on why the strikes were needed and how long they would last, CBS reported.",
+      "Abroad, China's foreign ministry said the United States had again used force against a sovereign state and pledged to support Cuba, according to Axios. Russia's foreign ministry condemned what it called an unprovoked and unlawful use of force. French President Emmanuel Macron wrote that military intervention cannot deliver change that only a people can make for itself.",
+      "The raid follows a year of mounting pressure. The administration tightened a decades-old embargo, cut off oil shipments and targeted Cuban state companies, and blackouts on the island have become routine, the AP reported. In recent weeks the United States moved warships, a hospital ship and refueling aircraft into the region. Early this year, US forces seized Venezuela's Nicolás Maduro, who is awaiting trial in New York."
+     ],
+     "w": "A direct US attack on Cuba revives a Cold War flashpoint ninety miles from Florida and tests how far China and Russia will go to back an ally in the Western Hemisphere.",
+     "x": "Watch for a Cuban response, any move by Russia or China to raise the strikes at the UN Security Council, and whether Congress tries again to limit the president's war powers when it returns in January.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+      },
+      {
+       "n": "AP via MPR News",
+       "u": "https://www.mprnews.org/story/2026/12/28/us-has-launched-strikes-on-cuba-in-a-major-escalation-trump-says"
+      },
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+      }
+     ],
+     "art": {
+      "id": "nga-224453",
+      "src": "https://api.nga.gov/iiif/205b0055-67ee-4045-83db-bf0522a01cea/full/!1280,1280/0/default.jpg",
+      "title": "Harbor with a Large Tower (Le Port de mer à la grosse tour)",
+      "artist": "Claude Lorrain",
+      "year": "c. 1641",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+     "m": 2
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Iran reports three more tankers hit mines and rebuffs US talks offer",
+     "d": "Tehran's claims of a widening mine campaign near Hormuz came as it set stiff terms for direct talks, leaving the world's key oil chokepoint as dangerous as ever.",
+     "b": [
+      "Iran's army said three more oil tankers struck sea mines and caught fire east of the Strait of Hormuz between Sunday evening and early Monday, December 28. It said the ships had switched off their navigation and identification systems, ignored warnings and entered a restricted zone, according to Reuters. The army gave no details on casualties or damage.",
+      "The claim followed statements on Sunday from both the army and the Revolutionary Guards that four tankers had hit mines, two on each side of the strait, Anadolu Agency reported. None of the recent mine claims has been confirmed by independent maritime agencies, and Iran has not named the vessels. On Christmas Day, Iranian reports already put the number of ships set ablaze by mines in recent days at 12, the German news agency DPA reported. Those earlier claims placed strikes north of Ghanam island and elsewhere around the strait, and came from the navy and the Revolutionary Guards in turn.",
+      "## A narrow sea, two blockades",
+      "The strait carries a large share of the world's seaborne oil. Since the war that the United States and Israel launched against Iran on February 28, both sides have tried to choke the other's shipping. American warships blockade Iranian ports and have escorted tankers out of the Gulf through southern lanes near Oman that the Pentagon declared clear of mines in October, while Iran restricts traffic and warns ships away from those routes, CBS News has reported.",
+      "The two countries signed a framework agreement in June, but it stalled over freedom of navigation, and fighting has flared on and off since July alongside the diplomacy, Reuters noted. Pakistan and Qatar have acted as go-betweens, CBS reported.",
+      "## Talks, on Iran's terms",
+      "As Pax reported on Sunday evening, an Iranian official said Washington had pressed Tehran in writing for direct talks. On Monday, foreign ministry spokesman Esmaeil Baghaei confirmed that the United States wanted direct negotiations but said Iran would not accept talks that left out the naval blockade and sanctions. \"This is not diplomacy,\" he said, according to Reuters.",
+      "Accounts of the American approach differ. Axios reported that Vice President JD Vance and Treasury Secretary Scott Bessent sent a written message proposing talks within days. Baghaei said Iran had received a message about three weeks ago rather than a letter, while Iranian state television said a letter had arrived through Qatar, the United Arab Emirates and Iraq. The White House did not comment.",
+      "A security official quoted by state television listed Iran's conditions, among them an end to fighting on all fronts, the lifting of the US blockade and oil sanctions, and the release of frozen Iranian assets. If those were met, the official said, Iran's reply could open negotiations and reopen the strait. President Trump, for his part, warned on Sunday that Iran was on dangerous ground, citing its military activity in the Gulf, Anadolu reported."
+     ],
+     "w": "Every mine claim near Hormuz raises shipping and insurance costs worldwide, and the gap between the two sides' terms suggests the blockade standoff will not end quickly.",
+     "x": "Watch for independent confirmation of the latest mine strikes from shipping monitors and for any reply from Washington to Iran's conditions for direct talks.",
+     "src": [
+      {
+       "n": "Reuters via The Express Tribune",
+       "u": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz"
+      },
+      {
+       "n": "Anadolu Agency",
+       "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+      },
+      {
+       "n": "DPA via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/two-tankers-strike-mines-strait-100337166.html"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+      }
+     ],
+     "art": {
+      "id": "nga-119963",
+      "src": "https://api.nga.gov/iiif/e392684c-7393-4692-9dde-fc2fb403d618/full/!1280,1280/0/default.jpg",
+      "title": "Fishing Boats Tossed before a Storm",
+      "artist": "Eugène Isabey",
+      "year": "c. 1840",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz",
+     "m": 2
+    },
+    {
+     "k": "World · Bangladesh",
+     "h": "Hasina is turned back at the border as clashes kill her supporters",
+     "d": "The ousted leader's failed attempt to come home from India left her party's supporters dead in the streets and deepened Bangladesh's most dangerous political rift.",
+     "b": [
+      "Sheikh Hasina, the former prime minister of Bangladesh, tried to cross back into her country from India on Monday, December 28, and was stopped at the border. It was her first public appearance in about two and a half years, Anadolu Agency reported.",
+      "Hasina arrived at the Petrapole crossing in India's West Bengal, opposite the Bangladeshi post at Benapole, where hundreds of supporters of her Awami League party had gathered. She could not get past the zero line because Bangladeshi authorities had shut the gates and put up barricades, according to reports compiled by IntelliNews and the broadcaster AnewZ. Indian security forces later escorted her away from the frontier.",
+      "\"They locked the gate and I don't know why,\" she told reporters, according to AnewZ. She said she would try again; one account quotes her promising a new attempt next month. She also set out four demands: lift the ban on the Awami League, free political prisoners, drop cases against party members and let the party work again.",
+      "## Deaths away from the border",
+      "The day turned deadly elsewhere. AnewZ, citing hospital officials, reported that at least seven people were killed and more than 60 hurt in clashes between Awami League supporters and security forces on Monday. IntelliNews, citing the Daily Star, reported that two activists were shot dead at a bridge about 60 kilometres from the border as police stopped them heading to Benapole, and that two others died in a clash near Chittagong University on Sunday night. The tolls could not be reconciled from the reports available. At least 26 people had already died in political violence since November, according to police and rights groups cited by Reuters and Al Jazeera.",
+      "## A death sentence waiting",
+      "Hasina fled to India in August 2024 after a student-led uprising against her government, during which the United Nations estimates up to 1,400 people were killed. A special tribunal in Dhaka later sentenced her to death in absentia for crimes against humanity. The chief prosecutor, Aminul Islam, had warned she would be arrested on arrival, and the government says the only lawful route home is extradition. India has said Dhaka's extradition request is under legal review.",
+      "The Bangladesh Nationalist Party won elections earlier this year from which the Awami League was barred, and Prime Minister Tarique Rahman now leads the government. IntelliNews reported that he called an emergency meeting with allied parties on Monday and sent ministers out to all 64 districts. About 10,000 troops, including 135 platoons of border guards, were deployed to the capital and border areas, IntelliNews reported, while AnewZ said more than 1,500 security personnel and army tanks were stationed at Benapole alone. Trade through Petrapole and Benapole, the busiest land route between the two countries, was halted on Sunday and Monday as customs agents stayed away, the Press Trust of India reported.",
+      "Hasina's son, Sajeeb Wazed, told Reuters that another attempt would be pointless while the current government is in power."
+     ],
+     "w": "Hasina's return bid tests Bangladesh's new government and its relations with India, and the bloodshed shows how fragile the country's order remains after the 2024 revolt.",
+     "x": "Watch whether Hasina names a new date, how Dhaka handles the Awami League's protests, and whether India acts on the extradition request.",
+     "src": [
+      {
+       "n": "IntelliNews via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/bangladesh-blocks-hasinas-return-border-100613144.html"
+      },
+      {
+       "n": "AnewZ",
+       "u": "https://anewz.tv/world/world-news/28570/hasina-denied-entry-to-bangladesh-at-least-seven-killed/news"
+      },
+      {
+       "n": "Anadolu Agency",
+       "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+      },
+      {
+       "n": "The Tribune (PTI)",
+       "u": "https://www.tribuneindia.com/news/india/trade-at-petrapole-border-closed-as-bangladesh-agents-refuse-goods-amid-hasinas-planned-return"
+      }
+     ],
+     "art": {
+      "id": "nga-74",
+      "src": "https://api.nga.gov/iiif/e54612e0-b093-41c7-ba14-cf92a4a6f976/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Woman Aged Sixty",
+      "artist": "Frans Hals",
+      "year": "1633",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/world/articles/bangladesh-blocks-hasinas-return-border-100613144.html",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Sudan",
+     "h": "Sudan recalls its envoy and calls Ethiopia an aggressor state",
+     "d": "Khartoum's break with Addis Ababa raises the risk that Sudan's civil war spills into a clash between two of Africa's most populous states.",
+     "b": [
+      "Sudan recalled its ambassador to Ethiopia and formally declared its neighbour an aggressor state on Sunday, December 27, after accusing Ethiopia of backing a cross-border assault by the paramilitary Rapid Support Forces. The UN Security Council was due to hold an emergency meeting on Monday at Sudan's request, The Defense Post reported.",
+      "Pax reported on Christmas Day that Sudan blamed Addis Ababa for an RSF attack launched from Ethiopian soil. The dispute has since hardened. Sudan's Security and Defence Council, chaired by army chief Abdel Fattah al-Burhan, said it had enough evidence that the attack came from Ethiopian territory and that Sudan would take all necessary measures, Radio Tamazuj reported.",
+      "## What Sudan alleges",
+      "Defence Minister Hassan Daoud Kabroun told a news conference in Khartoum that Ethiopian aircraft took part in Friday's attack on the eastern border, near the town of Gallabat in Gedaref state. He said Ethiopia had given the RSF training camps and access to airports for supplies and fighters, according to The Defense Post. Citing Anadolu Agency, that outlet said Sudanese officials described some 5,000 fighters and more than 500 vehicles crossing along three routes, backed by drones and artillery. None of these claims has been independently verified. The neighbouring states of Kassala and Red Sea have mobilised to support Gedaref, and Kassala declared a general mobilisation on Saturday, The Defense Post said.",
+      "Sudan's army says it repelled the attacks, while the RSF claims it took Gallabat. Radio Tamazuj reported that Sudan closed the Gallabat-Metema border crossing and that fighting in the area had displaced more than 6,000 people.",
+      "Ambassador El-Zein Ibrahim Hussein was called home for consultations. Foreign Minister Mohieldin Salem said Sudan had lodged complaints, with what it called evidence, at the Security Council, the African Union's Peace and Security Council, the regional bloc IGAD and the Organisation of Islamic Cooperation, and that it was consulting African governments on whether Ethiopia remains a suitable host for the African Union's headquarters. He also urged African leaders to lift Sudan's suspension from the African Union, Radio Tamazuj reported.",
+      "## Ethiopia denies the charge",
+      "Ethiopia's foreign ministry denied that the RSF operates from its territory, rejected claims that it supports the group, said it would not let its land be used to attack another country, and called for a ceasefire, according to Radio Tamazuj.",
+      "Six governments, Turkey, Egypt, Kuwait, Pakistan, Qatar and Saudi Arabia, issued a joint statement on Sunday expressing concern about RSF fighters crossing from Ethiopia, reaffirming Sudan's sovereignty and urging neighbours to stop cross-border military support, both outlets reported.",
+      "Sudan's war between the army and the RSF began in April 2023. It has killed tens of thousands of people and driven millions from their homes, and the RSF has been seeking a new front in the east."
+     ],
+     "w": "A formal rupture between Sudan and Ethiopia could widen a war that has already created one of the world's worst humanitarian crises and draw in regional powers.",
+     "x": "Watch the Security Council's emergency session and any African Union response, as well as fighting around Gallabat on the border.",
+     "src": [
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/28/sudan-recalls-ethiopia-ambassador/"
+      },
+      {
+       "n": "Radio Tamazuj",
+       "u": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict"
+      },
+      {
+       "n": "Anadolu Agency",
+       "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+      }
+     ],
+     "art": {
+      "id": "vangogh-montmajour",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Landschap_bij_de_abdij_van_Montmajour_te_Arles%2C_RP-T-1962-65.jpg/1280px-Landschap_bij_de_abdij_van_Montmajour_te_Arles%2C_RP-T-1962-65.jpg",
+      "title": "Hill with the Ruins of Montmajour",
+      "artist": "Vincent van Gogh",
+      "year": "1888",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://thedefensepost.com/2026/12/28/sudan-recalls-ethiopia-ambassador/",
+     "m": 2
+    },
+    {
+     "k": "Politics · Technology",
+     "h": "Trump lets a strict China chip law take effect without his signature",
+     "d": "Congress united to keep America's most advanced AI chips out of China, and the president's reluctant acceptance sets up a new strain in US-China relations.",
+     "b": [
+      "President Trump said on Sunday, December 27, that he would not sign the Export Controls Modernization Act of 2026 but would allow it to become law, reversing a signal he gave on Christmas Eve that he would sign it. The bill passed both chambers of Congress without a single vote against it, including 331 to 0 in the House, ABC News reported.",
+      "In a social media post, Trump called the bill unnecessary and said it would do serious damage to relations with China. He said it would hurt American farmers and blamed it for China ending a pledge to buy US farm goods such as wheat and soybeans, though he gave no details, the Associated Press reported. He also wrote that \"almost all Chips are made in China (Taiwan!),\" a phrase the AP described as a shift in how the administration refers to Taiwan.",
+      "## What the law does",
+      "The measure bars the Commerce Department from licensing sales of the most advanced chips, including Nvidia's Blackwell line, to companies in China, according to ABC. Older chips such as Nvidia's H200 may still be approved, but only after 15 days' notice to Congress. The law also limits Chinese firms' access to advanced chips through cloud computing services, requires tracking of advanced data-centre chips shipped abroad, and raises penalties for violations, the AP and ABC reported. It is expected to take effect at the start of January.",
+      "The measure was split off from a broader defence policy bill, and it also requires the administration to tell Congress when certain chips are approved for sale to China, the AP reported. It grew out of bipartisan anger over advanced Nvidia technology reaching China. Senators criticised Commerce Secretary Howard Lutnick at a hearing for letting such chips slip through; Lutnick said it was not his job to stop a Singapore-based company from buying Nvidia's advanced chips, the AP reported. Senator Elizabeth Warren, a Democrat, called the bill a step to keep AI from being used against the United States, and Republican Senator Tim Scott said it would help keep the most advanced American technology from adversaries.",
+      "## Markets and Beijing",
+      "Beijing has protested the legislation and warned of retaliation. Reuters reported that China is weighing curbs on exports of rare earths, the minerals vital to electronics and weapons, which cast a shadow over a six-month extension of the US-China trade truce. Chip stocks fell in Asia on Monday, and Nvidia shares were down 2.7 percent before the US market opened, Reuters reported. Separately, Singapore became the first country to bring criminal charges against a company, Megaspeed International, over smuggling Nvidia AI chips to China, Bloomberg reported.",
+      "The AP said this would be the third bill to become law without Trump's signature across his two terms."
+     ],
+     "w": "The law locks a hard line on AI chip sales to China into statute, limiting any president's room to trade access to chips for concessions from Beijing.",
+     "x": "Watch for China's response, especially any rare-earth export limits, and for how the Commerce Department enforces the tracking and notice rules once the law takes effect.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+      },
+      {
+       "n": "AP via The Korea Times",
+       "u": "https://www.koreatimes.co.kr/world/20261228/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him"
+      },
+      {
+       "n": "Reuters via Investing.com",
+       "u": "https://investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+      },
+      {
+       "n": "Bloomberg via Swissinfo",
+       "u": "https://swissinfo.ch/eng/dollar-gains,-equity-futures-fall-as-us-hits-cuba:-markets-wrap/92602665"
+      }
+     ],
+     "art": {
+      "id": "durer-draughtsman",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Draughtsman_Making_a_Perspective_Drawing_of_a_Reclining_Woman_MET_DT248024.jpg/1280px-Draughtsman_Making_a_Perspective_Drawing_of_a_Reclining_Woman_MET_DT248024.jpg",
+      "title": "Draughtsman Making a Perspective Drawing",
+      "artist": "Albrecht Dürer",
+      "year": "1525",
+      "pos": "50% 50%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+     "m": 2
+    },
+    {
+     "k": "Markets · Global",
+     "h": "Stock futures slip and chipmakers fall after the strike on Cuba",
+     "d": "Investors shed risk in thin holiday trading as a new US military action and fresh limits on chip sales to China landed in the same weekend.",
+     "b": [
+      "US stock futures fell early on Monday, December 28, as traders weighed the American strike on Cuba and Washington's new limits on chip sales to China. At 6:41 a.m. Eastern time, Dow futures were down 198 points, or 0.4 percent, S&P 500 futures were down 0.55 percent and Nasdaq 100 futures had lost about 1 percent, Reuters reported.",
+      "Technology shares bore the brunt. Before the opening bell, Nvidia and Intel were each down 2.7 percent and Micron had lost 3.3 percent, according to Reuters. Shares of American rare-earth producers rose on reports that China might restrict its own exports of the minerals in retaliation for the chip law.",
+      "## Asia down, Europe steady",
+      "Asian markets mostly fell. South Korea's Kospi dropped 2.1 percent to 5,139.09, Hong Kong's Hang Seng lost 1.4 percent, and Japan's Nikkei 225 slipped 0.5 percent to 59,947.27, the Associated Press reported. Shanghai was nearly flat. Markets in Britain and Australia were closed for a holiday. In early European trading, Germany's DAX rose 0.3 percent and France's CAC 40 gained 0.1 percent.",
+      "Safe havens did not behave as they often do in a crisis. Gold fell more than 1 percent to about $3,600 an ounce, while the dollar firmed and the Japanese yen weakened to about 162.7 per dollar, its weakest level since July, Bloomberg reported. The yield on the 10-year Treasury note was little changed at about 5.02 percent.",
+      "Oil barely moved. The AP put Brent crude up less than 0.1 percent at $88.23 a barrel early on Monday, while Bloomberg said Brent hovered around $91; the two reports may reflect different contracts or times. Cuba is a small oil producer, and traders remained more focused on Iran's claims of mines near the Strait of Hormuz.",
+      "## Rates still in focus",
+      "Behind the day's moves sits a bigger worry: interest rates. Inflation data this month strengthened bets that the Federal Reserve will raise rates again, Reuters reported, and Bloomberg said some traders are betting on an increase as soon as next month. Minutes of the Fed's December meeting are due on Wednesday. President Trump attacked the central bank again on Sunday, arguing that high interest costs weigh on the government more than military spending, Anadolu Agency reported.",
+      "Not everyone was alarmed by the Cuba news. Marko Papic, chief investment strategist at BCA Research, said \"clients should ignore this latest round of kinetic activity,\" according to Reuters. Trading volumes are expected to stay light in the holiday-shortened week. Before Christmas the S&P 500 had recovered to within 5 percent of its record high, after falling nearly 12 percent below it earlier in the month, the AP noted."
+     ],
+     "w": "Markets are entering the new year with high bond yields, rising odds of Fed rate increases and new geopolitical shocks, a mix that leaves little room for error.",
+     "x": "The Fed's December minutes on Wednesday will show how many officials favour further increases; markets close early or stay shut around New Year's Day.",
+     "src": [
+      {
+       "n": "Reuters via Investing.com",
+       "u": "https://investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+      },
+      {
+       "n": "AP via CP24",
+       "u": "https://www.cp24.com/news/money/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/"
+      },
+      {
+       "n": "Bloomberg via Swissinfo",
+       "u": "https://swissinfo.ch/eng/dollar-gains,-equity-futures-fall-as-us-hits-cuba:-markets-wrap/92602665"
+      },
+      {
+       "n": "Anadolu Agency",
+       "u": "https://www.aa.com.tr/en/world/morning-briefing-dec-28-2026/4172888"
+      }
+     ],
+     "art": {
+      "id": "reymerswaele-tax",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Reymerswaele_Two_tax_collectors_01.jpg/1280px-Reymerswaele_Two_tax_collectors_01.jpg",
+      "title": "Two Tax Collectors",
+      "artist": "Marinus van Reymerswaele",
+      "year": "1540s",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+     "m": 2
+    },
+    {
+     "k": "Health · Cancer",
+     "h": "FDA clears a third cell therapy for hard-to-treat multiple myeloma",
+     "d": "A new CAR-T treatment that cleared the cancer in three of four heavily treated patients gives people with relapsed myeloma another strong option.",
+     "b": [
+      "The US Food and Drug Administration granted accelerated approval on December 22 to anitocabtagene autoleucel, a cell therapy for multiple myeloma sold as Zenddmya by Kite, a Gilead company. It is for adults whose cancer has returned or stopped responding after at least three earlier lines of treatment, including the three main drug classes used against the disease, AJMC and Pharmacy Times reported.",
+      "Multiple myeloma is a cancer of the plasma cells in the bone marrow. Many patients respond to treatment for years but then relapse, and each round of therapy tends to work for a shorter time. CAR-T therapy takes a patient's own immune cells, engineers them to recognise a target on the cancer cells, in this case a protein called BCMA, and infuses them back as a single dose.",
+      "## The results",
+      "The approval rests on iMMagine-1, a single-arm trial. Among 117 patients treated at the recommended dose and followed for a median of nearly two years, 96 percent responded and 76 percent had a complete or stringent complete response, meaning no detectable sign of the cancer by standard tests, according to updated results presented at the American Society of Hematology meeting this month and published in the New England Journal of Medicine.",
+      "Pharmacy Times reported that the median time before the disease worsened was 26.5 months, that responses lasted a median of 29.5 months, and that 85 percent of patients were alive two years after treatment. Of 96 patients who could be tested for minimal residual disease, 95 percent had none detectable at a sensitive threshold. \"In iMMagine-1, many patients achieved deep responses,\" said Ciara Freeman, the trial's primary investigator, according to AJMC.",
+      "## Safety and cost",
+      "Like other CAR-T products, the therapy carries a boxed warning. Most patients developed cytokine release syndrome, an immune reaction that can cause fever and low blood pressure, but it was severe in about 1 percent, and AJMC reported one death from it. No cases of the parkinsonism-like movement problems seen with some earlier BCMA therapies were reported. Its makers say a synthetic binding domain is designed to make the engineered cells work well while limiting such side effects.",
+      "Zenddmya is the third BCMA-targeted CAR-T therapy approved in the United States, after Abecma and Carvykti. MedCity News reported a list price of $618,000, compared with about $572,000 for Carvykti, and said Gilead bought out its development partner Arcellx for $7.8 billion earlier this year. Kite will make the therapy and deliver it through a network of about 200 authorised treatment centres, MedCity reported, and AJMC said 98 percent of patients' cells were manufactured successfully on the first attempt in clinical studies.",
+      "Because the approval is accelerated, it depends on confirmation of benefit in further study. A phase 3 trial, iMMagine-3, is comparing the therapy with standard treatment in patients who have had one to three earlier lines of treatment, Pharmacy Times reported."
+     ],
+     "w": "For patients who have run through the main myeloma drugs, a one-time treatment with deep, lasting responses and fewer neurological side effects is a meaningful advance.",
+     "x": "Results from the iMMagine-3 trial will decide whether the approval becomes full and whether the therapy moves to earlier stages of the disease.",
+     "src": [
+      {
+       "n": "AJMC",
+       "u": "https://www.ajmc.com/view/fda-grants-accelerated-approval-to-anito-cel-for-r-r-multiple-myeloma"
+      },
+      {
+       "n": "Pharmacy Times",
+       "u": "https://www.pharmacytimes.com/view/fda-grants-accelerated-approval-to-anitocabtagene-autoleucel-for-relapsed-or-refractory-multiple-myeloma"
+      },
+      {
+       "n": "MedCity News",
+       "u": "https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/"
+      }
+     ],
+     "art": {
+      "id": "steen-physician",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Jan_Steen_-_Physician_and_a_Woman_Patient.JPG",
+      "title": "The Physician and a Woman Patient",
+      "artist": "Jan Steen",
+      "year": "1660",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ajmc.com/view/fda-grants-accelerated-approval-to-anito-cel-for-r-r-multiple-myeloma",
+     "m": 2
+    },
+    {
+     "k": "Culture · Heritage",
+     "h": "China's oldest silk manuscripts are reunited after 80 years abroad",
+     "d": "The return of the last volume of a 2,300-year-old text closes one of the best-known cases of looted Chinese antiquities held in the United States.",
+     "b": [
+      "The final volume of the Zidanku Silk Manuscripts, the oldest known Chinese writings on silk, has returned to China after eight decades in the United States, China's National Cultural Heritage Administration announced on Saturday, December 26, according to Xinhua and China Daily.",
+      "The manuscripts date from the Warring States period, which ran from 475 to 221 BC, and are about 2,300 years old. They are the only known silk manuscripts from that era. Grave robbers took them in 1942 from a tomb of the ancient state of Chu at Zidanku, on the edge of the city of Changsha in Hunan province, and they were carried to the United States in 1946, Xinhua reported.",
+      "## A text about time and the heavens",
+      "The returned piece, Volume I, is the most complete and best preserved of the three. It measures about 47 by 39 centimetres and carries more than 900 characters, with illustrations around its edges and in its four corners, Xinhua reported. China Daily said it contains creation myths, diagrams of the cosmos and images of the deities of the twelve months, with the omens and taboos attached to each. Taken together, the three volumes set out which activities were lucky or unlucky in each season and month, and how to choose directions, days and hours for attacking or defending a city, Xinhua said, adding that scholars compare their importance to that of the Dead Sea Scrolls.",
+      "Li Ling, a Peking University scholar who has studied the manuscripts for more than four decades, told Xinhua that \"they are a key to understanding China's system of knowledge.\"",
+      "## A long road home",
+      "The American collector Arthur M. Sackler bought Volume I in the mid-1960s; Smithsonian Magazine gives the year as 1965 and China Daily as 1966. The Arthur M. Sackler Foundation in New York gave it to the Chinese government at the Chinese Consulate General in New York on November 9, and it reached Beijing two days later, according to China Daily and CGTN. It is now at the Hunan Museum in Changsha for conservation and study, where the other two volumes have been kept since October 2025. The museum's director, Duan Xiaoming, said the aim is to preserve and study the three volumes as a whole, and a Tsinghua University specialist described the text as both a crucial document and a precious work of art, China Daily reported.",
+      "The other two volumes, which survive mainly as fragments, came home in May 2025 from the Smithsonian's National Museum of Asian Art. Smithsonian Magazine reported at the time that the museum had acquired them in 1992 from an anonymous donor, that its decision followed a new ethical returns policy adopted in 2022, and that its director acknowledged gaps in the record of how the manuscripts left China.",
+      "An official at the heritage administration called the return a successful example of China's efforts to recover lost cultural relics, China Daily reported. Digital versions of the two earlier volumes, along with the boxes they were shipped in, are on show at the National Museum of China in Beijing in an exhibition on returned relics. Scholars now hope to study all three volumes together for the first time in generations."
+     ],
+     "w": "Bringing all three volumes together in one place allows full study of a unique ancient text and adds to a growing international practice of returning looted heritage.",
+     "x": "Watch for plans to put Volume I on public display and for joint scholarly work on the reunited set at the Hunan Museum.",
+     "src": [
+      {
+       "n": "Xinhua",
+       "u": "https://english.news.cn/20261226/e547b2d0a9714596b72dc4d40b19ff80/c.html"
+      },
+      {
+       "n": "China Daily",
+       "u": "https://www.chinadaily.com.cn/a/202612/27/WS6b3130c2e4b03ebf851a499a.html"
+      },
+      {
+       "n": "CGTN",
+       "u": "https://news.cgtn.com/news/2026-12-26/China-regains-2-300-year-old-silk-manuscript-volume-from-US-1TbFuodShsk/p.html"
+      },
+      {
+       "n": "Smithsonian Magazine",
+       "u": "https://www.smithsonianmag.com/smart-news/the-smithsonian-transfers-rare-2300-year-old-silk-manuscrips-to-china-180986667/"
+      }
+     ],
+     "art": {
+      "id": "nga-9961",
+      "src": "https://api.nga.gov/iiif/94ab5cda-ed64-49c9-8a36-98f3b778a2e9/full/!1280,1280/0/default.jpg",
+      "title": "Lieven Willemsz van Coppenol: the Smaller Plate",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1658",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://english.news.cn/20261226/e547b2d0a9714596b72dc4d40b19ff80/c.html",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin and ether slide as Cuba strike and chip curbs jolt markets",
+     "d": "Crypto traded like other risky assets on Monday as two US policy shocks hit, while bitcoin's network logged its first yearly drop in mining difficulty.",
+     "b": [
+      "Bitcoin and ether fell on Monday, December 28, as investors pulled back from risk after the US strike on Cuba and President Trump's decision to let new limits on chip sales to China become law. Bitcoin was down about 3 percent at $48,150 and ether had lost 3.3 percent to about $1,533, Bloomberg reported. CoinDesk put bitcoin at $47,720 at 07:46 GMT, 3 percent lower since midnight.",
+      "The slide undid a holiday bounce. Pax reported on Sunday evening that bitcoin had climbed back above $50,000; it has now given up those gains. A widely watched sentiment gauge, the Crypto Fear and Greed Index, stood at 13, in the zone labelled extreme fear, according to alternative.me data cited by CryptoTicker.",
+      "## Policy, not crypto, drove the move",
+      "Analysts pointed to the same forces that pushed down stocks. CoinDesk reported that bitcoin slipped first in Asian trading as chip shares fell after Trump said he would let the China chip-curb bill take effect, then fell further after the strike on Havana. XRP, another large token, dropped nearly 3 percent to about 78 cents. Gold, often treated as a safe haven, also dropped more than 1 percent, and the dollar strengthened, Bloomberg reported. \"We need to be mindful of the risk of a sudden spike in volatility,\" Hiroshi Namioka of T&D Asset Management told Bloomberg.",
+      "Interest rates loom over all of it. With US 10-year Treasury yields near 5 percent and traders betting on more Fed rate increases, assets that pay no income, such as bitcoin, are harder to hold. Minutes from the Fed's December meeting are due on Wednesday.",
+      "Fund flows have been weak. US spot bitcoin exchange-traded funds saw net outflows of about $1.7 billion from December 1 to 24, according to SoSoValue data cited by CryptoTicker, putting the funds on course for a losing month.",
+      "## Miners under pressure",
+      "The bitcoin network also reached an unusual milestone. Its mining difficulty, a measure of how hard it is to add new blocks that adjusts roughly every two weeks, fell 5.94 percent on Sunday to about 126.7 trillion, CoinDesk reported. That leaves it about 14.6 percent lower than at the start of 2026, the first full-year decline since bitcoin launched in 2009.",
+      "Fourteen of this year's 26 adjustments were cuts, a record, as miners squeezed by low prices switch machines off or move their power supply to artificial-intelligence data centres, according to CoinDesk. The cut raises earnings for the miners still running by about 6 percent, but by CoinDesk's estimate a popular machine, the Antminer S21 Pro, now earns about $5.70 a day while using $6.70 of electricity at 8 cents per kilowatt-hour. The miner CleanSpark plans to stop mining at its Sandersville site in its 2028 fiscal year, CoinDesk reported."
+     ],
+     "w": "Crypto is moving with geopolitics and interest rates rather than on its own news, and falling difficulty shows the strain on the companies that secure the bitcoin network.",
+     "x": "Watch the Fed minutes on Wednesday, year-end ETF flows, and the next difficulty adjustment, expected around January 10.",
+     "src": [
+      {
+       "n": "Bloomberg via Swissinfo",
+       "u": "https://swissinfo.ch/eng/dollar-gains,-equity-futures-fall-as-us-hits-cuba:-markets-wrap/92602665"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/crypto-crash-crypto-news-ether-below-1550/"
+      }
+     ],
+     "art": {
+      "id": "agricola-mining",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/De_re_metallica_-_mining_equipment_%28125711378%29.jpg/1280px-De_re_metallica_-_mining_equipment_%28125711378%29.jpg",
+      "title": "Mining Equipment, from De re metallica",
+      "artist": "Georgius Agricola",
+      "year": "1556",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://swissinfo.ch/eng/dollar-gains,-equity-futures-fall-as-us-hits-cuba:-markets-wrap/92602665",
+     "m": 2
+    }
+   ],
+   "id": "20261228-am",
+   "label": "Monday, December 28, 2026",
+   "published": "2026-12-28T12:47:05+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-27",
    "plate": {
