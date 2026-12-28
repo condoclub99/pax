@@ -1,6 +1,232 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-28",
+   "plate": {
+    "id": "nga-79",
+    "src": "https://api.nga.gov/iiif/5dc133fb-5304-4ccb-b715-9361f638f281/full/!1280,1280/0/default.jpg",
+    "title": "Self-Portrait",
+    "artist": "Rembrandt van Rijn",
+    "year": "1659",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Cuba",
+     "h": "Cuba cuts diplomatic ties with Washington and turns to the UN",
+     "d": "Havana's break with the United States, hours after American bombs fell on its capital, closes the formal channel between two neighbours at the moment it is most needed.",
+     "b": [
+      "Cuba announced on Monday, December 28, that it was severing its diplomatic relations with the United States, hours after American jets struck military sites in Havana. Foreign Minister Bruno Rodríguez Parrilla made the announcement at a news conference in the capital, the Associated Press reported, and said Cuba would set a firm deadline for American diplomats to leave the island. No date had been given by Monday afternoon.",
+      "Rodríguez also said Cuba would suspend the flights that carry Cuban migrants returned from the United States, according to both the AP and Reuters. He said the strike had hit an area where about 6,000 people live, including fishing families with children, and had put civilians at grave risk. Reuters reported that he said Cuba's leaders were ready to fight and die for their country.",
+      "The two governments restored formal relations in July 2015 under President Barack Obama, Xinhua noted. Ties frayed again in the years that followed, but formal relations had survived until Monday.",
+      "## An appeal to the United Nations",
+      "At UN headquarters in New York, Cuba's ambassador, Ernesto Soberón Guzmán, asked for emergency meetings of both the Security Council and the General Assembly, Reuters reported. \"I categorically deny that Cuba has developed or acquired offensive military equipment,\" he told reporters, adding that Cuba had never planned to attack the United States. Four diplomats told Reuters that a Security Council meeting was likely on Tuesday, pending final confirmation.",
+      "UN Secretary-General António Guterres condemned the strikes as a breach of international law and the UN Charter, according to Reuters and Xinhua. The European Union's foreign policy chief, Kaja Kallas, said the use of force raised serious questions about its legal basis and urged both sides back to diplomacy. Mexican President Claudia Sheinbaum wrote that force cannot take the place of law, Xinhua reported.",
+      "President Donald Trump, asked about claims that the raid was illegal, said he was not aware of them and argued that Cuba's human rights record was the real violation, Reuters reported. Washington says the targets were part of a drone and missile program; it has not made public evidence of a threat. Cuban authorities say one person was injured in the attack."
+     ],
+     "w": "Breaking relations removes embassies, the most direct line for managing a crisis, just as the risk of further strikes and Cuban retaliation is at its highest, and halting deportation flights adds a new migration dispute.",
+     "x": "Watch for the Security Council session expected on Tuesday, December 29, and for the date Cuba sets for American diplomats to leave. Democrats take control of Congress on January 3.",
+     "src": [
+      {
+       "n": "AP via NBC 6 South Florida",
+       "u": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
+      },
+      {
+       "n": "Reuters via The Jerusalem Post",
+       "u": "https://www.jpost.com/international/article-919589"
+      },
+      {
+       "n": "Reuters via Yahoo News",
+       "u": "https://www.yahoo.com/news/us/articles/cuba-calls-emergency-meeting-un-165323732.html"
+      },
+      {
+       "n": "Reuters via The Jerusalem Post",
+       "u": "https://www.jpost.com/international/article-919611"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+      }
+     ],
+     "art": {
+      "id": "ambassadors",
+      "src": "art/ambassadors.jpg",
+      "title": "The Ambassadors",
+      "artist": "Hans Holbein the Younger",
+      "year": "1533",
+      "pos": "50% 28%"
+     },
+     "good": false,
+     "u": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Ukraine warns of a huge Russian strike before the New Year truce",
+     "d": "Kyiv's spy chief says about 70 missiles could be fired in the days before a holiday ceasefire, while Moscow rules out any lasting halt to the fighting.",
+     "b": [
+      "Ukraine's military intelligence chief, Oleh Ivashchenko, said on Monday, December 28, that Russia was preparing another large-scale strike that could involve around 70 missiles, aimed mainly at energy, water and transport infrastructure, the Kyiv Independent reported. Foreign Minister Andrii Sybiha said hundreds of drones could be launched alongside the missiles, and that Ukraine was sending formal notes to the UN, the EU, NATO and other bodies. \"The world cannot just watch Russia prepare another massive, murderous strike,\" he wrote.",
+      "The warning came as attacks continued. Russian strikes killed four people overnight, three of them in a house in the city of Zaporizhzhia and one in an attack on transport infrastructure in the Zhytomyr region, the Associated Press reported, citing regional officials. DTEK, Ukraine's largest private power company, said the attacks caused blackouts in Kyiv and the surrounding region, where electricity now runs only part of the day. Reuters reported that seven people were killed in Russian strikes on Sunday.",
+      "Russia's defence ministry said its air defences downed 198 Ukrainian drones overnight, and local officials said nine people were hurt in drone attacks on Rostov-on-Don and Nevinnomyssk, according to the AP.",
+      "## A truce in name",
+      "The strikes fall between two short holiday ceasefires. A 48-hour Christmas truce ended last week with each side accusing the other of breaking it, and a mass attack on December 23 had killed at least 15 people before it began, the Kyiv Independent reported. The second pause is due to start at 11:01 p.m. Kyiv time on December 30 and run to the same time on January 1, according to the Kyiv Independent; the AP gave the dates as December 31 to January 2. A third is planned for Orthodox Christmas, January 6 to 8.",
+      "Hopes that the pauses could grow into something longer took a blow. Foreign Minister Sergei Lavrov told the state news agency TASS that Russia would not agree to a permanent ceasefire because Ukraine would use it to regroup, Reuters reported. Last week President Volodymyr Zelensky had proposed stretching the truce across the whole holiday period to January 8. On Monday he called Russia's mass strikes a mockery of diplomacy and said Ukraine had received promises of more air defence systems, without giving details."
+     ],
+     "w": "A large missile barrage just before a promised truce would test whether the holiday pauses mean anything, and could deepen power and water cuts in midwinter.",
+     "x": "The second truce is due to begin late on December 30. Watch whether the strike Ukraine fears comes first, and whether Washington presses Moscow on Lavrov's refusal of a lasting ceasefire.",
+     "src": [
+      {
+       "n": "The Kyiv Independent",
+       "u": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/"
+      },
+      {
+       "n": "AP via KSAT",
+       "u": "https://www.ksat.com/news/world/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/"
+      },
+      {
+       "n": "Reuters via Yahoo News",
+       "u": "https://www.yahoo.com/news/articles/russia-wont-agree-permanent-ceasefire-040604858.html"
+      }
+     ],
+     "art": {
+      "id": "vangogh-sorrow",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vincent_van_Gogh_-_Sorrow.jpg/1280px-Vincent_van_Gogh_-_Sorrow.jpg",
+      "title": "Sorrow",
+      "artist": "Vincent van Gogh",
+      "year": "1882",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+     "m": 2
+    },
+    {
+     "k": "Markets · Wall Street",
+     "h": "Wall Street slips as chip, airline and cruise shares fall",
+     "d": "US stocks opened lower as investors weighed the Cuba strike, Havana's diplomatic break and new chip export curbs, though the selling stayed orderly.",
+     "b": [
+      "US stocks fell in early trading on Monday, December 28, after the American strike on Cuba and Havana's decision to cut diplomatic ties. By 10 a.m. Eastern time the S&P 500 was down 0.5 percent, the Dow Jones Industrial Average had lost 176 points, or 0.4 percent, and the Nasdaq composite was 0.9 percent lower, the Associated Press reported. The S&P 500 had just finished its first two-week winning streak since early September.",
+      "Not everything fell. Smaller companies held up, with the Russell 2000 index up about 0.5 percent shortly after the open, while the VIX, a gauge of expected swings in stock prices, jumped about 14 percent, according to Yahoo Finance data.",
+      "## Travel and chips take the hit",
+      "Companies with business in the Caribbean were among the biggest losers. Norwegian Cruise Line Holdings fell 5.1 percent, Royal Caribbean 2.9 percent and Carnival 2.3 percent, while American Airlines lost 2 percent and Delta 1 percent, the AP reported. The Federal Aviation Administration barred US airlines from Cuban airspace until 2 p.m. Eastern time, and American cancelled all of its flights between the two countries for the day, Yahoo Finance reported.",
+      "Chipmakers extended their losses from the premarket. Nvidia fell 2.3 percent, Micron 3.2 percent and AMD 2.4 percent, according to the AP. President Trump said on Sunday that he would not sign the Export Controls Modernization Act, which tightens limits on selling advanced chips to China, but the bill will become law without his signature. Beijing has criticised it and is reportedly weighing tighter limits on its own rare-earth exports, Yahoo Finance reported, which sent USA Rare Earth up 9 percent and MP Materials up more than 4 percent.",
+      "Elsewhere the moves were small. The 10-year Treasury yield eased to 5.02 percent from 5.04 percent late on Thursday, the AP said, and gold lost about 1 percent to around $3,608 an ounce, according to Yahoo Finance. Adam Crisafulli of Vital Knowledge said in a note that \"markets are taking the Cuba news in stride,\" CBS News reported, pointing to the absence of any threat to energy supplies."
+     ],
+     "w": "The calm suggests investors see the Cuba conflict as contained for now; the larger forces for markets remain high interest rates and the widening technology rift with China.",
+     "x": "Minutes of the Federal Reserve's December meeting are due on Wednesday, and the chip export law is due to take effect within days. A Security Council session on Cuba is expected on Tuesday.",
+     "src": [
+      {
+       "n": "AP via Scripps News",
+       "u": "https://www.nbc26.com/us-news/us-stocks-fall-following-u-s-strikes-on-cuba-pullback-in-big-tech-stocks"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+      }
+     ],
+     "art": {
+      "id": "nga-985",
+      "src": "https://api.nga.gov/iiif/de9503be-2d64-4e99-bb0d-c75601ade9d9/full/!1280,1280/0/default.jpg",
+      "title": "Bartolomé Sureda y Miserol",
+      "artist": "Francisco Goya",
+      "year": "c. 1803/1804",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.nbc26.com/us-news/us-stocks-fall-following-u-s-strikes-on-cuba-pullback-in-big-tech-stocks",
+     "m": 2
+    },
+    {
+     "k": "Health · Rare disease",
+     "h": "An mRNA therapy halves dangerous crises in a rare metabolic disease",
+     "d": "A late-stage study suggests mRNA medicine can do more than vaccinate, by giving patients the instructions to make an enzyme their bodies lack.",
+     "b": [
+      "An experimental mRNA treatment for propionic acidemia, a rare inherited disease, cut the rate of life-threatening metabolic crises by more than half in a registrational study, its developers Moderna and Recordati announced on December 24. The companies plan to discuss filing for approval with regulators.",
+      "Propionic acidemia is caused by faulty copies of the PCCA or PCCB genes, which build the enzyme propionyl-CoA carboxylase. Without it, toxic by-products of protein digestion build up in the body. The disease affects roughly one in 100,000 to 150,000 people worldwide, according to the companies, and patients face sudden metabolic crises that can send them to hospital or kill them. At present it is managed mainly by severe limits on dietary protein, and some patients undergo liver transplants, Fierce Biotech has reported.",
+      "## How the treatment works",
+      "The therapy, called mRNA-3927, delivers two strands of messenger RNA that carry instructions for the two parts of the missing enzyme, so that the patient's own cells can make it. It is given by intravenous infusion every two weeks. The same technology underpins mRNA vaccines, but here it is used to replace a protein inside cells over the long term.",
+      "In the study, 24 patients older than one year received up to 26 doses over about 12 months. Each patient's record was compared with a similar period before treatment. The yearly rate of metabolic crises fell by 54 percent and hospital stays linked to the disease fell by 52 percent, results the companies called statistically significant. They said the drug was generally well tolerated. \"These results mark a significant milestone for patients and families,\" said Moderna's chief executive, Stéphane Bancel.",
+      "Caution is warranted. The findings come from a company announcement rather than a peer-reviewed paper, the study had no placebo group, and detailed data are to be presented at a medical conference that has not been named, Global Genes noted. The companies describe it as the first mRNA therapy for protein replacement inside cells to succeed in a study of this kind. Recordati paid Moderna $50 million upfront in January for global commercial rights, Fierce Biotech reported."
+     ],
+     "w": "If confirmed, the result would give families the first treatment aimed at the root cause of propionic acidemia, and show that mRNA can treat inherited enzyme disorders, a large group of diseases with few options.",
+     "x": "Full data are due at an upcoming medical meeting; watch for the companies' filing plans with the US Food and Drug Administration and other regulators.",
+     "src": [
+      {
+       "n": "Moderna and Recordati (GlobeNewswire)",
+       "u": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html/"
+      },
+      {
+       "n": "Global Genes RARE Daily",
+       "u": "https://globalgenes.org/raredaily/moderna-and-recordatis-mrna-therapy-cuts-crises-in-rare-metabolic-disease-study-finds/"
+      },
+      {
+       "n": "Fierce Biotech",
+       "u": "https://www.fiercebiotech.com/biotech/moderna-offloads-late-stage-rare-disease-drug-recordati-50m-upfront"
+      }
+     ],
+     "art": {
+      "id": "schiele-mother",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Schiele_-_Mutter_mit_Kind_am_Arm_-_1912.jpg",
+      "title": "Mother with Child",
+      "artist": "Egon Schiele",
+      "year": "1912",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Mt. Gox wakes $1.66 billion in bitcoin as prices stay under pressure",
+     "d": "The defunct exchange's first big transfer in six months revived worries about supply hitting a market already shaken by the Cuba strike and new chip curbs.",
+     "b": [
+      "Wallets belonging to Mt. Gox, the Tokyo bitcoin exchange that collapsed in 2014, moved about 34,358 bitcoins worth roughly $1.66 billion to new, unlabelled addresses starting around 11:27 p.m. Eastern time on Sunday, December 27, The Block and CoinDesk reported, citing the blockchain analytics firm Arkham. The coins went out in two batches of about 24,052 and 10,306 bitcoins. They were the estate's first transfers since June 2.",
+      "It is not clear who now controls the coins. The receiving addresses have passed them on to further fresh wallets, and Arkham has not identified them, so they may still belong to the estate itself, The Block reported. CoinDesk noted that some past Mt. Gox transfers were internal shuffles with no effect on the market. If the coins have left the estate, The Block calculated, it would be left with less than 29 bitcoins.",
+      "## A long unwinding",
+      "Mt. Gox lost about 850,000 bitcoins in a 2014 hack, and began repaying creditors in July 2024, in part through the exchanges Kraken and Bitstamp, according to CoinDesk. The trustee said in October that the main rounds of repayment were largely complete, though many creditors have yet to finish the paperwork, The Block reported. The deadline for repayments has been pushed back four times and now stands at October 31, 2027.",
+      "Prices barely recovered during the day. Bitcoin traded around $48,500 on Monday, down roughly 2.5 to 3 percent over 24 hours, according to Yahoo Finance and CoinDesk price data,. Ether was near $1,545, down between 2.5 and 4 percent, according to prices shown by CoinDesk and The Block.",
+      "The forces behind the drop were political rather than technical. The American strike on Cuba, Havana's decision to cut diplomatic ties, and President Trump's decision to let a strict law on chip sales to China take effect pushed investors away from riskier assets, as reported in Pax's morning edition. Traders will watch whether the Mt. Gox coins reach exchanges, a sign that creditors may be preparing to sell."
+     ],
+     "w": "Large blocks of long-dormant coins can weigh on prices if they are sold, and the move lands in a thin holiday market already unsettled by US military action and trade tensions with China.",
+     "x": "Watch on-chain trackers for any Mt. Gox coins reaching exchanges, and the Federal Reserve minutes on Wednesday for signs of further rate rises that weigh on bitcoin.",
+     "src": [
+      {
+       "n": "The Block",
+       "u": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+      }
+     ],
+     "art": {
+      "id": "nga-214256",
+      "src": "https://api.nga.gov/iiif/35afd963-4a51-47c5-8ce7-ce6861420a7f/full/!1280,1280/0/default.jpg",
+      "title": "Rip Van Winkle Awakening from his Long Sleep",
+      "artist": "Henry Inman",
+      "year": "1823",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+     "m": 1
+    }
+   ],
+   "id": "20261228-pm",
+   "label": "Monday, December 28, 2026",
+   "published": "2026-12-28T17:39:42+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-28",
    "plate": {
