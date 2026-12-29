@@ -1,6 +1,326 @@
 {
- "updated": "2026-12-29T17:42:50+00:00",
+ "updated": "2026-12-29T21:40:26+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2026-12-29",
+   "plate": {
+    "id": "velazquez-breda",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1280px-Velazquez-The_Surrender_of_Breda.jpg",
+    "title": "The Surrender of Breda",
+    "artist": "Diego Velázquez",
+    "year": "c. 1635",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Cuba",
+     "h": "Security Council hears criticism of the Cuba raid but takes no action",
+     "d": "Allies and rivals told Washington it had not justified its strike on Havana, but the council ended its emergency session without a decision.",
+     "b": [
+      "The United Nations Security Council met in emergency session on Tuesday, December 29, at Cuba's request, a day after American aircraft struck a naval shipyard in Havana before dawn. Speaker after speaker questioned the legal basis for the raid, but the council took no action, the Associated Press reported. As a permanent member, the United States can veto any measure the council proposes.",
+      "Pax reported in the afternoon edition that Secretary-General António Guterres called the strike unlawful. In what the AP described as probably his last address to the council before his term ends on Thursday, he urged every party to step back from further military action and to show maximum restraint. Catherine Pollard, a Guyanese diplomat, is due to serve as caretaker secretary-general for two months after he leaves.",
+      "## Washington's case and its critics",
+      "The American ambassador, Mike Waltz, said President Donald Trump had done his duty to protect the homeland, according to UN News. He told the council that Cuba was building up drone technology 90 miles from Florida with help from Iran, the AP reported, and he held up a poster stressing how close the island lies. Washington says the raid destroyed offensive drones; Cuba denies having any such programme, and Democrats who were briefed said they heard nothing that showed an imminent danger.",
+      "Cuba's ambassador, Ernesto Soberón Guzmán, called the strike unjustified and a breach of international law. Russia's envoy, Vassily Nebenzia, said Cuba posed no threat to the United States, and China's ambassador, Fu Cong, urged Washington to halt its military operations at once. The UN human rights chief, Volker Türk, said human rights concerns could not serve as a pretext for unlawful force.",
+      "The sharpest signal came from an ally. Britain's representative, Sarah MacIntosh, said the United Kingdom could not support the attack because it had not seen evidence that would justify it under international law, though she also criticised Cuba's human rights record, the AP reported. A Cuban dissident, José Daniel Ferrer, spoke in favour of American pressure on Havana's government.",
+      "The raid is the most significant known American military action against Cuba since the Bay of Pigs invasion in 1961, according to the AP. Havana has cut its remaining diplomatic ties with Washington, and Al Jazeera reported frustration and anger among lawmakers on Capitol Hill."
+     ],
+     "w": "When the Security Council cannot act against one of its own permanent members, the burden of restraint shifts to allies, Congress and Cuba itself, and the risk of a wider clash rests on their choices.",
+     "x": "Guterres leaves office on Thursday, December 31. Mexico has asked to address the council, and President Trump has left the door open to further strikes.",
+     "src": [
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+      },
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba"
+      },
+      {
+       "n": "UN News",
+       "u": "https://news.un.org/en/story/2026/12/1169085"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+      }
+     ],
+     "art": {
+      "id": "nga-168817",
+      "src": "https://api.nga.gov/iiif/543c6df3-90c8-45d9-9705-d91b968d4f4a/full/!1280,1280/0/default.jpg",
+      "title": "Le Défenseur (Counsel for the Defense)",
+      "artist": "Honoré Daumier",
+      "year": "c. 1862/1865",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+     "m": 2
+    },
+    {
+     "k": "War · Gulf",
+     "h": "Qatari gas carrier damaged in Hormuz as Iran claims more mine strikes",
+     "d": "A confirmed hit on a Qatari tanker, alongside new Iranian claims, shows the key oil and gas passage growing more dangerous.",
+     "b": [
+      "The Qatari shipping company Nakilat said on Tuesday, December 29, that its liquefied natural gas carrier Bu Samra was hit by several unidentified objects while passing through the Strait of Hormuz on Monday. The ship was damaged, but none of its crew was hurt, the company said in a statement carried by the Gulf Times. Nakilat said it was still assessing the full extent of the damage and any harm to the environment.",
+      "Unlike many recent reports from the strait, this one comes from the ship's owner rather than from Tehran. Nakilat did not say what struck the vessel or who was responsible.",
+      "## Claims that cannot yet be checked",
+      "On the same day, Iran's Revolutionary Guard navy said three oil tankers had struck sea mines and caught fire, one north of the Omani port of Khasab and two west of the strait, according to Asharq Al-Awsat, citing the Iranian news agencies IRNA and Tasnim. The Guard said the ships had tried to use unauthorised routes while under American air cover. Asharq Al-Awsat described the cover as a US military plane; the Kuwaiti daily Arab Times said fighter jets. The Guard did not name the tankers, their flags or their cargoes, or say whether anyone was hurt.",
+      "As Pax reported on Monday, none of Iran's recent mine claims has been confirmed by independent maritime authorities. The Arab Times reported that the US Central Command said American forces destroyed an Iranian unmanned boat suspected of trying to lay mines on Monday.",
+      "President Donald Trump said the United States has total control of the strait, Al Jazeera reported. The United States and Israel have been at war with Iran since late February, and American warships have been escorting tankers through the passage.",
+      "Other governments are adjusting. South Korea's parliament voted 215 to 14, with five abstentions, to expand its Cheonghae naval unit's mission because of the danger in the strait, Asharq Al-Awsat reported. Oil markets, for now, are calm: Brent crude fell 1 percent to $87.15 a barrel on Tuesday, the AP reported, still well above the $72 it fetched before the war began."
+     ],
+     "w": "Each confirmed hit on a tanker in Hormuz raises the cost and risk of moving Gulf oil and gas to the rest of the world, even while prices stay calm.",
+     "x": "Watch for Nakilat's damage assessment and for whether any shipping authority confirms Iran's latest mine claims.",
+     "src": [
+      {
+       "n": "Gulf Times (QNA)",
+       "u": "https://www.gulf-times.com/article/741086/qatar/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz"
+      },
+      {
+       "n": "Asharq Al-Awsat",
+       "u": "https://english.aawsat.com/world/5358062-iran-says-3-oil-tankers-struck-mines-strait-hormuz"
+      },
+      {
+       "n": "Arab Times",
+       "u": "https://www.arabtimesonline.com/news/three-tankers-hit-by-iranian-mines-qatar-lng-vessel-damaged/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
+      },
+      {
+       "n": "AP via WPTF",
+       "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+      }
+     ],
+     "art": {
+      "id": "nga-47190",
+      "src": "https://api.nga.gov/iiif/ef362d40-9b11-4c5c-98c0-ef06f4746574/full/!1280,1280/0/default.jpg",
+      "title": "Eight Bells",
+      "artist": "Winslow Homer",
+      "year": "1887",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.gulf-times.com/article/741086/qatar/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Mongolia",
+     "h": "Mongolia enthrones a boy as Buddhist leader despite China's warning",
+     "d": "The ceremony places a small democracy between Beijing and the Dalai Lama as the fight over who picks Tibetan Buddhism's leaders sharpens.",
+     "b": [
+      "An 11-year-old boy was enthroned on Tuesday, December 29, as the 10th Jebtsundamba Khutuktu, the most senior figure in Mongolian Buddhism, at the Gandantegchenling Monastery in Ulaanbaatar. The ceremony was broadcast live across the country, the Associated Press reported, and the boy was seated on the traditional Lion Throne, according to AFP.",
+      "He has been identified publicly only as A. Altannar. AFP reported that he is one of twin boys born in the United States in 2015; the family has not said which twin holds the title. His father teaches mathematics at the National University of Mongolia and his mother runs a mining and industrial group, the AP said. After the ceremony, AFP reported, the boy promised to strive to live up to the trust placed in him.",
+      "## Beijing objects",
+      "The Dalai Lama recognised the boy during a visit to Mongolia in 2016 and presented him publicly in Dharamsala, India, in March 2023. China regards the exiled Tibetan leader as a separatist. Its foreign ministry spokeswoman, Mao Ning, said Beijing had taken note of the event and urged Mongolians to resist outside forces and the Dalai Lama's circle, according to the AP. No Mongolian government officials attended, which the AP said was likely meant to avoid angering China. After the Dalai Lama's 2016 visit, Beijing shut its border with Mongolia, halting truck crossings and postponing official meetings, the AP and AFP reported.",
+      "The date was chosen with care. It marked Mongolia's independence day and the anniversary of the 1911 enthronement of the eighth holder of the title, who led the country when it broke free of China's Qing empire, the AP reported. The line goes back to the 17th-century monk and sculptor Zanabazar.",
+      "The ceremony touches a wider dispute over succession. AFP reported that the new Bogd, as the figure is also known, could play a part in recognising the next Dalai Lama, which many exiled Tibetans fear China will try to control. The AP said the Mongolian title carries no formal role in that choice. China named its own Panchen Lama in 1995, rejecting the boy the Dalai Lama had chosen."
+     ],
+     "w": "Who confirms the reincarnations of Tibetan Buddhism's leaders is a contest between Beijing and the exile community, and Mongolia's choice shows a neighbour willing to side quietly with the Dalai Lama.",
+     "x": "Watch whether China follows its 2016 response with trade or border pressure on Mongolia in the new year.",
+     "src": [
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism"
+      },
+      {
+       "n": "Yahoo News (AFP)",
+       "u": "https://www.yahoo.com/news/world/articles/mongolia-enthrones-boy-buddhist-leader-102532824.html"
+      },
+      {
+       "n": "Arab News (AP)",
+       "u": "https://www.arabnews.com/world/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader-drawing-chinas-criticism-3018178"
+      }
+     ],
+     "art": {
+      "id": "nga-142346",
+      "src": "https://api.nga.gov/iiif/763061b5-6de0-4715-ac31-eb7c996ef173/full/!1280,1280/0/default.jpg",
+      "title": "Young Boy in Profile",
+      "artist": "Judith Leyster",
+      "year": "c. 1630",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
+     "m": 2
+    },
+    {
+     "k": "Markets · Wall Street",
+     "h": "Tech shares pull stocks lower as Moderna jumps on a court win",
+     "d": "Rising bond yields and chip selling weighed on shares in the year's last full week, while a court ruling spared Moderna a billion-dollar bill.",
+     "b": [
+      "Wall Street ended lower on Tuesday, December 29, as big technology and chip shares slipped again. The S&P 500 fell 0.3 percent, the Nasdaq composite 0.6 percent and the Dow Jones Industrial Average 0.1 percent, the Associated Press reported. About 58 percent of the stocks in the S&P 500 closed down.",
+      "Pax reported at midday that the 10-year Treasury yield was holding above 5 percent. It ended at 5.06 percent, up from 5.03 percent on Monday, after briefly touching 5.10 percent, its highest in nearly four weeks, according to the AP. Higher yields make borrowing dearer and make shares look expensive next to safer bonds.",
+      "Alphabet fell 1.6 percent and Nvidia 1.2 percent. Chipmakers including Micron, AMD and Intel also lost ground as investors sold ahead of a new US law limiting China's access to advanced chips and chipmaking equipment, which takes effect on Friday, the AP said. Cruise lines and airlines fell again after the American strike on Cuba.",
+      "## A legal reprieve for Moderna",
+      "Moderna rose 6.7 percent, the biggest gain in the S&P 500. A federal appeals court ruled that the company cannot be sued for patent infringement in an ordinary court over Covid-19 vaccine doses it made under contract for the US government, according to Investing.com. The court found that a federal law shielding government contractors applied to about 500 million doses the Army bought under an emergency contract signed in August 2020; any claims over them must be brought against the government instead.",
+      "The ruling matters because of a settlement Moderna reached in July with Arbutus Biopharma and Genevant Sciences. Moderna paid $950 million up front and would have owed a further $1.3 billion if it had lost this argument, Investing.com reported. GuruFocus, citing Reuters, said the decision means Moderna avoids that payment. Arbutus shares fell by roughly a fifth.",
+      "Despite the slide, the S&P 500 is on course for a gain of about 8 percent for 2026, with fewer than three trading days left, the AP said."
+     ],
+     "w": "Bond yields above 5 percent and a Federal Reserve that has signalled more rate rises are weighing on shares as 2026 ends, and the chip curbs taking effect on Friday add fresh strain on technology companies.",
+     "x": "The Fed releases the minutes of its early-December meeting on Wednesday, December 30, and weekly jobless claims follow on Thursday.",
+     "src": [
+      {
+       "n": "AP via WPTF",
+       "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+      },
+      {
+       "n": "Investing.com",
+       "u": "https://www.investing.com/news/stock-market-news/moderna-stock-jumps-7-after-court-ruling-spares-13b-patent-payout-5106290"
+      },
+      {
+       "n": "GuruFocus",
+       "u": "https://www.gurufocus.com/news/9274485/why-moderna-mrna-stock-is-up-today-appeals-court-spares-13b-patent-payment"
+      }
+     ],
+     "art": {
+      "id": "nga-43177",
+      "src": "https://api.nga.gov/iiif/c551c248-a318-4852-b2c2-582beee04e09/full/!1280,1280/0/default.jpg",
+      "title": "Un Monsieur au dessous de ses affaires",
+      "artist": "Honoré Daumier",
+      "year": "1841",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+     "m": 1
+    },
+    {
+     "k": "Space · Moon",
+     "h": "SpaceX asks to build a 605-satellite network to connect the Moon",
+     "d": "The plan would give crews and spacecraft on and around the Moon steady links home, closing the blackouts that still cut off missions behind it.",
+     "b": [
+      "SpaceX has asked the US Federal Communications Commission to approve Lunarlink, a network of 605 satellites to carry communications on and around the Moon, according to Quartz and AeroTime. The company filed the request on Monday, December 28.",
+      "The design splits the fleet in two. Some 288 satellites would circle the Moon in up to 10 layers between 300 and 1,800 kilometres above its surface, Quartz reported. The other 317 would sit farther out in the space between Earth and the Moon, including at the gravitational balance points known as Lagrange points and on looping paths that cycle between the two bodies. A small group would carry cameras to send back near-real-time pictures of the lunar surface.",
+      "## How it would work",
+      "Most data would travel by laser between Lunarlink and SpaceX's existing Starlink satellites around Earth, according to Investing.com; such optical links fall outside FCC rules. Radio links in the S, Ku and Ka bands would handle tracking, control and service to users, including crews aboard Starship and other craft travelling to the Moon. The network would also offer navigation and timing signals. SpaceX said the system could help to speed humanity's return to the Moon at scale.",
+      "Because the commission's rules were written for satellites around Earth, SpaceX asked for several waivers. It also set out plans to limit space debris: each satellite would last up to five years and could then be crashed onto the Moon, moved to a distant parking orbit or sent out of the Earth-Moon system, Investing.com reported.",
+      "The need is real. When NASA's Artemis II crew flew around the far side of the Moon in April, they lost contact with mission control for about 40 minutes, AeroTime noted. SpaceX holds NASA contracts worth more than $4.3 billion to turn Starship into a Moon lander, and the agency is aiming to land astronauts no earlier than 2028, according to Quartz.",
+      "The filing gave no launch date or cost. SpaceX shares rose about 2 percent in morning trading, Quartz reported."
+     ],
+     "w": "Steady links matter for crews near the Moon, as the Artemis II blackout showed, and SpaceX says a shared network could lower costs for NASA, universities and companies.",
+     "x": "If the FCC approves, SpaceX would work with NASA to settle the network's details, Quartz reported. NASA aims to land astronauts on the Moon no earlier than 2028.",
+     "src": [
+      {
+       "n": "Quartz",
+       "u": "https://qz.com/spacex-fcc-lunarlink-moon-satellite-network-122926"
+      },
+      {
+       "n": "AeroTime",
+       "u": "https://www.aerotime.aero/articles/spacex-lunarlink-moon-internet-605-satellites"
+      },
+      {
+       "n": "Investing.com via Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-shares-climb-filing-fcc-183057213.html"
+      }
+     ],
+     "art": {
+      "id": "hevelius-selenographia",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Illustrations_de_Selenographia._Sive_lunae_descriptio..._-_%28Non_identifi%C3%A9%29_%3B_Johannes_Hevelius%2C_aut._de_texte_-_btv1b2600004z_%2810_of_60%29.jpg",
+      "title": "Selenographia",
+      "artist": "Johannes Hevelius",
+      "year": "1647",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://qz.com/spacex-fcc-lunarlink-moon-satellite-network-122926",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin drifts near $48,000 as an EU crypto ban on Kyrgyzstan nears",
+     "d": "Prices are stuck under high bond yields as Europe prepares its first block on an entire country's crypto firms to close a sanctions loophole.",
+     "b": [
+      "Bitcoin traded at about $48,200 on Tuesday, December 29, almost unchanged from a day earlier, according to Fortune's price data. Ether stood near $1,550, according to Fortune; data from the KuCoin exchange early in the day showed it up less than 1 percent over 24 hours. The morning edition reported a small bounce toward $49,000; those gains faded as the day went on.",
+      "The pressure comes largely from the bond market. The 10-year Treasury yield briefly reached 5.10 percent before settling at 5.06 percent, the AP reported, and the Federal Reserve raised rates in early December and signalled more increases may follow. When safe bonds pay that much, assets that pay no interest, such as bitcoin, become harder to hold. Bitcoin is down about 45 percent from a year ago and about 19 percent over the past month, Fortune's data show.",
+      "## Europe closes a door",
+      "A policy deadline is approaching. From January 7, 2027, people and companies under European Union jurisdiction will be barred from dealing with crypto service providers based in Kyrgyzstan, under the EU's 22nd package of sanctions on Russia, adopted on December 17, Cointelegraph and the Kyrgyz outlet Economist.kg reported. It is the first time the EU has used a tool, created this year, that lets it block a whole country's crypto sector rather than listing firms one by one.",
+      "The EU said it acted because of numerous reports that Kyrgyzstan had become a hub for getting around sanctions through crypto, according to EU Neighbours East, an EU-funded news service. Most of that activity was linked to the already sanctioned A7 payment network, which issues a rouble-backed stablecoin called A7A5, Cointelegraph reported. The package also named individual platforms, including the KuCoin exchange's operator registered in the Turks and Caicos Islands. KuCoin said it strongly disagrees and will challenge the measure in court. Economist.kg reported that the ban does not by itself stop Kyrgyz exchanges from serving customers at home.",
+      "The same package extends the EU's economic sanctions on Russia to the end of 2029."
+     ],
+     "w": "Europe's move shows crypto is now treated as a front line in sanctions enforcement, and other countries that host sanctions-evasion networks may face the same treatment.",
+     "x": "The Fed's minutes on Wednesday, December 30, could move bond yields and crypto with them; the Kyrgyz ban takes effect on January 7.",
+     "src": [
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-29-2026/"
+      },
+      {
+       "n": "KuCoin",
+       "u": "https://www.kucoin.com/news/insight/BTC/6b33b705f9e3060007e8d4ff"
+      },
+      {
+       "n": "Cointelegraph",
+       "u": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms"
+      },
+      {
+       "n": "Economist.kg",
+       "u": "https://economist.kg/en/eu-adopts-22nd-sanctions-package-restrictions-target-kyrgyzs/"
+      },
+      {
+       "n": "EU Neighbours East",
+       "u": "https://euneighbourseast.eu/news/latest-news/eu-adopts-22nd-package-of-sanctions-to-further-increase-pressure-on-russia-on-several-fronts/"
+      }
+     ],
+     "art": {
+      "id": "gris-cards",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/1916_Gris_Spielkarten_und_Siphon_anagoria.JPG/1280px-1916_Gris_Spielkarten_und_Siphon_anagoria.JPG",
+      "title": "Playing Cards and Siphon",
+      "artist": "Juan Gris",
+      "year": "1916",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Law and force",
+    "h": "When law asks force to stand aside",
+    "d": "On the day a departing UN chief pleaded for law over arms, older voices remind us how hard that plea has always been to win.",
+    "b": [
+     "On Tuesday afternoon in New York, António Guterres sat before the Security Council for what was probably the last time as secretary-general. A day earlier, American aircraft had struck a shipyard in Havana. He asked the council's members to step back from further military action and to let law, rather than force, have the final word. Then the council debated and took no action; the United States holds a veto there. On Thursday his term ends.",
+     "It would be easy to call the scene futile. It is better to see it as old. The contest between what is lawful and what is possible is among the first subjects of political thought, and it has never been settled for long.",
+     "## The Athenians at Melos",
+     "Thucydides, in his History of the Peloponnesian War, records a conversation between Athenian envoys and the leaders of Melos, a small island that wished to stay neutral. The Athenians refused to argue about justice at all. Justice, they said in effect, is a question only between equals; between the strong and the weak, the strong do what their power allows and the weak endure what they must. The Melians appealed to fairness and to the gods. Athens took the island. Thucydides offers no sermon. He simply sets the arguments down and lets the reader watch where they lead, and a few books later he shows Athens itself undone by overreach in Sicily.",
+     "Augustine, writing in The City of God as Rome's power ebbed, told the story of a pirate brought before Alexander the Great. Asked how he dared to trouble the seas, the pirate replied that he did with one small ship what the king did with a fleet; only the scale earned one man the name of thief and the other the name of emperor. Augustine's point was not that kingdoms are always robbery, but that without justice they become nothing better.",
+     "Pascal, in his Pensées, put the dilemma in two short clauses: \"Justice without might is helpless; might without justice is tyrannical.\" He did not pretend the two came naturally together. The task, he suggested, is to make what is just strong, and what is strong just; and because that is difficult, people often settle for calling whatever is strong just.",
+     "## Two pictures of order",
+     "The plate above this edition is Velázquez's Surrender of Breda. It shows the Dutch commander Justin of Nassau handing the keys of his city to the victorious Spanish general Ambrogio Spinola in 1625. The striking thing is the gesture of the winner: Spinola leans forward and lays a hand on the defeated man's shoulder, as if to stop him from kneeling. Behind them stand lances in rows. Force has decided the matter, yet the picture is about something force cannot supply, which is the decency with which power treats those it has beaten.",
+     "Beside this Reflection sits a very different image, Piet Mondrian's Composition No. III from 1921. There are no figures in it at all, only black lines crossing at right angles and the rectangles they enclose, none of them identical, all of them held in balance. Mondrian believed that such pure relations could express a harmony deeper than any single shape. One can read it as a picture of law: not a wall, but a set of agreed lines within which very different things can coexist without one swallowing the rest. Remove a single line and the balance shifts.",
+     "## The plea that keeps being made",
+     "The international order built after 1945 was an attempt to draw such lines between nations. The Security Council was given real power, but five of its members were also given a veto, a compromise that has always meant the strongest can block judgement of themselves. Tuesday's session showed that weakness plainly. It also showed something else: an ally declining to endorse the raid without evidence, a secretary-general using his final appearance to restate a principle, and small states insisting on being heard.",
+     "None of that halts a bomber. But the Melians were not wrong to speak, and Pascal did not think the effort to join justice to strength was hopeless, only unfinished. Law rarely wins in a single meeting. It wins, when it does, by being asked for again and again, until the strong decide that being seen to honour it is worth more than ignoring it."
+    ],
+    "q": "When those who hold power cannot be judged by others, what keeps them answerable, and what part do ordinary citizens play in that?",
+    "art": {
+     "id": "mondrian-iii",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Composition_No._III.jpg/1280px-Composition_No._III.jpg",
+     "title": "Composition No. III",
+     "artist": "Piet Mondrian",
+     "year": "1921",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "PBS NewsHour (AP)",
+      "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+     },
+     {
+      "n": "UN News",
+      "u": "https://news.un.org/en/story/2026/12/1169085"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261229-ev",
+   "label": "Tuesday, December 29, 2026",
+   "published": "2026-12-29T21:40:26+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2026-12-29",
@@ -2480,313 +2800,6 @@
    "id": "20261227-am",
    "label": "Sunday, December 27, 2026",
    "published": "2026-12-27T12:51:15+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-26",
-   "plate": {
-    "id": "holbein-more",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg/1280px-Portrait_of_Thomas_More_by_Hans_Holbein_d._J._in_the_Frick_Collection.jpg",
-    "title": "Sir Thomas More",
-    "artist": "Hans Holbein the Younger",
-    "year": "1527",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · Iraq",
-     "h": "Iraq sends a top envoy to Tehran over drone attacks on its tankers",
-     "d": "Baghdad's mission to Iran, led by one of Tehran's closest Iraqi allies, tests whether Iraq can stop attacks that threaten its oil lifeline.",
-     "b": [
-      "A senior Iraqi delegation arrived in Tehran on Saturday, December 26, to press Iran over a string of drone attacks on oil tankers off Iraq's southern coast. It is led by Hadi al-Amiri, head of the Badr Organisation, an armed group and political party; AFP described Amiri as one of Iran's closest allies in Iraq.",
-      "Amiri travelled on the instruction of Prime Minister Ali al-Zaidi, according to The National. The group includes Falih al-Fayyadh, who chairs the Popular Mobilisation Forces, an umbrella of mostly Shia armed factions, along with the deputy prime minister for energy, Mohsen al-Mandalawi, and the national security adviser, Qasim al-Aboudi.",
-      "Zaidi earlier set up a committee to establish the motives behind the attacks, a step AFP called an implicit accusation against Tehran. Iran has not claimed responsibility. An Iraqi security source told AFP the talks would cover the tanker strikes and bringing the weapons of pro-Iran factions under state control.",
-      "A government spokesman said on Thursday that the attacks had caused more than $700 million in damage and that 13 drones were involved, The National reported. Counts of the ships hit vary: The National tallied seven vessels, while Baghdad has announced attacks on more than 10 tankers in recent days, according to AFP. Pax reported on December 23 that Iraq had halted oil exports after drones struck three tankers near Basra.",
-      "## Pressure on the militias",
-      "Iran's foreign minister, Abbas Araghchi, telephoned his Iraqi counterpart on Saturday and urged all sides to avoid escalation and settle disputes through dialogue, Gulf News reported.",
-      "Inside Iraq, tension with the Iran-aligned Kataib Hezbollah is rising. The group told Baghdad residents to stay at least 250 metres from the US embassy from 6 p.m. on Saturday, after Iraqi authorities detained some of its members, according to Gulf News. Iraq's counter-terrorism service promised an \"iron fist\" response.",
-      "On Friday, Kataib Hezbollah claimed a drone attack on Kuwait, which it called retaliation for a strike earlier in the week, blamed on the United States, that killed one of its commanders and three Iranians, AFP reported. Political sources told the agency that Iran will not accept the disarming of its allied factions while its war continues."
-     ],
-     "w": "Iraq depends on oil sold through its southern ports, and the attacks pull it deeper into the Iran war just as it tries to rein in armed groups loyal to Tehran.",
-     "x": "Watch what Amiri brings back from Tehran, whether the attacks off Basra stop, and whether Kataib Hezbollah follows through on its warning around the US embassy.",
-     "src": [
-      {
-       "n": "The National",
-       "u": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/"
-      },
-      {
-       "n": "Arab News / AFP",
-       "u": "https://www.arabnews.pk/middle-east/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source-3011115"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
-      }
-     ],
-     "art": {
-      "id": "nga-43722",
-      "src": "https://api.nga.gov/iiif/41d63b2f-972c-4ed9-9c28-b3d8b3d260d5/full/!1280,1280/0/default.jpg",
-      "title": "Vincenzo Cappello",
-      "artist": "Titian",
-      "year": "c. 1550/1560",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
-     "m": 2
-    },
-    {
-     "k": "World · Lebanon",
-     "h": "Hezbollah blockade shuts Beirut airport to flights on Sunday morning",
-     "d": "Protests against Lebanon's push to rein in Hezbollah have reached the country's only international airport, raising the stakes for a government that says it will not back down.",
-     "b": [
-      "Beirut's airport suspended flights for Sunday, December 27, from 6 a.m. to noon, after Hezbollah supporters blocked the roads leading to it for hours on Saturday, AFP reported via Arab News. Airport authorities said staff could not reach work through the blockades.",
-      "The protesters returned to the streets from about midday on Saturday after a two-day pause for Christmas. They set tyres alight at the main entrance and trucks dumped rubble across the approach roads, according to AFP and The New Arab. Gulf News reported that some travellers walked to the terminal on foot.",
-      "The national carrier, Middle East Airlines, cancelled some Saturday evening flights, including one to Doha, The New Arab reported. The airport's website was also hacked to display a Hezbollah logo. Protest organisers urged Lebanese to put off non-essential travel, the first such warning since the protests began on December 1, and said any escalation would be met with a response.",
-      "## Why they are protesting",
-      "The demonstrations target government decisions against Hezbollah, the Iran-backed movement that kept its own armed force after Lebanon's civil war. In March the cabinet banned the group's military and security activities. This month it sent the case of half a tonne of seized explosives to a special national security court, according to The New Arab.",
-      "Hezbollah says the explosives were meant for its fight against Israel and wants the people detained in the case released and the ban reversed. Its opponents say the material may have been intended for political assassinations. Pax reported on December 11 that the prime minister, Nawaf Salam, was refusing to yield.",
-      "President Joseph Aoun hardened that line on Friday. \"These decisions are irreversible,\" he said, according to Arab News. The protests have not been peaceful throughout: earlier in the campaign one person was killed when shots were fired at supporters returning from a rally, and on Saturday security forces moved in after heavy gunfire in Khaldeh, near the airport, the state news agency said, as reported by The New Arab."
-     ],
-     "w": "The standoff is the sharpest test yet of whether Lebanon's state can impose its authority on Hezbollah without tipping the country into street violence.",
-     "x": "Watch whether flights resume as planned at noon on Sunday, and whether the army moves to reopen the airport roads by force, as some officials have urged.",
-     "src": [
-      {
-       "n": "Arab News / AFP",
-       "u": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849"
-      },
-      {
-       "n": "The New Arab",
-       "u": "https://www.newarab.com/news/hezbollah-blocks-beirut-airport-roads-protests-resume"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/mena/hezbollah-supporters-block-beirut-airport-roads-as-anti-govt-protests-resume-1.500796891"
-      }
-     ],
-     "art": {
-      "id": "gleizes-balcony",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Albert_Gleizes%2C_l%27Homme_au_Balcon%2C_1912%2C_oil_on_canvas%2C_195.6_x_114.9_cm%2C_Philadelphia_Museum_of_Art.jpg",
-      "title": "Man on a Balcony",
-      "artist": "Albert Gleizes",
-      "year": "1912",
-      "pos": "50% 40%"
-     },
-     "u": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849",
-     "m": 1
-    },
-    {
-     "k": "War · Gaza",
-     "h": "Four killed in Gaza as the clock runs on a plan to disarm Hamas",
-     "d": "Deadly incidents near Israel's line in Gaza continue under a fragile ceasefire, while a 90-day window for disarming Hamas through diplomacy narrows.",
-     "b": [
-      "At least four Palestinians were killed by Israeli gunfire and strikes in Gaza on Saturday, December 26, health officials said, according to Asharq Al-Awsat. Gulf News also reported four deaths.",
-      "Two men, aged 19 and 21, were shot dead in Beit Lahiya in northern Gaza, and a 12-year-old girl was wounded in the same shooting, officials at al-Shifa Hospital said. Two more people were killed in a strike on the al-Shati refugee camp in western Gaza City.",
-      "The Israeli military said it had struck a gunman and killed two others who crossed the \"yellow line\", the boundary behind which its troops have pulled back, and approached its forces in a way that posed an immediate threat. It identified one of the dead as a member of Islamic Jihad's rocket unit. Those accounts have not been independently confirmed.",
-      "Gaza's health ministry says at least 70 Palestinians have been killed since Gadi Eisenkot became Israel's prime minister on December 10, and at least 1,820 since the ceasefire with Hamas took effect in October 2025, according to Asharq Al-Awsat. Pax reported on Friday on strikes near Gaza's Christian community over Christmas.",
-      "## A deadline for disarmament",
-      "The killings come as an international body overseeing the peace plan, the Board of Peace, tries to persuade Hamas to give up its weapons. On December 21 the board said diplomacy would get a genuine but time-limited chance, and that reconstruction and further Israeli withdrawals depend on verified demilitarisation, according to FDD's Long War Journal, which tracks the conflict.",
-      "Israel's defence minister, Avigdor Liberman, said on December 20 that Israel would disarm Hamas by any means if the effort fails within 90 days, a deadline that falls in late March. The two sides also disagree on what disarmament means: Hamas says the deal requires only that weapons be decommissioned and stored, while the board's envoy, Nickolay Mladenov, has told the UN Security Council they would be permanently disabled.",
-      "Work on a new security order is moving slowly. Egypt and the board signed an agreement in Cairo on December 17 to train a Gaza police force, with a first group of 400 to 500 recruits due to begin training in mid-January. Morocco, Albania and Kosovo have agreed to send troops to an international stabilisation force."
-     ],
-     "w": "Steady casualties under the ceasefire wear down trust on both sides just as the hardest step in the plan, disarming Hamas, comes due.",
-     "x": "Gaza's first police recruits are due to start training in mid-January, and the 90-day window Israel has set for disarmament runs to late March.",
-     "src": [
-      {
-       "n": "Asharq Al-Awsat",
-       "u": "https://english.aawsat.com/arab-world/5357070-israeli-fire-kills-least-four-people-gaza"
-      },
-      {
-       "n": "Gulf News",
-       "u": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
-      },
-      {
-       "n": "FDD's Long War Journal",
-       "u": "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php"
-      }
-     ],
-     "art": {
-      "id": "robert-aqueduct",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Aqueduct_in_Ruins_MET_DP230529.jpg/1280px-Aqueduct_in_Ruins_MET_DP230529.jpg",
-      "title": "Aqueduct in Ruins",
-      "artist": "Hubert Robert",
-      "year": "18th century",
-      "pos": "50% 40%"
-     },
-     "u": "https://english.aawsat.com/arab-world/5357070-israeli-fire-kills-least-four-people-gaza",
-     "m": 2
-    },
-    {
-     "k": "Economy · China",
-     "h": "China says it will rein in solar and battery capacity in 2027",
-     "d": "Beijing's pledge to curb factory overbuilding in two industries it dominates could ripple through world prices and trade disputes, though it gave no numbers.",
-     "b": [
-      "China's industry ministry said on Saturday, December 26, that it would tackle \"disorderly and irrational competition\" and manage production capacity in solar, lithium batteries and other sectors next year. The pledge came in a statement after a two-day national work conference of the Ministry of Industry and Information Technology in Beijing, according to The Next Web and a summary of the ministry's statement carried by Longbridge.",
-      "The commitment was short on detail. It was a single line, the ninth of ten priorities for 2027, The Next Web reported, with no targets, quotas or timetable and no companies named. Other priorities listed in the summary include tighter industry governance, better follow-through on planning policies, a unified national technology market and upgraded industrial standards.",
-      "## A glut with global reach",
-      "The scale explains why the words matter. China holds roughly 85% of the world's solar manufacturing capacity and about 80% of lithium-ion battery capacity, the latter according to the International Energy Agency, The Next Web reported. Years of rapid building have left more factories than buyers, driving down prices and squeezing profits.",
-      "Beijing has tried before. In September it temporarily halted construction of new battery projects pending a capacity review at the end of the year, according to the business magazine Caixin, as cited by The Next Web. In January, a plan by six polysilicon makers to buy and idle about a third of the country's output was stopped by China's antitrust regulator, which told them not to coordinate on output or prices.",
-      "Tax changes are also shifting incentives. Solar exporters lost a value-added tax rebate in April, and the rebate for batteries, cut from 9% to 6% this year, ends on January 1.",
-      "The issue has become a trade fight. In November the United States proposed new tariffs on China and 13 other partners over what it called structural excess capacity. China's foreign ministry has rejected the charge, calling overcapacity a false issue."
-     ],
-     "w": "Cheap Chinese panels and batteries have sped the world's shift to clean energy while hurting rival manufacturers, so any real curbs would affect prices, jobs and trade talks far beyond China.",
-     "x": "Watch for detailed rules, the outcome of the year-end battery capacity review, and the end of the battery export rebate on January 1.",
-     "src": [
-      {
-       "n": "The Next Web",
-       "u": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027"
-      },
-      {
-       "n": "Longbridge / Wallstreetcn",
-       "u": "https://longbridge.com/en/news/309764678"
-      }
-     ],
-     "art": {
-      "id": "nga-42925",
-      "src": "https://api.nga.gov/iiif/2bab2cfc-3cb6-45e5-a030-1779aedb5981/full/!1280,1280/0/default.jpg",
-      "title": "The Fire Boss",
-      "artist": "George Luks",
-      "year": "1925",
-      "pos": "50% 40%"
-     },
-     "u": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027",
-     "m": 1
-    },
-    {
-     "k": "Climate · Fires",
-     "h": "The world's fires released the least carbon in 24 years of records",
-     "d": "Fewer savanna fires in Africa pushed global wildfire emissions to a record low in 2026, even as Indonesia, Spain and Canada endured severe seasons.",
-     "b": [
-      "Wildfires around the world released less carbon in 2026 than in any year since satellite records kept by Europe's Copernicus programme began in 2003, according to the Copernicus Atmosphere Monitoring Service (CAMS).",
-      "Global fire emissions reached about 1,320 megatonnes of carbon up to December 12, down from roughly 1,400 megatonnes over the same period of 2025, the European Centre for Medium-Range Weather Forecasts (ECMWF), which runs the service, said in its annual review published on December 16. That is the lowest level in the 24-year dataset.",
-      "The main reason was a drop in the fires that sweep tropical Africa's savannas and grasslands each dry season, according to CAMS and AFP. Those recurring fires make up a large share of the world's burning in a typical year, so a quieter season there moves the global total. Burning for farming and cooking, and forest fires, still make the region a major source of emissions, AFP noted.",
-      "## Severe seasons in some regions",
-      "The low total does not mean a calm year everywhere. Indonesia's fires produced 125 megatonnes of carbon by the end of September, the country's third-highest total on record, behind 2015 and 2006, both years shaped by El Niño, AFP reported. A developing El Niño brought drought to Southeast Asia from late July, and West Kalimantan had its worst year in the dataset.",
-      "In Europe, Spain's fires released 3.5 megatonnes, second only to 2025, and France had its third-highest total, with evacuations in Gironde and Landes. In Canada, fires mostly started by lightning gave northwest Ontario its highest annual total, sending smoke to the Great Lakes and the northeastern United States, according to ECMWF. South America was generally below average.",
-      "\"It has been another busy year in monitoring large-scale fires,\" said Mark Parrington, a senior scientist at CAMS. The estimates come from satellites that measure the heat given off by fires, combined with ECMWF's forecast model."
-     ],
-     "w": "Fires release carbon and smoke that harm health far from the flames, so a smaller global total is a real, if partial, gain; it came mainly from Africa rather than from better control of fires everywhere.",
-     "x": "ECMWF expects the El Niño that is now developing to affect fire emissions in other regions in 2027.",
-     "src": [
-      {
-       "n": "ECMWF",
-       "u": "https://www.ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026"
-      },
-      {
-       "n": "Arab News / AFP",
-       "u": "https://www.arabnews.pk/world/annual-wildfire-emissions-lowest-in-24-years-monitor-3010126"
-      },
-      {
-       "n": "Down To Earth",
-       "u": "https://www.downtoearth.org.in/climate-change/global-wildfire-emissions-hit-24-year-low-in-2026-despite-intense-fires-across-asia-europe-and-north-america"
-      }
-     ],
-     "art": {
-      "id": "nga-46653",
-      "src": "https://api.nga.gov/iiif/7dbe4a11-dbd7-404a-a199-dfb5c5ddc802/full/!1280,1280/0/default.jpg",
-      "title": "Woman Seated under the Willows",
-      "artist": "Claude Monet",
-      "year": "1880",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.ecmwf.int/en/about/media-centre/news/2026/global-wildfires-2026",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Bitcoin drifts near $49,000 as Treasury sets stablecoin ground rules",
-     "d": "A quiet holiday market masks a significant regulatory step: Washington has defined how states may license dollar-backed stablecoins before a new federal law takes effect.",
-     "b": [
-      "Bitcoin traded close to $49,000 on Saturday, December 26, in thin holiday trading. It stood at $49,278, down 0.2% over 24 hours, and ether was at $1,571, up 0.3%, according to CoinGecko data cited by CryptoTicker early on Saturday. On the Coinbase exchange bitcoin later slipped to $48,900, 2% below Friday's close, FinanceFeeds reported, adding that no news report explained the dip. A widely watched gauge of market sentiment stood at 15, a reading of extreme fear.",
-      "## Rules for the states",
-      "The more lasting news of the week came from Washington. The Treasury Department issued a final rule on December 23 setting out how it will judge whether a state's regime for stablecoins, cryptocurrencies designed to hold a steady value against the dollar, is \"substantially similar\" to the federal one created by the GENIUS Act.",
-      "Under the law, issuers with up to $10 billion in stablecoins outstanding may choose state oversight if their state's rules are certified, the Treasury said. A committee of the Treasury, the Federal Reserve and the FDIC will decide. Payment Expert reported that states cannot relax three core protections, one-to-one reserve backing, redemption within two business days and a ban on paying yield to holders, though they may be stricter. Non-bank issuers that grow past $10 billion must move under federal supervision by the Office of the Comptroller of the Currency or stop issuing new coins.",
-      "The rule also gives issuers already licensed by a state a transitional safe harbour of up to 12 months while certification goes ahead, with limits on how fast they can grow, according to Cointelegraph and Payment Expert. That relief was not in the original proposal. It followed requests from the industry and from Congress, including a November letter from six senators led by Cynthia Lummis and Kirsten Gillibrand, Payment Expert reported.",
-      "The GENIUS Act, signed in July 2025, takes effect on January 18, 2027, Cointelegraph reported. Treasury's own analysis puts the global stablecoin market at about $300 billion, nearly two-thirds of it from a single foreign issuer, according to Payment Expert."
-     ],
-     "w": "Stablecoins spread the dollar's reach into global payments, and these rules decide who supervises them and how much room states have to compete with federal regulators.",
-     "x": "US spot bitcoin funds reopen on Monday, December 28, and minutes of the Federal Reserve's December meeting are due on Wednesday, December 30. The GENIUS Act takes effect on January 18.",
-     "src": [
-      {
-       "n": "U.S. Treasury",
-       "u": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4377ee9"
-      },
-      {
-       "n": "Cointelegraph",
-       "u": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight"
-      },
-      {
-       "n": "Payment Expert",
-       "u": "https://paymentexpert.com/2026/12/24/us-treasury-stablecoin-rules-states/"
-      },
-      {
-       "n": "CryptoTicker",
-       "u": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
-      },
-      {
-       "n": "FinanceFeeds",
-       "u": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"
-      }
-     ],
-     "art": {
-      "id": "nga-106596",
-      "src": "https://api.nga.gov/iiif/51c6780f-3539-4db4-8b7c-07bcf64da194/full/!1280,1280/0/default.jpg",
-      "title": "Imitation",
-      "artist": "John Haberle",
-      "year": "1887",
-      "pos": "50% 40%"
-     },
-     "u": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4377ee9",
-     "m": 1
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Restraint",
-    "h": "A time to refrain",
-    "d": "On a day of blockades, warnings and envoys, an old question returns: how do people and nations learn to stop before it is too late?",
-    "b": [
-     "On Saturday an Iraqi delegation landed in Tehran with a request that, stripped of diplomatic language, came down to one word: stop. Drones had been striking tankers off Basra, and Baghdad wanted them to end. The same day Iran's foreign minister telephoned his Iraqi counterpart to urge everyone to avoid escalation. In Beirut, protest organisers warned that any escalation would be answered, while Lebanon's president insisted that his government's decisions could not be reversed. And in Beijing, China's industry ministry promised to curb the building of yet more solar and battery factories in a market already full of them.",
-     "Each of these is a story about stopping, or about the difficulty of it. A drone campaign, a street blockade and a building boom have little else in common. Yet in each case the hard question is not how to begin something but how to bring it to an end before its momentum carries everyone further than they meant to go.",
-     "## The old wisdom of limits",
-     "The writers of the ancient world thought hard about this. Seneca, in his treatise On Anger, argued that anger is easiest to master at its first stirring and nearly impossible once it has taken hold, because it feeds on its own heat. His advice was not to suppress feeling but to delay action, to let the first hot moment pass before deciding anything. He wrote with the cruelties of Caligula's reign fresh in memory, when an emperor's temper could decide who lived.",
-     "Marcus Aurelius, ruling an empire at war on its northern frontier, wrote in his Meditations that most of what people say and do is unnecessary, and that asking of each act whether it is needed would bring both calm and fewer mistakes. It was a strange counsel for an emperor, whose office existed to act. But he seems to have understood that power left unchecked by its own judgment tends to expand simply because it can.",
-     "Montaigne, in his essay Of Moderation, went further. He suggested that one can be excessive even in pursuit of a virtue, that a just cause pressed without measure can become its own kind of injustice. Every faction in the day's news believes its cause is just. Montaigne's warning was that this belief, however sincere, is no guarantee against going too far.",
-     "The Book of Ecclesiastes offers the most famous version of the thought. \"To every thing there is a season,\" its author writes, and he lists the pairs: a time to plant and a time to pluck up, a time to embrace and a time to refrain from embracing, a time for war and a time for peace. The passage is often read as comfort, but it is also a demand. It asks the reader to recognise which season has arrived, and to accept that the season for one kind of action has ended.",
-     "## The dance of the seasons",
-     "Claude Lorrain's etching Time, Apollo and the Seasons, made in 1662, gives that idea a gentle form. In a broad landscape of tall trees and open distance, the small figures of myth gather: Apollo, god of light and measure, with the Seasons, and Time himself. The figures are modest against the land around them. Nothing in the scene is rushed. Lorrain, who spent his life painting the slow movement of light across the Roman countryside, seems to suggest that the seasons turn whether or not anyone wills them to, and that wisdom lies in moving with that turning rather than against it.",
-     "There is a lesson in the scale of the picture. Human ambitions, whether a government's resolve, a movement's anger or an industry's appetite for growth, can feel overwhelming from inside. Set against a longer view of time, they look smaller and more provisional, and the case for knowing when to pause becomes easier to see.",
-     "## Learning to stop",
-     "None of this makes stopping simple. Restraint by one side can be read by another as weakness. A government that pauses may lose authority; a factory that slows may lose market share; an armed group that halts may lose leverage. The ancient writers did not pretend otherwise. Seneca's own life ended badly despite his counsel of calm. What they offered was not a guarantee but a habit of mind: the willingness to ask, before the next step, whether it is needed at all.",
-     "The envoys in Tehran, the protesters on the roads to Beirut's airport and the planners in Beijing are all, in their different ways, facing that question this weekend. Their answers will shape the new year more than any declaration of resolve."
-    ],
-    "q": "In your own life, what have you kept doing long after its season ended, and what would it take to stop?",
-    "art": {
-     "id": "nga-56697",
-     "src": "https://api.nga.gov/iiif/044fb731-8eb0-4eb0-ae35-8d30e3d9d754/full/!1280,1280/0/default.jpg",
-     "title": "Time, Apollo, and the Seasons (Le Temps, Apollon et les Saisons)",
-     "artist": "Claude Lorrain",
-     "year": "1662",
-     "pos": "50% 40%"
-    },
-    "src": [
-     {
-      "n": "Gulf News",
-      "u": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902"
-     },
-     {
-      "n": "Arab News / AFP",
-      "u": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849"
-     },
-     {
-      "n": "The Next Web",
-      "u": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261226-ev",
-   "label": "Saturday, December 26, 2026",
-   "published": "2026-12-26T21:44:59+00:00"
   }
  ]
 }
