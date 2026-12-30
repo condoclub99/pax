@@ -1,6 +1,317 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-30",
+   "plate": {
+    "id": "nga-391",
+    "src": "https://api.nga.gov/iiif/fcb4b064-c44a-44b6-a95f-4066903f1386/full/!1280,1280/0/default.jpg",
+    "title": "The Trojans Repairing Their Ships in Sicily",
+    "artist": "Dosso Dossi",
+    "year": "c. 1520",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Ukraine",
+     "h": "Kremlin eyes peace talks in Abu Dhabi as a New Year truce begins",
+     "d": "After a call between Putin and Trump, Moscow said U.S. envoys were working toward a new round of talks, even as both sides traded heavy attacks before the pause.",
+     "b": [
+      "Russia said on Wednesday that a new round of U.S.-brokered talks on ending the war in Ukraine could be held in Abu Dhabi as early as January, after Vladimir Putin spoke by phone with Donald Trump. Yuri Ushakov, Putin's foreign-policy aide, told reporters that the call was made at Russia's initiative and that the U.S. envoys Steve Witkoff and Jared Kushner were working toward the meeting, according to Reuters and Al Jazeera.",
+      "Ushakov said Putin told Trump that Russia wanted a \"comprehensive peace settlement\" rather than a brief halt in the fighting. Trump confirmed the call. In a post on Truth Social, reported by Axios, he said the last stage of the large prisoner exchange would be finished before the New Year and that Putin wanted to end the war. No date has been set, and Al Jazeera described the talks as possible rather than settled.",
+      "The call came on the day Russia and Ukraine each freed 350 prisoners of war, the first half of the holiday swap described in Pax's afternoon edition. A matching exchange is expected on Thursday. Axios reported that, together with two earlier rounds in which each side released 1,000 soldiers, the swaps add up to the biggest exchange since the full-scale war began. Kyiv sounded less sure about timing: Kyrylo Budanov, Volodymyr Zelensky's chief of staff, wrote that he hoped the final stage would be completed in early January.",
+      "## A pause after a violent night",
+      "The second of three short holiday ceasefires was due to start on Wednesday evening, at 21:00 GMT according to Reuters, and to last until January 2. A third pause is planned around Orthodox Christmas, beginning on January 6. Axios said the first truce, over Christmas, held apart from minor violations.",
+      "The hours before the pause were violent. Zelensky said Russia fired about 55 missiles and nearly 350 drones overnight at energy, heating and water facilities, and Kyiv officials said four people, including a 14-year-old girl, were injured on the city's eastern bank. Russian officials said a Ukrainian attack on the Kursk region killed at least 15 people, Al Jazeera reported. Zelensky argued that such barrages strip diplomacy of real meaning.",
+      "The last U.S.-brokered round, held in the United Arab Emirates in November, ended without a breakthrough. Ukraine has rejected Russian demands that it withdraw from the rest of the Donbas region. According to Reuters, Putin and Trump also discussed Cuba, after a U.S. missile attack on Havana on Monday that the Kremlin called unprovoked aggression."
+     ],
+     "w": "Fresh talks would be the first since November's fruitless round, and the prisoner swaps and holiday truces are the most concrete easing of the war in months.",
+     "x": "Watch whether the truce holds until January 2, whether Thursday's second exchange of 350 prisoners each goes ahead, and whether Kyiv and Washington confirm a date for talks in Abu Dhabi.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+      },
+      {
+       "n": "Reuters via Al-Monitor",
+       "u": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says"
+      },
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire"
+      }
+     ],
+     "art": {
+      "id": "nga-59904",
+      "src": "https://api.nga.gov/iiif/3a132838-d787-4725-ac19-a1ec5dbf6331/full/!1280,1280/0/default.jpg",
+      "title": "Penn's Treaty with the Indians",
+      "artist": "Edward Hicks",
+      "year": "c. 1840/1844",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+     "m": 2
+    },
+    {
+     "k": "World · China",
+     "h": "Pentagon says China is sharpening its options to take Taiwan by force",
+     "d": "Washington's yearly report on China's military finds Beijing stepped up drills around the island in 2025, as the president's own remarks on Taiwan unsettle Taipei.",
+     "b": [
+      "China's military raised the tempo of its operations around Taiwan in 2025 and improved its ability to force unification with the island, the U.S. Defense Department said in its annual China Military Power Report to Congress, released on Tuesday, December 29. According to The Associated Press, the report says Beijing is working to be able to pursue unification on a timeline of its own choosing, including by using force.",
+      "The People's Liberation Army increased its air and sea patrols and held exercises that rehearsed parts of a blockade, the report says. It also carried out live-fire ballistic-missile drills around the island, the closest such drills since 1996. The Taipei Times, which counted 88 mentions of Taiwan in the 85-page document, said about 3,800 Chinese military aircraft were detected in Taiwan's air defense identification zone in 2025, up 22 percent from about 3,075 the year before.",
+      "The report describes three main military options that Beijing kept refining: a joint firepower campaign, a blockade and an amphibious landing. By 2027 it wants a capability the report calls \"strategic decisive victory\": winning a conflict such as an invasion of Taiwan at an acceptable cost, even if the United States joins in. Taiwan News and the Taipei Times both said China's coast guard is now working more closely with the military.",
+      "## Warheads, purges and budgets",
+      "On nuclear weapons, the AP said the report puts China's stockpile of warheads at between 600 and 700, a slight rise through 2025, with production slower than in earlier years for reasons the Pentagon calls unclear. A sweeping anti-corruption campaign removed senior commanders and brought formal disciplinary action against nearly a million officials in 2025. The report judges that the purges probably hurt readiness and leadership in the near term but may tighten the Communist Party's control over time.",
+      "Taiwan's proposed defense budget for 2026 is about $31.1 billion, 22.9 percent more than the year before, according to the Taipei Times, and the government has drawn up a special budget for American weapons and home-built arms, with uncrewed systems a priority.",
+      "The report lands at an awkward moment. The AP noted that Trump has suggested in recent weeks that Taiwan is part of China, and ABC News in Australia reported that a Truth Social post in which he described Taiwan's chips as made in China drew protests from Taipei's foreign ministry. The United States has no formal ties with Taiwan but is required by law to help it defend itself."
+     ],
+     "w": "The report is Washington's most detailed public account of China's military build-up, and its warnings come as the president's own words raise doubts in Taipei about American support.",
+     "x": "Watch for Beijing's formal reply to the report, the Taiwanese legislature's handling of the special defense budget, and whether the White House restates long-standing Taiwan policy.",
+     "src": [
+      {
+       "n": "The Associated Press via ABC News",
+       "u": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929"
+      },
+      {
+       "n": "Taipei Times",
+       "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870386"
+      },
+      {
+       "n": "Taiwan News",
+       "u": "https://www.taiwannews.com.tw/news/6494450"
+      },
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
+      }
+     ],
+     "art": {
+      "id": "nga-46055",
+      "src": "https://api.nga.gov/iiif/7577f7b6-9c92-4cc7-84d1-6d7671db2a74/full/!1280,1280/0/default.jpg",
+      "title": "Major-General Sir Archibald Campbell",
+      "artist": "George Romney",
+      "year": "1790-1792",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+     "m": 2
+    },
+    {
+     "k": "Markets · Federal Reserve",
+     "h": "Fed minutes point to more rate rises, and the Dow ends below 50,000",
+     "d": "Almost all Fed officials expect further increases and some were open to bigger steps, pulling stocks down on the second-to-last trading day of 2026.",
+     "b": [
+      "U.S. stocks fell on Wednesday after the minutes of the Federal Reserve's December meeting showed officials broadly agreed that interest rates will have to rise further. The Dow Jones Industrial Average lost about 1 percent and closed at 49,961, back under the 50,000 mark, while the S&P 500 dropped 0.8 percent to 7,331, according to closing figures from Yahoo Finance and Seeking Alpha. CoinDesk said the Nasdaq sank to its low of the session after the minutes came out.",
+      "The Fed raised its benchmark rate by a quarter of a percentage point at the December 8-9 meeting. The minutes, released three weeks later as usual, said almost all participants judged that further increases would probably be appropriate, Yahoo Finance reported. CoinDesk said almost all officials saw the risks to inflation as elevated and tilted upward, and that many worried that high inflation could become entrenched. Seeking Alpha reported that some officials saw merit in a half-point rise.",
+      "The central bank's projections point to two or three increases in 2027, at a gradual pace, according to Yahoo Finance. CoinDesk noted that policymakers were unmoved by signs of a cooling economy, including a November jobs report that showed job losses, a sharp fall in energy prices and tighter financial conditions.",
+      "## Yields steady, tech weak",
+      "Bond markets took the news calmly. The 10-year Treasury yield ended near 5.06 percent, close to its highest level in about four weeks, while the two-year yield slipped about three basis points to roughly 4.84 percent, according to Yahoo Finance and CoinDesk.",
+      "Large technology shares led the decline, with Nvidia and Meta each down about 2 percent around midday, Yahoo Finance said. Smaller companies fared worse: the Russell 2000 index fell 1.6 percent. Cybersecurity stocks bucked the trend, with CrowdStrike up about 4 percent early in the session.",
+      "Yahoo Finance said the Fed expects core inflation to stay high even as headline inflation falls, which leaves little room for the relief investors had hoped for."
+     ],
+     "w": "The minutes signal that borrowing costs will keep climbing into 2027, which weighs on share prices and on anything valued against Treasury yields, from mortgages to crypto.",
+     "x": "U.S. weekly jobless claims are due on Thursday, the last trading day of 2026; U.S. markets close on Friday for New Year's Day.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+      },
+      {
+       "n": "Seeking Alpha",
+       "u": "https://seekingalpha.com/news/4687710-wall-street-ends-lower-after-fomc-minutes-land?feed_item_type=news"
+      }
+     ],
+     "art": {
+      "id": "titian-venier",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Titian_-_Portrait_of_the_Doge_Francesco_Venier_-_WGA22975.jpg",
+      "title": "Portrait of Doge Francesco Venier",
+      "artist": "Titian",
+      "year": "1554–56",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+     "m": 1
+    },
+    {
+     "k": "War · Lebanon",
+     "h": "Israel hits a bus near Tripoli that it says carried Hezbollah weapons",
+     "d": "The rare attack in Lebanon's north follows the killing of Hezbollah's military chief days earlier and adds strain to the ceasefire agreed in June.",
+     "b": [
+      "Israel's military said on Wednesday that it had hit a shipment of weapons bound for Hezbollah near the northern Lebanese city of Tripoli, a rare attack on a part of the country that Israel has seldom targeted. Lebanon's state news agency said a drone struck a passenger bus with Syrian licence plates on the Tripoli highway, Reuters reported.",
+      "No casualties were reported. According to the state news agency, as cited by The National, the first missile missed the bus, allowing the driver and an assistant to get out; both men were later taken into custody, and a Lebanese army unit arrived at the scene. Lebanese media said a second strike then hit the vehicle, Reuters said.",
+      "The Israeli military said the arms had come from Syria and were meant to strengthen Hezbollah's operational capabilities, and it accused the group of using civilian vehicles for military purposes. It said it had taken steps to limit harm to civilians. Hezbollah had no immediate comment.",
+      "## A ceasefire under strain",
+      "Tripoli, in Lebanon's mainly Sunni north about two dozen kilometres from the Syrian border and more than 130 kilometres from Israel, has seen only a handful of Israeli strikes in recent years, most of them aimed at Hamas members, according to The Times of Israel. Syrian and Lebanese security officials have told Reuters that Hezbollah kept some smuggling routes from Syria open even after the fall of Bashar al-Assad in December 2024.",
+      "The attack came four days after Israel killed Hezbollah's top military commander, Bilal Abu Issa, in an air strike near Beirut. The National called that killing the first of a senior Hezbollah figure under the new Israeli government led by Gadi Eisenkot, and a major escalation that puts the U.S.-brokered ceasefire of June at risk.",
+      "Since the truce, Israel has struck mostly in southern Lebanon, along with two rounds of strikes in the east in recent weeks, The National reported. Israeli forces still hold a large area of the south seized during this year's fighting, which began when Hezbollah fired on Israel two days after the U.S.-Israeli war with Iran started."
+     ],
+     "w": "Strikes farther from the border, coming days after the killing of Hezbollah's commander, suggest the June truce is fraying while the wider war with Iran already strains the region.",
+     "x": "Watch for any Hezbollah response, the Lebanese army's account of what the bus carried, and whether Israel widens its attacks in the north and east.",
+     "src": [
+      {
+       "n": "Reuters via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/israeli-military-says-struck-weapons-154629291.html"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/"
+      },
+      {
+       "n": "The Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-in-lebanons-tripoli-says-it-targeted-hezbollah-arms-shipment/"
+      }
+     ],
+     "art": {
+      "id": "nga-47662",
+      "src": "https://api.nga.gov/iiif/75e1bc5b-43e5-44e3-8bed-4c652e5181af/full/!1280,1280/0/default.jpg",
+      "title": "The Roman Forum (Le Campo Vaccino)",
+      "artist": "Claude Lorrain",
+      "year": "1636",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/world/articles/israeli-military-says-struck-weapons-154629291.html",
+     "m": 2
+    },
+    {
+     "k": "Space · Space station",
+     "h": "Space station cooling is restored after a spare pump is installed",
+     "d": "Two astronauts finished a hard repair that brought a failed cooling loop back online, ending eight days in which the station had no backup for heat control.",
+     "b": [
+      "The International Space Station's broken cooling loop is running normally again after the astronauts Anil Menon of NASA and Joshua Kutryk of the Canadian Space Agency finished installing a spare pump on Tuesday, December 29, NASA said. Their spacewalk, which Pax reported on Tuesday afternoon as it got under way, lasted 6 hours and 27 minutes and ended at 1:33 p.m. EST.",
+      "The pump on the station's cooling loop B failed on December 21. The station can run on one of its two ammonia cooling loops, but not with enough capacity for every system, and with one loop down there was no backup, Spaceflight Now explained. A second failure could have forced deep power cuts and possibly an early return of the crew. Nonessential equipment and experiments were switched off when the loop went down.",
+      "The job took three spacewalks, according to Spaceflight Now. On Christmas Eve the pair struggled to disconnect an ammonia line and could not remove the broken pump. On Sunday, December 27, they took apart a jammed clamp, removed the failed module and bolted in a replacement. On Tuesday they reconnected four fluid lines and moved the old pump to a storage platform on the station's truss. Ground teams then started the new pump, which spun up to normal speed.",
+      "## Records along the way",
+      "Flight controllers declared the loop back in service. \"Man, that is good to hear,\" Menon replied, according to Spaceflight Now. NASA's Steve Bowen told Kutryk by radio that his five outings made him Canada's leading spacewalker, and Menon's eighth spacewalk set a record for a single station expedition. NASA counted the outing as the 289th spacewalk devoted to building, maintaining and upgrading the station.",
+      "The repair used one of three spare pump modules kept on board. NASA said power to nonessential systems and experiments will be restored over the coming days, while engineers keep watching the new pump's pressures and temperatures."
+     ],
+     "w": "The repair restores a safety margin for the system that keeps the station's electronics and crew from overheating, and it avoids an emergency power-down or an early trip home.",
+     "x": "Watch NASA's updates as experiments are switched back on; the failed pump stays in storage outside the station.",
+     "src": [
+      {
+       "n": "NASA",
+       "u": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+      },
+      {
+       "n": "Spaceflight Now",
+       "u": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
+      }
+     ],
+     "art": {
+      "id": "nga-221909",
+      "src": "https://api.nga.gov/iiif/df038fd9-7754-43ec-bf8b-6d31f2e0971b/full/!1280,1280/0/default.jpg",
+      "title": "A Blacksmith (Un Forgeron)",
+      "artist": "Eugène Delacroix",
+      "year": "1833",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin shrugs off hawkish Fed minutes as 21Shares closes nine ETFs",
+     "d": "Crypto prices barely moved on a day the Fed signalled more rate rises, while a major issuer said it would shut most of its U.S. crypto funds.",
+     "b": [
+      "Bitcoin traded near $48,200 late on Wednesday, up about 0.3 percent over 24 hours, and ether stood near $1,560, up about 1 percent, according to TokenPost market data at 4:06 p.m. ET. CoinDesk reported that bitcoin had climbed above $49,000 earlier in the day before drifting back after the Federal Reserve's minutes showed officials expecting further rate increases. That left both coins close to where they stood in the morning.",
+      "The calm on the surface hid weaker conditions underneath. The value of the whole crypto market fell 2.3 percent to about $1.79 trillion, TokenPost said, and about $161 million in leveraged positions were liquidated over 24 hours on three big exchanges. Bitcoin is down about 44 percent in 2026, TheStreet noted.",
+      "## A shake-out in crypto funds",
+      "The ETF issuer 21Shares, now owned by the trading firm FalconX, said on Tuesday that it will close three more U.S. funds: its Dogecoin, Ethereum staking and Solana staking ETFs. They will stop trading on January 28 and be liquidated on February 4. Six other funds, announced on December 23, will stop trading on January 4. TheStreet and Benzinga said that adds up to nine of the company's 15 U.S. funds.",
+      "The nine held less than $30 million between them, according to TheStreet, with the ether staking fund the largest at about $11.9 million. Benzinga noted that 21Shares had waived all management fees on its ether and Solana staking funds, which pass staking rewards to investors, without drawing in buyers. The company called the closures the result of \"a routine review\" of its product line. Its bitcoin fund, with about $1.25 billion, stays open.",
+      "Decrypt said many of the niche crypto ETFs launched in 2025 and 2026 have struggled. Benzinga reported that Teucrium is also winding down a bitcoin fund, with trading set to end on January 13. Holders of closing funds are paid out at net asset value, and TheStreet noted that the payout may be taxable."
+     ],
+     "w": "The closures show money concentrating in bitcoin and the biggest funds as prices sag, a sign that the rush of crypto ETFs is giving way to consolidation.",
+     "x": "Watch the January 4 and January 28 final trading days, any CFTC appeal of the stock-perpetuals ruling before January 5, and Thursday's jobless claims as rate expectations shift.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+      },
+      {
+       "n": "TokenPost",
+       "u": "https://www.tokenpost.com/news/investing/84349"
+      },
+      {
+       "n": "TheStreet",
+       "u": "https://www.thestreet.com/crypto/markets/major-crypto-etf-issuer-is-closing-most-of-its-u-s-funds"
+      },
+      {
+       "n": "Benzinga",
+       "u": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64500151/zero-fees-couldnt-save-21shares-ethereum-solana-dogecoin-etfs"
+      },
+      {
+       "n": "Decrypt",
+       "u": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
+      }
+     ],
+     "art": {
+      "id": "leger-contrast",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg/1280px-Contraste_de_formes%2C_1913_-_Fernand_L%C3%A9ger.jpg",
+      "title": "Contrast of Forms",
+      "artist": "Fernand Léger",
+      "year": "1913",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Repair",
+    "h": "The patient work of mending what breaks",
+    "d": "A space station's fixed pump and a war's brief truce point to an old truth: repair is slower and humbler than breaking, and it is never finished.",
+    "b": [
+     "On Tuesday afternoon, two astronauts working outside the International Space Station tightened the last of four fluid lines on a new pump, and engineers on the ground switched it on. For eight days one of the station's two cooling loops had been dead, and a second failure might have forced the crew to power down much of their home or leave it. The fix took three spacewalks. On the first, a single stubborn line would not come free. On the second, a jammed clamp had to be taken apart by hand. When the pump finally spun up, one of the astronauts said only that it was good to hear.",
+     "A day later, and far below, Russia and Ukraine each sent 350 prisoners home and prepared for a short holiday truce, the second of three. The pause was arranged amid heavy attacks by both sides, and no one involved pretends it is peace. Yet soldiers who had been held in captivity were crossing a line toward their families, and diplomats were once more talking about talks.",
+     "## Slower than breaking",
+     "Both stories carry the same lesson, and it is an old one: things break quickly and mend slowly. A pump fails in a moment; replacing it takes weeks of planning and hours of awkward labor in gloves. A war can be started by an order; undoing what it has done takes years, and some of it can never be undone. The Teacher of Ecclesiastes set the two side by side in his list of seasons, observing that there is \"a time to break down, and a time to build up.\" He did not say the two take equal time.",
+     "Marcus Aurelius, who spent much of his reign on campaign along the Danube, returned again and again in his Meditations to the discipline of the task at hand. He warned himself against waiting for an ideal world and urged himself to be content if even a small thing went forward. It is an unglamorous creed, but it is the creed of every repair crew. Seneca, in his letters to Lucilius, made a similar point about the self: we are not finished things but projects that must be tended daily, and neglect does its work quietly.",
+     "Abraham Lincoln, in his second inaugural address, spoke of the work left after a war as binding up wounds and caring for those who had borne the battle and for their families. He was not promising that the country would be made whole. He was describing a labor, one that would outlast him, and he framed it without triumph.",
+     "## The net and the knot",
+     "Winslow Homer's etching Mending Nets, made in 1888, grew out of the time he spent among the fishing families of Cullercoats, on England's north-east coast. Two women sit with a net between them, their heads bent over the mesh. Nothing dramatic happens. There is no storm, no boat in danger, no rescue, only hands working a torn place back into usefulness. Homer gives the scene the seriousness that other artists gave to battles and coronations, and in black and white the patience of the figures becomes the whole subject.",
+     "A net is a fine emblem for the kind of repair the world needs now. It is made of many small knots, and it fails at its weakest one. It cannot be mended all at once, only knot by knot, and it will tear again the next time it is used. The women in Homer's print know this. Their work is not a single act of rescue but a habit, renewed with every return from the sea.",
+     "The pump outside the station will one day fail as well; there are spares on board because everyone expects that. The truce will end on January 2, and the next one is not due until Orthodox Christmas. Mending of this kind never arrives at a finished state. It holds things together long enough for life to go on, and then it is needed again.",
+     "There is something hopeful in that, if hope is understood rightly. The people who mend things are rarely the people who are celebrated. Their work is invisible when it succeeds. But on any given evening, the fact that a station still turns overhead, that a few hundred families are setting another place at the table, that a net is ready for the morning tide, is owed to someone who chose the slow task over the quick one."
+    ],
+    "q": "What in your own life is waiting, not for a grand gesture, but for patient mending, one knot at a time?",
+    "art": {
+     "id": "nga-47192",
+     "src": "https://api.nga.gov/iiif/146a6fb4-8ea5-4dab-8479-a6c0faa63623/full/!1280,1280/0/default.jpg",
+     "title": "Mending Nets",
+     "artist": "Winslow Homer",
+     "year": "1888",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "NASA",
+      "u": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+     },
+     {
+      "n": "Spaceflight Now",
+      "u": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
+     },
+     {
+      "n": "Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261230-ev",
+   "label": "Wednesday, December 30, 2026",
+   "published": "2026-12-30T21:38:45+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-30",
    "plate": {
