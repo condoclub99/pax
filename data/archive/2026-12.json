@@ -1,6 +1,258 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-30",
+   "plate": {
+    "id": "nga-97663",
+    "src": "https://api.nga.gov/iiif/11262392-5f97-4c84-89b1-2239b14a20d0/full/!1280,1280/0/default.jpg",
+    "title": "Young Girl at a Window",
+    "artist": "Mary Cassatt",
+    "year": "c. 1883-1884",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "First 700 prisoners go home as Ukraine's New Year truce nears",
+     "d": "Russia and Ukraine each freed 350 captured soldiers on Wednesday, the first half of a holiday exchange that followed a deadly night of Russian strikes.",
+     "b": [
+      "Russia and Ukraine each handed over 350 prisoners of war on Wednesday, December 30, in the first half of a two-day exchange meant to bring 1,400 captured troops home before the New Year, according to the Kyiv Independent and The National.",
+      "The handover took place at the Nova Huta crossing on the border between Belarus and Ukraine. Citing Belarus's state news agency, the Kyiv Independent reported that the Ukrainian prisoners were flown to Gomel and then taken to the border by bus. A second group of 350 from each side is expected to cross on Thursday.",
+      "Accounts of who brokered the deal differ. The National describes the exchange as mediated by the United Arab Emirates, which hosted earlier talks in Abu Dhabi. President Volodymyr Zelensky, in a Telegram post reported by the Kyiv Post, credited Washington: \"I am grateful to our American partners for their mediation.\" President Donald Trump has put the total at 1,404, or 702 on each side, slightly above the 1,400 cited by Ukraine's negotiator David Arakhamia, ABC News in Australia reported.",
+      "Zelensky said the freed men had served in the ground forces, airborne assault troops, territorial defence, navy, border guard and National Guard, and had been captured in seven regions including Donetsk, Kharkiv and Zaporizhzhia, the Kyiv Post reported. Ukraine's human rights commissioner, Dmytro Lubinets, said parcels of warm clothing and food had been delivered to prisoners held by both sides, according to The National.",
+      "## A deadly night before the pause",
+      "The exchange followed one of Russia's heaviest air attacks of the winter, aimed mainly at power, heating and water systems. Local authorities counted at least 8 people killed and 56 injured across Ukraine over the previous day, five of the dead in Zaporizhzhia, the Kyiv Independent reported. In Kryvyi Rih, a citywide blackout trapped 223 miners underground; local officials said 146 were still waiting to be brought up on Wednesday morning.",
+      "The holiday ceasefire, the second of three planned pauses, is due to begin at 11:01 p.m. Kyiv time on Wednesday, which is 4:01 p.m. in New York, and to run until the same hour on January 1, according to the Kyiv Independent. U.S. envoy Steve Witkoff gave the same starting moment in Moscow time, the Kyiv Post reported. The National, however, reported that the truce would start on Thursday night."
+     ],
+     "w": "Prisoner swaps are among the few agreements Russia and Ukraine still carry out, and this one is paired with a holiday truce that follows some of the winter's worst strikes on Ukraine's energy system.",
+     "x": "Watch whether the second exchange of 350 prisoners each is completed on Thursday and whether the ceasefire holds through the evening of January 1.",
+     "src": [
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/europe/2026/12/30/prisoner-of-war-swap-begins-between-ukraine-and-russia-before-new-year-ceasefire/"
+      },
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/94247"
+      },
+      {
+       "n": "ABC News (Australia)",
+       "u": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+      },
+      {
+       "n": "Kyiv Independent",
+       "u": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
+      }
+     ],
+     "art": {
+      "id": "vangogh-zouave",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG/1280px-The_Zouave_by_Vincent_van_Gogh%2C_1888%2C_pen_and_ink.JPG",
+      "title": "The Zouave (drawing)",
+      "artist": "Vincent van Gogh",
+      "year": "1888",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/",
+     "m": 2
+    },
+    {
+     "k": "War · Red Sea",
+     "h": "Houthis tell ships to quit Saudi ports as a tanker is hit at Jazan",
+     "d": "A threat to seven Red Sea ports endangers the route Gulf oil has leaned on while the Strait of Hormuz is caught up in the Iran war.",
+     "b": [
+      "Yemen's Houthi movement called late on Tuesday for the immediate evacuation of seven Saudi ports on the Red Sea and urged shipping companies to cancel voyages, warning that vessels which kept calling there could be targeted, Reuters reported.",
+      "The list covers Jeddah, King Abdullah Port, two ports at Yanbu, Rabigh, Jazan and the port serving NEOM, the new city under construction in the kingdom's northwest.",
+      "Hours later, before dawn on Wednesday, a projectile struck a tanker at Saudi Aramco's refinery in Jazan, close to the Yemeni border, according to the British military's UKMTO maritime agency. The crew was safe and no environmental damage was found. Saudi civil defence sounded an alert for Jazan and lifted it minutes later, saying the threat had passed. Authorities did not identify the threat or say whether any site was hit, Reuters and The National reported.",
+      "The Houthis also said they had attacked energy facilities in Najran and Jazan and an Aramco pumping station east of Yanbu on Tuesday. Saudi Arabia has not confirmed those claims. On Wednesday the Saudi-led coalition said it had shot down two Houthi cruise missiles, and its spokesman, Turki al-Maliki, promised action against the sources of the threat, Gulf News reported.",
+      "## Pressure on both routes",
+      "Yemen's civil war flared again in July, in what Reuters describes as a spillover of the U.S.-Israeli war with Iran, and the Houthis have since taken ground on the Red Sea coast. They say their threats answer Saudi strikes on Yemeni ports; the coalition says it takes care to avoid civilian targets. The Red Sea matters more than usual because traffic through the Strait of Hormuz has been choked by the war.",
+      "There was no relief in the strait. Iran's regular navy said three more tankers were disabled by mines overnight in what it called a prohibited area, and the Revolutionary Guards said two tankers caught fire, The Defense Post and Al Jazeera reported. Neither force named the ships, and U.S. officials have rejected earlier Iranian mine claims. UKMTO said a tanker entering the strait late Tuesday was hit by an unknown projectile; its crew was unhurt.",
+      "Oil prices fell regardless, with Brent crude down more than 1 percent in Asian trading, according to market data cited by Gulf News."
+     ],
+     "w": "The Red Sea is the main alternative to the disrupted Strait of Hormuz for Gulf energy, so a credible threat to Saudi ports there raises the risk to world oil supplies.",
+     "x": "Watch whether shipping lines avoid the seven named ports, whether Saudi Arabia reports damage at Jazan, and whether coalition strikes in Yemen intensify in response.",
+     "src": [
+      {
+       "n": "Reuters via Baird Maritime",
+       "u": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-at-jazan-aramco-refinery-as-saudi-authorities-clear-threat"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+      }
+     ],
+     "art": {
+      "id": "nga-8103",
+      "src": "https://api.nga.gov/iiif/ccaaa3ba-78d9-4830-b73e-e488db05a6bc/full/!1280,1280/0/default.jpg",
+      "title": "Port Scene (Hafenbild)",
+      "artist": "Ernst Ludwig Kirchner",
+      "year": "1908",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-at-jazan-aramco-refinery-as-saudi-authorities-clear-threat",
+     "m": 2
+    },
+    {
+     "k": "Technology · AI",
+     "h": "Google says a hacker stole code from two of its Gemini AI models",
+     "d": "Experts call it the first known theft of code from a leading AI company, and one of the models was withheld from the public over its cyber skills.",
+     "b": [
+      "Google said on Tuesday, December 29, that an intruder had stolen code belonging to two of its Gemini artificial intelligence models after breaking into a cloud environment used for testing, according to Reuters, CBS News and Bloomberg.",
+      "The models are Gemini 4 Hydrogen, released in November for advanced development work, and Gemini 4 Carbon, released in late October, Reuters reported. Carbon has advanced cybersecurity capabilities and has been kept from the general public for safety reasons, the news agency said.",
+      "The break-in took place on December 24 and 25. In a blog post, two Google security chiefs, Heather Adkins and Chris Betz, said the attacker exploited a weakness involving an employee's credential, and the company cut off the access. Alphabet also reported the incident to the Securities and Exchange Commission, CBS and Reuters said.",
+      "Google said it found no sign that the models had been tampered with, no insider involvement and no unauthorized access to customer, user or training data, and its products are working normally. It has not named a suspect. Bloomberg reported that the FBI is working with Google on the case, according to the company; Reuters said the FBI declined to comment.",
+      "## What was taken is still unclear",
+      "Google did not say exactly what kind of code was copied, and that matters. Juan Andrés Guerrero-Saade of the security firm SentinelOne told Reuters that the software used to run a model is far less sensitive than its weights, the learned values that hold its abilities. None of the reports said weights were taken.",
+      "Experts quoted by Reuters described the breach as the first publicly known theft of code from a leading AI company. Google's post said it had seen repeated attempts to reach, copy or work out the code of AI models at Google and other firms. Bloomberg noted that Anthropic said in September that an attacker had tried, without success, to reach unreleased models at several AI companies.",
+      "Alphabet shares fell nearly 2 percent on Tuesday before recovering some ground, Reuters reported. Shares of cybersecurity firms such as CrowdStrike and Palo Alto Networks rose sharply on Wednesday, a move Yahoo Finance linked to the disclosure."
+     ],
+     "w": "Frontier AI models are now treated as strategic assets, and the theft of code from one withheld for its cyber capabilities shows how hard they are to guard.",
+     "x": "Watch whether Google identifies the attacker or says what kind of code was taken, and whether other AI developers disclose similar break-ins.",
+     "src": [
+      {
+       "n": "Reuters via Investing.com",
+       "u": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+      },
+      {
+       "n": "Bloomberg via News Tribune",
+       "u": "https://www.newstribune.com/news/2026/dec/30/google-system-breached-by-hacker-who-stole-gemini/"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      }
+     ],
+     "art": {
+      "id": "nga-10795",
+      "src": "https://api.nga.gov/iiif/ebf58387-862a-4ced-b22a-7aa9d1e869e0/full/!1280,1280/0/default.jpg",
+      "title": "Four Men at a Window, One Reading from a Sheet by Candlelight",
+      "artist": "Adriaen van Ostade",
+      "year": "c. 1653",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+     "m": 2
+    },
+    {
+     "k": "Markets · Wall Street",
+     "h": "Wall Street treads water as investors wait for the Fed's minutes",
+     "d": "With Treasury yields above 5 percent and inflation running hot, traders want clues on how fast the Fed means to keep raising rates in 2027.",
+     "b": [
+      "U.S. stocks opened almost unchanged on Wednesday, December 30, in thin holiday trading, as investors waited for minutes of the Federal Reserve's December meeting, according to the Associated Press and Yahoo Finance. The minutes are due at 2 p.m. Eastern time.",
+      "The S&P 500 was up less than 0.1 percent shortly after the opening bell, while the Dow and the Nasdaq were little changed, AP reported. The Dow drifted lower later in the morning, with Nvidia and Meta among the decliners, though reports of the size of the drop varied.",
+      "At its December meeting the Fed raised its benchmark rate by a quarter of a percentage point, its second increase this year, AP said. Officials' projections were almost evenly split between two and three more increases by the end of 2027, and investors will look for how many favour a move as soon as January, Rolling Out reported. Inflation has kept the pressure on: the Fed's preferred core measure rose 3.4 percent in the year to November.",
+      "The 10-year Treasury yield stood at 5.08 percent early Wednesday, its highest in nearly four weeks, Yahoo Finance said. Higher yields raise borrowing costs for companies and households and give investors a safer alternative to shares. Yahoo also noted that the S&P 500 had flashed a so-called death cross, a chart pattern in which a short-term average falls below a long-term one and which some traders read as a warning sign.",
+      "## Cyber stocks jump",
+      "The biggest gains came from cybersecurity companies. CrowdStrike, Palo Alto Networks and Fortinet rose after Alphabet disclosed that a hacker had stolen code from two of its Gemini AI models, according to Yahoo Finance and Rolling Out.",
+      "The last trading days of December and the first of January are often good for stocks, a pattern known as the Santa Claus rally. Ryan Detrick of Carson Group put this year's gain in that window at about 0.2 percent so far, Yahoo Finance reported. U.S. stock and bond markets will be closed on Friday, January 1, AP said."
+     ],
+     "w": "The pace of further rate increases will shape borrowing costs, from mortgages to company debt, well into 2027.",
+     "x": "Watch the minutes at 2 p.m. ET on Wednesday for how many officials pushed for a January increase; markets close for New Year's Day on Friday.",
+     "src": [
+      {
+       "n": "AP via BNN Bloomberg",
+       "u": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/us-stocks-and-treasurys-mixed-ahead-of-the-release-of-fed-minutes/"
+      },
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      },
+      {
+       "n": "Rolling Out",
+       "u": "https://rollingout.com/2026/12/30/stock-market-today-fed-minutes"
+      }
+     ],
+     "art": {
+      "id": "nga-97",
+      "src": "https://api.nga.gov/iiif/f6e10702-e32f-4517-9147-ee0df032d0f0/full/!1280,1280/0/default.jpg",
+      "title": "The House of Cards",
+      "artist": "Jean Siméon Chardin",
+      "year": "probably 1737",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/us-stocks-and-treasurys-mixed-ahead-of-the-release-of-fed-minutes/",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Judge halts stock perpetuals at Coinbase and Kalshi; bitcoin steadies",
+     "d": "A ruling that the CFTC likely overstepped its powers sets back crypto exchanges' push to sell leveraged bets on U.S. shares and hands the matter to the SEC.",
+     "b": [
+      "A federal judge in Manhattan has suspended the approvals that let Coinbase, Kalshi and Bitnomial offer perpetual futures on individual U.S. stocks, finding that the Commodity Futures Trading Commission likely acted beyond its authority, Yahoo Finance and Cointelegraph reported.",
+      "Perpetual futures, a staple of crypto trading, are leveraged contracts with no expiry date. Judge Lorna Schofield found on Tuesday, December 29, that versions tied to single shares are likely security-based swaps, which only the Securities and Exchange Commission oversees. Because none of the three venues is a fully registered securities exchange, they cannot sell the contracts to retail customers, Cointelegraph reported. The judge pointed to \"significant risks\" for investors and the wider market, according to Yahoo Finance.",
+      "The suit was brought by the Capital Markets Alliance Association, whose members include Cboe Global Markets and Citadel Securities. The CFTC has until January 5 to comply. Its chairman, Michael Selig, said the agency plans to appeal to the Second Circuit, according to Cointelegraph. The order does not touch Kalshi's separately approved bitcoin perpetual contract, CryptoSlate reported.",
+      "## Prices",
+      "Bitcoin fell about 2 percent early on Wednesday to just under $48,000, and gold also slipped, as fears that the U.S. strike on Cuba could become a drawn-out conflict pushed the 10-year Treasury yield above 5 percent, CoinDesk reported. Neither asset pays interest, which makes both less attractive when bond yields climb. Ether fell 2.2 percent to about $1,541 in the 24 hours to midnight UTC, according to KuCoin market data.",
+      "Both regained some ground later. Price feeds published by Cointelegraph and CoinDesk on Wednesday showed bitcoin near $48,600 and ether near $1,570, slightly higher over 24 hours. Investors are also watching the Fed's minutes, due on Wednesday afternoon, for signs of more rate increases.",
+      "The longer picture remains weak. In an analysis for CoinDesk, Omkar Godbole noted that bitcoin's low in the current downturn, about $40,870 in the week of November 30, sat roughly 40 percent below its 200-week average, a deeper discount than at the bottom of earlier bear markets."
+     ],
+     "w": "The ruling draws a line between the CFTC and the SEC just as crypto exchanges race to sell stock-linked products, and it will shape where Americans can place leveraged bets on shares.",
+     "x": "Watch for the CFTC's appeal before the January 5 deadline, and for any move in yields and crypto prices after the Fed minutes on Wednesday afternoon.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+      },
+      {
+       "n": "Cointelegraph",
+       "u": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi"
+      },
+      {
+       "n": "CryptoSlate",
+       "u": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
+      },
+      {
+       "n": "KuCoin",
+       "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
+      }
+     ],
+     "art": {
+      "id": "gris-checkerboard",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Juan_Gris_-_Damier_et_cartes_%C3%A0_jouer_%28Checkerboard_and_Playing_Cards%29_%281916%29.jpg",
+      "title": "Checkerboard and Playing Cards",
+      "artist": "Juan Gris",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+     "m": 1
+    }
+   ],
+   "id": "20261230-pm",
+   "label": "Wednesday, December 30, 2026",
+   "published": "2026-12-30T17:40:46+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-30",
    "plate": {
