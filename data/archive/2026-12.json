@@ -1,6 +1,389 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-30",
+   "plate": {
+    "id": "nga-1236",
+    "src": "https://api.nga.gov/iiif/c948cf32-e6c7-41a0-a053-0ad0562960c4/full/!1280,1280/0/default.jpg",
+    "title": "Woman Holding a Balance",
+    "artist": "Johannes Vermeer",
+    "year": "c. 1664",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Russia pounds Kyiv with missiles hours before the New Year truce",
+     "d": "A large overnight barrage cut power to hundreds of thousands of families just before a second holiday ceasefire and the last round of a major prisoner swap.",
+     "b": [
+      "Russia fired a heavy wave of missiles and drones at Ukraine in the early hours of Wednesday, December 30, striking the capital less than a day before a 48-hour New Year ceasefire was due to begin.",
+      "Explosions were heard in Kyiv shortly after midnight, minutes after the air force warned that ballistic missiles were heading for the city, according to AFP. The Kyiv Independent reported that the attack began at about 12:15 a.m. local time and that a second series of blasts followed between 2:15 and 2:30 a.m.",
+      "Across the country, Ukraine's air force counted 15 ballistic missiles, 40 cruise missiles and 350 drones, 280 of them jet-powered, ABC News reported. It said air defences intercepted or disabled two of the ballistic missiles, 38 of the cruise missiles and 310 of the drones. The figures suggest most of the ballistic missiles got through, though the air force did not say where they landed.",
+      "## Damage in the capital and beyond",
+      "Kyiv's mayor, Vitali Klitschko, said at least four people were hurt in the city, among them a teenage girl. He said a ballistic missile hit a social services building in the Dniprovskyi district on the east bank of the Dnipro, and that falling debris landed on a block of garages in neighbouring Darnytskyi. In Brovary, just east of the capital, the regional governor, Tymur Tkachenko, said one person was killed and another injured, and that a warehouse caught fire.",
+      "President Volodymyr Zelensky said the main targets were energy, heating and water systems, and that some 420,000 families had lost electricity. Water supplies were cut fully or partly in four Kyiv districts, the Kyiv Independent reported, citing the public broadcaster Suspilne. The power company DTEK reported wide outages in and around Odesa. In Kryvyi Rih, a citywide blackout trapped 223 miners underground; the head of the city's defence council later said all of them had been brought to the surface, according to ABC News.",
+      "Zelensky had warned on Tuesday that Russia was holding about 70 missiles in reserve for a strike before the truce. After the attack he accused Vladimir Putin of taking pleasure in the destruction, saying \"Putin gets a kick out of destruction.\" Russia's defence ministry described the operation as a massive strike on military, industrial and energy targets in Kyiv and Lviv, and said it had also hit a cargo ship in Odesa. Ukrainian officials reported damage to civilian buildings. Poland said it had scrambled forces as a precaution but recorded no breach of its airspace.",
+      "## A ceasefire and a swap",
+      "The new ceasefire is set to begin at 11 p.m. Kyiv time on Wednesday and run for 48 hours, the second of three holiday pauses. A third is scheduled for January 5 to 7, around Orthodox Christmas. Zelensky has accused Moscow of stepping up attacks before and after each truce.",
+      "The pause is meant to cover the final stage of a U.S.-brokered prisoner exchange, which Pax reported on Tuesday afternoon. President Donald Trump said 700 prisoners from each side would be swapped in Belarus on Wednesday and Thursday, bringing the total exchanged in December to more than 3,400, the largest series of swaps since the full-scale invasion in 2022. Kyiv has lived for weeks with rolling blackouts of up to 21 hours a day, AFP reported."
+     ],
+     "w": "The strike shows how little the holiday truces have changed the pattern of the air war, and it puts Ukraine's battered power grid under fresh strain in the coldest weeks of the year.",
+     "x": "Watch whether the ceasefire that begins late on Wednesday holds and whether all 1,400 prisoners cross by Thursday; a third truce is planned for January 5 to 7.",
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932"
+      },
+      {
+       "n": "The Kyiv Independent",
+       "u": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+      },
+      {
+       "n": "Arab News (AFP)",
+       "u": "https://www.arabnews.com/world/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-3018237"
+      },
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+      }
+     ],
+     "art": {
+      "id": "robert-arches",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Arches_in_Ruins_MET_DP312866.jpg/1280px-Arches_in_Ruins_MET_DP312866.jpg",
+      "title": "Arches in Ruins",
+      "artist": "Hubert Robert",
+      "year": "18th century",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932",
+     "m": 2
+    },
+    {
+     "k": "War · Iran",
+     "h": "Trump weighs a return to major combat in Iran as aides meet Israel",
+     "d": "Reports that Washington may resume large-scale strikes within weeks come as attacks on shipping mount and Tehran leaves a written offer of talks unanswered.",
+     "b": [
+      "President Donald Trump is still considering a return to major combat operations against Iran within the next few weeks, Axios reported on Tuesday, December 29, citing two U.S. sources. No decision has been announced, and a U.S. official described the latest high-level talks with Israel as routine.",
+      "Those talks took place on Tuesday in Cincinnati, the hometown of Vice President JD Vance, who hosted Israel's national security adviser, Nitzan Alon, for about three hours, according to Axios. Also present were the White House envoy Steve Witkoff, the acting Treasury under secretary for terrorism and financial intelligence, Gene Lange, and General Christopher Mahoney, vice chairman of the Joint Chiefs of Staff. One source described the discussion as in-depth and serious. The offices of the vice president and of Israel's prime minister declined to comment.",
+      "The meeting followed a visit to Mar-a-Lago the previous week by Israel's new prime minister, Gadi Eisenkot, at which he and Trump agreed to hold strategic talks on a joint plan for Iran. Israel's foreign minister, Yair Lapid, is expected in Washington next week to meet Secretary of State Marco Rubio and members of Congress from both parties, Axios reported. Israel's Channel 12, citing an unnamed U.S. official, said Trump was seriously weighing a renewed war but had not made up his mind.",
+      "## Mixed signals from the White House",
+      "Trump's public comments have pointed in different directions. He told Axios the week before that Iran was in poor shape and that he was in no hurry. On Tuesday he wrote on social media, \"We are on the one yard line with Iran,\" and blamed Democrats for dragging out the war. He has also said the United States has total control of the Strait of Hormuz, Gulf News reported.",
+      "The war began on February 28 with U.S. and Israeli strikes and is now about ten months old. Iran's government remains in power and the future of its nuclear programme is unresolved, Gulf News noted. As Pax reported on December 27, Vance and Treasury Secretary Scott Bessent sent Tehran a written proposal for direct talks. Iran has not answered it directly. Tehran says sanctions relief and an end to the U.S. naval blockade must be on the table before any negotiation; Washington's terms leave both out.",
+      "## Shipping under fire",
+      "Attacks at sea have continued. The Joint Maritime Information Center counted 251 maritime security incidents since March 1 and 16 vessels struck in the Strait of Hormuz since the start of December, Gulf News reported. Two seafarers were killed and three hurt when the tanker Al Tarf was hit off Oman on December 24. On Wednesday the UK Maritime Trade Operations centre reported that a tanker had been struck by an unidentified projectile at Saudi Arabia's Jazan refinery.",
+      "An Israeli newspaper, Israel Hayom, reported that any renewed U.S. operation would probably focus on the Hormuz area. Oil markets have so far shrugged off the reports: Brent crude settled at $89.37 a barrel on Tuesday, according to the Associated Press, and slipped further in Asian trading on Wednesday."
+     ],
+     "w": "A decision to resume large-scale combat would end months of uneasy stalemate in the Gulf and could jolt oil prices and shipping that have only partly adjusted to the war.",
+     "x": "Watch Lapid's visit to Washington next week, any Iranian reply to the U.S. letter, and whether Trump sets a timetable once the new Congress, controlled by Democrats, convenes in early January.",
+     "src": [
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
+      },
+      {
+       "n": "Gulf News",
+       "u": "https://gulfnews.com/world/mena/iran-war-us-israel-hold-closed-door-talks-as-trump-weighs-next-move-1.500800437"
+      },
+      {
+       "n": "The Kyunghyang Shinmun",
+       "u": "https://www.khan.co.kr/en/article/202612302042007/"
+      },
+      {
+       "n": "Israel.com",
+       "u": "https://www.israel.com/news/trump-weighing-renewed-war-on-iran-us-official-tells-channel-12"
+      }
+     ],
+     "art": {
+      "id": "vandevelde-fleet",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg/1280px-A_Large_Dutch_Ship_with_a_Fleet_at_Sea_and_Two_Small_Vessels_MET_SF-1975-1-811.jpg",
+      "title": "A Large Dutch Ship with a Fleet at Sea",
+      "artist": "Willem van de Velde the Elder",
+      "year": "c. 1672",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · Finland",
+     "h": "Putin makes a rare apology to Finland over a stray cruise missile",
+     "d": "The Kremlin's admission that a Russian missile crossed into a NATO member's airspace eases one crisis but leaves Finland and its allies weighing a response.",
+     "b": [
+      "Vladimir Putin has apologized to Finland for a Russian cruise missile that crossed into Finnish airspace and was shot down, Finland's president, Alexander Stubb, said after the two men spoke by phone on Monday, December 28.",
+      "The Finnish air force destroyed the missile on December 23 after it crossed the country's long eastern border, an incident Pax first reported on December 26. Finland's National Bureau of Investigation confirmed on Sunday that it was a Russian Kh-101, an air-launched cruise missile, according to Stars and Stripes. Latin Times, citing the Finnish presidential office, reported that fighter jets brought it down over the region of North Ostrobothnia.",
+      "## A call the Kremlin asked for",
+      "The call lasted about 45 minutes and was requested by the Russian side, the reports said. Stubb told reporters in Helsinki that Putin apologized and blamed a technical malfunction, and he called such an apology quite rare. He was also firm about where the fault lay. \"Russia bears full responsibility for what happened,\" Stubb told a news conference.",
+      "Speaking to Russian journalists the same day, Putin said the missile had strayed from its route after a technical failure and that Russia recognised its responsibility and the seriousness of the incident, according to Stars and Stripes and a Kremlin transcript cited by Euromaidan Press. He promised a full investigation and said Moscow would try to prevent a repeat. Latin Times reported that he described the intrusion as unintentional and said an order to destroy the missile came too late.",
+      "Stubb said Russian forces had tried and failed to shoot the missile down over Lake Ladoga before it reached Finland. Finnish investigators are examining electronic parts recovered from the wreckage to work out where it was meant to go. Stubb said Helsinki would decide on further steps after the investigation, acting on its own or through the European Union or NATO, and that no further calls with Putin had been agreed. It was only the second conversation between the two leaders since Stubb took office in 2024.",
+      "## Border talks and allied radar",
+      "Finnish and Russian border officials met on Tuesday at the Nuijamaa crossing, where the Russian delegation confirmed the missile's origin and expressed regret, Latin Times reported, citing the Finnish Border Guard. The two sides plan to meet again in January. Helsinki briefed allies, including U.S. officials, before the call with Putin.",
+      "AFP has described the episode as the first known downing of a Russian missile over allied territory since the war in Ukraine began. NATO, the EU and several European governments condemned the breach, and Finland and Sweden summoned Moscow's ambassadors, according to Latin Times. A senior NATO military official told Stars and Stripes that the alliance would send airborne radar surveillance aircraft to the Nordic region in the coming weeks, a deployment he said had been planned before the incident.",
+      "Finland shares a border of about 1,340 kilometres with Russia and joined NATO in 2023, after Russia's full-scale invasion of Ukraine. Sweden followed in 2024."
+     ],
+     "w": "A Russian apology to a NATO member is unusual, and how Finland and the alliance respond will shape how stray weapons are handled along the alliance's border with Russia.",
+     "x": "Watch the findings of the Finnish investigation into the missile's intended target, the next border-guard meeting in January and the arrival of NATO's surveillance aircraft in the Nordic region.",
+     "src": [
+      {
+       "n": "Stars and Stripes",
+       "u": "https://www.stripes.com/theaters/europe/2026-12-29/putin-apology-finland-missile-incursion-23893351.html"
+      },
+      {
+       "n": "Latin Times",
+       "u": "https://www.latintimes.com/putin-acknowledges-russian-missile-entered-finland-603630"
+      },
+      {
+       "n": "Euromaidan Press",
+       "u": "https://euromaidanpress.com/2026/12/29/putin-admits-the-missile-in-finland-was-russian-but-denies-a-russian-drone-entered-poland-polish-prime-minister-answers-with-photos-of-the-wreckage/"
+      }
+     ],
+     "art": {
+      "id": "nga-1208",
+      "src": "https://api.nga.gov/iiif/83fa68e7-ed75-449d-935d-deeaefb7a0dc/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Man in a Tall Hat",
+      "artist": "Rembrandt van Rijn",
+      "year": "c. 1663",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.stripes.com/theaters/europe/2026-12-29/putin-apology-finland-missile-incursion-23893351.html",
+     "m": 2
+    },
+    {
+     "k": "World · Spain",
+     "h": "Spain's king asks Feijóo to form a government that may include Vox",
+     "d": "The conservative leader's route to power runs through the far right, which could join a national government for the first time since Spain's return to democracy.",
+     "b": [
+      "King Felipe VI on Tuesday, December 29, asked Alberto Núñez Feijóo, leader of the conservative Popular Party, to try to form Spain's next government, a month after an early general election ended Pedro Sánchez's eight years in power.",
+      "The king made the nomination after two days of consultations with the parties that won seats, the speaker of parliament, Cayetana Álvarez de Toledo, announced. Feijóo met the king at the Zarzuela Palace in Madrid and accepted the task, according to the Olive Press.",
+      "## The arithmetic",
+      "The Popular Party came first in the November 29 vote but fell short of the 176 seats needed for a majority in the 350-seat Congress. AFP, in reports carried by Courthouse News and The Local, put its total at 132 seats; the Olive Press reported 134. The far-right party Vox finished third with 52 seats, which would give the two parties a majority together under either count.",
+      "That makes Vox the only plausible route to a majority for Feijóo, AFP reported. Vox has promised to back him in the confidence vote that would make him prime minister. What it has not decided is whether to join a formal coalition or to support a minority Popular Party government from outside the cabinet.",
+      "Feijóo has proposed holding the investiture vote in the week of January 11. The speaker, who will set the date after talking to him and his allies, said it should happen as soon as possible. Feijóo also wants to represent Spain at a European Union summit in Brussels on January 21 and 22, and EU budget talks have been put off because of the political limbo in Madrid, according to Courthouse News.",
+      "## Sticking points with Vox",
+      "The two right-wing parties have negotiated in private for almost a month without agreeing on a programme, AFP reported. Two issues stand out: Vox's call for what it calls remigration, a plan to deport immigrants without legal status and foreigners who commit crimes or live on public benefits, and its demand for powerful cabinet posts including the economy and defence ministries.",
+      "The Vox leader, Abascal, has said his party could take part in a government committed to deep and orderly change, but he warned that it would not join \"in exchange for three, five or 10 ministerial posts.\" Feijóo said talks with Vox were progressing adequately and repeated that he would prefer a coalition, the Olive Press reported.",
+      "Abascal has argued that voters chose to remove Sánchez from office, but he has also signalled that he is in no hurry, saying it was better to do things properly than to rush them, according to the Olive Press. Feijóo, for his part, praised Vox for acting with seriousness and responsibility in the talks.",
+      "If Vox enters the cabinet, it would be the first time a far-right party has held national office in Spain since the transition to democracy that followed the death of the dictator Franco in 1975."
+     ],
+     "w": "A Popular Party government dependent on Vox would end Socialist rule in one of Europe's larger economies and bring the far right into national government for the first time since the transition to democracy.",
+     "x": "Watch for a coalition deal or a support pact between the Popular Party and Vox before the investiture vote, which Feijóo wants held between January 11 and 15.",
+     "src": [
+      {
+       "n": "Courthouse News (AFP)",
+       "u": "https://www.courthousenews.com/spanish-king-asks-conservative-leader-to-form-government"
+      },
+      {
+       "n": "The Local Spain",
+       "u": "https://www.thelocal.es/20261229/spains-king-asks-conservative-leader-feijoo-to-form-government"
+      },
+      {
+       "n": "The Olive Press",
+       "u": "https://www.theolivepress.es/spain-news/2026/12/30/king-felipe-asks-pp-leader-feijoo-to-form-spains-next-government/"
+      }
+     ],
+     "art": {
+      "id": "nga-46173",
+      "src": "https://api.nga.gov/iiif/b9d23370-fd60-4816-ac63-6974db1ce03f/full/!1280,1280/0/default.jpg",
+      "title": "Don Antonio Noriega",
+      "artist": "Francisco Goya",
+      "year": "1801",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.courthousenews.com/spanish-king-asks-conservative-leader-to-form-government",
+     "m": 2
+    },
+    {
+     "k": "Markets · Asia",
+     "h": "Tokyo ends the year with a record annual gain for the Nikkei",
+     "d": "Japan's benchmark ended 2026 up more than 20 percent, even as chip stocks slipped elsewhere and investors waited for minutes from the Fed's latest rate rise.",
+     "b": [
+      "Japanese shares closed out 2026 on Wednesday, December 30, with the Nikkei 225 posting its biggest annual gain on record, while other Asian markets were mixed after another pullback in big U.S. technology stocks.",
+      "The Nikkei rose 304.65 points, or 0.5 percent, to 61,060.46 on the last trading day of the year, according to Xinhua. It had fallen nearly 250 points early in the session before recovering. The broader Topix gained 0.63 percent to 3,981.45. Citing Kyodo News, Xinhua said the Nikkei added more than 10,000 points over the year, a record, and finished at a record year-end level for the third year in a row. Reuters reported that the index was on course for a yearly gain of more than 20 percent.",
+      "A Nomura Securities strategist, Maki Sawada, told Reuters that investors remained cautious about spending on artificial intelligence, a theme that has driven much of the year's rally and some of its sharpest swings. Japanese markets are closed for the year-end holidays and reopen on January 4.",
+      "## Chipmakers weigh on Seoul",
+      "Elsewhere the picture was weaker, the Associated Press reported. South Korea's Kospi fell 1.6 percent to 5,153.39 as the chipmakers SK Hynix and Samsung Electronics dropped 3.8 percent and 3 percent. Hong Kong's Hang Seng rose 1.1 percent to 22,744.52, while the Shanghai Composite slipped 0.1 percent to 3,560.65 and Australia's S&P/ASX 200 eased 0.1 percent to 9,067.80. Taiwan's Taiex lost 0.2 percent.",
+      "The weakness in chip shares followed a soft session on Wall Street on Tuesday. The S&P 500 fell 0.3 percent to 7,393.40, the Dow Jones Industrial Average slipped 0.1 percent to 50,455.94 and the Nasdaq composite dropped 0.6 percent to 24,936.33, according to the AP. Micron lost 4.5 percent and Nvidia 1.2 percent as chipmakers fell ahead of Friday, when a new U.S. law restricting China's access to advanced chips and chipmaking tools takes effect. Even so, the S&P 500 is up about 8 percent for the year.",
+      "## Rates and oil",
+      "Investors are watching the Federal Reserve, which raised interest rates at its early December meeting and signalled that more increases could follow. Minutes of that meeting are due on Wednesday, and markets are pricing in the chance of another rise as soon as January, Reuters reported. The yield on the 10-year U.S. Treasury note rose to 5.06 percent on Tuesday and briefly touched 5.10 percent, its highest in nearly four weeks.",
+      "Oil prices eased despite continued attacks on shipping in the Gulf. Brent crude fell 1.3 percent to $86.01 a barrel in Asian trading and U.S. crude lost 1.3 percent to $77.94, the AP reported. Brent traded around $72 before the United States and Israel attacked Iran in February. The dollar slipped to 162.36 yen from 162.75, and U.S. stock futures edged higher."
+     ],
+     "w": "Japan's record year shows how strongly its market held up through war in the Gulf and rising U.S. interest rates, though the final sessions show how much still rides on chips and AI spending.",
+     "x": "The Fed's minutes on Wednesday will be read for clues on a January rate rise; U.S. weekly jobless claims follow on Thursday and the U.S. chip-export law takes effect on Friday.",
+     "src": [
+      {
+       "n": "Xinhua",
+       "u": "https://english.news.cn/20261230/72653e23ca9348ef8231ed9447bf5f3d/c.html"
+      },
+      {
+       "n": "Business Recorder (Reuters)",
+       "u": "https://www.brecorder.com/news/40456002/japans-nikkei-rises-set-for-yearly-gain-of-more-than-20-as-oil-prices-ease"
+      },
+      {
+       "n": "ABC News (AP)",
+       "u": "https://abcnews.com/Business/wireStory/asian-shares-mixed-after-pullback-major-tech-stocks-139254049"
+      },
+      {
+       "n": "Yahoo Finance (AP)",
+       "u": "https://ca.finance.yahoo.com/news/asian-shares-mostly-advance-despite-071606640.html"
+      }
+     ],
+     "art": {
+      "id": "nga-12131",
+      "src": "https://api.nga.gov/iiif/b567bff1-506c-4c08-9689-c801fc55a35e/full/!1280,1280/0/default.jpg",
+      "title": "Bindo Altoviti",
+      "artist": "Raphael",
+      "year": "c. 1515",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://english.news.cn/20261230/72653e23ca9348ef8231ed9447bf5f3d/c.html",
+     "m": 2
+    },
+    {
+     "k": "Health · Cancer",
+     "h": "A RAS-blocking drug shrinks most pancreatic tumors in an early trial",
+     "d": "Pancreatic cancer is among the deadliest, and an early study pairing daraxonrasib with chemotherapy produced responses well above what chemotherapy alone usually achieves.",
+     "b": [
+      "An experimental pill taken with standard chemotherapy shrank or cleared tumors in about six in ten patients with advanced pancreatic cancer in an early clinical trial, results that have drawn wide attention this week in a detailed Euronews report.",
+      "The drug, daraxonrasib, is made by Revolution Medicines. It blocks the active form of RAS, a protein that drives cell growth and that is altered in more than 90 percent of pancreatic cancers.",
+      "## What the trial found",
+      "The study enrolled 61 patients whose cancer had spread and who had not yet been treated for metastatic disease. They took daraxonrasib by mouth each day along with two standard chemotherapy drugs, gemcitabine and nab-paclitaxel. Fox News described the study as a phase 1/2 trial.",
+      "Tumors shrank or disappeared in 60.7 percent of patients, and in 8.2 percent they could no longer be seen on scans, according to Euronews and Fox News. The disease was held in check, either shrinking or not growing, in 90.2 percent. The median time before the cancer began to worsen was 12.8 months, and 76.6 percent of patients were alive a year after starting treatment. Patients were followed for about 18 months on average, with data collected up to September 28, 2026.",
+      "Those numbers stand out against the usual course of the disease. Standard chemotherapy shrinks tumors in roughly 23 to 42 percent of patients with spread disease, and most tumors begin growing again within five or six months, Euronews reported. Most such patients live eight to 11 months, and only about 3 percent survive five years after diagnosis.",
+      "The most common side effects were skin rash, diarrhoea and fatigue, along with low blood counts linked to the chemotherapy. Researchers said these could be managed with standard care, and only 5 percent of patients stopped treatment because of side effects from daraxonrasib.",
+      "## Promising, but not yet proof",
+      "The results were presented in November at the EORTC-NCI-AACR cancer symposium in Barcelona; Euronews dates the presentation to November 19 and Fox News to November 20. The lead researcher, Dr. Wungki Park, a gastrointestinal oncologist at Memorial Sloan Kettering Cancer Center in New York, said the combination produced strong responses in many patients. The symposium's chair, Professor Elena Garralda, said the findings suggest that drugs aimed at genetic targets can be combined with treatments already in use.",
+      "The researchers were careful about the limits. The trial had no comparison group receiving chemotherapy alone, so it cannot show that the combination helps patients live longer than standard care. A large international trial, RASolute-303, is now comparing chemotherapy alone with daraxonrasib alone and with the two combined. Similar RAS changes occur in some lung, bowel, bile duct and gynaecological cancers, and each would need its own trials."
+     ],
+     "w": "Pancreatic cancer kills most patients within a year of spreading, so a treatment that controls the disease in nine of ten patients for months would be a major advance if larger trials confirm it.",
+     "x": "Results from the randomised RASolute-303 trial will show whether the early responses translate into longer survival than chemotherapy alone.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/30/early-clinical-trial-experimental-drug-plus-chemo-may-greatly-shrink-pancreatic-tumours"
+      },
+      {
+       "n": "Fox News",
+       "u": "https://www.foxnews.com/health/new-drug-combo-shrinks-tumors-most-patients-aggressive-cancer-type"
+      }
+     ],
+     "art": {
+      "id": "nga-57022",
+      "src": "https://api.nga.gov/iiif/ad49efa3-2daf-4b3e-a673-7ee17e29789c/full/!1280,1280/0/default.jpg",
+      "title": "The Young Doctor",
+      "artist": "Eastman Johnson",
+      "year": "probably c. 1848",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.euronews.com/2026/12/30/early-clinical-trial-experimental-drug-plus-chemo-may-greatly-shrink-pancreatic-tumours",
+     "m": 2
+    },
+    {
+     "k": "Technology · AI",
+     "h": "China's lawmakers begin debating the country's first broad AI law",
+     "d": "The 81-article draft would put national oversight of artificial intelligence under one statute, giving Beijing a single legal framework as other powers write their own rules.",
+     "b": [
+      "China's top legislature has begun reviewing the country's first comprehensive law on artificial intelligence, a draft that would replace a patchwork of sector rules with a single national framework.",
+      "The draft Artificial Intelligence Law was submitted on Monday, December 28, to the Standing Committee of the National People's Congress for a first reading, China Daily reported. It runs to 81 articles in six chapters, according to official reports summarised by the European legal research site CEA Digital Law. The committee's session runs from December 28 to 31.",
+      "## What the draft says",
+      "According to China Daily, the draft would set up a national coordination mechanism for AI and stresses balancing development with security. It calls for stronger innovation, scientific assessment of AI's effects on society and a tiered, classified system of governance, with what the paper called a scientific, effective and adaptable regulatory regime. It also contains general provisions on AI ethics and safety, and sets out legal liability for conduct that creates security risks or leads to serious consequences.",
+      "The South China Morning Post, citing the state news agency Xinhua, reported that the draft covers AI development, governance and international cooperation, and leaves room for the technology to grow across industries. It describes the goal as AI that remains centred on people and directed toward the good. CEA Digital Law said the draft would apply risk controls across the whole life cycle of AI systems and set specific rules for key technologies.",
+      "On the world stage, the draft encourages international cooperation and calls for a fair and reasonable global system for regulating AI with broad international participation, China Daily reported.",
+      "## A first step, not a final law",
+      "A first reading is only the start. Nothing has been adopted, there is no date for the law to take effect, and the full text has not yet been published, CEA Digital Law noted. The published summaries do not say who presented the draft to the committee or which agencies would enforce it, so until the text is released, companies and outside lawyers can judge it only from official accounts.",
+      "Until now China has governed AI through narrower measures, including interim rules on generative AI from 2023 and rules on labelling AI-generated content from 2025. A single law would bring those under one roof and invite comparison with the European Union's AI Act of 2024, a parallel CEA Digital Law drew.",
+      "The draft arrives as competition over AI hardware sharpens. A new U.S. law restricting China's access to advanced chips and chipmaking equipment takes effect on Friday, the Associated Press reported, after President Donald Trump allowed it to pass without his signature. Chip stocks fell on Tuesday ahead of that deadline, and Nvidia's shares are down about a quarter this year, according to the AP."
+     ],
+     "w": "The law would give Beijing one statute for a technology it treats as strategic, and its call for global rules shows China wants a hand in shaping how AI is governed beyond its borders.",
+     "x": "Watch for publication of the full draft text and a call for public comment, followed by a second reading at a later session of the Standing Committee.",
+     "src": [
+      {
+       "n": "China Daily",
+       "u": "https://global.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html"
+      },
+      {
+       "n": "South China Morning Post",
+       "u": "https://scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+      },
+      {
+       "n": "CEA Digital Law",
+       "u": "https://ceadigilaw.org/en/blog/chinas-first-draft-ai-law-reaches-the-npc-standing-committee/"
+      },
+      {
+       "n": "Yahoo Finance (AP)",
+       "u": "https://ca.finance.yahoo.com/news/asian-shares-mostly-advance-despite-071606640.html"
+      }
+     ],
+     "art": {
+      "id": "nga-52561",
+      "src": "https://api.nga.gov/iiif/20a7829b-bd06-4a5f-8c01-2db19d600ccb/full/!1280,1280/0/default.jpg",
+      "title": "Philosopher Seated, with Globe, Book, and Compass",
+      "artist": "Giovanni Battista Tiepolo",
+      "year": "1696",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://global.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin slips to $48,000 as Seoul tallies record North Korean thefts",
+     "d": "South Korea's spy agency says Pyongyang stole a record of nearly $7 billion in digital assets in 2026, most of it in a single raid on the exchange Binance.",
+     "b": [
+      "Bitcoin traded near $48,000 early on Wednesday, December 30, just over 2 percent lower than a day earlier, according to CoinGecko data cited by CryptoTicker. Ether fell almost 3 percent to about $1,540. On Coinbase, bitcoin moved between $47,676 and $49,240 over 24 hours.",
+      "The two largest cryptocurrencies are ending a poor year. Bitcoin cost about $87,000 a year ago, Fortune reported, putting it down roughly 45 percent. A widely watched gauge of market mood, the Crypto Fear and Greed Index, fell to 10 on a scale of 100, deep in what its makers call extreme fear. High borrowing costs have added pressure: the yield on the 10-year U.S. Treasury note closed above 5 percent on Tuesday, the Associated Press reported.",
+      "## A record year for Pyongyang's hackers",
+      "South Korea's National Intelligence Service said on Tuesday that North Korea stole 9.3 trillion won in virtual assets from overseas companies in 2026, the most on record. Reuters put the figure at about $6.95 billion, according to The Next Web, while Bitcoin Magazine, citing the Korean outlet Herald Business, converted it to $6.96 billion. Pax reported on December 27 on a private estimate of the year's thefts; this is the first official tally from Seoul.",
+      "Most of the total came from one attack. Hackers drained Binance wallets on ten blockchains on October 29, moving most of the money within about 20 minutes, according to the blockchain analysis firm TRM Labs, cited by The Next Web. Bitcoin Magazine valued the haul at about $6.3 billion, roughly nine-tenths of the agency's figure. Binance covered customer losses from its own reserves. The U.S. Justice Department said in November that a North Korean group the FBI calls TraderTraitor stole more than $6 billion from the exchange.",
+      "The intelligence service called 2026 a structural turning point because of hackers' growing use of artificial intelligence tools, which it said drove a surge in data breaches. TRM Labs has estimated North Korea's 2026 thefts at $7.41 billion, up from $1.82 billion in 2025.",
+      "## Following the money",
+      "Governments have clawed some of it back. In November the Justice Department moved to seize more than $1.1 billion in stolen USDC, a dollar-pegged stablecoin, and said the United States had helped freeze, seize or recover more than $2.9 billion in total, Bitcoin Magazine reported. U.S. officials have said North Korea launders its proceeds through cross-chain bridges, mixing services and exchanges, with help from facilitators in several Asian countries and Russia.",
+      "The hackers' targets go well beyond exchanges. North Korean groups have also gone after government bodies, key facilities and manufacturing and defence companies, often by exploiting flaws in software and security devices or the weaker networks of suppliers, The Next Web reported."
+     ],
+     "w": "Crypto theft has become one of North Korea's largest sources of hard currency, which turns exchange security into a question of sanctions enforcement and regional security.",
+     "x": "Watch U.S. and South Korean efforts to trace and seize the Binance proceeds, and whether bitcoin holds above its Monday low of about $47,600 as the Fed's minutes and year-end trading test sentiment.",
+     "src": [
+      {
+       "n": "Bitcoin Magazine",
+       "u": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026"
+      },
+      {
+       "n": "The Next Web",
+       "u": "https://thenextweb.com/news/north-korea-record-crypto-theft-nis-report"
+      },
+      {
+       "n": "CryptoTicker",
+       "u": "https://cryptoticker.io/en/crypto-market-december-30-2026/"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-bitcoin-12-29-2026/"
+      }
+     ],
+     "art": {
+      "id": "bruegel-avarice",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Avarice_%28Avaritia%29%2C_from_the_series_The_Seven_Deadly_Sins_MET_DP818268.jpg/1280px-Avarice_%28Avaritia%29%2C_from_the_series_The_Seven_Deadly_Sins_MET_DP818268.jpg",
+      "title": "Avarice, from The Seven Deadly Sins",
+      "artist": "Pieter Bruegel the Elder",
+      "year": "1558",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
+     "m": 2
+    }
+   ],
+   "id": "20261230-am",
+   "label": "Wednesday, December 30, 2026",
+   "published": "2026-12-30T12:48:05+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-29",
    "plate": {
