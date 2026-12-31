@@ -1,6 +1,252 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2026-12-31",
+   "plate": {
+    "id": "turner-snowstorm",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg/1280px-Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
+    "title": "Snow Storm: Steam-Boat off a Harbour’s Mouth",
+    "artist": "J. M. W. Turner",
+    "year": "1842",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Iran",
+     "h": "Iran warns it is ready for war as Trump weighs a return to strikes",
+     "d": "Tehran answered reports of new American attack plans with defiance, while its army claimed that seven tankers had hit mines near Hormuz.",
+     "b": [
+      "Iran's foreign minister, Abbas Araghchi, said on Thursday that his country was more prepared for war than at any time before, responding to reports that President Donald Trump is seriously considering a return to large-scale strikes. \"Do not threaten us,\" he said, according to Reuters. He spoke in the southern city of Minab at a ceremony for victims of a February air strike on a school, Iranian state broadcaster IRIB reported, as cited by The Express Tribune.",
+      "The New York Times reported that Trump had not made a final decision and that he had weighed resuming strikes at several points this year before pulling back. The report followed Wednesday's meeting between the president and his senior advisers at Mar-a-Lago, covered in Pax's morning edition. One option under discussion, according to the Times as cited by The National Desk, is a strike on Pickaxe Mountain, a suspected underground site where Israel believes Iran keeps part of its enriched uranium.",
+      "Diplomacy appears stuck. Vice President JD Vance and Treasury Secretary Scott Bessent wrote to Tehran earlier this month urging talks within days and received no substantive answer, the Times said. Araghchi, for his part, said he saw no seriousness on the American side and called the strike reports an attempt to undermine diplomacy, Reuters reported.",
+      "## Mines in the strait",
+      "Iran's army said seven tankers had caught fire after striking naval mines in the Strait of Hormuz since 11:30 p.m. on Wednesday, according to Iranian state media cited by Reuters, which said it could not verify the claim. The military warned that ships using routes it has not approved would face more explosions. Earlier this month, U.S. Central Command disputed an Iranian claim that five tankers had hit mines, saying the main shipping lanes had been cleared earlier in the year. The U.S. military said on Monday that it had destroyed an Iranian sea drone suspected of trying to lay mines.",
+      "The Times described the fighting around the strait as the most intense since the summer, with Iranian drones and missiles hitting as many as five commercial ships a day in December. The war began on February 28, and a June ceasefire fell apart within weeks, Reuters noted. An American naval blockade of Iranian ports remains in force.",
+      "Israel's military has raised its readiness over the past week, the Times reported, and Israeli officials believe Iran would treat Israel as a participant in any new American attack. Oil prices rose about 6 percent on Thursday on the strike reports, according to Reuters."
+     ],
+     "w": "A renewed American campaign would end months of uneasy stalemate and could draw in Israel and more Gulf shipping, with direct effects on world energy prices.",
+     "x": "Democrats take control of Congress on January 3 and have promised to try to limit the president's war powers. Watch for a White House decision and for further incidents in the strait.",
+     "src": [
+      {
+       "n": "Reuters (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/iran-warns-ready-return-war-124638826.html"
+      },
+      {
+       "n": "Reuters (via Al-Monitor)",
+       "u": "https://www.al-monitor.com/originals/2026/12/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz"
+      },
+      {
+       "n": "The New York Times (via Business Standard)",
+       "u": "https://www.business-standard.com/amp/world-news/trump-weighs-fresh-major-strikes-on-iran-amid-stalled-diplomatic-efforts-126123100112_1.html"
+      },
+      {
+       "n": "The Express Tribune",
+       "u": "https://tribune.com.pk/story/2648261/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz"
+      },
+      {
+       "n": "The National Desk",
+       "u": "https://thenationaldesk.com/news/americas-news-now/trump-weighs-striking-iran-again-as-showdown-over-war-powers-nears"
+      }
+     ],
+     "art": {
+      "id": "nga-38382",
+      "src": "https://api.nga.gov/iiif/428ddafe-15f5-493c-8e00-f709b6c1d47b/full/!1280,1280/0/default.jpg",
+      "title": "Equestrian Portrait of Don Juan de Austria",
+      "artist": "Jusepe de Ribera",
+      "year": "1648",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/world/articles/iran-warns-ready-return-war-124638826.html",
+     "m": 2
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Russia and Ukraine finish a prisoner swap as the truce largely holds",
+     "d": "Each side freed another 350 soldiers on Thursday, and the front grew quieter on the ceasefire's first full day despite accusations of breaches.",
+     "b": [
+      "Russia and Ukraine each released 350 more prisoners of war in Belarus on Thursday, completing a two-day exchange of 700 per side, Al Jazeera and the Turkish news agency Anadolu reported. The handover took place at the Novaya Guta crossing on the border between Belarus and Ukraine, Anadolu said, and Russia's Defence Ministry credited the United States and the United Arab Emirates with mediating.",
+      "President Volodymyr Zelensky thanked the United States for helping to secure the agreements, according to Anadolu. The Associated Press, cited by Al Jazeera, counts more than 3,400 prisoners from both countries freed since mid-December, the largest series of exchanges since Russia's full-scale invasion in February 2022. Ukraine's human rights commissioner, Dmytro Lubinets, said 11,698 Ukrainians, among them 915 civilians, had been brought home since the invasion began.",
+      "The swap fell on the first full day of a 48-hour New Year ceasefire, which began at 11:01 p.m. Kyiv time on Wednesday and is due to end at the same hour on Friday, The Defense Post reported, citing Ukraine's General Staff. It is the second of three short holiday truces brokered by Washington.",
+      "## A quieter front",
+      "The truce appeared to be largely holding, though not without incident. Ukraine's General Staff listed no violations in its Thursday morning report, according to The Defense Post. Russia's Defence Ministry later accused Ukrainian forces of breaking the ceasefire 420 times while acknowledging that fighting along the front had eased, Al Jazeera reported; Ukraine did not immediately respond. Kharkiv's mayor, Ihor Terekhov, said a Russian drone had struck a car, killing a child and wounding the father, who was driving, and another child. AFP reporters in Kyiv heard no air raid sirens on Thursday.",
+      "The days before the truce were hard. Russian strikes on the power grid left hundreds of thousands of households without electricity, heating or running water, and repairs were continuing, said Artem Nekrasov, Ukraine's first deputy energy minister. The UN human rights chief, Volker Türk, urged both sides to respect the ceasefire in full.",
+      "More releases are planned. Davyd Arakhamia, who leads the governing party in parliament, said another exchange of 500 prisoners per side is expected around January 7, and Yuri Ushakov, a foreign policy adviser to Vladimir Putin, said a new round of American-mediated talks could take place as early as January."
+     ],
+     "w": "Each exchange sends soldiers home to their families and builds a little trust between two governments that have made scant progress toward a lasting peace.",
+     "x": "The ceasefire ends late on Friday, Kyiv time. A third truce is planned around Orthodox Christmas on January 7, together with the next 500-for-500 exchange.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/31/ukraine-russia-new-year-ceasefire/"
+      },
+      {
+       "n": "Anadolu (via Yeni Şafak)",
+       "u": "https://en.yenisafak.com/world/russia-and-ukraine-complete-1400-prisoner-swap-in-second-phase-3727391"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+      }
+     ],
+     "art": {
+      "id": "nga-34956",
+      "src": "https://api.nga.gov/iiif/676fa96e-ad4e-4209-b985-ae0c15f5d902/full/!1280,1280/0/default.jpg",
+      "title": "The Return of the Prodigal Son",
+      "artist": "Bartolomé Esteban Murillo",
+      "year": "1667/1670",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+     "m": 2
+    },
+    {
+     "k": "Markets · Bonds",
+     "h": "Ten-year Treasury yield set for first year-end above 5% since 2001",
+     "d": "An oil spike on Iran fears pushed borrowing costs higher and dragged Wall Street down about 1 percent on the last trading day of 2026.",
+     "b": [
+      "Yields on U.S. government bonds rose sharply on Thursday, the final trading day of 2026, as a jump in oil prices on reports of possible new American strikes on Iran revived worries about inflation. The yield on the 10-year Treasury note, a benchmark for mortgages and corporate loans, climbed as high as 5.14 percent, its highest since November 17, Investing.com reported. It had ended Wednesday at about 5.07 percent, according to Quartz. Yahoo Finance's market data put it near 5.18 percent late in the New York morning.",
+      "Citing Bloomberg, Quartz said the yield was on track to close a year above 5 percent for the first time since 2001. The 2-year yield, which follows expectations for Federal Reserve policy, touched 4.951 percent and was set to rise by about 1.46 percentage points over the year, Investing.com said.",
+      "Stocks fell. At 11:32 a.m. Eastern time, the S&P 500 was down 1.2 percent at about 7,247, the Dow Jones Industrial Average was off 1.1 percent at about 49,431 and the Nasdaq Composite had lost 1.4 percent, according to Yahoo Finance, which said U.S. crude futures rose about 6 percent in the morning. Through Wednesday's close, the S&P 500 was up 6.9 percent for the year, the Nasdaq 6.4 percent and the Dow 3.3 percent.",
+      "## A year of rising rates",
+      "The climb in yields reflects a sharp turn at the Federal Reserve. The central bank raised its benchmark rate by a quarter point in September, its first increase since 2023, and again in December, to a range of 4 to 4.25 percent, Investing.com noted. Minutes of the December meeting, released on Wednesday, showed that a solid majority of officials saw a need for further increases in 2027, and markets are pricing in at least two more quarter-point rises by mid-2027.",
+      "Strategists at Charles Schwab, cited by Investing.com, have pointed to a resilient economy, stubborn inflation, rising yields abroad and heavy government borrowing as the forces behind higher long-term rates. Those rates set the cost of much of the economy's borrowing, from home loans to Washington's own debt.",
+      "The bond market closes early, at 2 p.m. Eastern, and U.S. markets are shut on Friday for New Year's Day."
+     ],
+     "w": "Long-term rates above 5 percent make borrowing dearer for households, companies and the federal government, and a wider war with Iran could push oil and rates higher still.",
+     "x": "Markets reopen on Monday, January 4. Watch the Fed's January meeting, where traders put the odds of another increase at about 85 percent, according to Investing.com.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+      },
+      {
+       "n": "Investing.com",
+       "u": "https://ca.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5033154"
+      },
+      {
+       "n": "Quartz",
+       "u": "https://qz.com/treasury-10-year-yield-end-2026-above-5-123126"
+      }
+     ],
+     "art": {
+      "id": "nga-46120",
+      "src": "https://api.nga.gov/iiif/4f19b8fc-4d02-4d7f-8933-647ecabd2326/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Young Man",
+      "artist": "Hans Holbein the Younger",
+      "year": "c. 1520/1530",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+     "m": 2
+    },
+    {
+     "k": "Politics · Prediction markets",
+     "h": "New law bars U.S. prediction markets from bets on war and death",
+     "d": "The DEATH BETS Act, passed without dissent, targets insider profits from military secrets, but offshore platforms remain beyond its reach.",
+     "b": [
+      "President Donald Trump has signed a law that forbids federally regulated prediction markets from offering contracts tied to war, terrorism, assassination, U.S. military operations or a person's death, its Senate sponsors announced on Wednesday. Accounts differ on the exact day of the signing: Senator Adam Schiff's office dated its announcement December 30, Gadget Review, citing Politico, said the White House announced it on Tuesday night, and Reason said it happened on Monday.",
+      "The measure, known as the DEATH BETS Act, was written by Schiff, a California Democrat, and John Curtis, a Utah Republican. The Senate passed it unanimously in November and the House approved it by voice vote on December 21, the Deseret News reported. Schiff's office called it the first law regulating prediction markets passed by the current Congress.",
+      "Prediction markets sell contracts that pay out depending on whether an event happens. They are overseen by the Commodity Futures Trading Commission, which until now had discretion over contracts on war, terrorism and assassination. According to Reason, the commission had barred such contracts since 2011 but this month replaced that blanket ban with a case-by-case review. The new law removes the discretion and adds a ban on contracts expected to resolve mainly on someone's death.",
+      "## Fears of insider trading",
+      "Schiff introduced the bill in March after Kalshi, a regulated exchange, listed a contract on whether Iran's supreme leader, Ali Khamenei, would leave office, Reason said. Its backers argue that such markets let people with classified knowledge profit from it. In one case, an Army master sergeant was charged in April over more than $400,000 in Polymarket winnings tied to the U.S. capture of Nicolás Maduro; a jury this month convicted him of wire fraud and acquitted him on four insider-trading counts, Reason reported. \"There is no justification for gambling on lives,\" Schiff said.",
+      "The law has limits. It does not touch sports contracts, which are the subject of separate litigation, and platforms based outside the United States may not have to comply, Gadget Review reported, citing The Hill. Reason, citing Reuters, said 61 newly created accounts on Polymarket's international exchange bet on a U.S. strike shortly before American forces bombed a Cuban naval facility on Monday.",
+      "Kalshi backed the bill, noting that its own rules already ban such bets, while gaming industry groups opposed it out of concern for state and tribal oversight of sports betting, according to the Deseret News."
+     ],
+     "w": "With American forces in action against Iran and Cuba, the law tries to stop anyone from turning secret knowledge of military plans into a payout.",
+     "x": "Watch how the CFTC applies the law, which also lets it ban comparable contracts, and whether Congress moves against offshore platforms.",
+     "src": [
+      {
+       "n": "Office of Sen. Adam Schiff",
+       "u": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/"
+      },
+      {
+       "n": "Reason",
+       "u": "https://reason.com/2026/12/31/trump-signs-bill-banning-death-bets-on-prediction-markets-they-were-already-effectively-banned/"
+      },
+      {
+       "n": "Deseret News",
+       "u": "https://www.deseret.com/politics/2026/12/21/congress-bans-prediction-market-bets-on-deaths-assassinations/"
+      },
+      {
+       "n": "Gadget Review (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/options/articles/trump-signs-law-banning-death-152232118.html"
+      }
+     ],
+     "art": {
+      "id": "nga-111638",
+      "src": "https://api.nga.gov/iiif/bf9843af-1922-483f-8b6b-ccfa852de356/full/!1280,1280/0/default.jpg",
+      "title": "The Card Sharp on the Boulevard",
+      "artist": "Louis-Léopold Boilly",
+      "year": "1806",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin gives back part of its rally as bond yields climb",
+     "d": "The largest cryptocurrency slipped below $50,000 again as investors pulled back from risk, closing a year in which it lost about 42 percent.",
+     "b": [
+      "Bitcoin surrendered some of its overnight gains on Thursday as a jump in U.S. bond yields and oil prices pushed investors away from risky assets. It traded near $49,300 at 11:32 a.m. Eastern time, still up about 1.4 percent over 24 hours, according to Yahoo Finance market data, after touching about $51,650 overnight on Coinbase, The Company Chronicle reported. Earlier, at about 8:45 a.m. Eastern, CoinGecko data cited by The Crypto Times put bitcoin near $50,870 and ether near $1,637, up 3.8 percent over 24 hours.",
+      "The overnight jump, reported in Pax's morning edition, came largely from traders who had bet on falling prices and were forced to buy back. Such liquidations totalled about $587 million across the crypto market over 24 hours, according to CoinGlass data cited by The Crypto Times.",
+      "The retreat came as the 10-year Treasury yield rose to its highest since mid-November after reports that President Donald Trump was weighing new strikes on Iran. Higher returns on safe government bonds tend to weigh on assets that pay no interest, such as bitcoin.",
+      "It has been a hard year for crypto. Bitcoin began 2026 near $87,500 on Coinbase and is down about 42 percent, while ether is down about 45 percent, The Company Chronicle calculated. U.S. spot bitcoin exchange-traded funds have lost a net $7.3 billion or so this year, putting them on course for their first annual outflow since they launched in January 2024, according to SoSoValue data cited by the same outlet.",
+      "## A hack tied to quantum-proofing",
+      "Separately, Bittensor, a blockchain network built around artificial intelligence, restarted after an 11-hour halt on Wednesday that followed the theft of about 230,000 of its TAO tokens, worth roughly $36 million, CoinDesk and Cryptonews reported. Co-founder Jacob Steeves said the evidence pointed to a flaw in RISC Zero, outside software used to check proofs when users moved accounts to new keys meant to resist future quantum computers. RISC Zero had disclosed the flaw and issued a fix on December 15, but Bittensor was still running the affected version, Cryptonews said.",
+      "About 91,000 TAO has been recovered, and Steeves pledged to repay affected users in TAO over the coming weeks. Coinbase disabled TAO trading and staking, and the South Korean exchanges Upbit and Bithumb suspended deposits and withdrawals. The theft comes as bitcoin's developers debate a separate proposal, known as Waystone, to protect that network against quantum attacks."
+     ],
+     "w": "Bitcoin's swings with bond yields and Iran headlines show how closely it now tracks wider markets, and the Bittensor theft shows that even defensive security upgrades can open new holes.",
+     "x": "Crypto trades through the holiday. Watch whether bitcoin holds between $49,000 and $51,000 into the new year, and for Bittensor's promised technical account of the attack.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+      },
+      {
+       "n": "The Crypto Times",
+       "u": "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/"
+      },
+      {
+       "n": "The Company Chronicle",
+       "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack"
+      },
+      {
+       "n": "Cryptonews (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/crypto/articles/bittensor-halts-chain-230-000-142613622.html"
+      }
+     ],
+     "art": {
+      "id": "nga-152788",
+      "src": "https://api.nga.gov/iiif/8a2d7465-fd24-4b84-b6af-0f611ed4f803/full/!1280,1280/0/default.jpg",
+      "title": "Head of Dr. Bauer",
+      "artist": "Ernst Ludwig Kirchner",
+      "year": "1933",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+     "m": 2
+    }
+   ],
+   "id": "20261231-pm",
+   "label": "Thursday, December 31, 2026",
+   "published": "2026-12-31T17:44:23+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2026-12-31",
    "plate": {
