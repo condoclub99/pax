@@ -1,6 +1,315 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2026-12-31",
+   "plate": {
+    "id": "mengs-history",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Anton_Raphael_Mengs%2C_The_Triumph_of_History_over_Time_%28Allegory_of_the_Museum_Clementinum%29%2C_ceiling_fresco_in_the_Camera_dei_Papiri%2C_Vatican_Library%2C_1772_-_M0tty.jpg/1280px-thumbnail.jpg",
+    "title": "The Triumph of History over Time",
+    "artist": "Anton Raphael Mengs",
+    "year": "1772",
+    "pos": "50% 35%"
+   },
+   "stories": [
+    {
+     "k": "Markets · Oil",
+     "h": "Oil ends 2026 up more than 40% as Iran fears drag stocks lower",
+     "d": "Crude's biggest annual climb in five years, driven by the war with Iran, now hangs over inflation, interest rates and the new year's markets.",
+     "b": [
+      "Wall Street closed out 2026 with a fourth straight losing session on Thursday, as a jump in oil prices on reports of possible new American strikes on Iran pushed investors away from shares. The Dow Jones Industrial Average fell 0.88 percent to 49,520.78, the S&P 500 lost 0.90 percent to 7,265.61 and the Nasdaq Composite dropped 0.96 percent to 24,493.17, according to Yahoo Finance market data.",
+      "The losses trimmed what was still a positive year. The S&P 500 finished 2026 up about 6.1 percent, the Nasdaq about 5.3 percent and the Dow about 3 percent, Yahoo Finance reported. The S&P 500 set 28 record highs during the year, the last of them in October, but December was its fourth monthly decline in a row. Semiconductor shares were the standout, with the Philadelphia chip index up nearly 32 percent for the year.",
+      "## The year of the oil shock",
+      "Oil moved the other way. Crude futures rose about 6 percent on Thursday after The New York Times reported that President Donald Trump was weighing a fresh round of attacks on Iran. By mid-morning in London, Brent crude, the international benchmark, was up 6.1 percent at $89.46 a barrel, and U.S. crude was up 6.2 percent at $81.12, Reuters reported. Both were heading for their largest annual gains since 2021: about 47 percent for Brent and 41 percent for U.S. crude, by Reuters' count. Yahoo Finance put Brent's gain for the year at a little over 48 percent.",
+      "The war with Iran, which began on February 28, has kept traffic through the Strait of Hormuz restricted ever since, Euronews noted. Thursday's jump also followed Houthi attacks on Saudi sites. \"Whether Trump attacks on Iran again remains to be seen,\" Ole Hansen, head of commodity strategy at Saxo Bank, told Reuters, adding that 2027 would likely begin with a great deal of geopolitical uncertainty.",
+      "Bond markets reflected the same worry. The yield on the 10-year Treasury note stood near 5.2 percent, Yahoo Finance data showed, after rising more than a full percentage point over the year. The U.S. dollar index gained about 9 percent in 2026, its best year since 2015. Federal Reserve minutes released on Wednesday showed officials concerned that inflation risks in 2027 lean to the upside."
+     ],
+     "w": "Expensive oil feeds directly into inflation, and inflation is what has kept the Fed raising rates. A renewed fight with Iran would test both.",
+     "x": "U.S. markets are closed on Friday for New Year's Day and reopen on Monday, January 4. Watch for a White House decision on Iran and for further attacks on Gulf shipping.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+      },
+      {
+       "n": "Reuters (via Euronext)",
+       "u": "https://live.euronext.com/en/financial-news/oil-prices-6-after-report-us-weighing-new-iran-strikes"
+      },
+      {
+       "n": "Euronews (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/energy/articles/oil-prices-jump-more-4-084154987.html"
+      },
+      {
+       "n": "Asharq Al-Awsat",
+       "u": "https://english.aawsat.com/business/5358797-oil-prices-5-after-report-us-weighing-new-iran-strikes"
+      }
+     ],
+     "art": {
+      "id": "wright-forge",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Joseph_Wright_of_Derby_%281734-1797%29_-_An_Iron_Forge_-_T06670_-_Tate.jpg",
+      "title": "An Iron Forge",
+      "artist": "Joseph Wright of Derby",
+      "year": "1772",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+     "m": 2
+    },
+    {
+     "k": "War · Cuba",
+     "h": "Trump says Israel warned him Cuban drones could reach Mar-a-Lago",
+     "d": "The president confirmed an Israeli warning that American agencies never corroborated, days after U.S. jets struck military sites in Havana.",
+     "b": [
+      "President Donald Trump has confirmed that he was briefed on Israeli intelligence suggesting that drones from Cuba could be used to attack Mar-a-Lago, his estate in Palm Beach, Florida, NBC News reported on Thursday, according to the Times of Israel. Trump played down the danger. \"It's not dangerous as long as we know about it,\" he said, adding that the United States had strong defenses.",
+      "Reuters first reported the briefings on Tuesday, citing three people with direct knowledge. According to that account, Israeli intelligence officials told Trump in the summer of 2025, after the 12-day war with Iran, that Iran had supplied drones to Cuba that could be used against targets in the United States. Two of the sources said Mar-a-Lago was named as one possible target.",
+      "## Doubts about the threat",
+      "American intelligence agencies did not corroborate the Israeli assessment, Reuters reporter Erin Banco wrote, as cited by The National News Desk. Israel Hayom reported that U.S. officials have mostly tracked Cuba's defense ties with Russia and China rather than Iran, and that experts who follow the subject describe Cuba's drone technology as rudimentary and outdated. Two other sources told Reuters that Havana had tried to obtain Iranian technology, but that there was no confirmation drones had arrived or that Tehran planned an attack.",
+      "Benjamin Netanyahu, who was Israel's prime minister when the briefings reportedly took place and now leads the opposition, denied knowing of any threat to the United States from Cuba or discussing one with Trump, the Times of Israel reported. Israel, Cuba and Iran's mission to the United Nations did not respond to requests for comment, according to Israel Hayom.",
+      "The disclosure follows American strikes early on Monday, December 28, on a naval shipyard in Havana and what the White House described as warehouses holding offensive missiles. Speaking at Mar-a-Lago that day, Trump said Cuba's drone program was receiving help from foreign adversaries but declined to name them. Reuters said it could not determine whether the Israeli material influenced the decision to strike. Lawmakers in Washington are divided over the attack, with some calling it necessary for national security and others calling for the president's impeachment."
+     ],
+     "w": "The administration's case for striking Cuba rests partly on threats that American agencies have not confirmed, which will shape the debate in Congress over war powers.",
+     "x": "Watch for any public release of the intelligence behind the strikes and for congressional moves to limit further military action against Cuba in January.",
+     "src": [
+      {
+       "n": "Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-was-briefed-on-israeli-intel-that-cuban-drones-could-target-mar-a-lago/"
+      },
+      {
+       "n": "Israel Hayom",
+       "u": "https://www.israelhayom.com/2026/12/30/israeli-intelligence-iran-drones-cuba-trump/"
+      },
+      {
+       "n": "The National News Desk (KOMO)",
+       "u": "https://komonews.com/news/nation-world/trump-saw-israeli-intelligence-that-iran-gave-drones-to-cuba-to-attack-mar-a-lago-report-reuters-china-russia-israel-rrt"
+      }
+     ],
+     "art": {
+      "id": "redon-eyeballoon",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg/1280px-Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg",
+      "title": "The Eye, Like a Strange Balloon",
+      "artist": "Odilon Redon",
+      "year": "1878",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-was-briefed-on-israeli-intel-that-cuban-drones-could-target-mar-a-lago/",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · China",
+     "h": "Xi softens his words on Taiwan in his New Year message",
+     "d": "China's leader traded last year's talk of an unstoppable reunification for an appeal to Taiwanese, ahead of a party congress expected to extend his rule.",
+     "b": [
+      "Chinese leader Xi Jinping used his New Year address, broadcast on state television on Thursday evening, to express hope that more people in Taiwan would get involved in promoting peaceful relations across the Taiwan Strait and the cause of what Beijing calls reunification, according to the official text published by Xinhua.",
+      "The wording was gentler than a year ago. In his previous New Year message, Xi declared that reunification was unstoppable, the Associated Press noted, and the Seoul Economic Daily described this year's language as relatively softer. Xi gave no timeline. China claims the self-governed island as its territory and has not ruled out force to take it.",
+      "## A year of milestones ahead",
+      "Xi said China's economy had kept growing despite headwinds, with output projected at around 148 trillion yuan, about $22 trillion, for 2026. Xinhua reported growth of 4.6 percent, according to the AP. He said China had kept oil and consumer prices generally stable through the global energy shock, and he highlighted artificial intelligence, describing domestic computing clusters and large models as advancing quickly.",
+      "He also pointed to 2027 as a year of political significance. The Communist Party will hold its 21st National Congress, at which Xi is widely expected to secure a fourth term, the AP reported, and the People's Liberation Army will mark its centenary. Xi repeated his goal of building a world-class military.",
+      "On foreign affairs, Xi praised a meeting in Shenzhen in November between the leaders of China, Russia and the United States, which produced what he called the Declaration Toward Peace. He did not mention the war in Ukraine or the American war with Iran, the AP said. Closer to home, he spoke of ordinary concerns such as medical care and care for children and the elderly. \"These matters are always on my mind,\" he said.",
+      "Taiwan's government has recently insisted that the island is its own place, the AP reported, after President Donald Trump suggested the island was part of China. The United States has no formal ties with Taipei but remains its main backer and arms supplier."
+     ],
+     "w": "Beijing's tone toward Taiwan is a closely watched signal of risk in the Pacific, and a softer register comes as Washington's own position appears unsettled.",
+     "x": "The party congress is expected in the second half of 2027. Watch Taipei's formal response and any Chinese military drills around the island in January.",
+     "src": [
+      {
+       "n": "Associated Press (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/xi-calls-more-people-taiwan-130455122.html"
+      },
+      {
+       "n": "Xinhua (full text)",
+       "u": "https://english.news.cn/20261231/b97ea70ea4334db48f265f6116295a19/c.html"
+      },
+      {
+       "n": "Seoul Economic Daily",
+       "u": "https://en.sedaily.com/world/2026/12/31/xi-highlights-economic-resilience-ai-in-new-year-address"
+      },
+      {
+       "n": "CGTN",
+       "u": "https://news.cgtn.com/news/2026-12-31/President-Xi-Jinping-delivers-2027-New-Year-message-1Tkiy6mqKZO/p.html"
+      }
+     ],
+     "art": {
+      "id": "rigaud-louis",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Louis_XIV_Rigaud_Cond%C3%A9_Chantilly.jpg/1280px-Louis_XIV_Rigaud_Cond%C3%A9_Chantilly.jpg",
+      "title": "Louis XIV, King of France",
+      "artist": "Hyacinthe Rigaud",
+      "year": "1701",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/world/articles/xi-calls-more-people-taiwan-130455122.html",
+     "m": 1
+    },
+    {
+     "k": "War · Gaza",
+     "h": "UN rights office says little has changed for Gaza as 2026 ends",
+     "d": "More than a year after the ceasefire, killings, displacement and a tight blockade continue, and talks on disarming Hamas remain stuck.",
+     "b": [
+      "The United Nations human rights office said on Thursday that killings, forced displacement and rights violations against Palestinians continued throughout 2026 in both Gaza and the occupied West Bank, despite the ceasefire that took effect in October 2025. \"Nothing has changed regarding the human rights situation,\" said Ajith Sunghay, who heads the office's mission in the Palestinian territories, according to UN News.",
+      "About 75,000 Palestinians have been killed in Gaza since October 2023, including more than 1,800 since the ceasefire began, according to figures cited by the UN. The Palestinian health ministry recorded 125 deaths in December alone. Israeli airstrikes intensified in the second half of the month, the UN said, mostly hitting tents sheltering displaced families and residential buildings, while other people were killed near the so-called Yellow Line that divides the territory.",
+      "Some 1.4 million people still live in tents or temporary shelters, and Israel continues to restrict the entry of aid and essential goods, the UN said. Sunghay described incidents this year in which infants died of hypothermia and a child drowned in rainwater. More than 80 percent of Gaza's built heritage has been destroyed or damaged, according to the UN.",
+      "## The West Bank",
+      "In the West Bank, the UN counted 79 Palestinians killed by Israeli forces during 2026 and about 2,650 attacks by settlers. Israeli authorities approved 3,104 new housing units in settlements on December 16, and demolitions displaced about 2,200 Palestinians over the year, according to the UN's humanitarian office.",
+      "Prospects for the ceasefire's next stage remain uncertain. Israel's defense minister, Avigdor Liberman, has set an April 15 deadline for Hamas to disarm, The New Arab reported, while Hamas says disarmament must be part of a broader deal covering a permanent ceasefire, Israeli withdrawal and reconstruction. The mandate of a proposed international force for Gaza is still unresolved. Gaza-based analysts quoted by the outlet expect fewer large offensives in 2027 but continued targeted strikes."
+     ],
+     "w": "The ceasefire stopped the war's heaviest fighting but not the dying, and the disarmament impasse leaves Gaza's reconstruction and political future on hold.",
+     "x": "Watch the April 15 disarmament deadline and whether the international force for Gaza gets a mandate in the coming months.",
+     "src": [
+      {
+       "n": "UN News",
+       "u": "https://news.un.org/en/story/2026/12/1169096"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/gaza-enters-2027-little-hope-end-israeli-attacks"
+      }
+     ],
+     "art": {
+      "id": "nga-41665",
+      "src": "https://api.nga.gov/iiif/411fcbf3-4bef-4e34-aa9f-af5817f56d99/full/!1280,1280/0/default.jpg",
+      "title": "The Ponte Salario",
+      "artist": "Hubert Robert",
+      "year": "c. 1775",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.un.org/en/story/2026/12/1169096",
+     "m": 1
+    },
+    {
+     "k": "Health · Global",
+     "h": "WHO tallies a year of real gains in global health",
+     "d": "Vaccines reached millions of missed children and several countries wiped out old diseases, even as attacks on clinics and funding cuts took a toll.",
+     "b": [
+      "The World Health Organization ended 2026 with a list of twelve reasons for optimism about global health, published through UN News, pointing to progress against infectious disease, in maternal care and on tobacco, despite conflicts and tight budgets.",
+      "The largest effort was a campaign known as the Big Catch-Up, which delivered more than 150 million vaccine doses to more than 21 million children in 36 countries who had missed their shots during the COVID-19 pandemic, the WHO said. In a year-end briefing reported by Xinhua, Director-General Tedros Adhanom Ghebreyesus put the figure at nearly 160 million doses.",
+      "## Diseases in retreat",
+      "Several countries reached elimination milestones. Bhutan was certified free of malaria in December, eight countries including Algeria, Libya, Namibia and Tunisia were certified as having eliminated trachoma, a blinding eye infection, and Guyana ended mother-to-child transmission of HIV and syphilis as a public health problem. Tedros said Chile had become the first country in the Americas verified as having eliminated leprosy.",
+      "Against malaria, a study in Ghana, Kenya and Malawi found that vaccination prevented about one in eight deaths among eligible children over four years, and the WHO confirmed the first malaria medicine designed specifically for infants. New HIV infections fell 40 percent between 2010 and 2024, and tuberculosis deaths have dropped 35 percent since 2015. Bangladesh met the 2030 global target for reducing maternal deaths, and global tobacco use is down 27 percent since 2010.",
+      "Average life expectancy stood at 73.3 years in 2023, close to its level before the pandemic. The WHO cautioned, however, that progress toward universal access to health services has slowed. An outbreak of Ebola caused by the Bundibugyo virus in the Democratic Republic of Congo, declared an international emergency on May 17, is still being fought, with trial results for vaccines and treatments expected early in 2027.",
+      "Tedros also said the WHO had verified 1,630 attacks on health care in 22 countries and territories during 2026, killing almost 1,000 people. After deep funding cuts, he said, the agency had restructured to become \"leaner and more focused on its core mandate.\""
+     ],
+     "w": "The figures show that vaccines and patient public health work keep saving lives at enormous scale, even in a year dominated by war and shrinking aid budgets.",
+     "x": "Results from Ebola vaccine and treatment trials in Congo are expected early in 2027, and negotiations on the pandemic agreement's pathogen-sharing annex continue.",
+     "src": [
+      {
+       "n": "UN News (via Eurasia Review)",
+       "u": "https://www.eurasiareview.com/29122026-12-reasons-to-be-optimistic-about-global-health-in-2027/"
+      },
+      {
+       "n": "Xinhua (via The Star)",
+       "u": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises"
+      }
+     ],
+     "art": {
+      "id": "nga-46725",
+      "src": "https://api.nga.gov/iiif/054dd103-4e95-434e-8a84-13c8cd2a1a45/full/!1280,1280/0/default.jpg",
+      "title": "In the Omnibus",
+      "artist": "Mary Cassatt",
+      "year": "1890-1891",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.eurasiareview.com/29122026-12-reasons-to-be-optimistic-about-global-health-in-2027/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin closes 2026 with a second losing year as ETF money leaves",
+     "d": "Rising interest rates, a strong dollar and fears about the security of its cryptography left bitcoin far below its peak at year's end.",
+     "b": [
+      "Bitcoin slipped back below $50,000 on Thursday afternoon, trading near $49,700 after touching about $51,740 overnight, its highest level in 26 days, BBN Times reported. Climbing bond yields, falling stock prices and reports that President Donald Trump was weighing new strikes on Iran pulled it back. At 11:35 a.m. Eastern time it stood at about $49,330, up 1.4 percent over 24 hours, according to Yahoo Finance data. Ether was at about $1,635 on Thursday morning, up 3.7 percent from a day earlier, Fortune reported.",
+      "The year-end bounce did little to change a bruising year. Bitcoin finished 2026 down roughly 43 percent, its first back-to-back annual losses, and about 60 percent below the record above $126,000 it set in October 2025, Yahoo Finance reported. Ether lost about 45 percent over the year, according to Fortune.",
+      "## Why the year went wrong",
+      "Yahoo Finance attributed the slide to higher interest rates, a strong U.S. dollar, Congress's failure to pass a comprehensive law for digital assets and rising concern about security. That last worry came to a head on December 2, when the White House cyber office, the National Security Agency and the Cybersecurity and Infrastructure Security Agency said advances linked to AI affect the security of some cryptography now in use, Bitcoin Magazine reported. The agencies added that they saw no immediate, widespread threat, but bitcoin fell 15 percent the next day.",
+      "Money left the new exchange-traded funds as a result. U.S. spot bitcoin ETFs recorded about $7.3 billion in net outflows in 2026, their first year of withdrawals since they launched in January 2024, according to BBN Times and data from SoSoValue cited by The Company Chronicle. The funds took in a net $35 billion in 2024 and $21 billion in 2025.",
+      "The year ended on a more hopeful technical note. The NSA and four other federal agencies issued follow-up guidance on which encryption systems to replace first, and Bitcoin developers backing rival plans for a quantum-safe upgrade agreed to make the new wallet addresses optional, Yahoo Finance reported. The upgrade is still only a proposal. ETFs took in about $490 million over the last five trading days, according to Farside data cited by Yahoo Finance."
+     ],
+     "w": "Bitcoin's year showed it trading less like a hedge and more like a risk asset, sensitive to rates, oil and war, while its long-term security became a policy question.",
+     "x": "Crypto trades through the holiday. Developers say they aim to draft quantum-upgrade proposals by the end of January, and the Fed meets on January 26 and 27.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/crypto/article/bitcoin-gets-some-year-end-relief-after-a-historically-brutal-2026-162432554.html"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-ethereum-12-31-2026/"
+      },
+      {
+       "n": "BBN Times",
+       "u": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-slips-below-50-000-after-quantum-security-hopes-lift-it-to-a-26-day-high"
+      },
+      {
+       "n": "Bitcoin Magazine",
+       "u": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600"
+      },
+      {
+       "n": "The Company Chronicle",
+       "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
+      }
+     ],
+     "art": {
+      "id": "nga-48579",
+      "src": "https://api.nga.gov/iiif/e4ebe7a4-1966-4eed-8813-3194da4c072d/full/!1280,1280/0/default.jpg",
+      "title": "Clement de Jonghe",
+      "artist": "Rembrandt van Rijn",
+      "year": "1651",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/crypto/article/bitcoin-gets-some-year-end-relief-after-a-historically-brutal-2026-162432554.html",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Time",
+    "h": "Keeping the year's accounts",
+    "d": "On the last day of 2026, leaders and agencies tallied gains and losses, and the old question returned of what a year actually measures.",
+    "b": [
+     "On the last day of the year, the world did its accounts. In Beijing, Xi Jinping read out the size of China's economy and asked, as if to himself, whether medical care was within reach and whether the elderly and the young were cared for well enough. In Geneva, the World Health Organization published its list of reasons for hope: millions of children vaccinated, malaria driven out of Bhutan, trachoma gone from eight more countries. And from the Palestinian territories, a United Nations official reviewing the same twelve months said that nothing had changed.",
+     "All three were true at once. A year is a strange unit for that reason. It is long enough to hold a vaccine campaign that reaches twenty-one million children and short enough that, for a family living in a tent through a second winter, it barely seems to move. The markets closed with their own verdict, measured in percentages, and oil traders priced in a war that had not yet resumed.",
+     "## What a year is",
+     "Augustine, in the eleventh book of his Confessions, admitted that he knew perfectly well what time was until someone asked him to explain it. The past no longer exists, he reasoned, and the future does not yet exist, so the only time we truly hold is a present that vanishes as we try to grasp it. What we call a long or short year, he concluded, is measured in the mind, through memory and expectation.",
+     "Seneca, writing On the Shortness of Life, made the same point more practically. Life is not short, he argued; we make it short by handing it away to busyness and to other people's demands, and then we are startled at how little of it was ever our own. Marcus Aurelius, in his Meditations, pictured time as a river carrying events past so quickly that each is swept away almost as soon as it is seen.",
+     "Tennyson, mourning his friend Arthur Hallam in In Memoriam, gave the turning of the year its most famous English hymn. \"Ring out the old, ring in the new,\" he wrote, and he asked the bells to ring out not only private grief but old feuds, want and the long habit of war. The poem does not pretend that a date can make that happen. It is a prayer, not a report.",
+     "## The same bridge, again",
+     "Claude Monet understood how a single subject can hold many hours. On visits to London at the turn of the twentieth century, he painted Waterloo Bridge again and again from a window above the Thames, returning to the same arches in morning fog, in sunlight and at dusk, and finishing the canvases later in his studio in France. In the National Gallery of Art's version, Waterloo Bridge at Dusk, the bridge is almost dissolved. Its arches read as a low, dark rhythm across the water, and on the far bank the chimneys of industrial London rise into a haze that swallows their smoke.",
+     "Nothing in the picture is fixed except the bridge, and even the bridge seems provisional. Monet's point, made across dozens of canvases, was that a thing is never seen the same way twice. Light changes it. So does the hour, the weather and the eye of the person looking.",
+     "A year's accounts are like that. The same twelve months look like recovery from a vaccination clinic, like stagnation from a shelter in Gaza, like a bruising loss from a trading desk and like a turning point from a party congress yet to come. None of these views cancels the others. The honest ledger is the one that keeps them all.",
+     "Tonight the bells will ring across time zones, as they do every year, and tomorrow will look much like today. That is not a reason for cynicism. Monet kept going back to the bridge because each return showed him something he had missed. The new year offers the same thing, and only that: another hour of light on familiar arches, and another chance to look more carefully than before."
+    ],
+    "q": "If you kept an honest ledger of your own year, which entries would you be tempted to leave out?",
+    "art": {
+     "id": "nga-61377",
+     "src": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!1280,1280/0/default.jpg",
+     "title": "Waterloo Bridge, London, at Dusk",
+     "artist": "Claude Monet",
+     "year": "1904",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Xinhua (full text)",
+      "u": "https://english.news.cn/20261231/b97ea70ea4334db48f265f6116295a19/c.html"
+     },
+     {
+      "n": "UN News",
+      "u": "https://news.un.org/en/story/2026/12/1169096"
+     },
+     {
+      "n": "UN News (via Eurasia Review)",
+      "u": "https://www.eurasiareview.com/29122026-12-reasons-to-be-optimistic-about-global-health-in-2027/"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261231-ev",
+   "label": "Thursday, December 31, 2026",
+   "published": "2026-12-31T21:45:11+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2026-12-31",
    "plate": {

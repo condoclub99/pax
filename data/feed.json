@@ -1,6 +1,315 @@
 {
- "updated": "2026-12-31T17:44:23+00:00",
+ "updated": "2026-12-31T21:45:11+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2026-12-31",
+   "plate": {
+    "id": "mengs-history",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Anton_Raphael_Mengs%2C_The_Triumph_of_History_over_Time_%28Allegory_of_the_Museum_Clementinum%29%2C_ceiling_fresco_in_the_Camera_dei_Papiri%2C_Vatican_Library%2C_1772_-_M0tty.jpg/1280px-thumbnail.jpg",
+    "title": "The Triumph of History over Time",
+    "artist": "Anton Raphael Mengs",
+    "year": "1772",
+    "pos": "50% 35%"
+   },
+   "stories": [
+    {
+     "k": "Markets · Oil",
+     "h": "Oil ends 2026 up more than 40% as Iran fears drag stocks lower",
+     "d": "Crude's biggest annual climb in five years, driven by the war with Iran, now hangs over inflation, interest rates and the new year's markets.",
+     "b": [
+      "Wall Street closed out 2026 with a fourth straight losing session on Thursday, as a jump in oil prices on reports of possible new American strikes on Iran pushed investors away from shares. The Dow Jones Industrial Average fell 0.88 percent to 49,520.78, the S&P 500 lost 0.90 percent to 7,265.61 and the Nasdaq Composite dropped 0.96 percent to 24,493.17, according to Yahoo Finance market data.",
+      "The losses trimmed what was still a positive year. The S&P 500 finished 2026 up about 6.1 percent, the Nasdaq about 5.3 percent and the Dow about 3 percent, Yahoo Finance reported. The S&P 500 set 28 record highs during the year, the last of them in October, but December was its fourth monthly decline in a row. Semiconductor shares were the standout, with the Philadelphia chip index up nearly 32 percent for the year.",
+      "## The year of the oil shock",
+      "Oil moved the other way. Crude futures rose about 6 percent on Thursday after The New York Times reported that President Donald Trump was weighing a fresh round of attacks on Iran. By mid-morning in London, Brent crude, the international benchmark, was up 6.1 percent at $89.46 a barrel, and U.S. crude was up 6.2 percent at $81.12, Reuters reported. Both were heading for their largest annual gains since 2021: about 47 percent for Brent and 41 percent for U.S. crude, by Reuters' count. Yahoo Finance put Brent's gain for the year at a little over 48 percent.",
+      "The war with Iran, which began on February 28, has kept traffic through the Strait of Hormuz restricted ever since, Euronews noted. Thursday's jump also followed Houthi attacks on Saudi sites. \"Whether Trump attacks on Iran again remains to be seen,\" Ole Hansen, head of commodity strategy at Saxo Bank, told Reuters, adding that 2027 would likely begin with a great deal of geopolitical uncertainty.",
+      "Bond markets reflected the same worry. The yield on the 10-year Treasury note stood near 5.2 percent, Yahoo Finance data showed, after rising more than a full percentage point over the year. The U.S. dollar index gained about 9 percent in 2026, its best year since 2015. Federal Reserve minutes released on Wednesday showed officials concerned that inflation risks in 2027 lean to the upside."
+     ],
+     "w": "Expensive oil feeds directly into inflation, and inflation is what has kept the Fed raising rates. A renewed fight with Iran would test both.",
+     "x": "U.S. markets are closed on Friday for New Year's Day and reopen on Monday, January 4. Watch for a White House decision on Iran and for further attacks on Gulf shipping.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+      },
+      {
+       "n": "Reuters (via Euronext)",
+       "u": "https://live.euronext.com/en/financial-news/oil-prices-6-after-report-us-weighing-new-iran-strikes"
+      },
+      {
+       "n": "Euronews (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/energy/articles/oil-prices-jump-more-4-084154987.html"
+      },
+      {
+       "n": "Asharq Al-Awsat",
+       "u": "https://english.aawsat.com/business/5358797-oil-prices-5-after-report-us-weighing-new-iran-strikes"
+      }
+     ],
+     "art": {
+      "id": "wright-forge",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Joseph_Wright_of_Derby_%281734-1797%29_-_An_Iron_Forge_-_T06670_-_Tate.jpg",
+      "title": "An Iron Forge",
+      "artist": "Joseph Wright of Derby",
+      "year": "1772",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+     "m": 2
+    },
+    {
+     "k": "War · Cuba",
+     "h": "Trump says Israel warned him Cuban drones could reach Mar-a-Lago",
+     "d": "The president confirmed an Israeli warning that American agencies never corroborated, days after U.S. jets struck military sites in Havana.",
+     "b": [
+      "President Donald Trump has confirmed that he was briefed on Israeli intelligence suggesting that drones from Cuba could be used to attack Mar-a-Lago, his estate in Palm Beach, Florida, NBC News reported on Thursday, according to the Times of Israel. Trump played down the danger. \"It's not dangerous as long as we know about it,\" he said, adding that the United States had strong defenses.",
+      "Reuters first reported the briefings on Tuesday, citing three people with direct knowledge. According to that account, Israeli intelligence officials told Trump in the summer of 2025, after the 12-day war with Iran, that Iran had supplied drones to Cuba that could be used against targets in the United States. Two of the sources said Mar-a-Lago was named as one possible target.",
+      "## Doubts about the threat",
+      "American intelligence agencies did not corroborate the Israeli assessment, Reuters reporter Erin Banco wrote, as cited by The National News Desk. Israel Hayom reported that U.S. officials have mostly tracked Cuba's defense ties with Russia and China rather than Iran, and that experts who follow the subject describe Cuba's drone technology as rudimentary and outdated. Two other sources told Reuters that Havana had tried to obtain Iranian technology, but that there was no confirmation drones had arrived or that Tehran planned an attack.",
+      "Benjamin Netanyahu, who was Israel's prime minister when the briefings reportedly took place and now leads the opposition, denied knowing of any threat to the United States from Cuba or discussing one with Trump, the Times of Israel reported. Israel, Cuba and Iran's mission to the United Nations did not respond to requests for comment, according to Israel Hayom.",
+      "The disclosure follows American strikes early on Monday, December 28, on a naval shipyard in Havana and what the White House described as warehouses holding offensive missiles. Speaking at Mar-a-Lago that day, Trump said Cuba's drone program was receiving help from foreign adversaries but declined to name them. Reuters said it could not determine whether the Israeli material influenced the decision to strike. Lawmakers in Washington are divided over the attack, with some calling it necessary for national security and others calling for the president's impeachment."
+     ],
+     "w": "The administration's case for striking Cuba rests partly on threats that American agencies have not confirmed, which will shape the debate in Congress over war powers.",
+     "x": "Watch for any public release of the intelligence behind the strikes and for congressional moves to limit further military action against Cuba in January.",
+     "src": [
+      {
+       "n": "Times of Israel",
+       "u": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-was-briefed-on-israeli-intel-that-cuban-drones-could-target-mar-a-lago/"
+      },
+      {
+       "n": "Israel Hayom",
+       "u": "https://www.israelhayom.com/2026/12/30/israeli-intelligence-iran-drones-cuba-trump/"
+      },
+      {
+       "n": "The National News Desk (KOMO)",
+       "u": "https://komonews.com/news/nation-world/trump-saw-israeli-intelligence-that-iran-gave-drones-to-cuba-to-attack-mar-a-lago-report-reuters-china-russia-israel-rrt"
+      }
+     ],
+     "art": {
+      "id": "redon-eyeballoon",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg/1280px-Redon_-_Eye-Balloon_%28%C5%92il-ballon%29_1878.jpg",
+      "title": "The Eye, Like a Strange Balloon",
+      "artist": "Odilon Redon",
+      "year": "1878",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-was-briefed-on-israeli-intel-that-cuban-drones-could-target-mar-a-lago/",
+     "m": 2
+    },
+    {
+     "k": "Diplomacy · China",
+     "h": "Xi softens his words on Taiwan in his New Year message",
+     "d": "China's leader traded last year's talk of an unstoppable reunification for an appeal to Taiwanese, ahead of a party congress expected to extend his rule.",
+     "b": [
+      "Chinese leader Xi Jinping used his New Year address, broadcast on state television on Thursday evening, to express hope that more people in Taiwan would get involved in promoting peaceful relations across the Taiwan Strait and the cause of what Beijing calls reunification, according to the official text published by Xinhua.",
+      "The wording was gentler than a year ago. In his previous New Year message, Xi declared that reunification was unstoppable, the Associated Press noted, and the Seoul Economic Daily described this year's language as relatively softer. Xi gave no timeline. China claims the self-governed island as its territory and has not ruled out force to take it.",
+      "## A year of milestones ahead",
+      "Xi said China's economy had kept growing despite headwinds, with output projected at around 148 trillion yuan, about $22 trillion, for 2026. Xinhua reported growth of 4.6 percent, according to the AP. He said China had kept oil and consumer prices generally stable through the global energy shock, and he highlighted artificial intelligence, describing domestic computing clusters and large models as advancing quickly.",
+      "He also pointed to 2027 as a year of political significance. The Communist Party will hold its 21st National Congress, at which Xi is widely expected to secure a fourth term, the AP reported, and the People's Liberation Army will mark its centenary. Xi repeated his goal of building a world-class military.",
+      "On foreign affairs, Xi praised a meeting in Shenzhen in November between the leaders of China, Russia and the United States, which produced what he called the Declaration Toward Peace. He did not mention the war in Ukraine or the American war with Iran, the AP said. Closer to home, he spoke of ordinary concerns such as medical care and care for children and the elderly. \"These matters are always on my mind,\" he said.",
+      "Taiwan's government has recently insisted that the island is its own place, the AP reported, after President Donald Trump suggested the island was part of China. The United States has no formal ties with Taipei but remains its main backer and arms supplier."
+     ],
+     "w": "Beijing's tone toward Taiwan is a closely watched signal of risk in the Pacific, and a softer register comes as Washington's own position appears unsettled.",
+     "x": "The party congress is expected in the second half of 2027. Watch Taipei's formal response and any Chinese military drills around the island in January.",
+     "src": [
+      {
+       "n": "Associated Press (via Yahoo News)",
+       "u": "https://www.yahoo.com/news/world/articles/xi-calls-more-people-taiwan-130455122.html"
+      },
+      {
+       "n": "Xinhua (full text)",
+       "u": "https://english.news.cn/20261231/b97ea70ea4334db48f265f6116295a19/c.html"
+      },
+      {
+       "n": "Seoul Economic Daily",
+       "u": "https://en.sedaily.com/world/2026/12/31/xi-highlights-economic-resilience-ai-in-new-year-address"
+      },
+      {
+       "n": "CGTN",
+       "u": "https://news.cgtn.com/news/2026-12-31/President-Xi-Jinping-delivers-2027-New-Year-message-1Tkiy6mqKZO/p.html"
+      }
+     ],
+     "art": {
+      "id": "rigaud-louis",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Louis_XIV_Rigaud_Cond%C3%A9_Chantilly.jpg/1280px-Louis_XIV_Rigaud_Cond%C3%A9_Chantilly.jpg",
+      "title": "Louis XIV, King of France",
+      "artist": "Hyacinthe Rigaud",
+      "year": "1701",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/world/articles/xi-calls-more-people-taiwan-130455122.html",
+     "m": 1
+    },
+    {
+     "k": "War · Gaza",
+     "h": "UN rights office says little has changed for Gaza as 2026 ends",
+     "d": "More than a year after the ceasefire, killings, displacement and a tight blockade continue, and talks on disarming Hamas remain stuck.",
+     "b": [
+      "The United Nations human rights office said on Thursday that killings, forced displacement and rights violations against Palestinians continued throughout 2026 in both Gaza and the occupied West Bank, despite the ceasefire that took effect in October 2025. \"Nothing has changed regarding the human rights situation,\" said Ajith Sunghay, who heads the office's mission in the Palestinian territories, according to UN News.",
+      "About 75,000 Palestinians have been killed in Gaza since October 2023, including more than 1,800 since the ceasefire began, according to figures cited by the UN. The Palestinian health ministry recorded 125 deaths in December alone. Israeli airstrikes intensified in the second half of the month, the UN said, mostly hitting tents sheltering displaced families and residential buildings, while other people were killed near the so-called Yellow Line that divides the territory.",
+      "Some 1.4 million people still live in tents or temporary shelters, and Israel continues to restrict the entry of aid and essential goods, the UN said. Sunghay described incidents this year in which infants died of hypothermia and a child drowned in rainwater. More than 80 percent of Gaza's built heritage has been destroyed or damaged, according to the UN.",
+      "## The West Bank",
+      "In the West Bank, the UN counted 79 Palestinians killed by Israeli forces during 2026 and about 2,650 attacks by settlers. Israeli authorities approved 3,104 new housing units in settlements on December 16, and demolitions displaced about 2,200 Palestinians over the year, according to the UN's humanitarian office.",
+      "Prospects for the ceasefire's next stage remain uncertain. Israel's defense minister, Avigdor Liberman, has set an April 15 deadline for Hamas to disarm, The New Arab reported, while Hamas says disarmament must be part of a broader deal covering a permanent ceasefire, Israeli withdrawal and reconstruction. The mandate of a proposed international force for Gaza is still unresolved. Gaza-based analysts quoted by the outlet expect fewer large offensives in 2027 but continued targeted strikes."
+     ],
+     "w": "The ceasefire stopped the war's heaviest fighting but not the dying, and the disarmament impasse leaves Gaza's reconstruction and political future on hold.",
+     "x": "Watch the April 15 disarmament deadline and whether the international force for Gaza gets a mandate in the coming months.",
+     "src": [
+      {
+       "n": "UN News",
+       "u": "https://news.un.org/en/story/2026/12/1169096"
+      },
+      {
+       "n": "The New Arab",
+       "u": "https://www.newarab.com/news/gaza-enters-2027-little-hope-end-israeli-attacks"
+      }
+     ],
+     "art": {
+      "id": "nga-41665",
+      "src": "https://api.nga.gov/iiif/411fcbf3-4bef-4e34-aa9f-af5817f56d99/full/!1280,1280/0/default.jpg",
+      "title": "The Ponte Salario",
+      "artist": "Hubert Robert",
+      "year": "c. 1775",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.un.org/en/story/2026/12/1169096",
+     "m": 1
+    },
+    {
+     "k": "Health · Global",
+     "h": "WHO tallies a year of real gains in global health",
+     "d": "Vaccines reached millions of missed children and several countries wiped out old diseases, even as attacks on clinics and funding cuts took a toll.",
+     "b": [
+      "The World Health Organization ended 2026 with a list of twelve reasons for optimism about global health, published through UN News, pointing to progress against infectious disease, in maternal care and on tobacco, despite conflicts and tight budgets.",
+      "The largest effort was a campaign known as the Big Catch-Up, which delivered more than 150 million vaccine doses to more than 21 million children in 36 countries who had missed their shots during the COVID-19 pandemic, the WHO said. In a year-end briefing reported by Xinhua, Director-General Tedros Adhanom Ghebreyesus put the figure at nearly 160 million doses.",
+      "## Diseases in retreat",
+      "Several countries reached elimination milestones. Bhutan was certified free of malaria in December, eight countries including Algeria, Libya, Namibia and Tunisia were certified as having eliminated trachoma, a blinding eye infection, and Guyana ended mother-to-child transmission of HIV and syphilis as a public health problem. Tedros said Chile had become the first country in the Americas verified as having eliminated leprosy.",
+      "Against malaria, a study in Ghana, Kenya and Malawi found that vaccination prevented about one in eight deaths among eligible children over four years, and the WHO confirmed the first malaria medicine designed specifically for infants. New HIV infections fell 40 percent between 2010 and 2024, and tuberculosis deaths have dropped 35 percent since 2015. Bangladesh met the 2030 global target for reducing maternal deaths, and global tobacco use is down 27 percent since 2010.",
+      "Average life expectancy stood at 73.3 years in 2023, close to its level before the pandemic. The WHO cautioned, however, that progress toward universal access to health services has slowed. An outbreak of Ebola caused by the Bundibugyo virus in the Democratic Republic of Congo, declared an international emergency on May 17, is still being fought, with trial results for vaccines and treatments expected early in 2027.",
+      "Tedros also said the WHO had verified 1,630 attacks on health care in 22 countries and territories during 2026, killing almost 1,000 people. After deep funding cuts, he said, the agency had restructured to become \"leaner and more focused on its core mandate.\""
+     ],
+     "w": "The figures show that vaccines and patient public health work keep saving lives at enormous scale, even in a year dominated by war and shrinking aid budgets.",
+     "x": "Results from Ebola vaccine and treatment trials in Congo are expected early in 2027, and negotiations on the pandemic agreement's pathogen-sharing annex continue.",
+     "src": [
+      {
+       "n": "UN News (via Eurasia Review)",
+       "u": "https://www.eurasiareview.com/29122026-12-reasons-to-be-optimistic-about-global-health-in-2027/"
+      },
+      {
+       "n": "Xinhua (via The Star)",
+       "u": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises"
+      }
+     ],
+     "art": {
+      "id": "nga-46725",
+      "src": "https://api.nga.gov/iiif/054dd103-4e95-434e-8a84-13c8cd2a1a45/full/!1280,1280/0/default.jpg",
+      "title": "In the Omnibus",
+      "artist": "Mary Cassatt",
+      "year": "1890-1891",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.eurasiareview.com/29122026-12-reasons-to-be-optimistic-about-global-health-in-2027/",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin closes 2026 with a second losing year as ETF money leaves",
+     "d": "Rising interest rates, a strong dollar and fears about the security of its cryptography left bitcoin far below its peak at year's end.",
+     "b": [
+      "Bitcoin slipped back below $50,000 on Thursday afternoon, trading near $49,700 after touching about $51,740 overnight, its highest level in 26 days, BBN Times reported. Climbing bond yields, falling stock prices and reports that President Donald Trump was weighing new strikes on Iran pulled it back. At 11:35 a.m. Eastern time it stood at about $49,330, up 1.4 percent over 24 hours, according to Yahoo Finance data. Ether was at about $1,635 on Thursday morning, up 3.7 percent from a day earlier, Fortune reported.",
+      "The year-end bounce did little to change a bruising year. Bitcoin finished 2026 down roughly 43 percent, its first back-to-back annual losses, and about 60 percent below the record above $126,000 it set in October 2025, Yahoo Finance reported. Ether lost about 45 percent over the year, according to Fortune.",
+      "## Why the year went wrong",
+      "Yahoo Finance attributed the slide to higher interest rates, a strong U.S. dollar, Congress's failure to pass a comprehensive law for digital assets and rising concern about security. That last worry came to a head on December 2, when the White House cyber office, the National Security Agency and the Cybersecurity and Infrastructure Security Agency said advances linked to AI affect the security of some cryptography now in use, Bitcoin Magazine reported. The agencies added that they saw no immediate, widespread threat, but bitcoin fell 15 percent the next day.",
+      "Money left the new exchange-traded funds as a result. U.S. spot bitcoin ETFs recorded about $7.3 billion in net outflows in 2026, their first year of withdrawals since they launched in January 2024, according to BBN Times and data from SoSoValue cited by The Company Chronicle. The funds took in a net $35 billion in 2024 and $21 billion in 2025.",
+      "The year ended on a more hopeful technical note. The NSA and four other federal agencies issued follow-up guidance on which encryption systems to replace first, and Bitcoin developers backing rival plans for a quantum-safe upgrade agreed to make the new wallet addresses optional, Yahoo Finance reported. The upgrade is still only a proposal. ETFs took in about $490 million over the last five trading days, according to Farside data cited by Yahoo Finance."
+     ],
+     "w": "Bitcoin's year showed it trading less like a hedge and more like a risk asset, sensitive to rates, oil and war, while its long-term security became a policy question.",
+     "x": "Crypto trades through the holiday. Developers say they aim to draft quantum-upgrade proposals by the end of January, and the Fed meets on January 26 and 27.",
+     "src": [
+      {
+       "n": "Yahoo Finance",
+       "u": "https://finance.yahoo.com/markets/crypto/article/bitcoin-gets-some-year-end-relief-after-a-historically-brutal-2026-162432554.html"
+      },
+      {
+       "n": "Fortune",
+       "u": "https://fortune.com/article/price-of-ethereum-12-31-2026/"
+      },
+      {
+       "n": "BBN Times",
+       "u": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-slips-below-50-000-after-quantum-security-hopes-lift-it-to-a-26-day-high"
+      },
+      {
+       "n": "Bitcoin Magazine",
+       "u": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600"
+      },
+      {
+       "n": "The Company Chronicle",
+       "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026"
+      }
+     ],
+     "art": {
+      "id": "nga-48579",
+      "src": "https://api.nga.gov/iiif/e4ebe7a4-1966-4eed-8813-3194da4c072d/full/!1280,1280/0/default.jpg",
+      "title": "Clement de Jonghe",
+      "artist": "Rembrandt van Rijn",
+      "year": "1651",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://finance.yahoo.com/markets/crypto/article/bitcoin-gets-some-year-end-relief-after-a-historically-brutal-2026-162432554.html",
+     "m": 2
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Time",
+    "h": "Keeping the year's accounts",
+    "d": "On the last day of 2026, leaders and agencies tallied gains and losses, and the old question returned of what a year actually measures.",
+    "b": [
+     "On the last day of the year, the world did its accounts. In Beijing, Xi Jinping read out the size of China's economy and asked, as if to himself, whether medical care was within reach and whether the elderly and the young were cared for well enough. In Geneva, the World Health Organization published its list of reasons for hope: millions of children vaccinated, malaria driven out of Bhutan, trachoma gone from eight more countries. And from the Palestinian territories, a United Nations official reviewing the same twelve months said that nothing had changed.",
+     "All three were true at once. A year is a strange unit for that reason. It is long enough to hold a vaccine campaign that reaches twenty-one million children and short enough that, for a family living in a tent through a second winter, it barely seems to move. The markets closed with their own verdict, measured in percentages, and oil traders priced in a war that had not yet resumed.",
+     "## What a year is",
+     "Augustine, in the eleventh book of his Confessions, admitted that he knew perfectly well what time was until someone asked him to explain it. The past no longer exists, he reasoned, and the future does not yet exist, so the only time we truly hold is a present that vanishes as we try to grasp it. What we call a long or short year, he concluded, is measured in the mind, through memory and expectation.",
+     "Seneca, writing On the Shortness of Life, made the same point more practically. Life is not short, he argued; we make it short by handing it away to busyness and to other people's demands, and then we are startled at how little of it was ever our own. Marcus Aurelius, in his Meditations, pictured time as a river carrying events past so quickly that each is swept away almost as soon as it is seen.",
+     "Tennyson, mourning his friend Arthur Hallam in In Memoriam, gave the turning of the year its most famous English hymn. \"Ring out the old, ring in the new,\" he wrote, and he asked the bells to ring out not only private grief but old feuds, want and the long habit of war. The poem does not pretend that a date can make that happen. It is a prayer, not a report.",
+     "## The same bridge, again",
+     "Claude Monet understood how a single subject can hold many hours. On visits to London at the turn of the twentieth century, he painted Waterloo Bridge again and again from a window above the Thames, returning to the same arches in morning fog, in sunlight and at dusk, and finishing the canvases later in his studio in France. In the National Gallery of Art's version, Waterloo Bridge at Dusk, the bridge is almost dissolved. Its arches read as a low, dark rhythm across the water, and on the far bank the chimneys of industrial London rise into a haze that swallows their smoke.",
+     "Nothing in the picture is fixed except the bridge, and even the bridge seems provisional. Monet's point, made across dozens of canvases, was that a thing is never seen the same way twice. Light changes it. So does the hour, the weather and the eye of the person looking.",
+     "A year's accounts are like that. The same twelve months look like recovery from a vaccination clinic, like stagnation from a shelter in Gaza, like a bruising loss from a trading desk and like a turning point from a party congress yet to come. None of these views cancels the others. The honest ledger is the one that keeps them all.",
+     "Tonight the bells will ring across time zones, as they do every year, and tomorrow will look much like today. That is not a reason for cynicism. Monet kept going back to the bridge because each return showed him something he had missed. The new year offers the same thing, and only that: another hour of light on familiar arches, and another chance to look more carefully than before."
+    ],
+    "q": "If you kept an honest ledger of your own year, which entries would you be tempted to leave out?",
+    "art": {
+     "id": "nga-61377",
+     "src": "https://api.nga.gov/iiif/a7858589-5528-4273-bb1a-638c6a3caca7/full/!1280,1280/0/default.jpg",
+     "title": "Waterloo Bridge, London, at Dusk",
+     "artist": "Claude Monet",
+     "year": "1904",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Xinhua (full text)",
+      "u": "https://english.news.cn/20261231/b97ea70ea4334db48f265f6116295a19/c.html"
+     },
+     {
+      "n": "UN News",
+      "u": "https://news.un.org/en/story/2026/12/1169096"
+     },
+     {
+      "n": "UN News (via Eurasia Review)",
+      "u": "https://www.eurasiareview.com/29122026-12-reasons-to-be-optimistic-about-global-health-in-2027/"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20261231-ev",
+   "label": "Thursday, December 31, 2026",
+   "published": "2026-12-31T21:45:11+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2026-12-31",
@@ -2483,315 +2792,6 @@
    "id": "20261229-am",
    "label": "Tuesday, December 29, 2026",
    "published": "2026-12-29T12:46:58+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-28",
-   "plate": {
-    "id": "nga-395",
-    "src": "https://api.nga.gov/iiif/7f89c7c7-a5cf-499d-a7ab-d2aa33e360d1/full/!1280,1280/0/default.jpg",
-    "title": "Portrait of a Venetian Gentleman",
-    "artist": "Giovanni Bellini",
-    "year": "c. 1500",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · Taiwan",
-     "h": "Taiwan rebuffs Trump after he calls the island part of China",
-     "d": "A president's offhand words about chips have unsettled the democracy whose security depends most on Washington, and handed Beijing a talking point.",
-     "b": [
-      "Taiwan's government rejected on Monday, December 28, a claim by President Donald Trump that the island belongs to China. In a long Truth Social post on Sunday attacking a new law on chip exports, Mr. Trump wrote that almost all chips are made in China, adding \"Taiwan!\" in brackets, Al Jazeera and The New York Times reported.",
-      "The post was aimed at the Export Controls Modernization Act, which tightens limits on selling advanced chips and chipmaking equipment to China. Mr. Trump has said he will not sign it but will let it become law. Earlier in December he described chips as made in Taiwan and then corrected himself to say they were made in China, the Times reported. Axios reported that a message sent on his behalf to Republican lawmakers over Christmas called Taiwan part of China and warned that the bill would make a Chinese attack on the island inevitable, according to The Defense Post and Al Jazeera.",
-      "## Taipei answers without naming him",
-      "Taiwan's foreign ministry called the remarks erroneous and said they did nothing to help the two partners lead the world's supply of advanced chips. \"Taiwan is Taiwan,\" the ministry said, adding that the island and the People's Republic are not subordinate to each other. Its spokesman, Hsiao Kuang-wei, told TaiwanPlus that close ties with the United States remain a crucial deterrent. The Times noted that the ministry's statement did not mention Mr. Trump by name.",
-      "Beijing used the moment to restate its position. Foreign ministry spokeswoman Mao Ning said the Taiwan question is China's internal affair and urged Washington to keep to the one-China principle and the three joint communiqués that underpin relations, Al Jazeera reported. She also warned that China would take firm countermeasures if the chip law is carried out, according to the Times.",
-      "No White House or State Department comment had been reported by Monday evening. An unnamed American official told Taiwan's Central News Agency that US policy toward Taiwan had not changed, The Defense Post reported. Officially, Washington takes no position on the island's sovereignty, does not recognise it as a state, and is nonetheless its main arms supplier. Taiwan, governed separately since 1949, makes about 90 percent of the world's most advanced semiconductors, Al Jazeera noted.",
-      "William Yang, an analyst with the International Crisis Group in Taipei, told the Times that the remark suggested Chinese leader Xi Jinping's efforts to shape Mr. Trump's thinking had worked. A $14 billion arms package for Taiwan is still awaiting the president's approval, the paper reported."
-     ],
-     "w": "American ambiguity about Taiwan has helped keep the peace in the Taiwan Strait for decades. Words from a president that sound like Beijing's own can weaken deterrence even if formal policy stays the same.",
-     "x": "Watch for any clarification from the White House, for the chip law taking effect this week, and for whether the pending $14 billion arms sale goes ahead.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
-      },
-      {
-       "n": "The New York Times (via GV Wire)",
-       "u": "https://gvwire.com/2026/12/28/taiwan-rejects-trumps-claim-that-island-is-part-of-china/"
-      },
-      {
-       "n": "TaiwanPlus",
-       "u": "https://www.taiwanplus.com/news/taiwan-news/taiwan-us-relations/261228007/taiwan-rejects-trumps-reported-claim-that-taiwan-is-part-of-china"
-      },
-      {
-       "n": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/28/taiwan-rejects-trump-china-claim/"
-      }
-     ],
-     "art": {
-      "id": "nga-46136",
-      "src": "https://api.nga.gov/iiif/f145e1fa-552c-4ffd-95a8-db12b700dae2/full/!1280,1280/0/default.jpg",
-      "title": "Cardinal Bandinello Sauli, His Secretary, and Two Geographers",
-      "artist": "Sebastiano del Piombo",
-      "year": "1516",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
-     "m": 2
-    },
-    {
-     "k": "War · Cuba",
-     "h": "Trump says the US may go further in Cuba, offering no proof of threat",
-     "d": "The president hailed the Havana raid and left the door open to more, as allies questioned its legality and Democrats demanded a say.",
-     "b": [
-      "President Donald Trump said on Monday, December 28, that the United States might press further against Cuba, hours after American jets bombed targets in Havana. \"We may go all the way,\" he told reporters at Mar-a-Lago in Florida, where he appeared with Secretary of State Marco Rubio, Defense Secretary Pete Hegseth and General Dan Caine, ABC News reported. He called the operation a complete success.",
-      "Mr. Trump told Fox News that American aircraft dropped 32 precision-guided bombs, according to ABC. Mr. Hegseth said F-35 jets hit a naval shipyard where, he said, air and sea attack drones were being built, and warned that any Cuban retaliation would meet overwhelming force. Asked for evidence of an imminent threat, Mr. Trump acknowledged that no statement had been found showing Cuba planned an attack. ABC reported that officials had so far offered no proof of one, though the president posted images of what he said were drones.",
-      "## Mixed signals on what comes next",
-      "Other officials described a narrower aim. ABC's sources said the action was limited, at least for now. Senator Chris Coons said Mr. Rubio had told him there were no current plans for further strikes or for removing Cuba's leaders, Il Sole 24 Ore reported. Mr. Trump said talks with Havana were under way; Cuba's envoy to the United Nations denied any contact.",
-      "President Miguel Díaz-Canel said one person was wounded and a military facility damaged, and that Cuba would not hold talks under coercion, Al Jazeera reported. He said his country would do all it could to avoid escalation but that its forces were ready to repel any attack, according to ABC. Mr. Trump told NBC that nobody had been hit, a claim Cuba disputes.",
-      "In Washington, the eight congressional leaders who receive intelligence briefings were told shortly before the raid. Senate Democratic leader Chuck Schumer said Congress was not consulted, and House Democratic leader Hakeem Jeffries said the House would act, ABC reported. French President Emmanuel Macron said the strikes broke international law.",
-      "The UN Security Council could meet on Tuesday at the request of Russia and China, Il Sole reported, citing diplomats who spoke to Reuters. Europe's aviation safety agency advised airlines to stay out of Cuban airspace until January 4, and the US embassy in Havana told Americans to shelter in place."
-     ],
-     "w": "A US military strike on Cuba, justified by a threat that has not been shown in public, tests both the limits of presidential war powers and the rules on the use of force.",
-     "x": "A Security Council session is expected on Tuesday, December 29. Democrats take control of Congress on January 3 and have promised to challenge the strikes.",
-     "src": [
-      {
-       "n": "ABC News",
-       "u": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
-      },
-      {
-       "n": "Il Sole 24 Ore",
-       "u": "https://en.ilsole24ore.com/art/trump-attacks-cuba-cbs-says-no-further-operations-are-planned-AJMYxeyC"
-      }
-     ],
-     "art": {
-      "id": "friedrich-wanderer",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg/1280px-Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
-      "title": "Wanderer above the Sea of Fog",
-      "artist": "Caspar David Friedrich",
-      "year": "1817",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
-     "m": 2
-    },
-    {
-     "k": "Economy · Federal Reserve",
-     "h": "Trump calls the Federal Reserve America's most dangerous enemy",
-     "d": "The president's attack on a central bank raising rates to fight inflation deepens doubts about its independence as markets await its minutes.",
-     "b": [
-      "President Donald Trump called the Federal Reserve the country's \"biggest and most dangerous enemy\" in a Truth Social post late on Sunday, December 27, ranking it above China and Russia, Euronews and the Deseret News reported. He demanded that the United States have the lowest interest rates in the world and warned that very bad things happen fast when the Fed destroys wealth.",
-      "He shared a chart claiming that America has the highest rates of any major economy. Euronews noted that the chart compared only a handful of countries and used outdated figures for the eurozone and Japan. Mr. Trump also argued that the government's interest bill now outpaces military spending; CoinDesk put annual interest payments at more than $1 trillion.",
-      "## A central bank moving the other way",
-      "The Fed, led since May by Kevin Warsh, voted unanimously in December to raise its benchmark rate by a quarter of a percentage point, to a range of 4 to 4.25 percent, its second increase of the year after a rise in September, according to the Deseret News. Inflation over the past 12 months stood at 3.7 percent and has been above the Fed's 2 percent target for six years. Mr. Warsh has said that underlying inflation is moving toward the goal but that more action was needed. CoinDesk reported that policymakers have signalled at least two more increases in 2027.",
-      "The attacks are not new. Mr. Trump said on December 10 that Mr. Warsh lacked the courage to push for cuts, and he has tried to fire Fed governor Lisa Cook, Euronews reported. Days before the December meeting, a White House aide emailed the Fed's board demanding a cut, the Deseret News reported; Mr. Warsh said he had not received one of the emails.",
-      "Markets took the words calmly. In afternoon trading on Monday the S&P 500 was down 0.2 percent and the Dow Jones Industrial Average was almost flat, the Associated Press reported, with chipmakers, cruise lines and airlines lower after the strike on Cuba and ahead of a law curbing chip sales to China. Retailers rose, led by Dollar Tree and Target. The 10-year Treasury yield stood at 5.03 percent."
-     ],
-     "w": "Central banks are kept at arm's length from politicians so that they can do unpopular things, like raising rates to fight inflation. Sustained pressure from the White House can make investors doubt that promise and push long-term borrowing costs up.",
-     "x": "Minutes of the Fed's December meeting are due on Wednesday, December 30. US markets close on Friday, January 1, for New Year's Day.",
-     "src": [
-      {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de"
-      },
-      {
-       "n": "Deseret News",
-       "u": "https://www.deseret.com/business/2026/12/28/donald-trump-federal-reserve-dangerous-enemy-interest-rates-inflation-kevin-warsh-jobs-employment-congressional-mandate/"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
-      },
-      {
-       "n": "Associated Press (via WSAZ)",
-       "u": "https://www.wsaz.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/"
-      }
-     ],
-     "art": {
-      "id": "nga-76",
-      "src": "https://api.nga.gov/iiif/b82f01d7-de9a-4e6d-8b9a-9660e290d60d/full/!1280,1280/0/default.jpg",
-      "title": "Willem Coymans",
-      "artist": "Frans Hals",
-      "year": "1645",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de",
-     "m": 2
-    },
-    {
-     "k": "World · South Sudan",
-     "h": "Four days of clashes kill 120 in South Sudan's Warrap state",
-     "d": "Fighting over cattle and a local boundary name shows how quickly old rivalries turn deadly in a fragile country short of state protection.",
-     "b": [
-      "At least 120 people were killed in four days of fighting between rival communities in Tonj North County, in South Sudan's Warrap state, the state's caretaker information minister, William Wol Mayom, said on Sunday, December 27. He gave the figure to the Anadolu Agency and to Eye Radio, a South Sudanese broadcaster, and said it was based on local reports from both sides. The number of wounded has not been established.",
-      "The violence spread across three districts, Alabek, Akop and Aliek, Eye Radio reported. Alabek was hit hardest: several villages and the district headquarters were burned, and many families fled their homes.",
-      "## Cattle and a disputed name",
-      "The causes appear to be local and overlapping. In the Aliek area, Mr. Mayom told Anadolu, the fighting was suspected to be linked to cattle that had been stolen and later recovered by police. In Alabek, two subsections of the same community clashed over what to name a new administrative unit. Eye Radio identified the Apuk Padoc community of Akop and the Kongor community among those involved; the two reports differ somewhat on which groups took part.",
-      "The fighting also claimed lives far from the villages. A military helicopter sent to evacuate soldiers wounded in Alabek crashed in neighbouring Tonj East, killing all 15 people on board, among them seven security officers and four crew members, Anadolu reported. Six soldiers were among the wounded, according to Eye Radio.",
-      "National and state forces were deployed, and the fighting has since stopped, Eye Radio said. Majak, a nearby district that borders the Kongor community, is under the protection of security forces. \"Security forces are on the ground now, maintaining law and order,\" Mr. Mayom told Anadolu, while warning that tensions remain high. The state government promised an investigation and accountability for those responsible, appealed to aid groups for urgent help, and urged the communities to settle their differences through dialogue rather than revenge."
-     ],
-     "w": "Local violence on this scale, in a country with weak state institutions and a heavily armed population, can spread quickly through revenge attacks and strains already stretched humanitarian help.",
-     "x": "Watch for the state's promised inquiry, for aid reaching people displaced from Alabek, and for any renewed fighting as the truce between communities is tested.",
-     "src": [
-      {
-       "n": "Anadolu Agency",
-       "u": "https://www.aa.com.tr/en/africa/communal-clashes-leave-120-dead-in-south-sudans-warrap-state/4172704"
-      },
-      {
-       "n": "Eye Radio",
-       "u": "https://eyeradio.org/120-killed-in-four-days-of-inter-communal-violence-in-tonj-north-minister-says/"
-      }
-     ],
-     "art": {
-      "id": "nga-66",
-      "src": "https://api.nga.gov/iiif/e394bc24-b1d8-4358-92c1-0d78480b5473/full/!1280,1280/0/default.jpg",
-      "title": "Herdsmen Tending Cattle",
-      "artist": "Aelbert Cuyp",
-      "year": "1655/1660",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.aa.com.tr/en/africa/communal-clashes-leave-120-dead-in-south-sudans-warrap-state/4172704",
-     "m": 1
-    },
-    {
-     "k": "Space · Artemis",
-     "h": "NASA rolls its Artemis III rocket to the pad for a fuelling test",
-     "d": "The Moon rocket's first trip to the pad opens a test meant to prove NASA has fixed the hydrogen leaks that dogged earlier flights.",
-     "b": [
-      "NASA's Space Launch System rocket for the Artemis III mission began crawling out of the Vehicle Assembly Building at Kennedy Space Center in Florida shortly after 7 a.m. on Monday, December 28, the Orlando Sentinel reported. It rode on a crawler-transporter moving at under one mile an hour along a route of about four miles to Launch Pad 39B, a trip NASA said could take up to 12 hours.",
-      "What rolled out is a partial rocket that NASA calls a short stack: the 212-foot core stage and its two solid rocket boosters, without the upper stage or the Orion capsule. Because Artemis III will stay in orbit around Earth rather than head for the Moon, NASA has dropped the usual upper stage for this flight, and engineers in Alabama are building a spacer of the same size to take its place, the Sentinel reported.",
-      "## A test aimed at an old problem",
-      "The main event is a fuelling rehearsal, with NASA coverage starting at 7 a.m. on Wednesday, January 6. Teams will load roughly 733,000 gallons of super-cold liquid hydrogen and oxygen into the core stage and run a countdown to just after 30 seconds before launch. The test is meant to check redesigned quick-disconnect fittings, the connections between the pad and the rocket that leaked hydrogen during the Artemis I and II campaigns, according to NASA.",
-      "Artemis III will carry four astronauts: NASA's Randy Bresnik, as commander, with Frank Rubio and Andre Douglas, and the European Space Agency's Luca Parmitano as pilot. In low Earth orbit, their Orion spacecraft is to practise meeting and docking with test versions of the lunar landers being built by SpaceX and Blue Origin. The Sentinel said the flight is aimed at summer 2027; NASA has set the next Moon landing, Artemis IV, for 2028.",
-      "Work on the spacecraft is moving too. NASA said on December 23 that Orion's final parachutes have been installed, along with two small laser terminals linking it to SpaceX's Starlink network."
-     ],
-     "w": "Hydrogen leaks delayed both earlier Artemis launches. A clean test would remove one of the program's most stubborn obstacles on the road back to the Moon.",
-     "x": "The fuelling test is set for January 6, with a NASA news conference on January 7. Orion faces vacuum and acoustic tests early in 2027.",
-     "src": [
-      {
-       "n": "NASA",
-       "u": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
-      },
-      {
-       "n": "NASA",
-       "u": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/"
-      },
-      {
-       "n": "Orlando Sentinel (via The Spokesman-Review)",
-       "u": "https://spokesman.com/stories/2026/dec/28/nasas-big-rocket-begins-to-roll-artemis-iii-pushes"
-      }
-     ],
-     "art": {
-      "id": "trouvelot-humorum",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/%C3%89tienne_L%C3%A9opold_Trouvelot%2C_%E2%80%9CMare_Humorum%2C_from_The_Trouvelot_Astronomical_Drawings%E2%80%9D_2006_48_6v1.jpg",
-      "title": "Mare Humorum, the Moon",
-      "artist": "Étienne Léopold Trouvelot",
-      "year": "1881–82",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Bitcoin holds near $48,500 as Trump turns his fire on the Fed",
-     "d": "Crypto steadied after a weak start to the week, caught between rate rises the president denounces and a security scare at an ether staking pool.",
-     "b": [
-      "Bitcoin traded between about $48,400 and $48,800 on Monday afternoon, December 28, down roughly 1.7 to 3.4 percent over 24 hours depending on the data provider, according to prices shown by Yahoo Finance and CoinDesk. Ether was near $1,560, down about 1.5 percent on CoinDesk's figures. Both were little changed from midday, after the American strike on Cuba and new US limits on chip sales to China pushed investors away from risk.",
-      "Bitcoin-linked shares fell before the opening bell. Strategy, the largest corporate holder of bitcoin, was down 3.6 percent and Coinbase 3.7 percent at 9 a.m. Eastern time, Bitcoin Magazine reported. It noted that bitcoin is down about 45 percent this year and on course for a second straight annual loss.",
-      "## The Fed in the frame",
-      "President Donald Trump's Sunday post calling the Federal Reserve the country's most dangerous enemy carried an irony for crypto, CoinDesk observed. Bitcoin was born in 2009 partly as a protest against central banks and their bailouts, yet many of its backers now want the same thing the president wants: lower rates. The Fed raised rates in December to a range of 4 to 4.25 percent and has signalled at least two more increases in 2027, CoinDesk reported, a backdrop that has weighed on bitcoin all year.",
-      "The chip law added a further risk. China's foreign ministry said Beijing would take firm countermeasures if the measure takes effect, Bitcoin Magazine reported.",
-      "In the ether market, the security scare at a contractor to Lido, a large ether staking service, has grown since Pax first reported it. Lido is now moving all of the roughly 260,000 ether, worth about $400 million, held by the 1,144 validators run by Launchnodes, a British firm that shut down affected computers on December 23 after a breach, CoinDesk reported. That is nearly 3 percent of Lido's stake. Lido said there was no sign that signing keys had been accessed and that the funds can only be withdrawn to its own contracts. It estimates missed rewards and penalties of about 421 ether while the move takes place."
-     ],
-     "w": "Crypto now trades like other risky assets, so it is exposed to the same forces as stocks: war, trade fights with China and the path of US interest rates.",
-     "x": "The Fed's December minutes on Wednesday, December 30, will show how firmly officials lean toward more rate rises. Watch whether Mt. Gox coins moved on Sunday reach exchanges.",
-     "src": [
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
-      },
-      {
-       "n": "CoinDesk",
-       "u": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
-      },
-      {
-       "n": "Bitcoin Magazine",
-       "u": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
-      }
-     ],
-     "art": {
-      "id": "nga-572",
-      "src": "https://api.nga.gov/iiif/a234bdbb-eac2-4a91-95f2-f62b2c859fd3/full/!1280,1280/0/default.jpg",
-      "title": "Man in Oriental Costume",
-      "artist": "Rembrandt van Rijn",
-      "year": "c. 1635",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-     "m": 2
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Names",
-    "h": "What a name can do, and what it cannot",
-    "d": "On a day when leaders fought over what to call an island, a bank and a district, an old question returned about words and the things they name.",
-    "b": [
-     "On Monday Taiwan's foreign ministry answered the most powerful man in the world with three words: Taiwan is Taiwan. The president of the United States had written, in a post about computer chips, that the chips were made in China, and had placed the island's name in brackets after it, as if one word were simply a nickname for the other. The ministry did not argue history or law. It insisted on a name.",
-     "The same weekend the president gave another institution a new name. The Federal Reserve, he wrote, is the country's most dangerous enemy. And far from either capital, in South Sudan's Warrap state, a local official said that one of the quarrels behind four days of killing had been a dispute between neighbours over what to call a new administrative district. Names, it seems, are rarely only names.",
-     "## The name and the thing",
-     "Montaigne opens his essay Of Glory with a distinction that sounds almost too simple to need saying. There is the name, he writes, and there is the thing. The name is a sound that points to the thing; it is not part of it. A man may gather praise to his name while his substance stays unchanged, and a reputation can swell or collapse while the person behind it remains exactly who he was. For Montaigne this was a warning against vanity: do not confuse what is said about you with what you are.",
-     "Yet the opposite warning is just as old. In the Analects, Confucius is asked what he would do first if he were entrusted with government, and his answer surprises his disciples: he would set the names right. If names do not match realities, he explains, speech loses its footing, affairs cannot be carried through, punishments go astray, and the people no longer know where to put hand or foot. Calling a thing by its proper name was for him the beginning of order, not a pedantic afterthought.",
-     "Thucydides watched the reverse happen. In his History of the Peloponnesian War, describing the civil strife on Corcyra, he observed that words themselves changed their meanings to suit what people were doing. Reckless daring came to be called loyal courage; prudent hesitation became cowardice. When the vocabulary of a city bends to serve its violence, he suggested, the violence has already won something.",
-     "Shakespeare gives the case for indifference its most famous voice. \"What's in a name?\" Juliet asks, wishing that the boy she loves were not a Montague. A rose would smell the same under any other word. She is right about the rose, and wrong about Verona. The names she wants to wave away are tied to two families, a feud and a set of loyalties, and the play ends in a tomb because those names could not be set aside by wishing.",
-     "## The translator in his study",
-     "Albrecht Dürer's engraving Saint Jerome in His Study, made in 1514, shows a man for whom words were a life's work. Jerome spent decades turning scripture into Latin, and the version he made shaped the language of Western Christianity for a thousand years. Dürer places him at a desk at the back of a quiet room, bent over his page, while sunlight falls through bull's-eye windows and lays soft patterns along the wall. A lion dozes on the floor beside a sleeping dog. Everything is in its place, and the stillness feels earned. The picture suggests that the right word is found slowly, by attention rather than by force, in a room where even the beasts are at peace.",
-     "That is the room our public language seldom inhabits. Leaders now name things at speed, and the names travel instantly to the people they describe, in Taipei, in a central bank, in a village where a boundary was being drawn. Some of these words will be forgotten by the end of the week. Others will be quoted back for years, by those who welcome them and by those they frighten.",
-     "Montaigne was right that a name cannot change what a thing is. Taiwan's mountains and factories, its elections and its fears, are not altered by a word in brackets. But Confucius was right too: when names drift away from realities, people stop knowing where to stand, and that uncertainty can do real harm. The task, then as now, is to say what things are, carefully, as the man in Dürer's study tried to do, and to resist the temptation to call them what we would like them to be."
-    ],
-    "q": "Is there something in your own life that you have been calling by a name it does not deserve, kinder or harsher than the truth?",
-    "art": {
-     "id": "jerome",
-     "src": "art/jerome.jpg",
-     "title": "Saint Jerome in His Study",
-     "artist": "Albrecht Dürer",
-     "year": "1514",
-     "pos": "50% 45%"
-    },
-    "src": [
-     {
-      "n": "Al Jazeera",
-      "u": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
-     },
-     {
-      "n": "Euronews",
-      "u": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de"
-     },
-     {
-      "n": "Anadolu Agency",
-      "u": "https://www.aa.com.tr/en/africa/communal-clashes-leave-120-dead-in-south-sudans-warrap-state/4172704"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261228-ev",
-   "label": "Monday, December 28, 2026",
-   "published": "2026-12-28T21:41:09+00:00"
   }
  ]
 }
