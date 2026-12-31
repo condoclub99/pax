@@ -1,6 +1,381 @@
 {
  "editions": [
   {
+   "edition": "Morning",
+   "date": "2026-12-31",
+   "plate": {
+    "id": "durer-selfportrait",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg/1280px-Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg",
+    "title": "Self-Portrait with Fur-Trimmed Robe",
+    "artist": "Albrecht Dürer",
+    "year": "1500",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Ukraine",
+     "h": "Planes carrying prisoners land in Belarus on the truce's first day",
+     "d": "A second round of the holiday exchange began as a 48-hour New Year ceasefire took effect, with a further swap of 500 per side planned for January.",
+     "b": [
+      "Russia and Ukraine began a 48-hour New Year ceasefire overnight into Thursday, and early that morning two planes carrying Ukrainian prisoners of war landed in Homel, in southern Belarus, according to the Belarusian state news agency Belta, as cited by the Associated Press. The flights opened the second half of this week's exchange, in which each side is due to free 700 prisoners in all.",
+      "The first half took place on Wednesday, when each side released 350 men in Belarus. Russia's Defence Ministry said that exchange was mediated by the United States and the United Arab Emirates, Al Jazeera reported. Together with two earlier rounds this month in which each side freed 1,000 people, the holiday swaps add up to the largest exchange since Russia's full-scale invasion began, the AP said.",
+      "More may follow. Davyd Arakhamia, a Ukrainian negotiator who leads the governing party in parliament, said on Wednesday that both sides had agreed to trade another 500 prisoners each around January 7. That would bring the total to 2,200 per side, according to Al Jazeera, though Moscow has not confirmed the next round.",
+      "## A truce under watch",
+      "The ceasefire began at 21:01 GMT on Wednesday, midnight in Moscow, and is due to end at the same hour on Friday. It is the second of three short holiday pauses arranged with American help earlier in December; the third is planned around Orthodox Christmas in the first week of January. Russia's Defence Ministry said its forces would observe the truce and answer any Ukrainian breach, while Ukraine's General Staff said the agreement covers all weapons on Ukrainian territory and in the Black Sea. The U.S. European Command said it would again run a monitoring mechanism.",
+      "The record of the Christmas pause was mixed. Ukraine's military said it counted 7,383 Russian violations of that truce, and Russia's Defence Ministry claimed 5,924 by Ukraine, Al Jazeera reported. The last hours before the new pause were violent. Russian missiles and drones cut water and power in parts of Kyiv and four other regions on Wednesday, the AP said, and Alexander Khinshtein, governor of Russia's Kursk border region, said a Ukrainian drone attack on the town of Lgov killed 19 people. An earlier count cited by Al Jazeera was 18.",
+      "## Talks and the battlefield",
+      "The pauses are meant to make room for diplomacy. The Kremlin aide Yuri Ushakov said U.S. envoys Steve Witkoff and Jared Kushner were working toward a new round of talks in Abu Dhabi in January, as Pax reported on Wednesday evening, but there has been no breakthrough on the central issues. Moscow says it wants a full settlement rather than a short ceasefire.",
+      "Both armies used the holiday to take stock. Ukraine's commander in chief, Mykhailo Drapatyi, said in his New Year address that his forces had regained more ground in 2026 than in the previous three years. \"You forced the occupier to stall,\" he told troops, while warning that Russia sees winter as an opening. The Institute for the Study of War, a Washington research group, judged that Russia made only marginal gains during the year at a cost of nearly half a million casualties, the AP reported."
+     ],
+     "w": "The prisoner exchanges are the clearest result yet of this winter's U.S.-brokered diplomacy, and a truce that holds would test whether short pauses can grow into wider talks.",
+     "x": "The ceasefire is due to end at 21:01 GMT on Friday. Watch for the 500-for-500 swap expected around January 7 and for a firm date for talks in Abu Dhabi.",
+     "src": [
+      {
+       "n": "The Boston Globe (AP)",
+       "u": "https://www.bostonglobe.com/2026/12/31/world/russia-ukraine-war/"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+      },
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/93411"
+      }
+     ],
+     "art": {
+      "id": "nga-5934",
+      "src": "https://api.nga.gov/iiif/bd0f243f-0e55-4843-aeeb-cfd1fb14ca86/full/!1280,1280/0/default.jpg",
+      "title": "Mother's Kiss",
+      "artist": "Mary Cassatt",
+      "year": "1890-1891",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.bostonglobe.com/2026/12/31/world/russia-ukraine-war/",
+     "m": 2
+    },
+    {
+     "k": "War · Iran",
+     "h": "Trump weighs new Iran strikes with his aides but makes no decision",
+     "d": "A Mar-a-Lago meeting ended without an order, but diplomats say a choice could come within days as Iran steps up attacks on shipping near Hormuz.",
+     "b": [
+      "President Donald Trump met his senior national security advisers at Mar-a-Lago, his Florida home, on Wednesday to weigh whether to resume major military operations against Iran, but no decision was announced, according to Axios and Reuters. A U.S. official told Axios the president \"hasn't made a decision yet,\" and neither the White House nor the Pentagon issued a statement afterwards, The Defense Post reported.",
+      "Those at the meeting included Vice President JD Vance, Secretary of State Marco Rubio, Pete Hegseth, who heads the Pentagon, General Dan Caine, chairman of the Joint Chiefs of Staff, and CIA Director John Ratcliffe, Axios said. One official said Trump was considering new strikes to push Tehran back to negotiations, and described the talks as a discussion the team had held several times in recent months. A third official said the president had also met his security team about Iran on Monday. Israel Hayom, citing international diplomatic sources, reported that a decision could come by January 3.",
+      "## Ten months of war",
+      "The war with Iran began on February 28. Major combat has been paused for several months while Washington presses Tehran with sanctions and a naval blockade of Iranian ports, aiming among other things to force it to give up its nuclear program, The Defense Post reported. The New York Times, as cited by Reuters, said U.S. officials are frustrated by Iranian attacks in the Strait of Hormuz and by Tehran's silence on talks to end the conflict.",
+      "Those attacks have grown. Iran's navy claimed that mines struck four tankers east of the strait overnight into Wednesday, and on Monday a drone attack on a ship in the strait killed an Indian sailor, officials in New Delhi said, according to Reuters. Israel Hayom, citing The Washington Post, reported that Iran has kept or rebuilt more than 70 percent of its missiles and launchers, although estimates in May had said it lost about 80 percent of them.",
+      "Options under discussion range from a major strike to a quick, limited one, or continued economic pressure, The Defense Post said, citing The Times of Israel. Israel's security services have been put on high alert. Israel Hayom reported that a limited operation might target sites used to attack Gulf facilities and tankers. U.S. officials are divided over whether more strikes would achieve anything lasting, and some fear that Iran's allies would retaliate against Israel or other American partners.",
+      "Tehran has warned against new attacks. Its Foreign Ministry spokesman, Esmaeil Baqaei, said on Monday that direct talks with Washington would be pointless unless they addressed sanctions and the blockade, and promised a more forceful response to any new aggression.",
+      "## Cuba and Congress",
+      "The deliberations come days after Trump ordered air strikes on a military site in Havana that he said was developing drones and other weapons, possibly with Iranian technology, Reuters reported. Vance met Israel's national security adviser, Nitzan Alon, in Ohio on Tuesday. Israel's prime minister, Gadi Eisenkot, met Trump at Mar-a-Lago last week, after which Trump said he had no immediate plan to strike. Democrats, who have criticized the use of force against Iran, take control of Congress next week, and Israel Hayom reported that they plan to push for limits on the president's war powers, including a bar on new strikes without Congress's approval."
+     ],
+     "w": "A return to full-scale war would again put Gulf energy supplies and shipping at risk, and oil prices jumped on Thursday as traders weighed the chance of new strikes.",
+     "x": "Diplomatic sources point to a decision by January 3. The new Congress convenes next week, when Democrats plan to take up limits on war powers.",
+     "src": [
+      {
+       "n": "Axios",
+       "u": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+      },
+      {
+       "n": "Arab News (Reuters)",
+       "u": "https://www.arabnews.com/world/trump-aides-meet-on-iran-next-steps-possibly-cuba-sources-say-3018352"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2026/12/31/trump-aides-iran-strikes/"
+      },
+      {
+       "n": "Israel Hayom",
+       "u": "https://www.israelhayom.com/2026/12/30/israel-on-alert-as-trump-weighs-fresh-strikes-on-iran"
+      }
+     ],
+     "art": {
+      "id": "charles-v",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Portrait_of_Emperor_Charles_V_MET_DP879923.jpg/1280px-Portrait_of_Emperor_Charles_V_MET_DP879923.jpg",
+      "title": "Portrait of Emperor Charles V",
+      "artist": "Lucas Vorsterman",
+      "year": "c. 1620–30",
+      "pos": "50% 30%"
+     },
+     "good": false,
+     "u": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+     "m": 2
+    },
+    {
+     "k": "War · Sudan",
+     "h": "Drone strike on a Sudanese hotel kills an Al Jazeera cameraman",
+     "d": "The attack in Gedaref, near the Ethiopian border, shows the war spreading east into a region that had long sheltered people fleeing the fighting.",
+     "b": [
+      "A drone attack on a hotel in the eastern Sudanese city of Gedaref early on Thursday killed Al-Tayeb Hassan, a cameraman for Al Jazeera, the network said. Several drones struck the Al-Rabwa Hotel in what the BBC described as a coordinated attack, and a second drone hit Hassan's room as colleagues tried to get him out.",
+      "Accounts of the wider toll differ. A security source told AFP that several other guests were hurt. The Sudan Tribune, citing witnesses and medics, said two civilians were also killed, and the Sudan Doctors Network, a medical group, said three people died, including Hassan, and 18 were wounded, among them a child.",
+      "Sudanese military sources told Al Jazeera the drone belonged to the paramilitary Rapid Support Forces, which has been at war with the army since April 2023, and an army source said there were signs the team had been targeted on purpose. The Sudan Doctors Network also blamed the RSF. The BBC said it had asked the RSF for comment.",
+      "Hassan, who was 41, was the first Al Jazeera journalist killed in Sudan and the 25th member of the network's staff killed since 1996, Al Jazeera said. His colleague Heba Morgan called him \"one of a kind,\" the BBC reported.",
+      "## A new front in the east",
+      "Gedaref, a farming center about 350 kilometers from Khartoum, was long spared the worst of the war and became a haven for displaced families, AFP reported. That has changed in recent days. Radio Dabanga said more than 10 drones targeted the city before dawn on Wednesday, alongside strikes on an airport at El Showak and on Khashm El Girba in neighboring Kassala state. Fighting in Gedaref state has gone on since December 25, when the RSF pushed into the border town of Gallabat before pulling back under army air strikes, according to the Sudan Tribune.",
+      "The escalation has drawn in Ethiopia. Sudan's army says RSF fighters crossed from Ethiopian territory to attack its positions near Gallabat, and Khartoum declared Ethiopia an aggressor state days before the hotel attack, as Pax reported on Monday. Ethiopia denies letting the RSF use its soil, AFP and the BBC reported. In a speech on Tuesday, Sudan's army chief, Gen. Abdel Fattah al-Burhan, vowed to crush the enemy.",
+      "The two countries share a border about 750 kilometers long, AFP noted. On the Ethiopian side, heavy clashes forced the evacuation of the border town of Metema, Radio Dabanga reported, citing the Addis Standard, and residents there told AFP of shelling and fighting between the army and the RSF.",
+      "The United Nations has warned that more than 55,000 refugees from neighboring countries and 150,000 displaced people in the area are at risk, AFP said. The UN humanitarian chief, Tom Fletcher, said last week that the UN's response in eastern Sudan was already stretched to breaking point and warned of a wider regional conflict. The war has killed at least 150,000 people and driven millions from their homes, according to the BBC."
+     ],
+     "w": "A deadly strike on journalists in a city that had sheltered refugees marks a dangerous widening of Sudan's war, now pressing against Ethiopia's border.",
+     "x": "Watch for any RSF response to the accusations, for UN appeals over civilians in Gedaref, and for further clashes along the Ethiopian frontier.",
+     "src": [
+      {
+       "n": "BBC News (via Yahoo)",
+       "u": "https://www.yahoo.com/news/world/articles/al-jazeera-cameraman-killed-drone-040350672.html"
+      },
+      {
+       "n": "Arab News (AFP)",
+       "u": "https://arabnews.com/world/drones-hit-hotel-in-eastern-sudan-near-ethiopian-border-security-source-3018361"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues"
+      },
+      {
+       "n": "Sudan Tribune",
+       "u": "https://sudantribune.com/article/322974"
+      },
+      {
+       "n": "Radio Dabanga",
+       "u": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-target-gedaref-el-showak-and-khashm-el-girba-as-sites-in-ethiopia-also-struck"
+      }
+     ],
+     "art": {
+      "id": "malevich-blacksquare",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82._1915._%D0%93%D0%A2%D0%93.png",
+      "title": "Black Square",
+      "artist": "Kazimir Malevich",
+      "year": "1915",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.yahoo.com/news/world/articles/al-jazeera-cameraman-killed-drone-040350672.html",
+     "m": 2
+    },
+    {
+     "k": "Economy · Trade",
+     "h": "Copper jumps after Trump sets a 15% tariff on refined imports",
+     "d": "The duty, doubling to 30% in 2028, aims to revive American smelting but raises costs for a country that imports about half the copper it uses.",
+     "b": [
+      "President Donald Trump signed a proclamation on Wednesday imposing a 15 percent tariff on imports of refined copper, including copper alloys, from January 1, rising to 30 percent on January 1, 2028, according to a White House fact sheet. The Commerce Department will propose adding products made from copper in the coming weeks. The review behind the decision was led by Commerce Secretary Howard Lutnick, who recommended the two-stage increase, The Nation reported. The National said it grew out of a national security investigation opened in February 2025.",
+      "Prices leapt when Asian markets opened on Thursday. Benchmark three-month copper on the London Metal Exchange rose as much as 8.1 percent to $12,974.50 a tonne before easing, The National reported, and the most-traded contract in Shanghai hit its daily limit. The Nation, a Thai newspaper, put the London gain as high as 9 percent. Before the announcement, London copper had been on course for its first annual loss since 2022, after a record $14,694 a tonne in September and a slide to a one-year low this month.",
+      "The tariff rests on Section 232 of the Trade Expansion Act of 1962, which lets the president restrict imports judged a threat to national security. The fact sheet says a Commerce Department review found that the threat persists for refined copper because the United States has moved its refining abroad and its number of smelters has collapsed. The country imports about half the copper it uses and has two working smelters, owned by Freeport-McMoRan and Rio Tinto, The Nation reported.",
+      "## Who pays",
+      "Chile supplies 46 percent of America's refined copper imports, followed by Canada, the Democratic Republic of the Congo, Peru and Mexico, according to The Nation. The administration has left room to bargain: it can suspend or change the duties for countries that reach qualifying trade deals by January 1, 2028. The proclamation also calls for negotiations with trading partners on copper imports, The National reported.",
+      "The step builds on a July 2025 order that put a 50 percent tariff on certain copper products, the same rate as steel and aluminum, the White House said. The prospect of a wider tariff drew large volumes of copper into the United States this year and left supplies tight in China, the world's biggest consumer, The National said. Average prices in the first 11 months of 2026 were about 36 percent higher than in 2025, according to IMF data it cited.",
+      "The two-step design may shape trade through 2027. Craig Lang, an analyst at the commodities research firm CRU, expects the higher rate due in 2028 to encourage more shipments to the United States before it takes effect, The Nation reported. The White House pointed to plans by Highland Copper, Ivanhoe Electric, Rio Tinto and Wieland to expand American copper capacity."
+     ],
+     "w": "Copper is a basic input for industry, so the tariff will raise costs for American manufacturers while testing whether protection can bring smelting back home.",
+     "x": "The 15 percent duty starts on January 1. Watch for Commerce's list of copper products to be added and for trade deals with major suppliers such as Chile and Canada before the 2028 increase.",
+     "src": [
+      {
+       "n": "The White House",
+       "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+      },
+      {
+       "n": "The Nation (Thailand)",
+       "u": "https://www.nationthailand.com/news/world/40075276"
+      }
+     ],
+     "art": {
+      "id": "agricola-smelting",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/De_re_metallica_%E2%80%93_Buch_VIII%2C_Tafel_28.jpg/1280px-De_re_metallica_%E2%80%93_Buch_VIII%2C_Tafel_28.jpg",
+      "title": "Smelting, from De re metallica",
+      "artist": "Georgius Agricola",
+      "year": "1556",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+     "m": 2
+    },
+    {
+     "k": "Politics · Trade",
+     "h": "Trump signs a law keeping Chinese carmakers out of the U.S. to 2042",
+     "d": "The ban, passed by Congress this month on national security grounds, shuts the American market to brands such as BYD and Geely, and Beijing objects.",
+     "b": [
+      "President Donald Trump has signed legislation that bars Chinese carmakers from importing, selling or building cars in the United States until at least 2042, a White House official told Reuters. The law, which Congress passed this month, also extends a ban on Chinese heavy-duty trucks and buses to 2032 and allows the Commerce Department to extend the car ban indefinitely, according to Reuters, as published by ABC News in Australia, and The National.",
+      "The National reported that the ban applies to carmakers with Chinese ownership of 25 percent or more until the end of 2029, and to those with 20 percent or more after that. Brands affected include BYD, Geely, Nio, Xpeng and Xiaomi. A change that raised the threshold for minority Chinese stakes exempted Mercedes-Benz and cleared the way for the bill, Reuters said; two Chinese investors, BAIC and Li Shufu, each own nearly 10 percent of the German company, according to The National.",
+      "Volvo Cars, which is majority-owned by Geely, could qualify for an exemption meant for carmakers with long-standing American factories and sales, The National said. Polestar was already barred from selling 2027 models under an earlier Commerce Department rule.",
+      "## Security, jobs and cheap EVs",
+      "Supporters framed the law around security and industry. The White House official told Reuters that Chinese carmakers could win a large share of the market and force plant closures, and that their vehicles collect data on American drivers. Senator Bernie Moreno, a Republican and one of the bill's authors, said: \"The era of selling out American industry for cheap Chinese goods is officially over.\" The Alliance for Automotive Innovation, whose members include General Motors, Toyota, Volkswagen and Hyundai, backed the ban as a defense of autoworkers' jobs.",
+      "Critics say the law keeps low-cost, high-quality electric vehicles out of the country just as American companies are dropping electric models. China has raised sharp objections, and Beijing summoned General Motors and other carmakers to discuss the ban, ABC News reported.",
+      "The law locks in barriers that were already high. Chinese electric vehicles face U.S. tariffs of more than 100 percent, and a rule introduced in early 2025 under the Biden administration effectively barred most Chinese carmakers from selling or building passenger vehicles in the United States over concerns about drivers' data. In September, Trump had said he would not oppose Chinese companies building cars in America.",
+      "The signing caps a run of measures aimed at China's technology industries. Trump recently let a bill restricting China's access to advanced AI chips become law without his signature, as Pax reported on Monday, and investors have cited the curbs as a weight on chip stocks this week. The car ban and Wednesday's new copper tariff both rest on arguments about national security, and together they mark a burst of trade action in the last days of the year."
+     ],
+     "w": "The law turns a regulatory barrier into a long-term statute, shaping the American car market and trade relations with China for more than a decade.",
+     "x": "Watch for Beijing's formal response, including any steps against American carmakers in China, and for Commerce Department decisions on exemptions such as Volvo's.",
+     "src": [
+      {
+       "n": "ABC News (Reuters)",
+       "u": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
+      },
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+      },
+      {
+       "n": "Investing.com (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-ease-ai-worries-040436927.html"
+      }
+     ],
+     "art": {
+      "id": "menzel-rolling",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG/1280px-Adolph_Menzel_-_Das_Eisenwalzwerk_-_The_Iron-Rolling_Mill_-_1872-1875.JPG",
+      "title": "The Iron Rolling Mill",
+      "artist": "Adolph Menzel",
+      "year": "1872–75",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
+     "m": 2
+    },
+    {
+     "k": "Markets · Global",
+     "h": "Oil climbs and stocks wobble on the last trading day of 2026",
+     "d": "Fear of renewed U.S. strikes on Iran pushed crude up about 4 percent as investors in Asia and Europe closed the books on an uneven year.",
+     "b": [
+      "Oil prices rose sharply on Thursday, the final trading day of 2026 for many markets, as tension between the United States and Iran built. Brent crude futures for March gained 4.3 percent to $87.91 a barrel and U.S. crude rose 4.5 percent to $79.87 in the European morning, according to the Italian financial daily Il Sole 24 Ore. The jump reversed Wednesday's slide, when Brent fell 2.6 percent and U.S. crude posted a fifth straight daily loss, Bloomberg reported.",
+      "Stocks were mixed in thin holiday trading. In Asia, Hong Kong's Hang Seng slipped 0.4 percent early on and the Shanghai Composite edged up, Investing.com reported; Il Sole 24 Ore later put Shanghai up 0.76 percent and Hong Kong up 0.22 percent at the close. Markets in Japan and South Korea were shut for the New Year holiday. In Europe, Frankfurt and Milan were closed, while Paris, London, Amsterdam and Madrid opened, Paris for half a day. U.S. stock futures pointed lower ahead of weekly jobless claims.",
+      "The mood followed a weak session on Wall Street, where the S&P 500 fell 0.8 percent on Wednesday after minutes of the Federal Reserve's December meeting showed almost all officials expect further rate rises, as Pax reported on Wednesday evening. The 10-year Treasury yield stood near 5.07 percent in Asian trading.",
+      "## A year of divergence",
+      "The annual tallies tell different stories. South Korea's KOSPI rose about 23 percent in 2026 and Japan's Nikkei about 18 percent, while Australia's ASX 200 gained 3.2 percent, according to Investing.com. Chinese and Hong Kong shares were heading for yearly declines, weighed down by trade tensions with the United States, a property slump and weak demand. Il Sole 24 Ore said Hong Kong lost more than 11 percent over the year and Shanghai about 9 percent, while Milan's main index rose nearly 15 percent and continental Europe had a positive year.",
+      "Currencies reflected a strong dollar. The Bloomberg Dollar Spot Index reached its highest level in about 21 months on Wednesday, and the dollar was on track for its best year since 2024, Bloomberg reported. The euro traded below $1.06 on Thursday morning, Il Sole 24 Ore said, while the yen firmed slightly but stayed weak at about 162 to the dollar. Gold fell 0.7 percent on Wednesday to its lowest in about 16 months.",
+      "Investors are juggling several other worries: doubts about spending on artificial intelligence, a reported theft of code from Google's Gemini models, new U.S. limits on chip sales to China, the American strike on Cuba and the surge in copper after Washington's new tariff. Daniel Kirsch of Piper Sandler told Bloomberg that, after the rally, the balance of risk and reward in technology shares \"seems unappealing\" to some holders."
+     ],
+     "w": "The year ends with high bond yields, a strong dollar and an oil market that reacts to every signal from the Gulf, which will set the tone for early 2027.",
+     "x": "U.S. markets are closed on Friday for New Year's Day and reopen on Monday, January 4. Watch whether Washington decides on Iran before then.",
+     "src": [
+      {
+       "n": "Bloomberg (via swissinfo)",
+       "u": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+      },
+      {
+       "n": "Investing.com (via Yahoo Finance)",
+       "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-ease-ai-worries-040436927.html"
+      },
+      {
+       "n": "Il Sole 24 Ore",
+       "u": "https://en.ilsole24ore.com/art/tokyo-stock-market-closed-for-new-years-day-hong-kong-and-shanghai-markets-up-AJsVHY1C"
+      }
+     ],
+     "art": {
+      "id": "vaneyck-arnolfini",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/1280px-Van_Eyck_-_Arnolfini_Portrait.jpg",
+      "title": "The Arnolfini Portrait",
+      "artist": "Jan van Eyck",
+      "year": "1434",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489",
+     "m": 2
+    },
+    {
+     "k": "Health · Medicines",
+     "h": "FDA approves a record 61 new drugs in 2026",
+     "d": "The tally beats the 2018 high and includes a weight-loss pill, new kinds of blood pressure and stroke drugs, and a pancreatic cancer treatment.",
+     "b": [
+      "The Food and Drug Administration's main drug center approved 61 novel medicines in 2026, the most in a single year, NPR and Becker's Hospital Review reported. The count, taken from the agency's own list as updated on December 21, passes the previous record of 59, set in 2018, according to Becker's.",
+      "The FDA counts a drug as novel when it has never before been approved or sold in the United States, 2 Minute Medicine noted. The year's total reverses a slide: approvals fell from 55 in 2023 to 50 in 2024 and 46 in 2025, Becker's said. NPR said the new medicines span conditions from high blood pressure to Parkinson's disease and cancer.",
+      "## Pills for weight, pressure and stroke",
+      "Several of the most important approvals target common diseases. In April the agency approved orforglipron, sold as Foundayo, Eli Lilly's GLP-1 pill for long-term weight management. In December it cleared Glemway, Novo Nordisk's combination of semaglutide and cagrilintide for weight loss, according to 2 Minute Medicine and Becker's.",
+      "Two drugs from a new class of blood pressure medicines were approved: baxdrostat, sold as Baxfendy, in May, and lorundrostat, sold as Lohypto, on December 18, both for patients whose pressure stays high on other treatments. Asundexian, sold as Sunharbo and approved in November, is the first of its class to lower the risk of another stroke after certain strokes or high-risk mini-strokes. The agency also approved enlicitide, sold as Lipfendra, to lower LDL cholesterol, as well as the first carbapenem antibiotic taken by mouth. Two new insulins for type 2 diabetes, insulin icodec, sold as Awiqli, and insulin efsitora alfa, sold as Onswik, were also on the list.",
+      "## Cancer and gene therapy",
+      "In cancer, daraxonrasib, sold as Rasonque, was approved in August for pancreatic cancer that has spread. Tirabrutinib, sold as Velexbru, won accelerated approval on December 3 for lymphoma of the brain and spinal cord that has returned or resisted treatment, Targeted Oncology reported.",
+      "Vaccines and gene therapies are tracked separately by the FDA's biologics center, which also had a notable year. Becker's listed the first gene therapies for an inherited form of hearing loss and for a rare metabolic disorder, along with Moderna's mRNA flu vaccine, the first of its kind. In December the agency approved a new CAR-T cell therapy for multiple myeloma and Galleri, the first approved blood test that screens for several cancers at once, for adults 50 and older, Targeted Oncology said. In a large study known as PATHFINDER 2, Galleri detected about 35 percent of cancers diagnosed within a year while giving false alarms in very few people, with specificity of 99.85 percent, Targeted Oncology said. Blood cancers alone saw four approvals in December, two of them accelerated.",
+      "Some of the new treatments, including tirabrutinib and the new myeloma cell therapy, won accelerated approval based on early results, so further studies must confirm their benefit."
+     ],
+     "w": "A record year of approvals, including pills for obesity and new kinds of blood pressure and stroke treatment, widens choices for millions of patients with common conditions.",
+     "x": "Prices and insurance coverage will decide how many patients get the new weight-loss and heart drugs. A decision on bezuclastinib for a milder form of mastocytosis, due December 30, is expected to slip after the FDA asked for a safety program.",
+     "src": [
+      {
+       "n": "NPR (via WRVO)",
+       "u": "https://www.wrvo.org/2026-12-30/with-61-novel-drug-approvals-2026-was-a-record-year-for-the-fda"
+      },
+      {
+       "n": "Becker's Hospital Review",
+       "u": "https://www.beckershospitalreview.com/pharmacy/fda-approves-record-number-of-new-drugs-in-2026/"
+      },
+      {
+       "n": "2 Minute Medicine",
+       "u": "https://www.2minutemedicine.com/the-fda-lists-61-novel-drug-approvals-in-2026-including-treatments-for-weight-management-and-hypertension/"
+      },
+      {
+       "n": "Targeted Oncology",
+       "u": "https://www.targetedonc.com/view/fda-oncology-roundup-december-2026"
+      }
+     ],
+     "art": {
+      "id": "rembrandt-tulp",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg/1280px-Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg",
+      "title": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+      "artist": "Rembrandt",
+      "year": "1632",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.wrvo.org/2026-12-30/with-61-novel-drug-approvals-2026-was-a-record-year-for-the-fda",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin tops $51,000 as short sellers are squeezed at year's end",
+     "d": "Forced buying and progress on a plan to shield the network from future code-breaking machines lifted crypto despite the Fed's hawkish signals.",
+     "b": [
+      "Bitcoin rose above $51,000 in Asian trading on Thursday, up about 6 percent over 24 hours as of 4:12 a.m. UTC, according to CoinDesk data. Ether gained about 3 percent after midnight UTC to near $1,645, its highest since December 3, CoinDesk said. Crypto.news put bitcoin near $51,250 shortly afterwards, up about 7 percent on the day after a low of $47,900. On Wednesday evening, bitcoin had stood near $48,250, Bloomberg reported.",
+      "Much of the jump came from traders who had bet on falling prices and were forced to buy back. About $343 million of bets against bitcoin were liquidated over 24 hours, roughly 83 percent of all bitcoin liquidations, according to CoinGlass data cited by crypto.news. U.S. spot bitcoin exchange-traded funds took in a net $53.2 million on Wednesday, after an outflow the day before, according to Farside Investors. Fidelity's bitcoin fund drew about $56.7 million, while BlackRock's iShares fund saw about $8.7 million leave. The total value of the crypto market rose about 5.5 percent, and XRP and Solana each gained more than 1 percent, CoinDesk said.",
+      "The rally came against a hawkish backdrop. Minutes of the Federal Reserve's December meeting showed what CoinDesk called a strong bias toward more rate rises, the dollar index rose above 107, and the 10-year Treasury yield has stayed above 5 percent.",
+      "## Preparing for quantum computers",
+      "Developers also reported progress on a plan to protect bitcoin from future attacks on its cryptography. Bitcoin developer Antoine Poinsot said the Waystone proposal was on course for rough consensus, meaning broad informal agreement rather than a vote, CoinDesk reported. In a post on Wednesday, developer Matt Corallo described a revision that allows standalone signatures of the kind bitcoin uses today, bringing Waystone closer to a rival design, crypto.news said. No activation date has been set, and developers aim to draft quantum-resistant signature proposals by the end of January.",
+      "Ethereum's co-founder, Vitalik Buterin, wrote on Wednesday that users would be able to move to quantum-safe cryptography \"with one transaction,\" CoinDesk reported.",
+      "The work carries policy weight. In a joint statement on December 2, the White House's Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency said American AI companies had disclosed discoveries affecting the security of some cryptography in use, while judging that they posed no immediate and widespread threat. The agencies urged organizations to upgrade quickly and cited an executive order on cryptographic attacks that the president signed in June.",
+      "Privacy coins led smaller tokens. Zcash traded near $1,000 and Dash rose more than 20 percent, CoinDesk said. Analysts at the data firm Glassnode flagged heavy selling interest between $50,000 and $52,000, crypto.news reported, a band bitcoin would need to clear to extend the move."
+     ],
+     "w": "Protecting bitcoin against future quantum attacks is becoming a policy question as well as a technical one, and how fast developers agree will shape confidence in the network.",
+     "x": "Watch whether bitcoin holds above the $50,000 to $52,000 band into the new year, and for Waystone draft proposals targeted for late January.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
+      },
+      {
+       "n": "Bloomberg (via swissinfo)",
+       "u": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+      },
+      {
+       "n": "The White House",
+       "u": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      }
+     ],
+     "art": {
+      "id": "nga-45879",
+      "src": "https://api.nga.gov/iiif/1cda4bcd-a63a-4a4c-bbac-28e2452ffd00/full/!1280,1280/0/default.jpg",
+      "title": "Gold and Brown: Self-Portrait",
+      "artist": "James McNeill Whistler",
+      "year": "c. 1896-1898",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+     "m": 2
+    }
+   ],
+   "id": "20261231-am",
+   "label": "Thursday, December 31, 2026",
+   "published": "2026-12-31T12:46:11+00:00"
+  },
+  {
    "edition": "Evening",
    "date": "2026-12-30",
    "plate": {
