@@ -1,6 +1,324 @@
 {
  "editions": [
   {
+   "edition": "Evening",
+   "date": "2027-01-01",
+   "plate": {
+    "id": "nga-46509",
+    "src": "https://api.nga.gov/iiif/f58ba808-75c4-4508-ac30-4ecbc8b28f84/full/!1280,1280/0/default.jpg",
+    "title": "Ulysses",
+    "artist": "Jean-Auguste-Dominique Ingres",
+    "year": "1827",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Economy · Energy",
+     "h": "Europe's ban on Russian liquefied gas takes full effect",
+     "d": "The last legal route for Russian LNG into the EU closed at midnight, cutting Moscow's Arctic gas off from its biggest buyer.",
+     "b": [
+      "The European Union's ban on imports of Russian liquefied natural gas took full effect on January 1, closing the last legal route for cargoes from Russia's Arctic terminals into European ports. Purchases under short-term contracts had been barred since April 25, 2026. Long-term contracts signed before June 17, 2025 were allowed to run until the end of the year, and that grace period has now ended, according to UNITED24 Media and EU Insider.",
+      "The step matters because Europe kept buying Russian LNG long after it cut back sharply on Russian pipeline gas. Russia supplied about 15 percent of the EU's LNG imports in the first 11 months of 2026, while the United States supplied 63 percent, LB.ua reported, citing figures compiled by DW. The campaign group Urgewald estimated that European buyers paid €10.3 billion for gas from the Yamal LNG plant over the same period, about €3 billion more than in all of 2025, Euronews reported.",
+      "## What Moscow loses",
+      "European ports took about 80 percent of Yamal's output from January to November, according to UNITED24 and Euronews. The analytics firm Kpler expects the plant to export 14.4 million tonnes in 2027, against 19.8 million tonnes without the restrictions. Its operator, Novatek, has announced smaller deals with buyers in Vietnam and Turkey, and winter sea ice limits how many cargoes can sail east to Asia. Russia's deputy prime minister, Alexander Novak, has called the ban “a kind of energy suicide by Europe,” as quoted by UNITED24 and EU Insider.",
+      "Russian gas has not vanished from Europe entirely. Pipeline deliveries under older long-term contracts may continue until September 30, 2027, with a possible extension to November 1 if storage runs low. Hungary and Slovakia, both landlocked and still reliant on pipeline supplies, voted against the rules and have challenged them at the EU's court, EU Insider reported.",
+      "The timing is delicate. EU gas storage was about 54.7 percent full on December 29, well below the five-year average of 73 percent for that date, according to UNITED24 and EU Insider. Analysts quoted by Euronews said the gap is being filled mostly with American LNG and that falling futures prices suggest traders do not expect a shortage, though household energy bills are likely to stay high.",
+      "One last Russian tanker, the Nikolay Zubov, was in the English Channel on December 31. EU Insider said it could not confirm whether the cargo was unloaded before the deadline."
+     ],
+     "w": "Europe is giving up a convenient fuel supply to deny Russia revenue during the war in Ukraine, and the ban tests whether it can get through the winter with storage already low.",
+     "x": "Watch whether the European Commission uses its power to suspend the ban briefly in an emergency, and the September 30 deadline for ending the remaining pipeline contracts.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+      },
+      {
+       "n": "UNITED24 Media",
+       "u": "https://united24media.com/world/eu-ban-on-russian-lng-takes-effect-cutting-off-russias-arctic-gas-exports-to-europe-25742"
+      },
+      {
+       "n": "LB.ua",
+       "u": "https://en.lb.ua/news/2027/01/01/57112_eu_ban_russian_liquefied_natural.html"
+      },
+      {
+       "n": "EU Insider",
+       "u": "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027"
+      }
+     ],
+     "art": {
+      "id": "friedrich-seaofice",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Caspar_David_Friedrich_-_Das_Eismeer.jpg/1280px-Caspar_David_Friedrich_-_Das_Eismeer.jpg",
+      "title": "The Sea of Ice",
+      "artist": "Caspar David Friedrich",
+      "year": "1823–24",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high",
+     "m": 2
+    },
+    {
+     "k": "War · Shipping",
+     "h": "Three sailors missing after a tanker is hit near the Strait of Hormuz",
+     "d": "The strike on a tanker bound for Fujairah adds to the dead and missing seafarers counted since the Iran war began.",
+     "b": [
+      "Three crew members were missing after the Liberia-flagged crude tanker Al Faya was struck by a projectile on December 31 as it headed toward Fujairah to pass through the Strait of Hormuz, India's government said. Two of the three are Indian nationals. The ship had 13 Indian seafarers aboard, and the rest of the crew stayed on the vessel while firefighting and a search continued, according to the Press Trust of India and The Week.",
+      "India's shipping minister, Sarbananda Sonowal, announced the missing crew in a post on X on Thursday. The reports did not say who fired the projectile.",
+      "On Friday the Indian consulate in Dubai said it was in regular contact with authorities in the United Arab Emirates and with the ship's management company, and had been assured that all possible help would be given, The National reported.",
+      "## A dangerous waterway",
+      "The attack came days after another vessel, the Antigua and Barbuda-flagged Ocean Freedom, was hit by a drone in the strait. An Indian sailor aboard, Tudar Bellarmine Fernando, died of his injuries, and the other 16 Indian crew members were safe, India's foreign ministry said. The ministry condemned the attack and said, “Such attacks must cease.”",
+      "Since the war with Iran began in February 2026, at least 27 seafarers have been killed and 171 incidents involving ships have been confirmed in the strait and the wider Middle East, The National reported, citing the International Maritime Organization. The strait is the only sea passage out of the Persian Gulf, and Gulf producers rely on it to ship crude to Asia and Europe.",
+      "The latest strike comes with tension between Washington and Tehran running high. President Trump said on New Year's Eve that fresh strikes on Iran were not imminent, and Iran has invited the foreign ministers of five regional powers to Tehran for security talks, as Pax reported earlier on Friday."
+     ],
+     "w": "Attacks on merchant ships raise the cost and risk of moving oil through the world's most important energy chokepoint, and the ordinary crews who sail it bear the danger.",
+     "x": "Watch for news of the search for the three missing sailors and for the regional foreign ministers' meeting in Tehran, which Iran's foreign ministry expects early next week.",
+     "src": [
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/"
+      },
+      {
+       "n": "Business Standard (PTI)",
+       "u": "https://www.business-standard.com/world-news/2-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-127010100007_1.html"
+      },
+      {
+       "n": "The Week",
+       "u": "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html"
+      },
+      {
+       "n": "Iran International",
+       "u": "https://www.iranintl.com/en/202701016742"
+      }
+     ],
+     "art": {
+      "id": "nga-148426",
+      "src": "https://api.nga.gov/iiif/bfc889b9-de35-4116-9496-325fc76ff64c/full/!1280,1280/0/default.jpg",
+      "title": "The Signal of Distress",
+      "artist": "Winslow Homer",
+      "year": "1891",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · Cuba",
+     "h": "Cuba says talks with Washington are possible after the Havana strike",
+     "d": "A senior Cuban diplomat opened the door to dialogue days after U.S. airstrikes, even as Havana cut ties and put soldiers on its streets.",
+     "b": [
+      "Cuba's deputy foreign minister, Carlos Fernández de Cossío, said on Thursday that there was room for “a structured, serious and responsible dialogue” with the United States, three days after American airstrikes hit a naval shipyard in Havana. He told the Associated Press that Washington would have to show it was willing to engage and to respect Cuba and international law.",
+      "The predawn strikes on Monday, December 28, hit the shipyard in the city's Casablanca neighborhood and injured one person, according to AP. President Trump said they targeted a Cuban missile and drone program that posed a direct threat to the American homeland, but he offered no public evidence. AP described the raid as the most significant U.S. military action against Cuba since 1961.",
+      "Havana has answered with both anger and caution. The government severed its remaining diplomatic ties and ordered American diplomats to leave, and President Miguel Díaz-Canel called the attack an international crime. On Thursday soldiers patrolled parts of the capital and military vehicles stood outside the Museum of the Revolution and in Revolution Square, though daily life largely went on, AP reported. A prominent dissident, Manuel Cuesta Morúa, was released under house arrest after 57 hours in detention.",
+      "## Doubts in Washington",
+      "Signals from both sides have been mixed. Trump said on Tuesday that Secretary of State Marco Rubio had held good talks with the Cuban government, while Fernández de Cossío said on Wednesday that no negotiation was under way, though the two sides had been in contact. The administration has also warned of overwhelming force if Cuba retaliates.",
+      "The case for the strike has been questioned. CNN and CBS, citing U.S. officials, reported a recent CIA assessment that Cuban-made drones cannot reach the continental United States, and Reuters reported that intelligence agencies had not concluded that Cuba was building missiles able to hit the U.S. mainland, according to a Yahoo News roundup of the coverage.",
+      "Democrats, who take control of both chambers of Congress on January 3, plan a vote on limiting the president's war powers, and Rubio has agreed to testify in January."
+     ],
+     "w": "A Cuban offer of talks, however guarded, is the first sign since the strike that the confrontation with Washington could be managed rather than widened.",
+     "x": "Watch for any U.S. response to the Cuban offer, a war powers vote in the new Congress, and Rubio's testimony later in January.",
+     "src": [
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+      },
+      {
+       "n": "The Irish Times",
+       "u": "https://irishtimes.com/world/americas/2027/01/01/cuba-signals-potential-for-dialogue-with-us-after-brutal-act-of-aggression"
+      },
+      {
+       "n": "Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+      },
+      {
+       "n": "WHAV (AP)",
+       "u": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+      }
+     ],
+     "art": {
+      "id": "nga-46137",
+      "src": "https://api.nga.gov/iiif/ae0a99ab-4018-4abc-8898-92d1db1d709f/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Humanist",
+      "artist": "Sebastiano del Piombo",
+      "year": "c. 1520",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+     "m": 2
+    },
+    {
+     "k": "World · India",
+     "h": "Avalanches in Kashmir's Gurez valley leave dozens dead and missing",
+     "d": "Rescuers are racing fresh snow in a remote Himalayan valley near the Line of Control, where buried villages went days without outside help.",
+     "b": [
+      "Avalanches have buried homes in the Gurez valley of Indian-administered Kashmir, killing dozens of people in the worst disaster of the region's winter. Tolls have shifted as rescuers reach cut-off villages. On Thursday a federal minister, Jitendra Singh, said at least 65 people were feared dead. On Friday the region's chief minister, Omar Abdullah, said about 30 bodies had been recovered and 25 to 28 people were still missing, Euronews reported.",
+      "Later on Friday, The Wire, an Indian news site, reported that official figures put the number of bodies recovered across the Gurez and Tulail areas at 72, with 10 people still missing. Most of the dead were in the village of Gund Gul Sheikh, and 13 died in a separate avalanche at Abdulahan. That count covers a wider area than the earlier figures, which may explain part of the difference.",
+      "## Days without contact",
+      "Heavy snow began falling across Kashmir on December 26. Gurez lies at about 2,400 meters near the Line of Control that divides the region between India and Pakistan, and some areas had between 3.7 and 4.3 meters of snow. The avalanche cut off communications, and authorities learned of it only when a resident reached a mobile signal, Euronews reported. Accounts differ on the day it struck.",
+      "The Indian Air Force evacuated at least 36 people by helicopter before bad weather grounded flights, CBS News reported, and fresh snow slowed teams on the ground. Singh said “the recovery of the bodies is proving difficult.” The Wire said 120 civilians were evacuated on Friday as Chinook and other helicopters joined the army, police and disaster-response teams. One boy was rescued alive.",
+      "Prime Minister Narendra Modi said he was deeply pained by the deaths and announced 200,000 rupees, about $2,135, for each family that lost someone. At least 21 other people have died in avalanches elsewhere in northern Kashmir and Ladakh over the past week, CBS reported, citing Reuters."
+     ],
+     "w": "The disaster shows how quickly deep snow can isolate mountain villages along one of the world's most heavily guarded frontiers, where roads and phone lines are fragile.",
+     "x": "India's weather service has warned of more snow from January 2 to 4, which could slow the search for the missing and raise the risk of further slides.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+      },
+      {
+       "n": "The Wire",
+       "u": "https://m.thewire.in/article/environment/thirteen-killed-in-fresh-kashmir-avalanche-as-gurez-toll-hits-72"
+      }
+     ],
+     "art": {
+      "id": "hiroshige-kisoji",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg/1280px-Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg",
+      "title": "Mountains and Rivers on the Kiso Road",
+      "artist": "Utagawa Hiroshige",
+      "year": "1857",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+     "m": 1
+    },
+    {
+     "k": "Health · Britain",
+     "h": "Britain starts a lifetime tobacco ban for anyone born from 2009",
+     "d": "The law makes Britain the first country in Europe to phase out tobacco sales one generation at a time, with the aim of ending smoking.",
+     "b": [
+      "From January 1, it is illegal for shops in the United Kingdom to sell cigarettes or other tobacco to anyone born on or after January 1, 2009. The first people covered turned 18 that same day. Because the cutoff is a birth date rather than an age, they and everyone younger will never be able to buy tobacco legally, according to AFP and Euronews.",
+      "The ban also covers herbal smoking products, rolling tobacco and cigarette papers. Smoking itself is not an offence. Retailers who break the rules face an on-the-spot fine of £200 or prosecution, and people who buy tobacco for someone covered by the ban can also be fined. Parliament passed the law in April 2026. People born before 2009 can still buy tobacco as before.",
+      "## A long campaign",
+      "Britain has tightened its tobacco rules for two decades. It raised the buying age from 16 to 18 and banned smoking indoors in public places in 2007, and it required plain packaging from 2016. The government banned disposable vapes in 2025 and plans to ban advertising and sponsorship by vaping and tobacco brands in June.",
+      "About 4.9 million adults in Britain smoked in 2025, nearly 10 percent of the population, according to the Office for National Statistics, and smoking-related illness kills about 75,000 people a year. England's chief medical officer, Chris Whitty, has called smoking “the greatest preventable health disaster short of war over the last 150 years.” The charity Cancer Research UK said the law would prevent thousands of future cancers.",
+      "The law is aimed at the age when the habit usually starts. A 2026 survey by the anti-smoking charity ASH found that 18 percent of 11- to 17-year-olds in Britain had tried smoking and 19 percent had vaped.",
+      "Only the Maldives has gone as far, banning sales in 2025 to anyone born after January 1, 2007. The law's test will be enforcement: legal cigarettes in Britain are very expensive, and many smokers already buy contraband or counterfeit packs or roll their own, AFP noted."
+     ],
+     "w": "Most smokers start young, so a ban that keeps tobacco away from each new generation could, over decades, prevent a large share of smoking-related disease and death.",
+     "x": "Watch how strictly the ban is enforced at shop counters, and the planned June ban on tobacco and vaping advertising and sponsorship.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+      },
+      {
+       "n": "Yahoo News (AFP)",
+       "u": "https://www.yahoo.com/news/world/articles/law-creating-smoke-free-generation-024213553.html"
+      }
+     ],
+     "art": {
+      "id": "nga-53121",
+      "src": "https://api.nga.gov/iiif/699a3da0-3e40-4907-bbb6-277d5f2ab1ee/full/!1280,1280/0/default.jpg",
+      "title": "Man with Pipe",
+      "artist": "Paul Cezanne",
+      "year": "1892/1896",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Brazil starts holding large crypto transfers for a day to fight fraud",
+     "d": "A new central bank rule took effect as bitcoin drifted near $49,000 and a major U.S. crypto bill neared expiry with the outgoing Congress.",
+     "b": [
+      "Brazil's central bank began requiring crypto firms on January 1 to hold large transfers to foreign exchanges and private wallets for up to 24 hours. The rule, Resolution BCB 584, was issued on August 7, 2026 and applies to transfers worth more than the equivalent of $10,000, either in a single transaction or added up over one customer's day, according to The Cryptonomist and Coin Insider.",
+      "The hold covers reais and digital assets, including stablecoins pegged to ordinary currencies, when they are sent to overseas platforms or to self-custody wallets, whose owners hold their own keys. Firms may release funds early after a documented review of the customer and the destination, and must tell customers when money is being held. Officials said the aim is to stop the proceeds of fraud from moving quickly beyond the reach of Brazilian institutions.",
+      "## Prices and the U.S. calendar",
+      "Markets were quiet on the holiday. Bitcoin traded near $48,990 at about 2:15 p.m. ET on Friday, roughly flat over 24 hours, according to price data shown by FXEmpire, and little changed from about $49,400 in the morning. Ether was near $1,615 earlier in the day, down about 1.6 percent over 24 hours on Binance data cited by The Crypto Desk. U.S. markets were closed, so spot bitcoin funds did not trade.",
+      "Washington's policy calendar is about to turn. The CLARITY Act, a bill to divide crypto oversight between the SEC and the CFTC, will lapse when the current Congress ends on Sunday, January 3. It passed the House in July 2025 but failed a Senate procedural vote 49 to 50 in September 2026, according to Quorum and Altcoin Buzz, and would have to be introduced again in the new Congress, where Democrats will control both chambers.",
+      "Rules under the GENIUS Act, the stablecoin law, are due to take effect on January 18, according to The Crypto Desk and KuCoin News."
+     ],
+     "w": "Brazil's rule shows a major economy applying bank-style fraud controls to crypto that leaves regulated platforms, an approach other regulators may study.",
+     "x": "Watch whether the new Congress revives crypto market-structure legislation after January 3, and the January 18 start of the GENIUS Act rules for stablecoin issuers.",
+     "src": [
+      {
+       "n": "The Cryptonomist",
+       "u": "https://en.cryptonomist.ch/2027/01/01/brazil-crypto-transfer-rule/"
+      },
+      {
+       "n": "Coin Insider",
+       "u": "https://www.coininsider.org/news/brazil-crypto-transfer-holds-fraud-prevention-rules/"
+      },
+      {
+       "n": "FXEmpire",
+       "u": "https://www.fxempire.com/forecasts/article/bitcoin-price-prediction-bullish-pattern-sets-stage-for-breakout-above-50k-1657292"
+      },
+      {
+       "n": "The Crypto Desk (Binance data)",
+       "u": "https://thecryptodesk.substack.com/p/the-crypto-desk-friday-01-january"
+      },
+      {
+       "n": "Quorum",
+       "u": "https://www.quorum.us/policy-pulse/the-clarity-acts-clock-runs-out-jan-3-what-to-track-next/"
+      }
+     ],
+     "art": {
+      "id": "nga-50722",
+      "src": "https://api.nga.gov/iiif/302a176e-21d2-4c7c-b90b-d3d72f457211/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Man, possibly Jan Snoeck",
+      "artist": "Jan Gossaert",
+      "year": "c. 1530",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://en.cryptonomist.ch/2027/01/01/brazil-crypto-transfer-rule/",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Restraint",
+    "h": "Tying ourselves to the mast",
+    "d": "Two laws that began at midnight ask an old question: how do we bind the self that will be tempted later?",
+    "b": [
+     "At midnight on January 1, two rules took hold that had been written long before anyone had to live under them. In Britain, young people born on New Year's Day 2009 turned 18 and found that the law had already decided, on their behalf, that they would never buy a cigarette. Across the Channel, the European Union closed its ports to Russian liquefied gas, a fuel its members kept buying for years after they resolved to stop.",
+     "Neither decision was made by the people who will feel it most. Parliament passed the British law in April, and European governments set their gas deadline long before this winter's low storage. Both are acts of precommitment: choices made in a calm hour to govern a weaker or more pressured hour later.",
+     "## The sailor and the song",
+     "The oldest image of this idea comes from Homer's Odyssey. Warned that the Sirens sing sailors to their deaths, Odysseus seals his crew's ears with wax but wants to hear the song himself. He has them bind him to the mast, with orders that the harder he begs to be freed, the tighter they should tie him. He does not trust his future self, and he is right not to. His wisdom lies less in resisting temptation than in arranging, beforehand, that he will not have to.",
+     "Philosophers have long asked why such tricks are needed. Aristotle, in the Nicomachean Ethics, described the person who knows the better course and takes the worse one anyway, a failing he called akrasia, or weakness of will. Augustine, in his Confessions, remembered praying as a young man, “Give me chastity and continency, only not yet.” Montaigne, in his essay on custom, warned that habit slips in gently, almost unnoticed, and then reveals the face of a tyrant we no longer have the courage to look at.",
+     "Smoking may be the clearest modern case of Montaigne's warning. Few people light a first cigarette expecting to smoke for forty years; the habit is usually chosen by the young and paid for by the old. Britain's law acts on that gap by moving the mast to the shop counter, so that the choice never quite arrives. Europe's gas ban works the same way on a continental scale. Governments that could always find a reason to buy one more cargo wrote a date into law, so that when the date came they would no longer be free to choose.",
+     "## What rises out of the dark",
+     "The French artist Odilon Redon returned again and again to the story of Saint Anthony, the desert hermit beset by visions, making three series of lithographs inspired by Gustave Flaubert's book The Temptation of Saint Anthony. This sheet from 1896 belongs to the last of them. Redon called such works his noirs, and in them shapes seem to rise out of a deep, velvety black as if the darkness itself were thinking. Temptation here is not a single enemy but a crowd of half-formed presences. What protects the hermit is not raw strength in the moment but a way of life he chose before the visions came.",
+     "Precommitment has limits, and an honest account of it admits them. Rules made in advance can be mistaken, or outlived. New Zealand passed a similar generational tobacco law in 2022 and repealed it in 2024, before it took effect. Smugglers may profit where shops cannot sell, and Europe's households will keep paying high energy bills whatever the law says. A mast is only worth the rope if the ship is heading somewhere worth reaching.",
+     "Still, the two midnight laws share something quietly hopeful. They assume that people can plan ahead, and that a society can look honestly at its own weaknesses and build around them rather than pretend they are not there. The young Britons who turned 18 on Friday did not ask to be tied to anything. Whether they come to see the rope as a burden or a gift will depend on the years ahead, and on whether the rest of us keep the promises we made in their name."
+    ],
+    "q": "What have you already decided, in a calm hour, that you hope will hold when you are tempted?",
+    "art": {
+     "id": "redon-anthony",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%27The_Temptation_of_St._Anthony%27_by_Odilon_Redon%2C_1896%2C_lithograph%2C_Honolulu_Museum_of_Art.JPG/1280px-%27The_Temptation_of_St._Anthony%27_by_Odilon_Redon%2C_1896%2C_lithograph%2C_Honolulu_Museum_of_Art.JPG",
+     "title": "The Temptation of Saint Anthony",
+     "artist": "Odilon Redon",
+     "year": "1896",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Euronews",
+      "u": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "n": "Euronews",
+      "u": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20270101-ev",
+   "label": "Friday, January 1, 2027",
+   "published": "2027-01-01T21:41:43+00:00"
+  },
+  {
    "edition": "Afternoon",
    "date": "2027-01-01",
    "plate": {

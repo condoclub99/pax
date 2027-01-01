@@ -1,6 +1,324 @@
 {
- "updated": "2027-01-01T17:38:30+00:00",
+ "updated": "2027-01-01T21:41:43+00:00",
  "editions": [
+  {
+   "edition": "Evening",
+   "date": "2027-01-01",
+   "plate": {
+    "id": "nga-46509",
+    "src": "https://api.nga.gov/iiif/f58ba808-75c4-4508-ac30-4ecbc8b28f84/full/!1280,1280/0/default.jpg",
+    "title": "Ulysses",
+    "artist": "Jean-Auguste-Dominique Ingres",
+    "year": "1827",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Economy · Energy",
+     "h": "Europe's ban on Russian liquefied gas takes full effect",
+     "d": "The last legal route for Russian LNG into the EU closed at midnight, cutting Moscow's Arctic gas off from its biggest buyer.",
+     "b": [
+      "The European Union's ban on imports of Russian liquefied natural gas took full effect on January 1, closing the last legal route for cargoes from Russia's Arctic terminals into European ports. Purchases under short-term contracts had been barred since April 25, 2026. Long-term contracts signed before June 17, 2025 were allowed to run until the end of the year, and that grace period has now ended, according to UNITED24 Media and EU Insider.",
+      "The step matters because Europe kept buying Russian LNG long after it cut back sharply on Russian pipeline gas. Russia supplied about 15 percent of the EU's LNG imports in the first 11 months of 2026, while the United States supplied 63 percent, LB.ua reported, citing figures compiled by DW. The campaign group Urgewald estimated that European buyers paid €10.3 billion for gas from the Yamal LNG plant over the same period, about €3 billion more than in all of 2025, Euronews reported.",
+      "## What Moscow loses",
+      "European ports took about 80 percent of Yamal's output from January to November, according to UNITED24 and Euronews. The analytics firm Kpler expects the plant to export 14.4 million tonnes in 2027, against 19.8 million tonnes without the restrictions. Its operator, Novatek, has announced smaller deals with buyers in Vietnam and Turkey, and winter sea ice limits how many cargoes can sail east to Asia. Russia's deputy prime minister, Alexander Novak, has called the ban “a kind of energy suicide by Europe,” as quoted by UNITED24 and EU Insider.",
+      "Russian gas has not vanished from Europe entirely. Pipeline deliveries under older long-term contracts may continue until September 30, 2027, with a possible extension to November 1 if storage runs low. Hungary and Slovakia, both landlocked and still reliant on pipeline supplies, voted against the rules and have challenged them at the EU's court, EU Insider reported.",
+      "The timing is delicate. EU gas storage was about 54.7 percent full on December 29, well below the five-year average of 73 percent for that date, according to UNITED24 and EU Insider. Analysts quoted by Euronews said the gap is being filled mostly with American LNG and that falling futures prices suggest traders do not expect a shortage, though household energy bills are likely to stay high.",
+      "One last Russian tanker, the Nikolay Zubov, was in the English Channel on December 31. EU Insider said it could not confirm whether the cargo was unloaded before the deadline."
+     ],
+     "w": "Europe is giving up a convenient fuel supply to deny Russia revenue during the war in Ukraine, and the ban tests whether it can get through the winter with storage already low.",
+     "x": "Watch whether the European Commission uses its power to suspend the ban briefly in an emergency, and the September 30 deadline for ending the remaining pipeline contracts.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+      },
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+      },
+      {
+       "n": "UNITED24 Media",
+       "u": "https://united24media.com/world/eu-ban-on-russian-lng-takes-effect-cutting-off-russias-arctic-gas-exports-to-europe-25742"
+      },
+      {
+       "n": "LB.ua",
+       "u": "https://en.lb.ua/news/2027/01/01/57112_eu_ban_russian_liquefied_natural.html"
+      },
+      {
+       "n": "EU Insider",
+       "u": "https://www.euinsider.eu/news/eu-russian-lng-ban-takes-effect-yamal-last-tanker-2027"
+      }
+     ],
+     "art": {
+      "id": "friedrich-seaofice",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Caspar_David_Friedrich_-_Das_Eismeer.jpg/1280px-Caspar_David_Friedrich_-_Das_Eismeer.jpg",
+      "title": "The Sea of Ice",
+      "artist": "Caspar David Friedrich",
+      "year": "1823–24",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high",
+     "m": 2
+    },
+    {
+     "k": "War · Shipping",
+     "h": "Three sailors missing after a tanker is hit near the Strait of Hormuz",
+     "d": "The strike on a tanker bound for Fujairah adds to the dead and missing seafarers counted since the Iran war began.",
+     "b": [
+      "Three crew members were missing after the Liberia-flagged crude tanker Al Faya was struck by a projectile on December 31 as it headed toward Fujairah to pass through the Strait of Hormuz, India's government said. Two of the three are Indian nationals. The ship had 13 Indian seafarers aboard, and the rest of the crew stayed on the vessel while firefighting and a search continued, according to the Press Trust of India and The Week.",
+      "India's shipping minister, Sarbananda Sonowal, announced the missing crew in a post on X on Thursday. The reports did not say who fired the projectile.",
+      "On Friday the Indian consulate in Dubai said it was in regular contact with authorities in the United Arab Emirates and with the ship's management company, and had been assured that all possible help would be given, The National reported.",
+      "## A dangerous waterway",
+      "The attack came days after another vessel, the Antigua and Barbuda-flagged Ocean Freedom, was hit by a drone in the strait. An Indian sailor aboard, Tudar Bellarmine Fernando, died of his injuries, and the other 16 Indian crew members were safe, India's foreign ministry said. The ministry condemned the attack and said, “Such attacks must cease.”",
+      "Since the war with Iran began in February 2026, at least 27 seafarers have been killed and 171 incidents involving ships have been confirmed in the strait and the wider Middle East, The National reported, citing the International Maritime Organization. The strait is the only sea passage out of the Persian Gulf, and Gulf producers rely on it to ship crude to Asia and Europe.",
+      "The latest strike comes with tension between Washington and Tehran running high. President Trump said on New Year's Eve that fresh strikes on Iran were not imminent, and Iran has invited the foreign ministers of five regional powers to Tehran for security talks, as Pax reported earlier on Friday."
+     ],
+     "w": "Attacks on merchant ships raise the cost and risk of moving oil through the world's most important energy chokepoint, and the ordinary crews who sail it bear the danger.",
+     "x": "Watch for news of the search for the three missing sailors and for the regional foreign ministers' meeting in Tehran, which Iran's foreign ministry expects early next week.",
+     "src": [
+      {
+       "n": "The National",
+       "u": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/"
+      },
+      {
+       "n": "Business Standard (PTI)",
+       "u": "https://www.business-standard.com/world-news/2-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-127010100007_1.html"
+      },
+      {
+       "n": "The Week",
+       "u": "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html"
+      },
+      {
+       "n": "Iran International",
+       "u": "https://www.iranintl.com/en/202701016742"
+      }
+     ],
+     "art": {
+      "id": "nga-148426",
+      "src": "https://api.nga.gov/iiif/bfc889b9-de35-4116-9496-325fc76ff64c/full/!1280,1280/0/default.jpg",
+      "title": "The Signal of Distress",
+      "artist": "Winslow Homer",
+      "year": "1891",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/",
+     "m": 1
+    },
+    {
+     "k": "Diplomacy · Cuba",
+     "h": "Cuba says talks with Washington are possible after the Havana strike",
+     "d": "A senior Cuban diplomat opened the door to dialogue days after U.S. airstrikes, even as Havana cut ties and put soldiers on its streets.",
+     "b": [
+      "Cuba's deputy foreign minister, Carlos Fernández de Cossío, said on Thursday that there was room for “a structured, serious and responsible dialogue” with the United States, three days after American airstrikes hit a naval shipyard in Havana. He told the Associated Press that Washington would have to show it was willing to engage and to respect Cuba and international law.",
+      "The predawn strikes on Monday, December 28, hit the shipyard in the city's Casablanca neighborhood and injured one person, according to AP. President Trump said they targeted a Cuban missile and drone program that posed a direct threat to the American homeland, but he offered no public evidence. AP described the raid as the most significant U.S. military action against Cuba since 1961.",
+      "Havana has answered with both anger and caution. The government severed its remaining diplomatic ties and ordered American diplomats to leave, and President Miguel Díaz-Canel called the attack an international crime. On Thursday soldiers patrolled parts of the capital and military vehicles stood outside the Museum of the Revolution and in Revolution Square, though daily life largely went on, AP reported. A prominent dissident, Manuel Cuesta Morúa, was released under house arrest after 57 hours in detention.",
+      "## Doubts in Washington",
+      "Signals from both sides have been mixed. Trump said on Tuesday that Secretary of State Marco Rubio had held good talks with the Cuban government, while Fernández de Cossío said on Wednesday that no negotiation was under way, though the two sides had been in contact. The administration has also warned of overwhelming force if Cuba retaliates.",
+      "The case for the strike has been questioned. CNN and CBS, citing U.S. officials, reported a recent CIA assessment that Cuban-made drones cannot reach the continental United States, and Reuters reported that intelligence agencies had not concluded that Cuba was building missiles able to hit the U.S. mainland, according to a Yahoo News roundup of the coverage.",
+      "Democrats, who take control of both chambers of Congress on January 3, plan a vote on limiting the president's war powers, and Rubio has agreed to testify in January."
+     ],
+     "w": "A Cuban offer of talks, however guarded, is the first sign since the strike that the confrontation with Washington could be managed rather than widened.",
+     "x": "Watch for any U.S. response to the Cuban offer, a war powers vote in the new Congress, and Rubio's testimony later in January.",
+     "src": [
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence"
+      },
+      {
+       "n": "The Irish Times",
+       "u": "https://irishtimes.com/world/americas/2027/01/01/cuba-signals-potential-for-dialogue-with-us-after-brutal-act-of-aggression"
+      },
+      {
+       "n": "Yahoo News",
+       "u": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+      },
+      {
+       "n": "WHAV (AP)",
+       "u": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/"
+      }
+     ],
+     "art": {
+      "id": "nga-46137",
+      "src": "https://api.nga.gov/iiif/ae0a99ab-4018-4abc-8898-92d1db1d709f/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Humanist",
+      "artist": "Sebastiano del Piombo",
+      "year": "c. 1520",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+     "m": 2
+    },
+    {
+     "k": "World · India",
+     "h": "Avalanches in Kashmir's Gurez valley leave dozens dead and missing",
+     "d": "Rescuers are racing fresh snow in a remote Himalayan valley near the Line of Control, where buried villages went days without outside help.",
+     "b": [
+      "Avalanches have buried homes in the Gurez valley of Indian-administered Kashmir, killing dozens of people in the worst disaster of the region's winter. Tolls have shifted as rescuers reach cut-off villages. On Thursday a federal minister, Jitendra Singh, said at least 65 people were feared dead. On Friday the region's chief minister, Omar Abdullah, said about 30 bodies had been recovered and 25 to 28 people were still missing, Euronews reported.",
+      "Later on Friday, The Wire, an Indian news site, reported that official figures put the number of bodies recovered across the Gurez and Tulail areas at 72, with 10 people still missing. Most of the dead were in the village of Gund Gul Sheikh, and 13 died in a separate avalanche at Abdulahan. That count covers a wider area than the earlier figures, which may explain part of the difference.",
+      "## Days without contact",
+      "Heavy snow began falling across Kashmir on December 26. Gurez lies at about 2,400 meters near the Line of Control that divides the region between India and Pakistan, and some areas had between 3.7 and 4.3 meters of snow. The avalanche cut off communications, and authorities learned of it only when a resident reached a mobile signal, Euronews reported. Accounts differ on the day it struck.",
+      "The Indian Air Force evacuated at least 36 people by helicopter before bad weather grounded flights, CBS News reported, and fresh snow slowed teams on the ground. Singh said “the recovery of the bodies is proving difficult.” The Wire said 120 civilians were evacuated on Friday as Chinook and other helicopters joined the army, police and disaster-response teams. One boy was rescued alive.",
+      "Prime Minister Narendra Modi said he was deeply pained by the deaths and announced 200,000 rupees, about $2,135, for each family that lost someone. At least 21 other people have died in avalanches elsewhere in northern Kashmir and Ladakh over the past week, CBS reported, citing Reuters."
+     ],
+     "w": "The disaster shows how quickly deep snow can isolate mountain villages along one of the world's most heavily guarded frontiers, where roads and phone lines are fragile.",
+     "x": "India's weather service has warned of more snow from January 2 to 4, which could slow the search for the missing and raise the risk of further slides.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+      },
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+      },
+      {
+       "n": "The Wire",
+       "u": "https://m.thewire.in/article/environment/thirteen-killed-in-fresh-kashmir-avalanche-as-gurez-toll-hits-72"
+      }
+     ],
+     "art": {
+      "id": "hiroshige-kisoji",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg/1280px-Kisoji_no_Sansen-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E6%9C%A8%E6%9B%BD%E8%B7%AF%E4%B9%8B%E5%B1%B1%E5%B7%9D-Kis%C5%8D_Mountains_in_Snow_MET_DP146880.jpg",
+      "title": "Mountains and Rivers on the Kiso Road",
+      "artist": "Utagawa Hiroshige",
+      "year": "1857",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+     "m": 1
+    },
+    {
+     "k": "Health · Britain",
+     "h": "Britain starts a lifetime tobacco ban for anyone born from 2009",
+     "d": "The law makes Britain the first country in Europe to phase out tobacco sales one generation at a time, with the aim of ending smoking.",
+     "b": [
+      "From January 1, it is illegal for shops in the United Kingdom to sell cigarettes or other tobacco to anyone born on or after January 1, 2009. The first people covered turned 18 that same day. Because the cutoff is a birth date rather than an age, they and everyone younger will never be able to buy tobacco legally, according to AFP and Euronews.",
+      "The ban also covers herbal smoking products, rolling tobacco and cigarette papers. Smoking itself is not an offence. Retailers who break the rules face an on-the-spot fine of £200 or prosecution, and people who buy tobacco for someone covered by the ban can also be fined. Parliament passed the law in April 2026. People born before 2009 can still buy tobacco as before.",
+      "## A long campaign",
+      "Britain has tightened its tobacco rules for two decades. It raised the buying age from 16 to 18 and banned smoking indoors in public places in 2007, and it required plain packaging from 2016. The government banned disposable vapes in 2025 and plans to ban advertising and sponsorship by vaping and tobacco brands in June.",
+      "About 4.9 million adults in Britain smoked in 2025, nearly 10 percent of the population, according to the Office for National Statistics, and smoking-related illness kills about 75,000 people a year. England's chief medical officer, Chris Whitty, has called smoking “the greatest preventable health disaster short of war over the last 150 years.” The charity Cancer Research UK said the law would prevent thousands of future cancers.",
+      "The law is aimed at the age when the habit usually starts. A 2026 survey by the anti-smoking charity ASH found that 18 percent of 11- to 17-year-olds in Britain had tried smoking and 19 percent had vaped.",
+      "Only the Maldives has gone as far, banning sales in 2025 to anyone born after January 1, 2007. The law's test will be enforcement: legal cigarettes in Britain are very expensive, and many smokers already buy contraband or counterfeit packs or roll their own, AFP noted."
+     ],
+     "w": "Most smokers start young, so a ban that keeps tobacco away from each new generation could, over decades, prevent a large share of smoking-related disease and death.",
+     "x": "Watch how strictly the ban is enforced at shop counters, and the planned June ban on tobacco and vaping advertising and sponsorship.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+      },
+      {
+       "n": "Yahoo News (AFP)",
+       "u": "https://www.yahoo.com/news/world/articles/law-creating-smoke-free-generation-024213553.html"
+      }
+     ],
+     "art": {
+      "id": "nga-53121",
+      "src": "https://api.nga.gov/iiif/699a3da0-3e40-4907-bbb6-277d5f2ab1ee/full/!1280,1280/0/default.jpg",
+      "title": "Man with Pipe",
+      "artist": "Paul Cezanne",
+      "year": "1892/1896",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Brazil starts holding large crypto transfers for a day to fight fraud",
+     "d": "A new central bank rule took effect as bitcoin drifted near $49,000 and a major U.S. crypto bill neared expiry with the outgoing Congress.",
+     "b": [
+      "Brazil's central bank began requiring crypto firms on January 1 to hold large transfers to foreign exchanges and private wallets for up to 24 hours. The rule, Resolution BCB 584, was issued on August 7, 2026 and applies to transfers worth more than the equivalent of $10,000, either in a single transaction or added up over one customer's day, according to The Cryptonomist and Coin Insider.",
+      "The hold covers reais and digital assets, including stablecoins pegged to ordinary currencies, when they are sent to overseas platforms or to self-custody wallets, whose owners hold their own keys. Firms may release funds early after a documented review of the customer and the destination, and must tell customers when money is being held. Officials said the aim is to stop the proceeds of fraud from moving quickly beyond the reach of Brazilian institutions.",
+      "## Prices and the U.S. calendar",
+      "Markets were quiet on the holiday. Bitcoin traded near $48,990 at about 2:15 p.m. ET on Friday, roughly flat over 24 hours, according to price data shown by FXEmpire, and little changed from about $49,400 in the morning. Ether was near $1,615 earlier in the day, down about 1.6 percent over 24 hours on Binance data cited by The Crypto Desk. U.S. markets were closed, so spot bitcoin funds did not trade.",
+      "Washington's policy calendar is about to turn. The CLARITY Act, a bill to divide crypto oversight between the SEC and the CFTC, will lapse when the current Congress ends on Sunday, January 3. It passed the House in July 2025 but failed a Senate procedural vote 49 to 50 in September 2026, according to Quorum and Altcoin Buzz, and would have to be introduced again in the new Congress, where Democrats will control both chambers.",
+      "Rules under the GENIUS Act, the stablecoin law, are due to take effect on January 18, according to The Crypto Desk and KuCoin News."
+     ],
+     "w": "Brazil's rule shows a major economy applying bank-style fraud controls to crypto that leaves regulated platforms, an approach other regulators may study.",
+     "x": "Watch whether the new Congress revives crypto market-structure legislation after January 3, and the January 18 start of the GENIUS Act rules for stablecoin issuers.",
+     "src": [
+      {
+       "n": "The Cryptonomist",
+       "u": "https://en.cryptonomist.ch/2027/01/01/brazil-crypto-transfer-rule/"
+      },
+      {
+       "n": "Coin Insider",
+       "u": "https://www.coininsider.org/news/brazil-crypto-transfer-holds-fraud-prevention-rules/"
+      },
+      {
+       "n": "FXEmpire",
+       "u": "https://www.fxempire.com/forecasts/article/bitcoin-price-prediction-bullish-pattern-sets-stage-for-breakout-above-50k-1657292"
+      },
+      {
+       "n": "The Crypto Desk (Binance data)",
+       "u": "https://thecryptodesk.substack.com/p/the-crypto-desk-friday-01-january"
+      },
+      {
+       "n": "Quorum",
+       "u": "https://www.quorum.us/policy-pulse/the-clarity-acts-clock-runs-out-jan-3-what-to-track-next/"
+      }
+     ],
+     "art": {
+      "id": "nga-50722",
+      "src": "https://api.nga.gov/iiif/302a176e-21d2-4c7c-b90b-d3d72f457211/full/!1280,1280/0/default.jpg",
+      "title": "Portrait of a Man, possibly Jan Snoeck",
+      "artist": "Jan Gossaert",
+      "year": "c. 1530",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://en.cryptonomist.ch/2027/01/01/brazil-crypto-transfer-rule/",
+     "m": 1
+    }
+   ],
+   "reflection": {
+    "k": "Reflection · Restraint",
+    "h": "Tying ourselves to the mast",
+    "d": "Two laws that began at midnight ask an old question: how do we bind the self that will be tempted later?",
+    "b": [
+     "At midnight on January 1, two rules took hold that had been written long before anyone had to live under them. In Britain, young people born on New Year's Day 2009 turned 18 and found that the law had already decided, on their behalf, that they would never buy a cigarette. Across the Channel, the European Union closed its ports to Russian liquefied gas, a fuel its members kept buying for years after they resolved to stop.",
+     "Neither decision was made by the people who will feel it most. Parliament passed the British law in April, and European governments set their gas deadline long before this winter's low storage. Both are acts of precommitment: choices made in a calm hour to govern a weaker or more pressured hour later.",
+     "## The sailor and the song",
+     "The oldest image of this idea comes from Homer's Odyssey. Warned that the Sirens sing sailors to their deaths, Odysseus seals his crew's ears with wax but wants to hear the song himself. He has them bind him to the mast, with orders that the harder he begs to be freed, the tighter they should tie him. He does not trust his future self, and he is right not to. His wisdom lies less in resisting temptation than in arranging, beforehand, that he will not have to.",
+     "Philosophers have long asked why such tricks are needed. Aristotle, in the Nicomachean Ethics, described the person who knows the better course and takes the worse one anyway, a failing he called akrasia, or weakness of will. Augustine, in his Confessions, remembered praying as a young man, “Give me chastity and continency, only not yet.” Montaigne, in his essay on custom, warned that habit slips in gently, almost unnoticed, and then reveals the face of a tyrant we no longer have the courage to look at.",
+     "Smoking may be the clearest modern case of Montaigne's warning. Few people light a first cigarette expecting to smoke for forty years; the habit is usually chosen by the young and paid for by the old. Britain's law acts on that gap by moving the mast to the shop counter, so that the choice never quite arrives. Europe's gas ban works the same way on a continental scale. Governments that could always find a reason to buy one more cargo wrote a date into law, so that when the date came they would no longer be free to choose.",
+     "## What rises out of the dark",
+     "The French artist Odilon Redon returned again and again to the story of Saint Anthony, the desert hermit beset by visions, making three series of lithographs inspired by Gustave Flaubert's book The Temptation of Saint Anthony. This sheet from 1896 belongs to the last of them. Redon called such works his noirs, and in them shapes seem to rise out of a deep, velvety black as if the darkness itself were thinking. Temptation here is not a single enemy but a crowd of half-formed presences. What protects the hermit is not raw strength in the moment but a way of life he chose before the visions came.",
+     "Precommitment has limits, and an honest account of it admits them. Rules made in advance can be mistaken, or outlived. New Zealand passed a similar generational tobacco law in 2022 and repealed it in 2024, before it took effect. Smugglers may profit where shops cannot sell, and Europe's households will keep paying high energy bills whatever the law says. A mast is only worth the rope if the ship is heading somewhere worth reaching.",
+     "Still, the two midnight laws share something quietly hopeful. They assume that people can plan ahead, and that a society can look honestly at its own weaknesses and build around them rather than pretend they are not there. The young Britons who turned 18 on Friday did not ask to be tied to anything. Whether they come to see the rope as a burden or a gift will depend on the years ahead, and on whether the rest of us keep the promises we made in their name."
+    ],
+    "q": "What have you already decided, in a calm hour, that you hope will hold when you are tempted?",
+    "art": {
+     "id": "redon-anthony",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%27The_Temptation_of_St._Anthony%27_by_Odilon_Redon%2C_1896%2C_lithograph%2C_Honolulu_Museum_of_Art.JPG/1280px-%27The_Temptation_of_St._Anthony%27_by_Odilon_Redon%2C_1896%2C_lithograph%2C_Honolulu_Museum_of_Art.JPG",
+     "title": "The Temptation of Saint Anthony",
+     "artist": "Odilon Redon",
+     "year": "1896",
+     "pos": "50% 40%"
+    },
+    "src": [
+     {
+      "n": "Euronews",
+      "u": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "n": "Euronews",
+      "u": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+     }
+    ],
+    "m": 3
+   },
+   "id": "20270101-ev",
+   "label": "Friday, January 1, 2027",
+   "published": "2027-01-01T21:41:43+00:00"
+  },
   {
    "edition": "Afternoon",
    "date": "2027-01-01",
@@ -2470,326 +2788,6 @@
    "id": "20261230-am",
    "label": "Wednesday, December 30, 2026",
    "published": "2026-12-30T12:48:05+00:00"
-  },
-  {
-   "edition": "Evening",
-   "date": "2026-12-29",
-   "plate": {
-    "id": "velazquez-breda",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1280px-Velazquez-The_Surrender_of_Breda.jpg",
-    "title": "The Surrender of Breda",
-    "artist": "Diego Velázquez",
-    "year": "c. 1635",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · Cuba",
-     "h": "Security Council hears criticism of the Cuba raid but takes no action",
-     "d": "Allies and rivals told Washington it had not justified its strike on Havana, but the council ended its emergency session without a decision.",
-     "b": [
-      "The United Nations Security Council met in emergency session on Tuesday, December 29, at Cuba's request, a day after American aircraft struck a naval shipyard in Havana before dawn. Speaker after speaker questioned the legal basis for the raid, but the council took no action, the Associated Press reported. As a permanent member, the United States can veto any measure the council proposes.",
-      "Pax reported in the afternoon edition that Secretary-General António Guterres called the strike unlawful. In what the AP described as probably his last address to the council before his term ends on Thursday, he urged every party to step back from further military action and to show maximum restraint. Catherine Pollard, a Guyanese diplomat, is due to serve as caretaker secretary-general for two months after he leaves.",
-      "## Washington's case and its critics",
-      "The American ambassador, Mike Waltz, said President Donald Trump had done his duty to protect the homeland, according to UN News. He told the council that Cuba was building up drone technology 90 miles from Florida with help from Iran, the AP reported, and he held up a poster stressing how close the island lies. Washington says the raid destroyed offensive drones; Cuba denies having any such programme, and Democrats who were briefed said they heard nothing that showed an imminent danger.",
-      "Cuba's ambassador, Ernesto Soberón Guzmán, called the strike unjustified and a breach of international law. Russia's envoy, Vassily Nebenzia, said Cuba posed no threat to the United States, and China's ambassador, Fu Cong, urged Washington to halt its military operations at once. The UN human rights chief, Volker Türk, said human rights concerns could not serve as a pretext for unlawful force.",
-      "The sharpest signal came from an ally. Britain's representative, Sarah MacIntosh, said the United Kingdom could not support the attack because it had not seen evidence that would justify it under international law, though she also criticised Cuba's human rights record, the AP reported. A Cuban dissident, José Daniel Ferrer, spoke in favour of American pressure on Havana's government.",
-      "The raid is the most significant known American military action against Cuba since the Bay of Pigs invasion in 1961, according to the AP. Havana has cut its remaining diplomatic ties with Washington, and Al Jazeera reported frustration and anger among lawmakers on Capitol Hill."
-     ],
-     "w": "When the Security Council cannot act against one of its own permanent members, the burden of restraint shifts to allies, Congress and Cuba itself, and the risk of a wider clash rests on their choices.",
-     "x": "Guterres leaves office on Thursday, December 31. Mexico has asked to address the council, and President Trump has left the door open to further strikes.",
-     "src": [
-      {
-       "n": "PBS NewsHour (AP)",
-       "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
-      },
-      {
-       "n": "PBS NewsHour (AP)",
-       "u": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba"
-      },
-      {
-       "n": "UN News",
-       "u": "https://news.un.org/en/story/2026/12/1169085"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
-      }
-     ],
-     "art": {
-      "id": "nga-168817",
-      "src": "https://api.nga.gov/iiif/543c6df3-90c8-45d9-9705-d91b968d4f4a/full/!1280,1280/0/default.jpg",
-      "title": "Le Défenseur (Counsel for the Defense)",
-      "artist": "Honoré Daumier",
-      "year": "c. 1862/1865",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
-     "m": 2
-    },
-    {
-     "k": "War · Gulf",
-     "h": "Qatari gas carrier damaged in Hormuz as Iran claims more mine strikes",
-     "d": "A confirmed hit on a Qatari tanker, alongside new Iranian claims, shows the key oil and gas passage growing more dangerous.",
-     "b": [
-      "The Qatari shipping company Nakilat said on Tuesday, December 29, that its liquefied natural gas carrier Bu Samra was hit by several unidentified objects while passing through the Strait of Hormuz on Monday. The ship was damaged, but none of its crew was hurt, the company said in a statement carried by the Gulf Times. Nakilat said it was still assessing the full extent of the damage and any harm to the environment.",
-      "Unlike many recent reports from the strait, this one comes from the ship's owner rather than from Tehran. Nakilat did not say what struck the vessel or who was responsible.",
-      "## Claims that cannot yet be checked",
-      "On the same day, Iran's Revolutionary Guard navy said three oil tankers had struck sea mines and caught fire, one north of the Omani port of Khasab and two west of the strait, according to Asharq Al-Awsat, citing the Iranian news agencies IRNA and Tasnim. The Guard said the ships had tried to use unauthorised routes while under American air cover. Asharq Al-Awsat described the cover as a US military plane; the Kuwaiti daily Arab Times said fighter jets. The Guard did not name the tankers, their flags or their cargoes, or say whether anyone was hurt.",
-      "As Pax reported on Monday, none of Iran's recent mine claims has been confirmed by independent maritime authorities. The Arab Times reported that the US Central Command said American forces destroyed an Iranian unmanned boat suspected of trying to lay mines on Monday.",
-      "President Donald Trump said the United States has total control of the strait, Al Jazeera reported. The United States and Israel have been at war with Iran since late February, and American warships have been escorting tankers through the passage.",
-      "Other governments are adjusting. South Korea's parliament voted 215 to 14, with five abstentions, to expand its Cheonghae naval unit's mission because of the danger in the strait, Asharq Al-Awsat reported. Oil markets, for now, are calm: Brent crude fell 1 percent to $87.15 a barrel on Tuesday, the AP reported, still well above the $72 it fetched before the war began."
-     ],
-     "w": "Each confirmed hit on a tanker in Hormuz raises the cost and risk of moving Gulf oil and gas to the rest of the world, even while prices stay calm.",
-     "x": "Watch for Nakilat's damage assessment and for whether any shipping authority confirms Iran's latest mine claims.",
-     "src": [
-      {
-       "n": "Gulf Times (QNA)",
-       "u": "https://www.gulf-times.com/article/741086/qatar/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz"
-      },
-      {
-       "n": "Asharq Al-Awsat",
-       "u": "https://english.aawsat.com/world/5358062-iran-says-3-oil-tankers-struck-mines-strait-hormuz"
-      },
-      {
-       "n": "Arab Times",
-       "u": "https://www.arabtimesonline.com/news/three-tankers-hit-by-iranian-mines-qatar-lng-vessel-damaged/"
-      },
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz"
-      },
-      {
-       "n": "AP via WPTF",
-       "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
-      }
-     ],
-     "art": {
-      "id": "nga-47190",
-      "src": "https://api.nga.gov/iiif/ef362d40-9b11-4c5c-98c0-ef06f4746574/full/!1280,1280/0/default.jpg",
-      "title": "Eight Bells",
-      "artist": "Winslow Homer",
-      "year": "1887",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.gulf-times.com/article/741086/qatar/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz",
-     "m": 2
-    },
-    {
-     "k": "Diplomacy · Mongolia",
-     "h": "Mongolia enthrones a boy as Buddhist leader despite China's warning",
-     "d": "The ceremony places a small democracy between Beijing and the Dalai Lama as the fight over who picks Tibetan Buddhism's leaders sharpens.",
-     "b": [
-      "An 11-year-old boy was enthroned on Tuesday, December 29, as the 10th Jebtsundamba Khutuktu, the most senior figure in Mongolian Buddhism, at the Gandantegchenling Monastery in Ulaanbaatar. The ceremony was broadcast live across the country, the Associated Press reported, and the boy was seated on the traditional Lion Throne, according to AFP.",
-      "He has been identified publicly only as A. Altannar. AFP reported that he is one of twin boys born in the United States in 2015; the family has not said which twin holds the title. His father teaches mathematics at the National University of Mongolia and his mother runs a mining and industrial group, the AP said. After the ceremony, AFP reported, the boy promised to strive to live up to the trust placed in him.",
-      "## Beijing objects",
-      "The Dalai Lama recognised the boy during a visit to Mongolia in 2016 and presented him publicly in Dharamsala, India, in March 2023. China regards the exiled Tibetan leader as a separatist. Its foreign ministry spokeswoman, Mao Ning, said Beijing had taken note of the event and urged Mongolians to resist outside forces and the Dalai Lama's circle, according to the AP. No Mongolian government officials attended, which the AP said was likely meant to avoid angering China. After the Dalai Lama's 2016 visit, Beijing shut its border with Mongolia, halting truck crossings and postponing official meetings, the AP and AFP reported.",
-      "The date was chosen with care. It marked Mongolia's independence day and the anniversary of the 1911 enthronement of the eighth holder of the title, who led the country when it broke free of China's Qing empire, the AP reported. The line goes back to the 17th-century monk and sculptor Zanabazar.",
-      "The ceremony touches a wider dispute over succession. AFP reported that the new Bogd, as the figure is also known, could play a part in recognising the next Dalai Lama, which many exiled Tibetans fear China will try to control. The AP said the Mongolian title carries no formal role in that choice. China named its own Panchen Lama in 1995, rejecting the boy the Dalai Lama had chosen."
-     ],
-     "w": "Who confirms the reincarnations of Tibetan Buddhism's leaders is a contest between Beijing and the exile community, and Mongolia's choice shows a neighbour willing to side quietly with the Dalai Lama.",
-     "x": "Watch whether China follows its 2016 response with trade or border pressure on Mongolia in the new year.",
-     "src": [
-      {
-       "n": "PBS NewsHour (AP)",
-       "u": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism"
-      },
-      {
-       "n": "Yahoo News (AFP)",
-       "u": "https://www.yahoo.com/news/world/articles/mongolia-enthrones-boy-buddhist-leader-102532824.html"
-      },
-      {
-       "n": "Arab News (AP)",
-       "u": "https://www.arabnews.com/world/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader-drawing-chinas-criticism-3018178"
-      }
-     ],
-     "art": {
-      "id": "nga-142346",
-      "src": "https://api.nga.gov/iiif/763061b5-6de0-4715-ac31-eb7c996ef173/full/!1280,1280/0/default.jpg",
-      "title": "Young Boy in Profile",
-      "artist": "Judith Leyster",
-      "year": "c. 1630",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism",
-     "m": 2
-    },
-    {
-     "k": "Markets · Wall Street",
-     "h": "Tech shares pull stocks lower as Moderna jumps on a court win",
-     "d": "Rising bond yields and chip selling weighed on shares in the year's last full week, while a court ruling spared Moderna a billion-dollar bill.",
-     "b": [
-      "Wall Street ended lower on Tuesday, December 29, as big technology and chip shares slipped again. The S&P 500 fell 0.3 percent, the Nasdaq composite 0.6 percent and the Dow Jones Industrial Average 0.1 percent, the Associated Press reported. About 58 percent of the stocks in the S&P 500 closed down.",
-      "Pax reported at midday that the 10-year Treasury yield was holding above 5 percent. It ended at 5.06 percent, up from 5.03 percent on Monday, after briefly touching 5.10 percent, its highest in nearly four weeks, according to the AP. Higher yields make borrowing dearer and make shares look expensive next to safer bonds.",
-      "Alphabet fell 1.6 percent and Nvidia 1.2 percent. Chipmakers including Micron, AMD and Intel also lost ground as investors sold ahead of a new US law limiting China's access to advanced chips and chipmaking equipment, which takes effect on Friday, the AP said. Cruise lines and airlines fell again after the American strike on Cuba.",
-      "## A legal reprieve for Moderna",
-      "Moderna rose 6.7 percent, the biggest gain in the S&P 500. A federal appeals court ruled that the company cannot be sued for patent infringement in an ordinary court over Covid-19 vaccine doses it made under contract for the US government, according to Investing.com. The court found that a federal law shielding government contractors applied to about 500 million doses the Army bought under an emergency contract signed in August 2020; any claims over them must be brought against the government instead.",
-      "The ruling matters because of a settlement Moderna reached in July with Arbutus Biopharma and Genevant Sciences. Moderna paid $950 million up front and would have owed a further $1.3 billion if it had lost this argument, Investing.com reported. GuruFocus, citing Reuters, said the decision means Moderna avoids that payment. Arbutus shares fell by roughly a fifth.",
-      "Despite the slide, the S&P 500 is on course for a gain of about 8 percent for 2026, with fewer than three trading days left, the AP said."
-     ],
-     "w": "Bond yields above 5 percent and a Federal Reserve that has signalled more rate rises are weighing on shares as 2026 ends, and the chip curbs taking effect on Friday add fresh strain on technology companies.",
-     "x": "The Fed releases the minutes of its early-December meeting on Wednesday, December 30, and weekly jobless claims follow on Thursday.",
-     "src": [
-      {
-       "n": "AP via WPTF",
-       "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
-      },
-      {
-       "n": "Investing.com",
-       "u": "https://www.investing.com/news/stock-market-news/moderna-stock-jumps-7-after-court-ruling-spares-13b-patent-payout-5106290"
-      },
-      {
-       "n": "GuruFocus",
-       "u": "https://www.gurufocus.com/news/9274485/why-moderna-mrna-stock-is-up-today-appeals-court-spares-13b-patent-payment"
-      }
-     ],
-     "art": {
-      "id": "nga-43177",
-      "src": "https://api.nga.gov/iiif/c551c248-a318-4852-b2c2-582beee04e09/full/!1280,1280/0/default.jpg",
-      "title": "Un Monsieur au dessous de ses affaires",
-      "artist": "Honoré Daumier",
-      "year": "1841",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
-     "m": 1
-    },
-    {
-     "k": "Space · Moon",
-     "h": "SpaceX asks to build a 605-satellite network to connect the Moon",
-     "d": "The plan would give crews and spacecraft on and around the Moon steady links home, closing the blackouts that still cut off missions behind it.",
-     "b": [
-      "SpaceX has asked the US Federal Communications Commission to approve Lunarlink, a network of 605 satellites to carry communications on and around the Moon, according to Quartz and AeroTime. The company filed the request on Monday, December 28.",
-      "The design splits the fleet in two. Some 288 satellites would circle the Moon in up to 10 layers between 300 and 1,800 kilometres above its surface, Quartz reported. The other 317 would sit farther out in the space between Earth and the Moon, including at the gravitational balance points known as Lagrange points and on looping paths that cycle between the two bodies. A small group would carry cameras to send back near-real-time pictures of the lunar surface.",
-      "## How it would work",
-      "Most data would travel by laser between Lunarlink and SpaceX's existing Starlink satellites around Earth, according to Investing.com; such optical links fall outside FCC rules. Radio links in the S, Ku and Ka bands would handle tracking, control and service to users, including crews aboard Starship and other craft travelling to the Moon. The network would also offer navigation and timing signals. SpaceX said the system could help to speed humanity's return to the Moon at scale.",
-      "Because the commission's rules were written for satellites around Earth, SpaceX asked for several waivers. It also set out plans to limit space debris: each satellite would last up to five years and could then be crashed onto the Moon, moved to a distant parking orbit or sent out of the Earth-Moon system, Investing.com reported.",
-      "The need is real. When NASA's Artemis II crew flew around the far side of the Moon in April, they lost contact with mission control for about 40 minutes, AeroTime noted. SpaceX holds NASA contracts worth more than $4.3 billion to turn Starship into a Moon lander, and the agency is aiming to land astronauts no earlier than 2028, according to Quartz.",
-      "The filing gave no launch date or cost. SpaceX shares rose about 2 percent in morning trading, Quartz reported."
-     ],
-     "w": "Steady links matter for crews near the Moon, as the Artemis II blackout showed, and SpaceX says a shared network could lower costs for NASA, universities and companies.",
-     "x": "If the FCC approves, SpaceX would work with NASA to settle the network's details, Quartz reported. NASA aims to land astronauts on the Moon no earlier than 2028.",
-     "src": [
-      {
-       "n": "Quartz",
-       "u": "https://qz.com/spacex-fcc-lunarlink-moon-satellite-network-122926"
-      },
-      {
-       "n": "AeroTime",
-       "u": "https://www.aerotime.aero/articles/spacex-lunarlink-moon-internet-605-satellites"
-      },
-      {
-       "n": "Investing.com via Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-shares-climb-filing-fcc-183057213.html"
-      }
-     ],
-     "art": {
-      "id": "hevelius-selenographia",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Illustrations_de_Selenographia._Sive_lunae_descriptio..._-_%28Non_identifi%C3%A9%29_%3B_Johannes_Hevelius%2C_aut._de_texte_-_btv1b2600004z_%2810_of_60%29.jpg",
-      "title": "Selenographia",
-      "artist": "Johannes Hevelius",
-      "year": "1647",
-      "pos": "50% 40%"
-     },
-     "good": true,
-     "u": "https://qz.com/spacex-fcc-lunarlink-moon-satellite-network-122926",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Markets",
-     "h": "Bitcoin drifts near $48,000 as an EU crypto ban on Kyrgyzstan nears",
-     "d": "Prices are stuck under high bond yields as Europe prepares its first block on an entire country's crypto firms to close a sanctions loophole.",
-     "b": [
-      "Bitcoin traded at about $48,200 on Tuesday, December 29, almost unchanged from a day earlier, according to Fortune's price data. Ether stood near $1,550, according to Fortune; data from the KuCoin exchange early in the day showed it up less than 1 percent over 24 hours. The morning edition reported a small bounce toward $49,000; those gains faded as the day went on.",
-      "The pressure comes largely from the bond market. The 10-year Treasury yield briefly reached 5.10 percent before settling at 5.06 percent, the AP reported, and the Federal Reserve raised rates in early December and signalled more increases may follow. When safe bonds pay that much, assets that pay no interest, such as bitcoin, become harder to hold. Bitcoin is down about 45 percent from a year ago and about 19 percent over the past month, Fortune's data show.",
-      "## Europe closes a door",
-      "A policy deadline is approaching. From January 7, 2027, people and companies under European Union jurisdiction will be barred from dealing with crypto service providers based in Kyrgyzstan, under the EU's 22nd package of sanctions on Russia, adopted on December 17, Cointelegraph and the Kyrgyz outlet Economist.kg reported. It is the first time the EU has used a tool, created this year, that lets it block a whole country's crypto sector rather than listing firms one by one.",
-      "The EU said it acted because of numerous reports that Kyrgyzstan had become a hub for getting around sanctions through crypto, according to EU Neighbours East, an EU-funded news service. Most of that activity was linked to the already sanctioned A7 payment network, which issues a rouble-backed stablecoin called A7A5, Cointelegraph reported. The package also named individual platforms, including the KuCoin exchange's operator registered in the Turks and Caicos Islands. KuCoin said it strongly disagrees and will challenge the measure in court. Economist.kg reported that the ban does not by itself stop Kyrgyz exchanges from serving customers at home.",
-      "The same package extends the EU's economic sanctions on Russia to the end of 2029."
-     ],
-     "w": "Europe's move shows crypto is now treated as a front line in sanctions enforcement, and other countries that host sanctions-evasion networks may face the same treatment.",
-     "x": "The Fed's minutes on Wednesday, December 30, could move bond yields and crypto with them; the Kyrgyz ban takes effect on January 7.",
-     "src": [
-      {
-       "n": "Fortune",
-       "u": "https://fortune.com/article/price-of-bitcoin-12-29-2026/"
-      },
-      {
-       "n": "KuCoin",
-       "u": "https://www.kucoin.com/news/insight/BTC/6b33b705f9e3060007e8d4ff"
-      },
-      {
-       "n": "Cointelegraph",
-       "u": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms"
-      },
-      {
-       "n": "Economist.kg",
-       "u": "https://economist.kg/en/eu-adopts-22nd-sanctions-package-restrictions-target-kyrgyzs/"
-      },
-      {
-       "n": "EU Neighbours East",
-       "u": "https://euneighbourseast.eu/news/latest-news/eu-adopts-22nd-package-of-sanctions-to-further-increase-pressure-on-russia-on-several-fronts/"
-      }
-     ],
-     "art": {
-      "id": "gris-cards",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/1916_Gris_Spielkarten_und_Siphon_anagoria.JPG/1280px-1916_Gris_Spielkarten_und_Siphon_anagoria.JPG",
-      "title": "Playing Cards and Siphon",
-      "artist": "Juan Gris",
-      "year": "1916",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
-     "m": 1
-    }
-   ],
-   "reflection": {
-    "k": "Reflection · Law and force",
-    "h": "When law asks force to stand aside",
-    "d": "On the day a departing UN chief pleaded for law over arms, older voices remind us how hard that plea has always been to win.",
-    "b": [
-     "On Tuesday afternoon in New York, António Guterres sat before the Security Council for what was probably the last time as secretary-general. A day earlier, American aircraft had struck a shipyard in Havana. He asked the council's members to step back from further military action and to let law, rather than force, have the final word. Then the council debated and took no action; the United States holds a veto there. On Thursday his term ends.",
-     "It would be easy to call the scene futile. It is better to see it as old. The contest between what is lawful and what is possible is among the first subjects of political thought, and it has never been settled for long.",
-     "## The Athenians at Melos",
-     "Thucydides, in his History of the Peloponnesian War, records a conversation between Athenian envoys and the leaders of Melos, a small island that wished to stay neutral. The Athenians refused to argue about justice at all. Justice, they said in effect, is a question only between equals; between the strong and the weak, the strong do what their power allows and the weak endure what they must. The Melians appealed to fairness and to the gods. Athens took the island. Thucydides offers no sermon. He simply sets the arguments down and lets the reader watch where they lead, and a few books later he shows Athens itself undone by overreach in Sicily.",
-     "Augustine, writing in The City of God as Rome's power ebbed, told the story of a pirate brought before Alexander the Great. Asked how he dared to trouble the seas, the pirate replied that he did with one small ship what the king did with a fleet; only the scale earned one man the name of thief and the other the name of emperor. Augustine's point was not that kingdoms are always robbery, but that without justice they become nothing better.",
-     "Pascal, in his Pensées, put the dilemma in two short clauses: \"Justice without might is helpless; might without justice is tyrannical.\" He did not pretend the two came naturally together. The task, he suggested, is to make what is just strong, and what is strong just; and because that is difficult, people often settle for calling whatever is strong just.",
-     "## Two pictures of order",
-     "The plate above this edition is Velázquez's Surrender of Breda. It shows the Dutch commander Justin of Nassau handing the keys of his city to the victorious Spanish general Ambrogio Spinola in 1625. The striking thing is the gesture of the winner: Spinola leans forward and lays a hand on the defeated man's shoulder, as if to stop him from kneeling. Behind them stand lances in rows. Force has decided the matter, yet the picture is about something force cannot supply, which is the decency with which power treats those it has beaten.",
-     "Beside this Reflection sits a very different image, Piet Mondrian's Composition No. III from 1921. There are no figures in it at all, only black lines crossing at right angles and the rectangles they enclose, none of them identical, all of them held in balance. Mondrian believed that such pure relations could express a harmony deeper than any single shape. One can read it as a picture of law: not a wall, but a set of agreed lines within which very different things can coexist without one swallowing the rest. Remove a single line and the balance shifts.",
-     "## The plea that keeps being made",
-     "The international order built after 1945 was an attempt to draw such lines between nations. The Security Council was given real power, but five of its members were also given a veto, a compromise that has always meant the strongest can block judgement of themselves. Tuesday's session showed that weakness plainly. It also showed something else: an ally declining to endorse the raid without evidence, a secretary-general using his final appearance to restate a principle, and small states insisting on being heard.",
-     "None of that halts a bomber. But the Melians were not wrong to speak, and Pascal did not think the effort to join justice to strength was hopeless, only unfinished. Law rarely wins in a single meeting. It wins, when it does, by being asked for again and again, until the strong decide that being seen to honour it is worth more than ignoring it."
-    ],
-    "q": "When those who hold power cannot be judged by others, what keeps them answerable, and what part do ordinary citizens play in that?",
-    "art": {
-     "id": "mondrian-iii",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Composition_No._III.jpg/1280px-Composition_No._III.jpg",
-     "title": "Composition No. III",
-     "artist": "Piet Mondrian",
-     "year": "1921",
-     "pos": "50% 40%"
-    },
-    "src": [
-     {
-      "n": "PBS NewsHour (AP)",
-      "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
-     },
-     {
-      "n": "UN News",
-      "u": "https://news.un.org/en/story/2026/12/1169085"
-     }
-    ],
-    "m": 3
-   },
-   "id": "20261229-ev",
-   "label": "Tuesday, December 29, 2026",
-   "published": "2026-12-29T21:40:26+00:00"
   }
  ]
 }
