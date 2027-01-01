@@ -1,6 +1,232 @@
 {
- "updated": "2027-01-01T12:46:26+00:00",
+ "updated": "2027-01-01T17:38:30+00:00",
  "editions": [
+  {
+   "edition": "Afternoon",
+   "date": "2027-01-01",
+   "plate": {
+    "id": "nga-59908",
+    "src": "https://api.nga.gov/iiif/d74e4c52-044a-48e7-a549-1f2d95d311b4/full/!1280,1280/0/default.jpg",
+    "title": "Peaceable Kingdom",
+    "artist": "Edward Hicks",
+    "year": "c. 1834",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Iran",
+     "h": "Iran invites five regional powers to Tehran as strike fears grow",
+     "d": "Saudi Arabia, Egypt, Turkey, Qatar and Pakistan are due for security talks as Washington weighs whether to resume its attacks on Iran.",
+     "b": [
+      "Iran's Foreign Ministry said on Friday that it will host the foreign ministers of Saudi Arabia, Egypt, Turkey, Qatar and Pakistan for talks on regional security. The announcement, made by ministry spokesman Esmaeil Baghaei, came as the Trump administration debates a return to military strikes, according to Al Jazeera and The New York Times.",
+      "Tehran has not fixed a date. Al Jazeera cited Axios as reporting that the five ministers plan to arrive on Sunday, while the Times said the meeting was expected early next week. The visitors are also due to hold separate meetings with one another and with senior Iranian officials.",
+      "Baghaei said the purpose was to deepen dialogue, build trust and face shared threats, and he described the security and prosperity of the Gulf and the Gulf of Oman as bound together. He said the region should settle its affairs \"away from the destructive interference of foreign actors.\"",
+      "All five guests keep close ties with Washington. Al Jazeera's correspondent in Tehran said Iran hopes to break its stalemate with the United States and to lay the groundwork for a regional security arrangement, and the network noted the visitors could become a new channel for mediation. Gregory Gause of the Arab Gulf States Institute in Washington told the Times that a regional track looks like the only realistic exit from the conflict.",
+      "## Pressure from Washington",
+      "The invitation follows reports that President Trump met senior advisers at Mar-a-Lago this week to discuss renewed attacks. Asked on New Year's Eve whether strikes were coming, he said nothing was imminent but accused Iran of misbehaving, the Times reported. Israeli defence officials said their forces had been placed on high alert. Qatar's emir spoke with Trump by phone on Thursday about containing the conflict and keeping shipping moving, according to a Qatari statement.",
+      "Iran has answered with defiance. Foreign Minister Abbas Araghchi said on Thursday that his country was ready for war, and officials have threatened to target undersea cables and data centres in the Gulf if attacks resume, Al Jazeera reported.",
+      "The dispute turns on the Strait of Hormuz, which carried about a fifth of the world's oil before the war and which Iran has effectively closed, while the United States blockades Iranian ports. Iran wants sanctions lifted and a promise of no further strikes before it reopens the strait; Washington insists on verifiable nuclear commitments first. Brent crude rose nearly 7 percent to about $90 a barrel on Thursday on the strike reports, according to the Times."
+     ],
+     "w": "The five invited governments are among the few with standing in both Tehran and Washington, so the meeting is a test of whether regional diplomacy can head off a return to full-scale war.",
+     "x": "Watch whether all five ministers attend, with arrivals reported for Sunday, and how the new Congress responds after Democrats take control of both chambers on January 3, having pledged limits on offensive operations.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
+      },
+      {
+       "n": "The New York Times (via The Columbian)",
+       "u": "https://www.columbian.com/news/2027/jan/01/iran-to-host-talks-with-regional-powers-as-trump-weighs-strikes/"
+      }
+     ],
+     "art": {
+      "id": "nga-8011",
+      "src": "https://api.nga.gov/iiif/7fc977e0-7ab4-40ab-98a7-c9a5adb03279/full/!1280,1280/0/default.jpg",
+      "title": "Four Magistrates of Besançon (Quatre magistrats de Besançon)",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "year": "1825",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+     "m": 2
+    },
+    {
+     "k": "World · United Nations",
+     "h": "Catherine Pollard becomes the first woman to lead the United Nations",
+     "d": "The Guyanese official took charge on January 1 as caretaker because the Security Council could not agree on a permanent successor to António Guterres.",
+     "b": [
+      "Catherine Pollard took charge of the United Nations on Friday, the first woman to lead the organisation in its 81-year history. She will serve as caretaker secretary-general for two months, until February 28, after the Security Council failed to agree on a permanent successor to António Guterres, whose second five-year term ended on December 31.",
+      "Pollard, 66, is from Guyana and joined the UN in 1989. She worked at the UN development agency and in the peacekeeping department before rising through senior budget posts, and since 2019 she has been under-secretary-general for management strategy, policy and compliance, the office that runs the UN budget, the Associated Press reported. The General Assembly approved her by acclamation on December 23, and she took the oath that day with what she called \"a profound sense of humility.\"",
+      "The Council's resolution rules her out as a candidate for the permanent job. The Assembly's president, Khalilur Rahman, said she would hold the full authority of the office during her term, according to the AP. UN News reported that Pollard promised consistency, stability and service, and said a period of transition must not become an interruption in the UN's work.",
+      "## A deadlock without precedent",
+      "The Security Council held 11 straw polls without finding a candidate acceptable to all five permanent members, Britain, China, France, Russia and the United States, each of which holds a veto. Latin American and Caribbean governments have insisted that the next leader come from their region under the informal custom of rotation, and four of the final seven candidates were Latin American, the AP said.",
+      "It is the first time the UN has failed to choose a new leader before the incumbent left office. The closest precedent dates to 1961, when Dag Hammarskjöld died in a plane crash and Soviet objections delayed agreement on U Thant, who served as acting secretary-general before being confirmed.",
+      "In farewell remarks, Guterres praised Pollard's integrity and judgment and said the world could at last address a woman as secretary-general, UN News reported. Richard Gowan of the International Crisis Group told the AP that giving the Council just two months to settle the question looked optimistic."
+     ],
+     "w": "The caretaker arrangement keeps the UN running at a time of several wars, but the deadlock shows how divided the great powers remain over who should speak for the organisation.",
+     "x": "The Security Council must still agree on a nominee for the General Assembly to appoint. No date has been set for new polls, and Pollard's term ends on February 28.",
+     "src": [
+      {
+       "n": "UN News",
+       "u": "https://news.un.org/en/story/2026/12/1169065"
+      },
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961"
+      },
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/93881"
+      }
+     ],
+     "art": {
+      "id": "nga-1234",
+      "src": "https://api.nga.gov/iiif/d98a958b-291a-40f3-9dda-b5d371b69dd7/full/!1280,1280/0/default.jpg",
+      "title": "Catherine Howard, Lady d'Aubigny",
+      "artist": "Sir Anthony van Dyck",
+      "year": "c. 1638",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.un.org/en/story/2026/12/1169065",
+     "m": 2
+    },
+    {
+     "k": "Technology · AI",
+     "h": "Pope Leo marks the Day of Peace with a call to disarm technology",
+     "d": "On New Year's Day the Vatican pressed governments to ban lethal autonomous weapons and to keep human judgment at the centre of decisions about war.",
+     "b": [
+      "Pope Leo XIV opened 2027 by warning that neither the pursuit of power nor the rush of technological progress can give people what they most need, as the Catholic Church marked its 60th World Day of Peace on Friday. This year's peace message, which the Vatican sends to governments around the world, is titled \"Disarming Technology, Serving Peace: Politics as Preventive Responsibility.\"",
+      "At Mass in St Peter's Basilica, the pope said the longing for peace and freedom was growing, and that people drift away from peace and justice when they seek to rise above others and assert their superiority, Vatican News reported. He recalled Paul VI, who held the first World Day of Peace in 1968. At the midday Angelus prayer he appealed for religious freedom in northern Mozambique, where attacks on Christian communities have left dozens dead, according to OSV News.",
+      "## What the message asks",
+      "The message, dated December 8, argues that artificial intelligence is entering military use without adequate controls or testing. It warns that AI shortens the time for decisions and can squeeze out careful human assessment, and it singles out weapons that choose and strike targets on their own, as well as any link between AI and nuclear command systems, where an error or manipulation could set off a chain reaction.",
+      "The Holy See says it supports efforts to ban lethal autonomous weapons. The text urges every state to join the Treaty on the Prohibition of Nuclear Weapons, calls for binding limits on arms backed by verification, and warns against turning outer space into a battlefield.",
+      "It also addresses private technology companies, which it says are not always subject to public oversight. The message does not treat business as suspect, but argues that good intentions are not enough and that firms operating globally must be bound by shared rules, since no single country can regulate them alone.",
+      "Its central claim is that these are choices for politics, not only for engineers. Governments, the message says, should decide early what to encourage, what to regulate and what to forbid as incompatible with human dignity, before fear and competition leave them no room to choose."
+     ],
+     "w": "The Vatican has no army, but its annual message reaches governments worldwide and adds a moral voice to the debate over how far machines should be trusted with decisions about life and death.",
+     "x": "Watch for responses from governments and companies building military AI, and whether the Holy See presses its call for a ban on autonomous weapons in international forums this year.",
+     "src": [
+      {
+       "n": "Vatican News",
+       "u": "https://vaticannews.va/en/pope/news/2027-01/pope-leo-solemnity-mother-of-god-world-day-peace-new-year-peace.html"
+      },
+      {
+       "n": "Angelus News (OSV News)",
+       "u": "https://angelusnews.com/news/pope-leo-on-new-years-day-jesus-not-technology-brings-salvation"
+      },
+      {
+       "n": "The Holy See",
+       "u": "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html"
+      }
+     ],
+     "art": {
+      "id": "nga-41606",
+      "src": "https://api.nga.gov/iiif/7982b222-7b54-4963-aded-bc17f835d59d/full/!1280,1280/0/default.jpg",
+      "title": "Pope Pius VII in the Sistine Chapel",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "year": "1814",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://vaticannews.va/en/pope/news/2027-01/pope-leo-solemnity-mother-of-god-world-day-peace-new-year-peace.html",
+     "m": 2
+    },
+    {
+     "k": "Politics · Aviation",
+     "h": "New U.S. law requires collision-warning gear after the Potomac crash",
+     "d": "The ROTOR Act, signed in the last days of 2026, acts on lessons from the 2025 midair collision that killed 67 people near Washington.",
+     "b": [
+      "President Trump has signed the ROTOR Act, a bipartisan aviation safety law built on investigators' findings about the January 2025 midair collision over the Potomac River, the White House said on Thursday. The crash between an American Airlines regional jet and an Army Black Hawk helicopter near Reagan National Airport killed all 67 people aboard both aircraft, the deadliest plane crash on American soil since 2001, according to the Associated Press.",
+      "At the law's core is a requirement that aircraft already obliged to broadcast their position through a system called ADS-B Out must also carry ADS-B In, which shows pilots the traffic around them. Operators have until December 31, 2031, with extensions of up to two years available, according to AVweb and Flightradar24. Larger airliners need built-in equipment, while most small private planes may use approved portable receivers.",
+      "The law also narrows the exemption that lets military aircraft fly without broadcasting their location. Routine training and proficiency flights, like the Black Hawk's on the night of the crash, no longer qualify, though some sensitive missions still do. The FAA and the Defense Department must update their coordination agreement by the end of 2027, and a new office will share information between them.",
+      "Investigators found that the helicopter was not transmitting its position and that its equipment would not have worked even if the crew had switched it on, the AP reported. The safety board's chair, Jennifer Homendy, has said ADS-B In could have given the pilots more warning; her agency has recommended the technology for more than 20 years.",
+      "## Families who became lobbyists",
+      "An earlier version passed the Senate unanimously in December 2025 but fell one vote short in the House in February. The final bill cleared the Senate without dissent and the House by 413 to 9. Relatives of the victims lobbied for nearly two years. Rachel Feres, who lost her cousin, his wife and their two young daughters, told the AP, \"The work isn't over,\" and said families will watch for delays or dilution.",
+      "Detailed rules are still to come. The FAA must propose regulations within a year and finish them within 28 months, AVweb reported."
+     ],
+     "w": "The law closes gaps that investigators blamed for the worst U.S. air crash in a generation and makes traffic-awareness technology standard in crowded airspace.",
+     "x": "The FAA's proposed rule is due within a year, the FAA–Pentagon agreement by December 31, 2027, and full equipment by the end of 2031.",
+     "src": [
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision"
+      },
+      {
+       "n": "AVweb",
+       "u": "https://avweb.com/aviation-news/rotor-act-signed-into-law/"
+      },
+      {
+       "n": "Flightradar24",
+       "u": "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/"
+      },
+      {
+       "n": "U.S. Senate Commerce Committee",
+       "u": "https://www.commerce.senate.gov/press/rep/release/president-trump-signs-rotor-act-into-law-enacting-critical-aviation-safety-reform/"
+      }
+     ],
+     "art": {
+      "id": "veranzio-homovolans",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fausto_Veranzio_homo_volans.jpg/1280px-Fausto_Veranzio_homo_volans.jpg",
+      "title": "Homo Volans, from Machinae Novae",
+      "artist": "Fausto Veranzio",
+      "year": "1616",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin steadies near $49,400 as markets stay shut for New Year",
+     "d": "Crypto traded thinly with U.S. exchanges and bitcoin funds closed, while Iran strike fears, high bond yields and a hawkish Fed kept prices under pressure.",
+     "b": [
+      "Bitcoin traded around $49,400 on New Year's Day, down about 3 percent over 24 hours after slipping back below $50,000 in the final hours of 2026. Ether was near $1,616, down about 1.4 percent, according to Coinbase prices reported by The Company Chronicle at about 8:10 a.m. ET. Other trackers, including CoinCodex, put bitcoin's 24-hour loss at between 3 and 4.4 percent, depending on when it was measured.",
+      "Prices have moved little since the morning. Stock markets were closed in the United States, Europe and much of Asia for the holiday, and U.S. spot bitcoin funds did not trade, leaving volumes thin.",
+      "The pressure is coming from outside crypto. Reports that President Trump was weighing new strikes on Iran pushed Brent crude up about 7 percent to more than $90 a barrel on Thursday, and the 10-year Treasury yield ended 2026 at about 5.2 percent, its first year-end close above 5 percent since 2001, crypto.news reported. Higher yields make assets that pay no interest, such as bitcoin, less attractive.",
+      "The Federal Reserve raised its benchmark rate by a quarter point in December, to a range of 4 to 4.25 percent, and minutes of that meeting showed nearly all officials saw further increases as appropriate. Leveraged traders felt the turn: about $102.5 million of bitcoin futures positions were forced closed in the 24 hours to early Friday, most of them bets on higher prices, according to data cited by crypto.news.",
+      "## The quantum question",
+      "The brief year-end bounce above $51,000 had been credited to progress on a proposed upgrade to protect the network against future quantum computers, a fear that weighed on crypto through December, according to crypto.news and BeInCrypto, as carried by KuCoin News. That gain has now been given back."
+     ],
+     "w": "For now bitcoin is moving with oil prices, bond yields and the odds of war in the Gulf, much as other risky assets do.",
+     "x": "U.S. markets and bitcoin funds reopen on Monday, January 4. The Fed's next meeting is January 26–27.",
+     "src": [
+      {
+       "n": "The Company Chronicle (Coinbase data)",
+       "u": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
+      },
+      {
+       "n": "CoinCodex",
+       "u": "https://coincodex.com/article/97777/daily-market-update-for-january-01-2027"
+      },
+      {
+       "n": "KuCoin News (BeInCrypto)",
+       "u": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-face-four-key-january-dates-in-2027"
+      }
+     ],
+     "art": {
+      "id": "nga-195704",
+      "src": "https://api.nga.gov/iiif/fcb56b21-0973-406a-bd19-77db41646eba/full/!1280,1280/0/default.jpg",
+      "title": "Safe Money",
+      "artist": "Victor Dubreuil",
+      "year": "1898 or later",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027",
+     "m": 1
+    }
+   ],
+   "id": "20270101-pm",
+   "label": "Friday, January 1, 2027",
+   "published": "2027-01-01T17:38:30+00:00"
+  },
   {
    "edition": "Morning",
    "date": "2027-01-01",
@@ -2564,240 +2790,6 @@
    "id": "20261229-ev",
    "label": "Tuesday, December 29, 2026",
    "published": "2026-12-29T21:40:26+00:00"
-  },
-  {
-   "edition": "Afternoon",
-   "date": "2026-12-29",
-   "plate": {
-    "id": "nga-1184",
-    "src": "https://api.nga.gov/iiif/ff8661ce-70d8-44e6-9694-a1c953877e69/full/!1280,1280/0/default.jpg",
-    "title": "\"Titian's Schoolmaster\"",
-    "artist": "Giovanni Battista Moroni",
-    "year": "c. 1575",
-    "pos": "50% 40%"
-   },
-   "stories": [
-    {
-     "k": "Diplomacy · Cuba",
-     "h": "UN chief condemns the US strike on Cuba as the Council meets",
-     "d": "The world body's top official called the raid on Havana unlawful, while Washington stood by it and Cuba's allies demanded an end to military action.",
-     "b": [
-      "United Nations Secretary-General António Guterres told an emergency session of the Security Council on Tuesday, December 29, that the American strike on Havana broke international law, according to ABC News and Fox News. He urged every party to step back from further military action and to show maximum restraint, the Associated Press reported. \"The force of law must prevail over the law of force,\" he said.",
-      "Cuba asked for the meeting after American warplanes hit a naval shipyard and military facilities at the port of Havana before dawn on Monday. President Donald Trump has said the targets were part of a Cuban drone and missile programme, but has offered no evidence. The AP called it the most significant US military action against Cuba since the Bay of Pigs invasion of 1961. Cuba's president, Miguel Díaz-Canel, has said one person was hurt and that his country has neither acquired nor developed offensive weapons, according to Security Council Report, an independent research group.",
-      "## Allies and critics take their places",
-      "Russia's ambassador, Vassily Nebenzia, spoke first and said Cuba posed no threat that could justify the raid, the AP reported. China's envoy, Fu Cong, called on Washington to halt its military operations at once. Britain's representative, Sarah MacIntosh, said London could not support the attack because it had not seen evidence for it, though the AP noted she stopped short of condemning it. Cuba's ambassador, Ernesto Soberón Guzmán, called the strikes unjustified. Fox News reported that the American ambassador, Mike Waltz, defended the president's order as a response to a threat close to Florida.",
-      "The session was a debate, and no resolution was put to a vote. As one of the Council's five permanent members, the United States can veto any text. It was likely Mr. Guterres's last Council meeting: his term ends on December 31, and the Guyanese diplomat Catherine Pollard is to serve as caretaker for about two months, the AP said.",
-      "Cuba has cut its remaining diplomatic ties with Washington and ordered American diplomats to leave. Mr. Trump wrote that any Cuban move against the United States would bring a far heavier attack, ABC News reported. A Washington Post-Ipsos poll taken on Monday found that Americans opposed the strikes by about two to one."
-     ],
-     "w": "A public rebuke from the UN's chief, and open doubts from a close ally like Britain, raise the diplomatic cost of any further American action against Cuba.",
-     "x": "Cuba has also asked for a General Assembly meeting, which had not been scheduled. Mr. Guterres hands over to a caretaker on January 1.",
-     "src": [
-      {
-       "n": "PBS NewsHour (AP)",
-       "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
-      },
-      {
-       "n": "ABC News",
-       "u": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
-      },
-      {
-       "n": "Fox News",
-       "u": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
-      },
-      {
-       "n": "Security Council Report",
-       "u": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
-      }
-     ],
-     "art": {
-      "id": "holbein-southwell",
-      "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Sir_Richard_Southwell%2C_drawing_by_Hans_Holbein_the_Younger.jpg",
-      "title": "Sir Richard Southwell",
-      "artist": "Hans Holbein the Younger",
-      "year": "1536",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
-     "m": 2
-    },
-    {
-     "k": "War · Ukraine",
-     "h": "Russia and Ukraine will swap 1,400 prisoners before the New Year",
-     "d": "Seven hundred captives from each side are due home within days, even as Kyiv braces for a heavy Russian strike before a holiday pause.",
-     "b": [
-      "Russia and Ukraine have agreed to exchange 700 prisoners each, both sides said on Tuesday, December 29, according to the Associated Press and Al Jazeera. The AP said the swap is set for Wednesday. Vladimir Medinsky, Moscow's chief negotiator, said it would run over Wednesday and Thursday, Al Jazeera reported.",
-      "Davyd Arakhamia, who leads President Volodymyr Zelenskyy's party in parliament and has taken part in the talks, announced the deal on Telegram. \"Another 700 heroes will be able to celebrate the New Year at home,\" he wrote. President Donald Trump said the exchange would take place in Belarus, the AP reported, while Mr. Medinsky tied it to agreements reached in Abu Dhabi, according to Interfax.",
-      "The deal adds to the largest exchange of the war, held in mid-December, which freed more than 2,000 people over two days. By the AP's count, just over 3,400 prisoners will have come home this month. The exchanges have grown out of American-led peace efforts that have so far produced no major breakthrough on ending the war, the AP said.",
-      "## A truce that both sides doubt",
-      "The swap comes before a second holiday pause in the fighting, which the AP said will run from Thursday, December 31, to January 2, with a third planned for Orthodox Christmas, January 6 to 8. Ukraine's defence ministry recorded 7,383 Russian violations of the 48-hour Christmas truce, and each side has accused the other of breaking it. Mr. Trump said he expects both to honour their commitments in full.",
-      "Mr. Zelenskyy has warned that Russia is preparing a large strike before the pause begins, with about 70 missiles aimed mainly at energy, water and transport systems, Al Jazeera reported. Attacks continued on Tuesday: three people were killed in the Zaporizhzhia region, local officials said. Reports of the injured differed, with Al Jazeera citing at least eight and the AP four.",
-      "Russia's foreign minister, Sergei Lavrov, said Moscow had no interest in widening the conflict, according to Interfax. Poland's prime minister, Donald Tusk, said a drone that crashed in Poland at the weekend was Russian, and President Vladimir Putin acknowledged that a Russian cruise missile had entered Finland by mistake, the AP reported."
-     ],
-     "w": "Prisoner exchanges are the clearest result so far of the latest peace effort, and they return hundreds of people to their families even while the war goes on.",
-     "x": "Watch whether the exchange goes ahead on Wednesday and Thursday, and whether the feared missile strike comes before the pause on December 31.",
-     "src": [
-      {
-       "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
-      },
-      {
-       "n": "Associated Press (via Spectrum News)",
-       "u": "https://spectrumlocalnews.com/us/snplus/international/2026/12/29/russia-ukraine-pow-swap"
-      }
-     ],
-     "art": {
-      "id": "rembrandt-prodigal",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg/1280px-Rembrandt_Harmensz._van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg",
-      "title": "The Return of the Prodigal Son",
-      "artist": "Rembrandt",
-      "year": "c. 1668",
-      "pos": "50% 35%"
-     },
-     "good": true,
-     "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
-     "m": 2
-    },
-    {
-     "k": "Markets · Wall Street",
-     "h": "Stocks drift lower as the 10-year Treasury yield stays above 5%",
-     "d": "High borrowing costs and a Federal Reserve leaning toward another rate rise are weighing on shares in a thin, uneasy last week of the year.",
-     "b": [
-      "American shares slipped in quiet trading on Tuesday, December 29. By about 11 a.m. in New York the S&P 500 was down 0.31%, the Nasdaq Composite 0.24% and the Dow Jones Industrial Average 0.16%, according to StockTitan's market tracker. Yahoo Finance described the reaction to the American strike on Cuba as relatively subdued.",
-      "The pressure came mainly from the bond market. The yield on the 10-year Treasury note rose as high as about 5.1% early on Tuesday, its highest since December 4, before easing to about 5.06%, according to StockTitan and Cointelegraph. Higher yields make borrowing dearer for companies and households and make bonds a stronger rival to shares.",
-      "The Federal Reserve raised its benchmark rate by a quarter point, to a range of 4% to 4.25%, on December 9, and traders see an 82% chance of another quarter-point rise in January, Yahoo Finance reported, citing CME's FedWatch tool. Minutes of the December meeting are due on Wednesday. The Treasury was also selling $44 billion of seven-year notes, after weak demand at Monday's two- and five-year auctions.",
-      "## Rare earths and quantum computing rise",
-      "A few groups bucked the dip. Shares of rare-earth producers jumped on fears that China could restrict exports of the metals in response to a new American law limiting sales of advanced chips to China, though Beijing has announced no such step. Critical Metals rose about 22% and USA Rare Earth about 6.5%. The quantum computing firm IonQ gained almost 12% after it was named to join the S&P MidCap 400 index on January 4.",
-      "On Monday the S&P 500 had closed 0.2% lower at 7,418.97, the Dow lost 57 points to 50,481.92 and the Nasdaq fell 0.4%, according to Zacks Equity Research. Cruise lines were among the weakest stocks after the Havana strike. American crude oil traded near $80 a barrel on Tuesday."
-     ],
-     "w": "A 10-year yield above 5% raises the cost of mortgages and corporate loans, and it is now competing with the Cuba crisis as the main worry for investors.",
-     "x": "The Fed's December minutes arrive on Wednesday, December 30, and markets close for New Year's Day on Friday.",
-     "src": [
-      {
-       "n": "StockTitan",
-       "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-      },
-      {
-       "n": "Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
-      },
-      {
-       "n": "Zacks via Yahoo Finance",
-       "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
-      },
-      {
-       "n": "Cointelegraph",
-       "u": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
-      }
-     ],
-     "art": {
-      "id": "klee-dice",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg/1280px-Still_Life_with_Dice%2C_1923_-_Paul_Klee.jpg",
-      "title": "Still Life with Dice",
-      "artist": "Paul Klee",
-      "year": "1923",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
-     "m": 1
-    },
-    {
-     "k": "Crypto · Bitcoin",
-     "h": "Kazakhstan begins feeding mined bitcoin into its state reserve",
-     "d": "A central Asian state is turning cheap power into national crypto holdings, as bitcoin itself gives back its morning gains under rising bond yields.",
-     "b": [
-      "Kazakhstan has begun adding bitcoin from a state-backed mining project to its national crypto reserve, Deputy Prime Minister Zhaslan Madiyev told a government meeting on Tuesday, December 29, according to the state news agency Kazinform and Bitcoin Magazine. He said the first strategic mining project had been launched and that part of its output would go to the reserve. He did not name the operator or say how much bitcoin had been transferred.",
-      "The reserve was created in December 2025 with $700 million in planned allocations, split evenly between 2025 and 2026, Cointelegraph reported. About $200 million had been invested by September, mostly through hedge funds, according to the prime minister's office. Under rules that took effect on July 28, miners who join the scheme sign 10-year power contracts at capped prices and hand over 10% of their monthly output after electricity costs, Bitcoin Magazine reported. The government has set aside 300 megawatts from the Ekibastuz coal-fired power station for them.",
-      "## A small player with state ambitions",
-      "Kazakhstan became a mining hub after China banned the industry in 2021, but it now accounts for only about 1.5% of the network's computing power, according to data cited by Cointelegraph. As of November it had 70 registered mining companies and more than 470,000 registered machines, according to ministry figures cited by Bitcoin Magazine.",
-      "Prices fell back after a firmer start. Bitcoin touched $49,258 on the Bitstamp exchange early on Tuesday before slipping to about $48,000 by the opening of Wall Street, Cointelegraph reported. Price data shown by CoinDesk and Cointelegraph later put bitcoin near $48,200, down a little under 1% over 24 hours, and ether near $1,540, roughly flat.",
-      "The main pressure came from the bond market, where the 10-year Treasury yield reached 5.103%, its highest since December 4. The economist Mohamed El-Erian pointed to the Cuba strike, signals of further Fed rate rises and thin year-end trading, Cointelegraph reported. Bitcoin is down about 44% from above $87,000 in late September, according to Decrypt, and American spot bitcoin funds had lost about $1.7 billion in December as of Christmas, CoinDesk reported."
-     ],
-     "w": "State mining for a national reserve ties bitcoin to energy policy and public finance, a model that other power-rich countries are watching.",
-     "x": "Watch for details of how much bitcoin Kazakhstan's reserve holds, and for the Fed minutes on Wednesday, which could move yields and crypto prices.",
-     "src": [
-      {
-       "n": "Kazinform",
-       "u": "https://qazinform.com/news/kazakhstan-channels-locally-mined-bitcoin-into-state-crypto-reserve-3d55bf"
-      },
-      {
-       "n": "Bitcoin Magazine",
-       "u": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin"
-      },
-      {
-       "n": "Cointelegraph",
-       "u": "https://www.tradingview.com/news/cointelegraph:51b3781ee094b:0-kazakhstan-adds-mined-bitcoin-to-crypto-reserve-minister-says/"
-      },
-      {
-       "n": "Cointelegraph",
-       "u": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
-      },
-      {
-       "n": "Decrypt",
-       "u": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below"
-      }
-     ],
-     "art": {
-      "id": "nga-1225",
-      "src": "https://api.nga.gov/iiif/c1e33e8d-ffe4-4d20-a267-87ffcf94f7ce/full/!1280,1280/0/default.jpg",
-      "title": "Keelmen Heaving in Coals by Moonlight",
-      "artist": "Joseph Mallord William Turner",
-      "year": "1835",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://qazinform.com/news/kazakhstan-channels-locally-mined-bitcoin-into-state-crypto-reserve-3d55bf",
-     "m": 2
-    },
-    {
-     "k": "Space · Space station",
-     "h": "Astronauts make a third spacewalk to finish a station cooling repair",
-     "d": "Two astronauts went back outside the International Space Station to complete a holiday repair to the system that keeps its equipment from overheating.",
-     "b": [
-      "NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk left the International Space Station at about 12:10 GMT on Tuesday, December 29, for their third spacewalk in less than a week, AFP reported. The outing was expected to last about six and a half hours, according to ABC7.",
-      "Their task was to finish installing a replacement pump module on the station's exterior and to stow the failed one, AFP and ABC7 reported. The results had not been announced when this edition was prepared. Mr. Menon and Mr. Kutryk have made all three outings together, giving up much of the holiday week to the job, while engineers on the ground studied each snag between walks and planned the next attempt.",
-      "## A sudden failure",
-      "The trouble began on December 21, when a pump on one of the station's two external cooling loops failed without warning, according to AFP and SpacePolicyOnline. The loops carry heat away from the station's electronics and release it into space. NASA said the next day that it would need two and possibly three spacewalks over the holidays.",
-      "On the first walk, on December 24, the pair made progress but were held up by a stubborn clamp. They disconnected two of the four quick-disconnect fluid lines, but the clamp blocked the third and the fourth was left in place while engineers on the ground worked out a fix, SpacePolicyOnline reported. On the second, on December 27, they freed the line and completed much of the work in a little over six hours, as Pax reported at the time, but needed a third outing to finish. NASA confirmed the third spacewalk on the evening of December 28.",
-      "AFP said Tuesday's outing was the 289th spacewalk carried out to build, upgrade or repair the station. Work of this kind is demanding: each walk means hours in a pressurised suit, handling fluid lines and bolts with bulky gloves while the station circles the Earth."
-     ],
-     "w": "The cooling system is essential to the station's safety, and a clean repair keeps the orbiting laboratory working at full capacity through its final years.",
-     "x": "NASA is expected to confirm whether the new pump is working once ground teams have checked the loop after the spacewalk.",
-     "src": [
-      {
-       "n": "AFP (via The Express Tribune)",
-       "u": "https://tribune.com.pk/story/2648012/two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump"
-      },
-      {
-       "n": "AFP (via Business Recorder)",
-       "u": "https://brecorder.com/news/40455850/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
-      },
-      {
-       "n": "ABC7",
-       "u": "https://abc7.com/story/nasa-spacewalk-astronauts-make-final-series-repairs-international-space-station-agency-says/20204218/"
-      },
-      {
-       "n": "SpacePolicyOnline",
-       "u": "https://spacepolicyonline.com/events/spacewalk-at-iss-dec-29-2026-earth-orbit-730-am-et-coverage-begins-600-am-et/"
-      }
-     ],
-     "art": {
-      "id": "lissitzky-selfportrait",
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/El_lissitzky_self_portrait_1924.jpg/1280px-El_lissitzky_self_portrait_1924.jpg",
-      "title": "Self-Portrait (The Constructor)",
-      "artist": "El Lissitzky",
-      "year": "1924",
-      "pos": "50% 40%"
-     },
-     "good": false,
-     "u": "https://tribune.com.pk/story/2648012/two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
-     "m": 1
-    }
-   ],
-   "id": "20261229-pm",
-   "label": "Tuesday, December 29, 2026",
-   "published": "2026-12-29T17:42:50+00:00"
   }
  ]
 }

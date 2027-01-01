@@ -1,6 +1,232 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2027-01-01",
+   "plate": {
+    "id": "nga-59908",
+    "src": "https://api.nga.gov/iiif/d74e4c52-044a-48e7-a549-1f2d95d311b4/full/!1280,1280/0/default.jpg",
+    "title": "Peaceable Kingdom",
+    "artist": "Edward Hicks",
+    "year": "c. 1834",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "Diplomacy · Iran",
+     "h": "Iran invites five regional powers to Tehran as strike fears grow",
+     "d": "Saudi Arabia, Egypt, Turkey, Qatar and Pakistan are due for security talks as Washington weighs whether to resume its attacks on Iran.",
+     "b": [
+      "Iran's Foreign Ministry said on Friday that it will host the foreign ministers of Saudi Arabia, Egypt, Turkey, Qatar and Pakistan for talks on regional security. The announcement, made by ministry spokesman Esmaeil Baghaei, came as the Trump administration debates a return to military strikes, according to Al Jazeera and The New York Times.",
+      "Tehran has not fixed a date. Al Jazeera cited Axios as reporting that the five ministers plan to arrive on Sunday, while the Times said the meeting was expected early next week. The visitors are also due to hold separate meetings with one another and with senior Iranian officials.",
+      "Baghaei said the purpose was to deepen dialogue, build trust and face shared threats, and he described the security and prosperity of the Gulf and the Gulf of Oman as bound together. He said the region should settle its affairs \"away from the destructive interference of foreign actors.\"",
+      "All five guests keep close ties with Washington. Al Jazeera's correspondent in Tehran said Iran hopes to break its stalemate with the United States and to lay the groundwork for a regional security arrangement, and the network noted the visitors could become a new channel for mediation. Gregory Gause of the Arab Gulf States Institute in Washington told the Times that a regional track looks like the only realistic exit from the conflict.",
+      "## Pressure from Washington",
+      "The invitation follows reports that President Trump met senior advisers at Mar-a-Lago this week to discuss renewed attacks. Asked on New Year's Eve whether strikes were coming, he said nothing was imminent but accused Iran of misbehaving, the Times reported. Israeli defence officials said their forces had been placed on high alert. Qatar's emir spoke with Trump by phone on Thursday about containing the conflict and keeping shipping moving, according to a Qatari statement.",
+      "Iran has answered with defiance. Foreign Minister Abbas Araghchi said on Thursday that his country was ready for war, and officials have threatened to target undersea cables and data centres in the Gulf if attacks resume, Al Jazeera reported.",
+      "The dispute turns on the Strait of Hormuz, which carried about a fifth of the world's oil before the war and which Iran has effectively closed, while the United States blockades Iranian ports. Iran wants sanctions lifted and a promise of no further strikes before it reopens the strait; Washington insists on verifiable nuclear commitments first. Brent crude rose nearly 7 percent to about $90 a barrel on Thursday on the strike reports, according to the Times."
+     ],
+     "w": "The five invited governments are among the few with standing in both Tehran and Washington, so the meeting is a test of whether regional diplomacy can head off a return to full-scale war.",
+     "x": "Watch whether all five ministers attend, with arrivals reported for Sunday, and how the new Congress responds after Democrats take control of both chambers on January 3, having pledged limits on offensive operations.",
+     "src": [
+      {
+       "n": "Al Jazeera",
+       "u": "https://aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters"
+      },
+      {
+       "n": "The New York Times (via The Columbian)",
+       "u": "https://www.columbian.com/news/2027/jan/01/iran-to-host-talks-with-regional-powers-as-trump-weighs-strikes/"
+      }
+     ],
+     "art": {
+      "id": "nga-8011",
+      "src": "https://api.nga.gov/iiif/7fc977e0-7ab4-40ab-98a7-c9a5adb03279/full/!1280,1280/0/default.jpg",
+      "title": "Four Magistrates of Besançon (Quatre magistrats de Besançon)",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "year": "1825",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+     "m": 2
+    },
+    {
+     "k": "World · United Nations",
+     "h": "Catherine Pollard becomes the first woman to lead the United Nations",
+     "d": "The Guyanese official took charge on January 1 as caretaker because the Security Council could not agree on a permanent successor to António Guterres.",
+     "b": [
+      "Catherine Pollard took charge of the United Nations on Friday, the first woman to lead the organisation in its 81-year history. She will serve as caretaker secretary-general for two months, until February 28, after the Security Council failed to agree on a permanent successor to António Guterres, whose second five-year term ended on December 31.",
+      "Pollard, 66, is from Guyana and joined the UN in 1989. She worked at the UN development agency and in the peacekeeping department before rising through senior budget posts, and since 2019 she has been under-secretary-general for management strategy, policy and compliance, the office that runs the UN budget, the Associated Press reported. The General Assembly approved her by acclamation on December 23, and she took the oath that day with what she called \"a profound sense of humility.\"",
+      "The Council's resolution rules her out as a candidate for the permanent job. The Assembly's president, Khalilur Rahman, said she would hold the full authority of the office during her term, according to the AP. UN News reported that Pollard promised consistency, stability and service, and said a period of transition must not become an interruption in the UN's work.",
+      "## A deadlock without precedent",
+      "The Security Council held 11 straw polls without finding a candidate acceptable to all five permanent members, Britain, China, France, Russia and the United States, each of which holds a veto. Latin American and Caribbean governments have insisted that the next leader come from their region under the informal custom of rotation, and four of the final seven candidates were Latin American, the AP said.",
+      "It is the first time the UN has failed to choose a new leader before the incumbent left office. The closest precedent dates to 1961, when Dag Hammarskjöld died in a plane crash and Soviet objections delayed agreement on U Thant, who served as acting secretary-general before being confirmed.",
+      "In farewell remarks, Guterres praised Pollard's integrity and judgment and said the world could at last address a woman as secretary-general, UN News reported. Richard Gowan of the International Crisis Group told the AP that giving the Council just two months to settle the question looked optimistic."
+     ],
+     "w": "The caretaker arrangement keeps the UN running at a time of several wars, but the deadlock shows how divided the great powers remain over who should speak for the organisation.",
+     "x": "The Security Council must still agree on a nominee for the General Assembly to appoint. No date has been set for new polls, and Pollard's term ends on February 28.",
+     "src": [
+      {
+       "n": "UN News",
+       "u": "https://news.un.org/en/story/2026/12/1169065"
+      },
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961"
+      },
+      {
+       "n": "Kyiv Post",
+       "u": "https://www.kyivpost.com/post/93881"
+      }
+     ],
+     "art": {
+      "id": "nga-1234",
+      "src": "https://api.nga.gov/iiif/d98a958b-291a-40f3-9dda-b5d371b69dd7/full/!1280,1280/0/default.jpg",
+      "title": "Catherine Howard, Lady d'Aubigny",
+      "artist": "Sir Anthony van Dyck",
+      "year": "c. 1638",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://news.un.org/en/story/2026/12/1169065",
+     "m": 2
+    },
+    {
+     "k": "Technology · AI",
+     "h": "Pope Leo marks the Day of Peace with a call to disarm technology",
+     "d": "On New Year's Day the Vatican pressed governments to ban lethal autonomous weapons and to keep human judgment at the centre of decisions about war.",
+     "b": [
+      "Pope Leo XIV opened 2027 by warning that neither the pursuit of power nor the rush of technological progress can give people what they most need, as the Catholic Church marked its 60th World Day of Peace on Friday. This year's peace message, which the Vatican sends to governments around the world, is titled \"Disarming Technology, Serving Peace: Politics as Preventive Responsibility.\"",
+      "At Mass in St Peter's Basilica, the pope said the longing for peace and freedom was growing, and that people drift away from peace and justice when they seek to rise above others and assert their superiority, Vatican News reported. He recalled Paul VI, who held the first World Day of Peace in 1968. At the midday Angelus prayer he appealed for religious freedom in northern Mozambique, where attacks on Christian communities have left dozens dead, according to OSV News.",
+      "## What the message asks",
+      "The message, dated December 8, argues that artificial intelligence is entering military use without adequate controls or testing. It warns that AI shortens the time for decisions and can squeeze out careful human assessment, and it singles out weapons that choose and strike targets on their own, as well as any link between AI and nuclear command systems, where an error or manipulation could set off a chain reaction.",
+      "The Holy See says it supports efforts to ban lethal autonomous weapons. The text urges every state to join the Treaty on the Prohibition of Nuclear Weapons, calls for binding limits on arms backed by verification, and warns against turning outer space into a battlefield.",
+      "It also addresses private technology companies, which it says are not always subject to public oversight. The message does not treat business as suspect, but argues that good intentions are not enough and that firms operating globally must be bound by shared rules, since no single country can regulate them alone.",
+      "Its central claim is that these are choices for politics, not only for engineers. Governments, the message says, should decide early what to encourage, what to regulate and what to forbid as incompatible with human dignity, before fear and competition leave them no room to choose."
+     ],
+     "w": "The Vatican has no army, but its annual message reaches governments worldwide and adds a moral voice to the debate over how far machines should be trusted with decisions about life and death.",
+     "x": "Watch for responses from governments and companies building military AI, and whether the Holy See presses its call for a ban on autonomous weapons in international forums this year.",
+     "src": [
+      {
+       "n": "Vatican News",
+       "u": "https://vaticannews.va/en/pope/news/2027-01/pope-leo-solemnity-mother-of-god-world-day-peace-new-year-peace.html"
+      },
+      {
+       "n": "Angelus News (OSV News)",
+       "u": "https://angelusnews.com/news/pope-leo-on-new-years-day-jesus-not-technology-brings-salvation"
+      },
+      {
+       "n": "The Holy See",
+       "u": "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html"
+      }
+     ],
+     "art": {
+      "id": "nga-41606",
+      "src": "https://api.nga.gov/iiif/7982b222-7b54-4963-aded-bc17f835d59d/full/!1280,1280/0/default.jpg",
+      "title": "Pope Pius VII in the Sistine Chapel",
+      "artist": "Jean-Auguste-Dominique Ingres",
+      "year": "1814",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://vaticannews.va/en/pope/news/2027-01/pope-leo-solemnity-mother-of-god-world-day-peace-new-year-peace.html",
+     "m": 2
+    },
+    {
+     "k": "Politics · Aviation",
+     "h": "New U.S. law requires collision-warning gear after the Potomac crash",
+     "d": "The ROTOR Act, signed in the last days of 2026, acts on lessons from the 2025 midair collision that killed 67 people near Washington.",
+     "b": [
+      "President Trump has signed the ROTOR Act, a bipartisan aviation safety law built on investigators' findings about the January 2025 midair collision over the Potomac River, the White House said on Thursday. The crash between an American Airlines regional jet and an Army Black Hawk helicopter near Reagan National Airport killed all 67 people aboard both aircraft, the deadliest plane crash on American soil since 2001, according to the Associated Press.",
+      "At the law's core is a requirement that aircraft already obliged to broadcast their position through a system called ADS-B Out must also carry ADS-B In, which shows pilots the traffic around them. Operators have until December 31, 2031, with extensions of up to two years available, according to AVweb and Flightradar24. Larger airliners need built-in equipment, while most small private planes may use approved portable receivers.",
+      "The law also narrows the exemption that lets military aircraft fly without broadcasting their location. Routine training and proficiency flights, like the Black Hawk's on the night of the crash, no longer qualify, though some sensitive missions still do. The FAA and the Defense Department must update their coordination agreement by the end of 2027, and a new office will share information between them.",
+      "Investigators found that the helicopter was not transmitting its position and that its equipment would not have worked even if the crew had switched it on, the AP reported. The safety board's chair, Jennifer Homendy, has said ADS-B In could have given the pilots more warning; her agency has recommended the technology for more than 20 years.",
+      "## Families who became lobbyists",
+      "An earlier version passed the Senate unanimously in December 2025 but fell one vote short in the House in February. The final bill cleared the Senate without dissent and the House by 413 to 9. Relatives of the victims lobbied for nearly two years. Rachel Feres, who lost her cousin, his wife and their two young daughters, told the AP, \"The work isn't over,\" and said families will watch for delays or dilution.",
+      "Detailed rules are still to come. The FAA must propose regulations within a year and finish them within 28 months, AVweb reported."
+     ],
+     "w": "The law closes gaps that investigators blamed for the worst U.S. air crash in a generation and makes traffic-awareness technology standard in crowded airspace.",
+     "x": "The FAA's proposed rule is due within a year, the FAA–Pentagon agreement by December 31, 2027, and full equipment by the end of 2031.",
+     "src": [
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision"
+      },
+      {
+       "n": "AVweb",
+       "u": "https://avweb.com/aviation-news/rotor-act-signed-into-law/"
+      },
+      {
+       "n": "Flightradar24",
+       "u": "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/"
+      },
+      {
+       "n": "U.S. Senate Commerce Committee",
+       "u": "https://www.commerce.senate.gov/press/rep/release/president-trump-signs-rotor-act-into-law-enacting-critical-aviation-safety-reform/"
+      }
+     ],
+     "art": {
+      "id": "veranzio-homovolans",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fausto_Veranzio_homo_volans.jpg/1280px-Fausto_Veranzio_homo_volans.jpg",
+      "title": "Homo Volans, from Machinae Novae",
+      "artist": "Fausto Veranzio",
+      "year": "1616",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
+     "m": 2
+    },
+    {
+     "k": "Crypto · Bitcoin",
+     "h": "Bitcoin steadies near $49,400 as markets stay shut for New Year",
+     "d": "Crypto traded thinly with U.S. exchanges and bitcoin funds closed, while Iran strike fears, high bond yields and a hawkish Fed kept prices under pressure.",
+     "b": [
+      "Bitcoin traded around $49,400 on New Year's Day, down about 3 percent over 24 hours after slipping back below $50,000 in the final hours of 2026. Ether was near $1,616, down about 1.4 percent, according to Coinbase prices reported by The Company Chronicle at about 8:10 a.m. ET. Other trackers, including CoinCodex, put bitcoin's 24-hour loss at between 3 and 4.4 percent, depending on when it was measured.",
+      "Prices have moved little since the morning. Stock markets were closed in the United States, Europe and much of Asia for the holiday, and U.S. spot bitcoin funds did not trade, leaving volumes thin.",
+      "The pressure is coming from outside crypto. Reports that President Trump was weighing new strikes on Iran pushed Brent crude up about 7 percent to more than $90 a barrel on Thursday, and the 10-year Treasury yield ended 2026 at about 5.2 percent, its first year-end close above 5 percent since 2001, crypto.news reported. Higher yields make assets that pay no interest, such as bitcoin, less attractive.",
+      "The Federal Reserve raised its benchmark rate by a quarter point in December, to a range of 4 to 4.25 percent, and minutes of that meeting showed nearly all officials saw further increases as appropriate. Leveraged traders felt the turn: about $102.5 million of bitcoin futures positions were forced closed in the 24 hours to early Friday, most of them bets on higher prices, according to data cited by crypto.news.",
+      "## The quantum question",
+      "The brief year-end bounce above $51,000 had been credited to progress on a proposed upgrade to protect the network against future quantum computers, a fear that weighed on crypto through December, according to crypto.news and BeInCrypto, as carried by KuCoin News. That gain has now been given back."
+     ],
+     "w": "For now bitcoin is moving with oil prices, bond yields and the odds of war in the Gulf, much as other risky assets do.",
+     "x": "U.S. markets and bitcoin funds reopen on Monday, January 4. The Fed's next meeting is January 26–27.",
+     "src": [
+      {
+       "n": "The Company Chronicle (Coinbase data)",
+       "u": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027"
+      },
+      {
+       "n": "crypto.news",
+       "u": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
+      },
+      {
+       "n": "CoinCodex",
+       "u": "https://coincodex.com/article/97777/daily-market-update-for-january-01-2027"
+      },
+      {
+       "n": "KuCoin News (BeInCrypto)",
+       "u": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-face-four-key-january-dates-in-2027"
+      }
+     ],
+     "art": {
+      "id": "nga-195704",
+      "src": "https://api.nga.gov/iiif/fcb56b21-0973-406a-bd19-77db41646eba/full/!1280,1280/0/default.jpg",
+      "title": "Safe Money",
+      "artist": "Victor Dubreuil",
+      "year": "1898 or later",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027",
+     "m": 1
+    }
+   ],
+   "id": "20270101-pm",
+   "label": "Friday, January 1, 2027",
+   "published": "2027-01-01T17:38:30+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2027-01-01",
    "plate": {
