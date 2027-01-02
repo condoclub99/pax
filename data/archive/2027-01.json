@@ -1,6 +1,246 @@
 {
  "editions": [
   {
+   "edition": "Afternoon",
+   "date": "2027-01-02",
+   "plate": {
+    "id": "matejko-stanczyk",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jan_Matejko%2C_Sta%C5%84czyk.jpg/1280px-Jan_Matejko%2C_Sta%C5%84czyk.jpg",
+    "title": "Stańczyk",
+    "artist": "Jan Matejko",
+    "year": "1862",
+    "pos": "50% 40%"
+   },
+   "stories": [
+    {
+     "k": "War · Iran",
+     "h": "Trump vows to press on in Iran as the reported toll passes 160",
+     "d": "The president said strikes will go on until their goals are met, while Iran's answering fire killed people in three Gulf states.",
+     "b": [
+      "President Donald Trump said on Saturday that the renewed American and Israeli air campaign against Iran would continue until all of its military objectives were met, CBS News and the Jewish Telegraphic Agency reported. At a news conference at Mar-a-Lago, he defined victory as Iran never obtaining a nuclear weapon and said the opening strikes had hit the country harder than the joint operation last February.",
+      "Trump also accused Iran of plotting to kill him and Vice President JD Vance and of holding chemical and biological weapons. When he first made the chemical weapons claim on Friday, he offered no evidence for it, the Associated Press reported in coverage carried by PBS. Iran's foreign minister, Abbas Araghchi, told CNN the accusations were ridiculous, JTA reported. Pete Hegseth, who leads the Pentagon, confirmed that U.S. forces had dropped a GBU-43 bomb, known as the mother of all bombs, on Farsi Island, which he said hosts a naval headquarters of Iran's Revolutionary Guards.",
+      "The human cost inside Iran rose through the day. Jafar Miadfar, who heads the health ministry's national emergency organization, told state television that 161 people had been killed and 765 injured, Agence France-Presse reported. Hours earlier the health ministry had put the toll near 100. Iran confirmed that two former nuclear negotiators, Saeed Jalili and Ali Bagheri Kani, were among the dead.",
+      "The fate of Supreme Leader Mojtaba Khamenei was still unknown. Israel's military said it had struck him in the city of Mashhad and was reviewing the results. Trump told The New York Times the chance that he had been killed was \"50-50, maybe 70-30,\" Al Jazeera reported, while Araghchi told CNN he was confident the leader was fine.",
+      "## Retaliation across the Gulf",
+      "Iran fired missiles and drones at Israel and at U.S. bases in the Gulf. A Pentagon official said the targets included air bases in the United Arab Emirates, Qatar, Kuwait and Saudi Arabia, CBS reported. Saudi officials said falling debris from intercepted missiles killed at least 12 people, and Kuwaiti officials reported three dead, according to CBS. The Emirates' defense ministry said one man, an Indian national, was killed in the country, CBS reported. Drones were also reported to have hit U.S. embassies in Riyadh and Baghdad.",
+      "In Israel, most missiles were intercepted, and a 64-year-old man in Jerusalem was seriously hurt, the rescue service Magen David Adom said. Britain's prime minister, Andy Burnham, said his government did not support the strikes, and Saudi Arabia urged Qatar and Pakistan to resume mediation."
+     ],
+     "w": "The campaign now aims at Iran's leadership as well as its weapons programs, and deaths in Saudi Arabia, Kuwait and the Emirates show how quickly the war is spreading beyond the two main parties.",
+     "x": "Watch for word on Khamenei's fate, war powers moves once the Democratic-led Congress is sworn in on Sunday, January 3, and the emergency UN Security Council meeting Iran has requested.",
+     "src": [
+      {
+       "n": "CBS News",
+       "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+       "n": "Jewish Telegraphic Agency",
+       "u": "https://www.jta.org/2027/01/02/israel/israel-confirms-irans-supreme-leader-was-target-of-joint-u-s-israel-strike"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      },
+      {
+       "n": "The Times of Israel (AFP)",
+       "u": "https://www.timesofisrael.com/liveblog_entry/iranian-health-official-says-161-killed-765-injured-in-strikes-so-far/"
+      },
+      {
+       "n": "PBS NewsHour (AP)",
+       "u": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+      }
+     ],
+     "art": {
+      "id": "titian-gritti",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Titian_-_Portrait_of_Doge_Andrea_Gritti_%28detail%29_-_WGA22957.jpg",
+      "title": "Doge Andrea Gritti",
+      "artist": "Titian",
+      "year": "c. 1546",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "m": 2
+    },
+    {
+     "k": "Economy · Energy",
+     "h": "Iran bars tankers from Gulf oil terminals and threatens to hit them",
+     "d": "The Revolutionary Guards' order puts oil and gas loadings across the region at risk just before energy markets reopen.",
+     "b": [
+      "Iran's Revolutionary Guards said on Saturday that oil tankers were banned from docking at terminals in the Persian Gulf and the Gulf of Oman from 5 p.m. Tehran time, or 13:30 GMT, according to Reuters, in a report carried by The Times of Israel. Any terminal that ignores the ban will be treated as a legitimate target, the Guards warned, in a statement read on Iranian state television.",
+      "Iran International, a London-based Persian-language broadcaster critical of the government in Tehran, reported that the statement accused the United States and Israel of striking civilian infrastructure such as bridges and electricity substations, and threatened further attacks on infrastructure in return. Al Jazeera described the Strait of Hormuz, the narrow exit from the Gulf, as still closed.",
+      "The order builds on the disruption Pax reported in its morning edition, when QatarEnergy suspended operations at its main export ports. The business outlet IntelliNews reported that the Qatari company cited a direct threat to regional ports and ordered every vessel, including gas carriers, to leave until further notice. Ras Laffan, one of those ports, handles Qatar's liquefied natural gas. Israel's energy minister, Orit Farkash-Hacohen, separately declared an emergency in the country's gas sector and some offshore fields were halted, The Times of Israel reported.",
+      "## Prices before the open",
+      "Regular oil futures have not traded since the strikes began. On Hyperliquid, a crypto exchange that lists round-the-clock contracts on commodities, Brent crude traded near $99 a barrel on Saturday, up about 10% in 24 hours, and U.S. crude near $91, CoinDesk reported. Brent settled at $90.33 on December 31. Contracts tracking the S&P 500 and Japan's Nikkei were down more than 1%.",
+      "By late Saturday morning GMT no Iranian strike on a Gulf oil facility had been confirmed, IntelliNews said. Qatar's interior ministry reported material damage but no injuries from a drone attack on a logistics area, according to Al Jazeera. Iran's first vice president, Mohammad Reza Aref, said the world economy and energy markets were paying for the decision to attack, according to IntelliNews."
+     ],
+     "w": "If the ban holds, Gulf producers lose their route to buyers for both oil and gas, and a price shock would reach fuel bills and inflation far beyond the region.",
+     "x": "Regular oil futures reopen on Sunday evening, January 3, New York time. Watch whether Iran strikes a terminal or a tanker that defies the ban.",
+     "src": [
+      {
+       "n": "The Times of Israel (Reuters)",
+       "u": "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/"
+      },
+      {
+       "n": "Iran International",
+       "u": "https://www.iranintl.com/en/202701024408"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran"
+      },
+      {
+       "n": "Al Jazeera",
+       "u": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      },
+      {
+       "n": "IntelliNews via Yahoo News",
+       "u": "https://www.yahoo.com/news/world/articles/iran-bans-tankers-gulf-oil-110626846.html"
+      }
+     ],
+     "art": {
+      "id": "nga-173481",
+      "src": "https://api.nga.gov/iiif/7409c1fa-0697-4248-9aed-5130f4060f88/full/!1280,1280/0/default.jpg",
+      "title": "Rotherhithe",
+      "artist": "James McNeill Whistler",
+      "year": "1860",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/",
+     "m": 1
+    },
+    {
+     "k": "War · Ukraine",
+     "h": "Zelensky warns of new Russian missile barrages and seeks interceptors",
+     "d": "Ukraine's president said Moscow is preparing mass strikes after the New Year truce, and asked Washington to deliver air-defense missiles already agreed.",
+     "b": [
+      "Volodymyr Zelensky said on Saturday that Ukraine's military intelligence chief, Oleg Ivashchenko, had reported Russian preparations for new massive strikes with ballistic and cruise missiles, according to Euronews and the Ukrainian outlet UA.NEWS. He wrote that all services had been put on alert, and he told the foreign and defense ministries to contact partners that same day about expected deliveries of air-defense interceptors.",
+      "Hours later he spoke by phone with President Donald Trump, The Defense Post reported. Zelensky asked that an interceptor delivery already agreed with Washington go ahead, without saying how many missiles or of what type. The two also discussed preparations for a third holiday truce, planned around Orthodox Christmas this month, and Zelensky thanked Trump for brokering the Christmas and New Year pauses and the prisoner swaps that came with them.",
+      "The warning came a day after the 48-hour New Year truce expired late on Friday, as Pax reported in its morning edition. Missile alerts sounded within the first minute after it ended, Zelensky said, and Russia began launching Shahed attack drones again, according to UA.NEWS.",
+      "At least three people were killed in attacks reported on Saturday, Euronews said. Rescuers recovered two bodies in Barvinkove, in the Kharkiv region, after strikes by jet-powered drones, and one person died in the Zaporizhzhia region. Thirteen people were injured overnight in Sumy. Foreign Minister Andrii Sybiha said energy sites, hospitals, railways and homes were hit in at least five regions and in Kyiv. \"Moscow is demonstrating that it doesn't want to turn brief ceasefires into real peace efforts,\" he said.",
+      "## Competing demands for air defense",
+      "The renewed war with Iran adds strain on the same scarce air-defense missiles. Zelensky cautioned that fighting in Iran would complicate the global situation, and a package of interceptors for the NASAMS air-defense system had already been delayed, The Defense Post reported. Several eastern and central regions face power shortages, with critical sites running on generators.",
+      "The U.S. European Command said no large-scale long-range strikes were recorded during the 48-hour truce, though fighting along the front line continued, UA.NEWS reported."
+     ],
+     "w": "If Russia resumes mass missile attacks in midwinter while interceptors are pulled toward the Middle East, Ukraine's power grid and cities will be more exposed than at any point this season.",
+     "x": "Watch for a large Russian strike before the planned Orthodox Christmas truce around January 7, and for news of the interceptor delivery Zelensky requested.",
+     "src": [
+      {
+       "n": "Euronews",
+       "u": "https://www.euronews.com/2027/01/02/zelenskyy-warns-russia-preparing-massive-new-missile-strikes-on-ukraine"
+      },
+      {
+       "n": "The Defense Post",
+       "u": "https://thedefensepost.com/2027/01/02/zelensky-presses-trump-on-interceptors-as-ukraine-braces-for-new-strikes/"
+      },
+      {
+       "n": "UA.NEWS",
+       "u": "https://ua.news/en/war-vs-rf/zelenskii-poperediv-pro-pidgotovku-rosiieiu-novikh-masovanikh-raketnikh-udariv"
+      }
+     ],
+     "art": {
+      "id": "homer-sleeve",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg/1280px-Print%2C_Our_Watering_Places_-_The_Empty_Sleeve_at_Newport%2C_August_26%2C_1865_%28CH_18557325%29.jpg",
+      "title": "The Empty Sleeve at Newport",
+      "artist": "Winslow Homer",
+      "year": "1865",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.euronews.com/2027/01/02/zelenskyy-warns-russia-preparing-massive-new-missile-strikes-on-ukraine",
+     "m": 1
+    },
+    {
+     "k": "Climate · Germany",
+     "h": "Solar power edges past coal in Germany for the first time",
+     "d": "A narrow lead in 2026 marks a turning point for a country whose electricity has long leaned on lignite and hard coal.",
+     "b": [
+      "Solar panels produced more electricity in Germany in 2026 than coal-fired power stations, the first time that has happened, according to annual figures released on January 1 by the Fraunhofer Institute for Solar Energy Systems. Counting power that homes and businesses generate and use themselves, solar output reached about 102 terawatt-hours, up roughly 13% on the year, the institute said.",
+      "The margin is thin. Lignite and hard coal plants, including those run by industry, produced about 101.7 terawatt-hours, the German technology site t3n calculated from the Fraunhofer data, leaving solar ahead by roughly 0.3 terawatt-hours. On the public grid alone, coal still led, with about 100 terawatt-hours against solar's 78. The self-consumption figure is a statistical estimate, t3n noted, so later official data could revise the ranking.",
+      "The gains came from a wave of installations. About 500,000 new solar systems and some 400,000 small balcony units went up during the year, t3n reported. Fraunhofer counted 18.8 gigawatts of new solar capacity, short of the government's 22-gigawatt goal, bringing the total to 137.1 gigawatts.",
+      "Wind remained Germany's largest source of power, at about 144 terawatt-hours, up 9.3%, Fraunhofer said. Renewables supplied 61.2% of net public generation. In separate preliminary figures reported by Clean Energy Wire in December, the industry group BDEW and the research institute ZSW estimated that renewables met a record 58.6% of gross electricity consumption.",
+      "## A costly year for power",
+      "The year was not cheap. The average wholesale day-ahead price rose to about €127 per megawatt-hour, 45.7% higher than in 2025, because of expensive natural gas, Fraunhofer said, and heavier gas use pushed carbon emissions up. Coal output also rose, by about 6.5 terawatt-hours, according to t3n. Onshore wind reached 73.4 gigawatts, well below the 84-gigawatt target.",
+      "Across the European Union, solar generation set records in every member country, reaching about 340 terawatt-hours, and renewables supplied 46.4% of electricity, Fraunhofer said."
+     ],
+     "w": "Germany is Europe's largest power market and one of its heaviest coal users, so solar overtaking coal there shows how quickly the energy mix is shifting, even in a year of costly gas.",
+     "x": "Watch for final 2026 figures from Germany's Federal Environment Agency and statistics office, which will confirm or revise the narrow lead.",
+     "src": [
+      {
+       "n": "Fraunhofer ISE",
+       "u": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2027/solar-power-at-record-levels-across-europe.html"
+      },
+      {
+       "n": "t3n",
+       "u": "https://t3n.de/news/solarstrom-ueberholt-kohle-stromnetz-2026-1780314/"
+      },
+      {
+       "n": "Clean Energy Wire",
+       "u": "https://www.cleanenergywire.org/news/renewables-cover-record-59-percent-german-electricity-use-2026"
+      },
+      {
+       "n": "idw (Fraunhofer ISE release)",
+       "u": "https://idw-online.de/de/news883209"
+      }
+     ],
+     "art": {
+      "id": "nga-6093",
+      "src": "https://api.nga.gov/iiif/2acf37d2-6aa8-4ea7-b87c-17147b17511f/full/!1280,1280/0/default.jpg",
+      "title": "Sunrise (Le Lever du soleil)",
+      "artist": "Charles-François Daubigny",
+      "year": "1850",
+      "pos": "50% 40%"
+     },
+     "good": true,
+     "u": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2027/solar-power-at-record-levels-across-europe.html",
+     "m": 1
+    },
+    {
+     "k": "Crypto · Markets",
+     "h": "Bitcoin sinks further as Iran's largest exchange freezes withdrawals",
+     "d": "Prices slid again through Saturday, and in Iran a platform many use to shield savings from inflation briefly locked customers in.",
+     "b": [
+      "Bitcoin kept falling on Saturday after the renewed strikes on Iran. It touched $46,100 on the Binance exchange at 15:39 GMT, its lowest level since December 22, and traded near $46,990 about half an hour later, down 4.3% over 24 hours, Cryptonews reported. CoinDesk, writing earlier in the day, put it near $47,000, down 4%. Pax's morning edition had it near $46,900.",
+      "Ether fell harder. It dropped to $1,471 at the same moment as bitcoin's low and stood near $1,499 at 16:05 GMT, down 7.3% over 24 hours, according to Cryptonews, in line with CoinDesk's price ticker. It had traded near $1,525 early on Saturday. Bitcoin ended 2026 at $49,383, down 43.7% for the year.",
+      "## A lifeline switched off",
+      "In Iran, Nobitex, the country's largest crypto exchange, paused withdrawals at 3 a.m. Tehran time on Saturday, CoinDesk reported. In a Telegram post it cited \"current conditions in the country\" and said it had moved funds into offline storage. About six hours later it said withdrawals had resumed on some networks and would be restored gradually. A rival, Bitpin, reopened trading between the Tether stablecoin and the Iranian toman at 11:30 a.m. local time.",
+      "For many Iranians, dollar-linked stablecoins are a way to protect savings from annual inflation that reached 74.5% in November, CoinDesk said, citing Trading Economics. During the pause, customers could not move those coins to their own wallets, though rial withdrawals stayed open. The monitoring group NetBlocks reported that Iran's internet connectivity fell to 8% of normal as the strikes began, and then to 2%.",
+      "Nobitex sits at the center of the sanctions fight over Iranian crypto. The U.S. Treasury has sanctioned it over alleged links to the Revolutionary Guards and says it handled more than half of all crypto flowing into Iran in 2025. The exchange lost about $90 million in a hack in June 2025, and its announcements on Saturday gave no sign of a new breach."
+     ],
+     "w": "The freeze shows both faces of crypto in wartime: a refuge from inflation and sanctions for ordinary Iranians, and a channel that can close at the moment it is needed most.",
+     "x": "Watch how crypto trades when oil and stock futures reopen on Sunday evening, January 3, New York time, and whether Nobitex fully restores withdrawals.",
+     "src": [
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/business/2027/01/02/iran-s-largest-crypto-exchange-freezes-withdrawals-just-as-users-may-need-them-most"
+      },
+      {
+       "n": "CoinDesk",
+       "u": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran"
+      },
+      {
+       "n": "Cryptonews",
+       "u": "https://cryptonews.com/news/bitcoin-falls-46100-lowest-since-december-22-us-israel-strike-iran/"
+      }
+     ],
+     "art": {
+      "id": "hogarth-southsea",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/William_Hogarth%2C_The_South_Sea_Scheme%2C_1721%2C_NGA_30435.jpg/1280px-William_Hogarth%2C_The_South_Sea_Scheme%2C_1721%2C_NGA_30435.jpg",
+      "title": "The South Sea Scheme",
+      "artist": "William Hogarth",
+      "year": "1721",
+      "pos": "50% 40%"
+     },
+     "good": false,
+     "u": "https://www.coindesk.com/business/2027/01/02/iran-s-largest-crypto-exchange-freezes-withdrawals-just-as-users-may-need-them-most",
+     "m": 1
+    }
+   ],
+   "id": "20270102-pm",
+   "label": "Saturday, January 2, 2027",
+   "published": "2027-01-02T17:42:52+00:00"
+  },
+  {
    "edition": "Morning",
    "date": "2027-01-02",
    "plate": {
